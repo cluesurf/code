@@ -35,7 +35,7 @@ base that does not exist.
 | file | rows | what |
 | --- | --- | --- |
 | `english.csv` | 3,811 | INPUT. A snapshot of Tune's own base vocabulary, `deck/tune/case/v24/base/term/english.csv`. Not edited here |
-| `kind.csv` | 132 | INPUT. The kinds, with `makes` and `applies`, from `note/library/tune/concept/kind.csv` |
+| `kind.csv` | 132 | INPUT. The kinds, with `makes` and `applies`, from `note/project/tune/research/concept/kind.csv` |
 | `base.csv` | 3,838 | the allocation. Every word that holds one of the 4,096 |
 | `derive.csv` | 71,476 | every derived concept, one row per join |
 | `derive.json` | 3,655 | the same rows grouped by base, one base per line |
@@ -117,7 +117,7 @@ is the same shape `concept_join` holds in the database.
 is attested and ill typed says the kind's `applies` column is too narrow,
 never that the word is wrong. Twelve pairs account for most of it and four
 fixes clear them, none of which needs a new kind. The list is in
-`note/library/code/derivation.md`.
+`note/project/language/concept/derivation.md`.
 
 ## fold.csv
 

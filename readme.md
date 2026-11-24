@@ -11,7 +11,7 @@
 
 <h3 align='center'>code</h3>
 <p align='center'>
-  A distinct semantic registry Λ
+  <b>C</b>onceptual <b>O</b>ntology for <b>D</b>iscrete <b>E</b>ncoding
 </p>
 
 <br/>
@@ -20,7 +20,7 @@
 
 ## Introduction
 
-**Code** is a notation for concepts. Not a language for speaking, which
+**Code** (**C**onceptual **O**ntology for **D**iscrete **E**ncoding) is a notation for concepts. Not a language for speaking, which
 is what [Tune](https://github.com/cluesurf/tune) is for. Code is the
 layer underneath: a compact, uniform, machine-first way of naming a
 concept, which Tune is then derived from and maps back onto.
@@ -610,11 +610,4 @@ Full text in [license.md](license.md).
 
 ## ClueSurf
 
-Made by [ClueSurf](https://clue.surf), meditating on the universe ¤.
-Follow the work on [YouTube](https://youtube.com/@cluesurf),
-[X](https://x.com/cluesurf),
-[Instagram](https://instagram.com/cluesurf),
-[Substack](https://cluesurf.substack.com),
-[Facebook](https://facebook.com/cluesurf), and
-[LinkedIn](https://linkedin.com/company/cluesurf), and browse more of
-our open-source work here on [GitHub](https://github.com/cluesurf).
+Made by [ClueSurf](https://clue.surf), meditating on the universe.

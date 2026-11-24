@@ -36,7 +36,7 @@ kind        132     the last-word endings, already reviewed
 ### kind
 
 **The 132 endings every compound in the language is built with**, from
-`note/library/tune/concept/kind.csv`. `act`, `process`, `event`, `result`,
+`note/project/tune/research/concept/kind.csv`. `act`, `process`, `event`, `result`,
 `agent`, `place`, `tool`, `meat`. A candidate list without these is not
 usable, because they are what everything else gets combined with, and
 because they are the vocabulary that names the RELATION in a compound. See

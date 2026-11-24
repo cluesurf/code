@@ -15,7 +15,7 @@
  * WHAT IS NOT DONE HERE. Nothing is folded, cut or merged. `fold.csv`
  * reports the words that LOOK derived from another word in the list, with
  * a blank verdict column, because that test is about 50% right and a wrong
- * base word is permanent. See `note/library/code/standard-form.md`, test 4.
+ * base word is permanent. See `note/project/language/concept/standard-form.md`, test 4.
  */
 
 import { existsSync, mkdirSync, readFileSync } from 'node:fs'
