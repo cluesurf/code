@@ -9,11 +9,33 @@ Run every candidate word through these six gates in order.
 | Gate | Question | If yes | If no |
 | --- | --- | --- | --- |
 | 1. Form | Is it an inflection, plural, tense, contraction, spelling variant, or typo? | Cut. Map in `alias.csv` or `compound.csv`. | Go to Gate 2. |
-| 2. Identity | Does another seated base carry the exact same concept with zero nuance loss? | Cut. Map in `alias.csv` (`cranium -> skull`, `plait -> braid`, `nude -> bare`). | Go to Gate 3. |
-| 3. Composition | Does a 2-word compound of seated bases say the exact same thing with zero semantic drift? | Cut. Map in `compound.csv` (`eyelash -> eye-hair`, `acorn -> oak-nut`, `nonexistence -> exist-absent`). | Go to Gate 4. |
-| 4. Ambiguity | Does the English spelling fuse two unrelated cross-linguistic concepts? | Split. Keep the primary sense on the bare word and seat secondary senses as `word_sense` (`bank` + `bank_river`, `bark` + `bark_dog`). Add clear notes to both. | Go to Gate 5. |
-| 5. Permanence | Is it a foundational ontology root, universal human/natural/scientific primitive, productive stem, or hard-to-paraphrase experiential word? | Seat in `base/word/english.csv` in noninflected citation form. | Go to Gate 6. |
-| 6. Scope | Is it a culturally narrow artifact, proper-noun unit, niche medical/archaic leaf, or mid-table chemical element? | Cut. Express as a 2 to 4 base-word compound in `compound.csv`. | Re-evaluate nuance before seating. |
+| 2. POS Neutrality | Does another seated base express the exact same concept in a different part of speech (`life`/`live`/`alive`, `death`/`die`/`dead`, `heat`/`hot`, `blood`/`bleed`) with zero meaning drift? | Cut. Keep ONE canonical base and map the other POS forms in `alias.csv` (`category=pos_form`). | Go to Gate 3. |
+| 3. Identity | Does another seated base carry the exact same concept with zero nuance loss? | Cut. Map in `alias.csv` (`cranium -> skull`, `plait -> braid`, `mom -> mother`, `dad -> father`). | Go to Gate 4. |
+| 4. Composition | Does a 2-word compound of seated bases say the exact same thing with zero semantic drift? | Cut. Map in `compound.csv` (`eyelash -> eye-hair`, `acorn -> oak-nut`, `nonexistence -> exist-absent`). | Go to Gate 5. |
+| 5. Ambiguity | Does the English spelling fuse two unrelated cross-linguistic concepts? | Split. Keep the primary sense on the bare word and seat secondary senses as `word_sense` (`bank` + `bank_river`, `can` + `can_container`, `fly` + `fly_insect`). Add clear notes to both. | Go to Gate 6. |
+| 6. Symmetry and Scope | Does keeping it break symmetry in a paired set (`king`/`queen`, `uncle`/`aunt`, `bride`/`groom`, `hen`/`rooster`), add a non-base color shade (`beige`, `tan`, `crimson`, `teal`), or add a culturally narrow leaf/mid-table element? | Cut both halves symmetrically or compose in `compound.csv`. | Seat in `base/word/english.csv` in noninflected citation form. |
+
+## Core Structural Rules
+
+### Part-of-Speech Neutrality
+
+Every base concept is part-of-speech neutral. When English splits one meaning across separate noun, verb, and adjective spellings (`life`/`live`/`alive`, `death`/`die`/`dead`, `heat`/`hot`, `weight`/`weigh`, `breath`/`breathe`, `bath`/`bathe`, `blood`/`bleed`, `song`/`sing`, `choice`/`choose`, `wake`/`awake`, `pride`/`proud`, `brave`/`courage`, `win`/`victory`, `succeed`/`success`, `memory`/`remember`, `joy`/`enjoy`, `body`/`physical`, `hand`/`manual`, `identity`/`identify`, `differ`/`different`, `not`/`negate`, `fear`/`afraid`, `shame`/`ashamed`, `electric`/`electricity`, `origin`/`original`, `just`/`justice`, `continue`/`continuous`, `relate`/`relation`, `specific`/`specify`, `pole`/`polarity`, `direct`/`direction`, `vary`/`variable`), Code seats **one** canonical root and maps the other surface POS forms in `alias.csv` (`pos_form`). Keep two seats only when meaning or argument structure genuinely diverges (`real` vs `realize`, `inform` vs `information`, `attend` vs `attention`, `compute` vs `computer`).
+
+### Paired-Set Symmetry
+
+Never keep one half of a paired set while dropping its partner. Every gendered kinship set, royal title set, livestock sex set, direction set, season set, and sense set must be symmetric:
+
+- Core kinship stays complete (`father`/`mother`, `son`/`daughter`, `brother`/`sister`, `husband`/`wife`, `man`/`woman`, `boy`/`girl`, `male`/`female`, `parent`/`child`, `sibling`, `twin`). Extended kinship and wedding titles all compose symmetrically in `compound.csv` (`uncle -> parent-brother`, `aunt -> parent-sister`, `cousin -> parent-sibling-child`, `nephew -> sibling-son`, `niece -> sibling-daughter`, `bride -> marry-woman`, `groom -> marry-man`).
+- Feudal and royal titles all compose symmetrically (`king -> male-rule-agent`, `queen -> female-rule-agent`, `lord -> noble-rule-agent`, `knight -> horse-soldier`).
+- Livestock species stay base (`chicken`, `sheep`, `pig`, `horse`, `deer`, `cow`/`bull`/`ox`) while asymmetric sex terms compose (`hen -> female-chicken`, `rooster -> male-chicken`, `ram -> male-sheep`, `ewe -> female-sheep`, `boar -> male-pig`).
+
+### Base-16 Numerals
+
+Both Code and its spoken companion count in **base 16** over the sixteen digits `zero` through `fifteen` (`mdm` through `mdr`) plus the radix `sixteen`. Never compose `sixteen` in base 10 (`ten-six` is forbidden). Ordinals (`first -> order-one`, `third -> order-three`, `fourth -> order-four`, `fifth -> order-five`) are composed rather than seated.
+
+### Eleven Base Colors
+
+Keep the eleven basic hues (`red`, `orange`, `yellow`, `green`, `blue`, `purple`, `pink`, `brown`, `black`, `white`, `gray`) as base colors. Express tints and shades compositionally in `compound.csv` (`beige -> pale-brown`, `tan -> light-brown`, `crimson -> dark-red`, `teal -> dark-blue-green`, `cyan -> bright-blue-green`, `magenta -> red-purple`, `violet -> blue-purple`). Material and natural words (`gold`, `silver`, `amber`, `coral`, `olive`, `peach`, `salmon`, `rust`, `cream`) remain seated for their concrete substance, plant, animal, or food meanings.
 
 ## What Earns a Base Slot
 
@@ -68,7 +90,7 @@ Grand-scheme science, math, astronomy, Earth landforms, and iconic biological cl
 
 - Living clades and anatomy: `mushroom`, `butterfly`, `beetle`, `wasp`, `cricket`, `locust`, `termite`, `flea`, `jellyfish`, `dolphin`, `squirrel`, `squid`, `toad`, `salmon`, `oak`, `willow`, `beech`, `aspen`, `bamboo`, `fig`, `pear`, `algae`, `lichen`, `kelp`, `spore`, `pollen`, `resin`, `venom`, `fang`, `antler`, `whisker`, `pupa`, `chromosome`, `retina`, `cornea`, `lymph`, `mitochondrion`, `genus`, `species`
 - Physics, chemistry, math, and computing: `plasma`, `quantum`, `oxygen`, `carbon`, `hydrogen`, `nitrogen`, `sulfur`, `silicon`, `helium`, `mercury`, `uranium`, `iron`, `copper`, `gold`, `silver`, `tin`, `lead_metal`, `electricity`, `electron`, `proton`, `neutron`, `photon`, `galaxy`, `eclipse`, `satellite`, `algorithm`, `recursion`, `vector`, `matrix`, `tensor`, `network`, `cipher`, `kernel`, `polarity`, `infinite`, `continuous`, `compute`
-- Earth and landforms: `glacier`, `delta`, `tundra`, `savanna`, `estuary`, `wetland`, `oasis`, `dune`, `reef`, `strait`, `lagoon`, `geyser`, `archipelago`, `atoll`, `aurora`, `basalt`, `canal`
+- Earth and landforms: `glacier`, `delta`, `tundra`, `savanna`, `estuary`, `wetland`, `oasis`, `dune`, `reef`, `strait`, `lagoon`, `geyser`, `archipelago`, `aurora`, `basalt`, `canal`
 
 ### 5. Productive Stems, Determiners, and Lexicalized Concepts
 

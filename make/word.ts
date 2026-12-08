@@ -196,16 +196,34 @@ async function readDomain(
   return out
 }
 
+// Explicit Tune v24 concept -> Code base name mappings where Tune uses a
+// spaced category label or pins a secondary sense of an English homonym.
+const TUNE_TO_CODE: Record<string, string> = {
+  'object type': 'object',
+  'object instance': 'object_particular',
+  'feature type': 'feature',
+  'feature instance': 'feature_particular',
+  'action type': 'action',
+  'action instance': 'action_particular',
+  // Tune v24 `lait` is low mass (`light_weight`), not illumination (`light`).
+  light: 'light_weight',
+  // Tune v24 `pob` mirrors `bep` (`left`), so it is directional `right_side`, not `[kind]` `right`.
+  right: 'right_side',
+  // Tune v24 `trip` is journey (`trip_journey`), not stumble (`trip`).
+  trip: 'trip_journey',
+}
+
 function readTuneMap(): Map<string, string> {
   const file = process.env.TUNE
   if (!file || !existsSync(file)) return new Map()
   const out = new Map<string, string>()
   for (const row of readCsv(file)) {
-    const english = (row.concept ?? row.english ?? row.name ?? '').trim().toLowerCase()
+    const raw = (row.concept ?? row.english ?? row.name ?? '').trim().toLowerCase()
+    const target = TUNE_TO_CODE[raw] ?? raw
     // Preserve case in Tune forms (`C` is /ð/, distinct from `c` = /θ/).
     const form = (row.form ?? row.tune ?? '').trim()
-    if (english && form && !out.has(english)) {
-      out.set(english, form)
+    if (target && form && !out.has(target)) {
+      out.set(target, form)
     }
   }
   return out

@@ -1,5 +1,5 @@
 name           from         affix            verdict  why
--------------  -----------  ---------------  -------  ------------------------
+-------------  -----------  ---------------  -------  --------------------------
 abroad         broad        a-               keep     lexicalized base meaning
 accompany      company      ac-              keep     lexicalized base meaning
 across         cross        a-               keep     lexicalized base meaning
@@ -224,7 +224,7 @@ sensation      sense        -ation           fold     sense-event
 serial         series       -al              fold     series-oriented
 sexual         sex          -ual             fold     sex-oriented
 shiny          shine        -y               fold     shine-full
-sixteen        six          -teen            fold     base-16 compound
+sixteen        six          -teen            keep     seated Tune/Code base word
 sloth          slow         -th              keep     unrelated false positive
 sodium         soda         -ium             keep     unrelated false positive
 sorry          sore         -y               keep     unrelated false positive
@@ -250,7 +250,7 @@ tower          tow          -er              keep     unrelated false positive
 transform      form         trans-           keep     lexicalized base meaning
 triangle       angle        tri-             keep     lexicalized base meaning
 typical        type         -ical            fold     type-oriented
-uncertain      certain      un-              fold     not-certain
+uncertain      certain      un-              keep     seated Tune/Code base word
 undergo        go           under-           keep     lexicalized base meaning
 understand     stand        under-           keep     lexicalized base meaning
 undo           do           un-              keep     structure word

@@ -103,13 +103,13 @@ Zygaena,animal,red-spot-moth,day-flying burnet moths
 Eupithecia,animal,tiny-bark-moth,pug geometer moths
 Gelechia,animal,twist-leaf-moth,twirler moths
 Athetis,animal,dull-night-moth,rustic owlet moths
-Drosophila,animal,fruit-wine-fly,vinegar fruit flies
-Musca,animal,house-wing-fly,common houseflies
+Drosophila,animal,fruit-wine-fly_insect,vinegar fruit flies
+Musca,animal,house-wing-fly_insect,common houseflies
 Culex,animal,night-house-mosquito,common house mosquitoes
 Anopheles,animal,fever-marsh-mosquito,malaria mosquitoes
-Tipula,animal,long-leg-fly,crane flies
-Dolichopus,animal,shine-long-fly,long-legged metallic flies
-Tachina,animal,stiff-hair-fly,parasitic tachinid flies
+Tipula,animal,long-leg-fly_insect,crane flies
+Dolichopus,animal,shine-long-fly_insect,long-legged metallic flies
+Tachina,animal,stiff-hair-fly_insect,parasitic tachinid flies
 Carabus,animal,run-ground-beetle,predatory ground beetles
 Agrilus,animal,jewel-bark-beetle,metallic wood-boring jewel beetles
 Atheta,animal,tiny-soil-beetle,tiny rove beetles
@@ -130,10 +130,10 @@ Euconnus,animal,ant-nest-beetle,tiny ant-loving stone beetles
 Epilachna,animal,plant-spot-beetle,plant-eating lady beetles
 Lampyris,animal,glow-night-beetle,glowworm fireflies
 Aphis,animal,sap-suck-bug,plant aphids
-Cicada,animal,loud-song-bug,singing cicadas
+Cicada,animal,loud-sing-bug,singing cicadas
 Locusta,animal,locust,migratory locusts
 Mantis,animal,pray-hunt-bug,praying mantises
-Libellula,animal,pond-dart-fly,skimmer dragonflies
+Libellula,animal,pond-dart-fly_insect,skimmer dragonflies
 Pulex,animal,flea,human and mammal fleas
 Pediculus,animal,louse,head and body lice
 Lumbricus,animal,soil-earth-worm,common earthworms
@@ -183,7 +183,7 @@ Solanum,plant,potato,nightshades potato tomato eggplant
 Ipomoea,plant,morning-vine-flower,morning glory and sweet potato
 Brassica,plant,cabbage,cabbage mustard broccoli
 Allium,plant,onion,onion garlic leek chive
-Capsicum,plant,hot-spice-pepper,chili and bell peppers
+Capsicum,plant,heat-spice-pepper,chili and bell peppers
 Cucumis,plant,cucumber,cucumber and muskmelon
 Cucurbita,plant,winter-gourd,squash and pumpkin
 Phaseolus,plant,pod-crop-bean,common kidney and snap beans
@@ -230,7 +230,7 @@ Lavandula,plant,purple-scent-herb,lavenders
 Thymus,plant,tiny-spice-herb,thymes
 Ocimum,plant,basil,basils
 Oxalis,plant,sour-leaf-herb,wood sorrels
-Viola,plant,heart-leaf-violet,violets and pansies
+Viola,plant,purple-heart-flower,violets and pansies
 Begonia,plant,crooked-leaf,begonias
 Impatiens,plant,snap-pod-flower,touch-me-nots
 Mimosa,plant,shy-fold-herb,sensitive plants
@@ -241,7 +241,7 @@ Epilobium,plant,river-leaf-herb,willowherbs and fireweed
 Arenaria,plant,sand-star-herb,sandworts
 Nymphaea,plant,float-pond-flower,water lilies
 Nelumbo,plant,lotus,sacred lotus
-Aloe,plant,aloe,medicinal aloes
+Aloe,plant,gel-plant,medicinal aloes
 Agave,plant,spike-fiber-plant,century plants
 Opuntia,plant,flat-pad-cactus,prickly pear cacti
 Rhododendron,plant,rose-tree,rhododendrons and azaleas
