@@ -1,274 +1,274 @@
 name           from         affix            verdict  why
--------------  -----------  ---------------  -------  ---
-abroad         broad        a-
-accompany      company      ac-
-across         cross        a-
-action         act          -ion
-active         act          -ive
-activity       active       -ity
-actual         act          -ual
-afterward      after        -ward
-against        again        -st
-ahead          head         a-
-alike          like         a-
-alive          live         a-
-almost         most         al-
-alone          one          al-
-amaze          maze         a-
-another        other        an-
-any            one          -y
-anyone         any          -one
-apply          apple        -y
-around         round        a-
-as             a            -s
-asleep         sleep        a-
-attend         tend         a-
-await          wait         a-
-awake          wake         a-
-aware          ware         a-
-away           way          a-
-awful          awe          -ful
-backward       back         -ward
-barrier        bar          -ier
-become         come         be-
-beer           be           -er
-behave         have         be-
-being          be           -ing
-belong         long         be-
-below          low          be-
-beside         side         be-
-birth          bear         -th
-bitter         bite         -er
-bondage        bond         -age
-boundary       bound        -ary
-bullet         bull         -let
-bully          bull         -y
-but            out          be-
-butter         butt         -er
-calculate      calculus     -ate
-cautious       caution      -ous
-chaotic        chaos        -otic
-collection     collect      -ion
-complaint      complain     -t
-computation    compute      -ation
-computer       compute      -er
-confidence     confident    -ence
-confirm        firm         con-
-confront       front        con-
-consequence    sequence     con-
-container      contain      -er
-continuous     continue     -ous
-cosine         sine         co-
-covering       cover        -ing
-creature       create       -ure
-crumble        crumb        -le
-curiosity      curious      -ity
-dazzle         daze         -le
-decode         code         de-
-density        dense        -ity
-depress        press        de-
-depression     depress      -tion
-different      differ       -ent
-direction      direct       -ion
-dirty          dirt         -y
-disappoint     appoint      dis-
-discharge      charge       dis-
-disconnect     connect      dis-
-discover       cover        dis-
-disease        ease         dis-
-distance       distant      -ce
-diversity      diverse      -ity
-dummy          dumb         -y
-earnest        earn         -est
-embed          bed          en-
-embrace        brace        em-
-enable         able         en-
-encourage      courage      en-
-enjoy          joy          en-
-enlighten      light        -en
-enlist         list         en-
-ensure         sure         en-
-evening        even         -ing
-exposure       expose       -ure
-expression     express      -ion
-famous         fame         -ous
-fasten         fast         -en
-flatter        flat         -er
-flower         flow         -er
-flutter        float        -er
-follower       follow       -er
-forbid         bid          for-
-foresee        see          fore-
-forget         get          for-
-forgive        give         for-
-fortunate      fortune      -ate
-forward        ward         fore-
-fourteen       four         -teen
-fragrance      fragrant     -ce
-fret           eat          for-
-fulfill        fill         ful-
-gamble         game         -le
-gasoline       gas          -ol
-grandfather    father       grand-
-grandmother    mother       grand-
-gravity        grave        -ity
-handle         hand         -le
-health         whole        -th
-heavy          heave        -y
-holder         hold         -er
-holy           whole        -y
-humble         hum          -le
-humility       humble       -ity
-ideal          idea         -al
-ignorant       ignore       -ant
-impermanent    permanent    in-
-impress        press        im-
-income         come         in-
-infinite       finite       in-
-inform         form         in-
-information    inform       -ation
-input          put          in-
-insensitive    sensitive    in-
-inside         side         in-
-insight        sight        in-
-insure         sure         in-
-intensity      intense      -ity
-into           to           in-
-its            it           -s
-jewelry        jewel        -ry
-joint          join         -t
-junction       join         -tion
-king           kin          -ing
-known          know         -n
-layer          lay          -er
-leader         lead         -er
-length         long         -th
-letter         let          -er
-likely         like         -ly
-lineage        line         -age
-linen          line         -en
-location       locate       -ion
-lonely         lone         -ly
-lost           lose         -t
-loyalty        loyal        -ty
-lucky          luck         -y
-marker         mark         -er
-marriage       marry        -age
-master         mast         -er
-midnight       night        mid-
-moisture       moist        -ure
-month          moon         -th
-multiply       multiple     -ly
-natural        nature       -al
-nervous        nerve        -ous
-network        net          -work
-normal         norm         -al
-not            no           -t
-obligation     oblige       -ation
-offer          off          -er
-official       office       -ial
-offset         set          off-
-offspring      spring       off-
-oneself        one          -self
-only           one          -ly
-onto           to           on-
-opening        open         -ing
-organism       organ        -ism
-orientation    orient       -ation
-original       origin       -al
-outcome        come         out-
-output         put          out-
-outside        side         out-
-overlap        lap          over-
-package        pack         -age
-partial        part         -ial
-particular     particle     -ar
-passage        pass         -age
-passenger      passage      -er
-pastry         paste        -ry
-patter         pat          -er
-peer           pee          -er
-personal       person       -al
-plural         plus         -alis
-precision      precise      -ion
-predictable    predict      -able
-presence       present      -ence
-product        produce      -t
-projection     project      -ion
-property       proper       -ty
-prophecy       prophet      -cy
-puzzle         pose         -le
-qualify        quality      -fy
-recover        cover        re-
-reference      refer        -ence
-refuse         fuse         re-
-regret         greet        re-
-remainder      remain       -er
-remember       member       re-
-remove         move         re-
-repair         pair         re-
-replace        place        re-
-report         port         re-
-represent      present      re-
-reproduce      produce      re-
-research       search       re-
-resource       source       re-
-retire         tire         re-
-return         turn         re-
-review         view         re-
-ripple         rip          -le
-sarcastic      sarcasm      -ic
-satisfaction   satisfy      -tion
-seed           see          -d
-sensation      sense        -ation
-serial         series       -al
-sexual         sex          -ual
-shiny          shine        -y
-sixteen        six          -teen
-sloth          slow         -th
-sodium         soda         -ium
-sorry          sore         -y
-sparkle        spark        -le
-stability      stable       -ity
-stabilize      stable       -ize
-standard       stand        -ard
-stop           top          s-
-storage        store        -age
-stranger       strange      -er
-strength       strong       -th
-student        study        -ent
-summer         sum          -er
-suspicion      suspect      -ion
-television     vision       tele-
-tendency       tend         -ency
-tension        tense        -ion
-tickle         tick         -le
-today          day          to-
-together       gather       to#Etymology_2-
-touching       touch        -ing
-tower          tow          -er
-transform      form         trans-
-triangle       angle        tri-
-typical        type         -ical
-uncertain      certain      un-
-undergo        go           under-
-understand     stand        under-
-undo           do           un-
-uniformity     uniform      -ity
-universal      universe     -al
-unpredictable  predictable  un-
-until          till         un-
-unusual        usual        un-
-upon           up           -on
-upset          set          up-
-urgent         urge         -ent
-variable       vary         -able
-visual         vision       -ual
-voltage        volt         -age
-width          wide         -th
-willing        will         -ing
-wisdom         wise         -dom
-witness        wit          -ness
-wizard         wise         -ard
-worship        worth        -ship
-yesterday      day          yester-
+-------------  -----------  ---------------  -------  ------------------------
+abroad         broad        a-               keep     lexicalized base meaning
+accompany      company      ac-              keep     lexicalized base meaning
+across         cross        a-               keep     lexicalized base meaning
+action         act          -ion             keep     structure word
+active         act          -ive             keep     lexicalized base meaning
+activity       active       -ity             fold     active-nature
+actual         act          -ual             keep     lexicalized base meaning
+afterward      after        -ward            fold     after-route
+against        again        -st              keep     lexicalized base meaning
+ahead          head         a-               keep     lexicalized base meaning
+alike          like         a-               keep     lexicalized base meaning
+alive          live         a-               keep     lexicalized base meaning
+almost         most         al-              keep     lexicalized base meaning
+alone          one          al-              keep     lexicalized base meaning
+amaze          maze         a-               keep     lexicalized base meaning
+another        other        an-              fold     one-other
+any            one          -y               keep     lexicalized base meaning
+anyone         any          -one             fold     any-one
+apply          apple        -y               keep     unrelated false positive
+around         round        a-               keep     lexicalized base meaning
+as             a            -s               keep     unrelated false positive
+asleep         sleep        a-               keep     lexicalized base meaning
+attend         tend         a-               keep     lexicalized base meaning
+await          wait         a-               keep     lexicalized base meaning
+awake          wake         a-               keep     lexicalized base meaning
+aware          ware         a-               keep     lexicalized base meaning
+away           way          a-               keep     lexicalized base meaning
+awful          awe          -ful             keep     lexicalized base meaning
+backward       back         -ward            keep     lexicalized base meaning
+barrier        bar          -ier             keep     lexicalized base meaning
+become         come         be-              keep     structure word
+beer           be           -er              keep     unrelated false positive
+behave         have         be-              keep     lexicalized base meaning
+being          be           -ing             keep     lexicalized base meaning
+belong         long         be-              keep     lexicalized base meaning
+below          low          be-              keep     lexicalized base meaning
+beside         side         be-              keep     lexicalized base meaning
+birth          bear         -th              keep     lexicalized base meaning
+bitter         bite         -er              keep     unrelated false positive
+bondage        bond         -age             keep     lexicalized base meaning
+boundary       bound        -ary             keep     lexicalized base meaning
+bullet         bull         -let             keep     unrelated false positive
+bully          bull         -y               keep     unrelated false positive
+but            out          be-              keep     unrelated false positive
+butter         butt         -er              keep     unrelated false positive
+calculate      calculus     -ate             keep     lexicalized base meaning
+cautious       caution      -ous             fold     caution-full
+chaotic        chaos        -otic            fold     chaos-oriented
+collection     collect      -ion             keep     structure word
+complaint      complain     -t               fold     complain-content
+computation    compute      -ation           fold     compute-act
+computer       compute      -er              keep     lexicalized base meaning
+confidence     confident    -ence            fold     confident-nature
+confirm        firm         con-             keep     lexicalized base meaning
+confront       front        con-             keep     lexicalized base meaning
+consequence    sequence     con-             keep     lexicalized base meaning
+container      contain      -er              fold     contain-holder
+continuous     continue     -ous             keep     lexicalized base meaning
+cosine         sine         co-              keep     lexicalized base meaning
+covering       cover        -ing             fold     cover-thing
+creature       create       -ure             keep     lexicalized base meaning
+crumble        crumb        -le              keep     lexicalized base meaning
+curiosity      curious      -ity             fold     curious-nature
+dazzle         daze         -le              keep     lexicalized base meaning
+decode         code         de-              fold     undo-code
+density        dense        -ity             fold     dense-nature
+depress        press        de-              keep     lexicalized base meaning
+depression     depress      -tion            keep     lexicalized base meaning
+different      differ       -ent             keep     lexicalized base meaning
+direction      direct       -ion             keep     lexicalized base meaning
+dirty          dirt         -y               fold     dirt-full
+disappoint     appoint      dis-             keep     lexicalized base meaning
+discharge      charge       dis-             keep     lexicalized base meaning
+disconnect     connect      dis-             fold     undo-connect
+discover       cover        dis-             keep     lexicalized base meaning
+disease        ease         dis-             keep     lexicalized base meaning
+distance       distant      -ce              keep     lexicalized base meaning
+diversity      diverse      -ity             fold     diverse-nature
+dummy          dumb         -y               keep     lexicalized base meaning
+earnest        earn         -est             keep     unrelated false positive
+embed          bed          en-              keep     lexicalized base meaning
+embrace        brace        em-              keep     lexicalized base meaning
+enable         able         en-              keep     lexicalized base meaning
+encourage      courage      en-              keep     lexicalized base meaning
+enjoy          joy          en-              keep     lexicalized base meaning
+enlighten      light        -en              keep     lexicalized base meaning
+enlist         list         en-              keep     lexicalized base meaning
+ensure         sure         en-              keep     lexicalized base meaning
+evening        even         -ing             keep     unrelated false positive
+exposure       expose       -ure             fold     expose-state
+expression     express      -ion             keep     lexicalized base meaning
+famous         fame         -ous             fold     fame-full
+fasten         fast         -en              keep     lexicalized base meaning
+flatter        flat         -er              keep     lexicalized base meaning
+flower         flow         -er              keep     unrelated false positive
+flutter        float        -er              keep     unrelated false positive
+follower       follow       -er              fold     follow-agent
+forbid         bid          for-             keep     lexicalized base meaning
+foresee        see          fore-            keep     lexicalized base meaning
+forget         get          for-             keep     lexicalized base meaning
+forgive        give         for-             keep     lexicalized base meaning
+fortunate      fortune      -ate             fold     fortune-full
+forward        ward         fore-            keep     lexicalized base meaning
+fourteen       four         -teen            keep     structure word
+fragrance      fragrant     -ce              fold     fragrant-nature
+fret           eat          for-             keep     unrelated false positive
+fulfill        fill         ful-             keep     lexicalized base meaning
+gamble         game         -le              keep     unrelated false positive
+gasoline       gas          -ol              keep     lexicalized base meaning
+grandfather    father       grand-           fold     old-father
+grandmother    mother       grand-           fold     old-mother
+gravity        grave        -ity             keep     unrelated false positive
+handle         hand         -le              keep     unrelated false positive
+health         whole        -th              keep     lexicalized base meaning
+heavy          heave        -y               keep     lexicalized base meaning
+holder         hold         -er              keep     structure word
+holy           whole        -y               keep     lexicalized base meaning
+humble         hum          -le              keep     unrelated false positive
+humility       humble       -ity             fold     humble-nature
+ideal          idea         -al              keep     lexicalized base meaning
+ignorant       ignore       -ant             keep     lexicalized base meaning
+impermanent    permanent    in-              fold     not-permanent
+impress        press        im-              keep     lexicalized base meaning
+income         come         in-              fold     in-come
+infinite       finite       in-              keep     lexicalized base meaning
+inform         form         in-              keep     lexicalized base meaning
+information    inform       -ation           keep     lexicalized base meaning
+input          put          in-              keep     lexicalized base meaning
+insensitive    sensitive    in-              fold     not-sensitive
+inside         side         in-              keep     lexicalized base meaning
+insight        sight        in-              keep     lexicalized base meaning
+insure         sure         in-              keep     lexicalized base meaning
+intensity      intense      -ity             fold     intense-nature
+into           to           in-              keep     lexicalized base meaning
+its            it           -s               keep     lexicalized base meaning
+jewelry        jewel        -ry              fold     jewel-collection
+joint          join         -t               keep     lexicalized base meaning
+junction       join         -tion            keep     lexicalized base meaning
+king           kin          -ing             keep     unrelated false positive
+known          know         -n               fold     know-complete
+layer          lay          -er              keep     lexicalized base meaning
+leader         lead         -er              keep     lexicalized base meaning
+length         long         -th              keep     lexicalized base meaning
+letter         let          -er              keep     unrelated false positive
+likely         like         -ly              keep     lexicalized base meaning
+lineage        line         -age             keep     lexicalized base meaning
+linen          line         -en              keep     unrelated false positive
+location       locate       -ion             fold     locate-place
+lonely         lone         -ly              keep     lexicalized base meaning
+lost           lose         -t               fold     lose-complete
+loyalty        loyal        -ty              fold     loyal-nature
+lucky          luck         -y               fold     luck-full
+marker         mark         -er              fold     mark-tool
+marriage       marry        -age             keep     lexicalized base meaning
+master         mast         -er              keep     unrelated false positive
+midnight       night        mid-             fold     middle-night
+moisture       moist        -ure             fold     moist-nature
+month          moon         -th              keep     unrelated false positive
+multiply       multiple     -ly              keep     lexicalized base meaning
+natural        nature       -al              keep     lexicalized base meaning
+nervous        nerve        -ous             keep     lexicalized base meaning
+network        net          -work            keep     lexicalized base meaning
+normal         norm         -al              keep     lexicalized base meaning
+not            no           -t               keep     unrelated false positive
+obligation     oblige       -ation           fold     oblige-duty
+offer          off          -er              keep     unrelated false positive
+official       office       -ial             keep     lexicalized base meaning
+offset         set          off-             keep     lexicalized base meaning
+offspring      spring       off-             keep     lexicalized base meaning
+oneself        one          -self            fold     one-self
+only           one          -ly              keep     lexicalized base meaning
+onto           to           on-              keep     lexicalized base meaning
+opening        open         -ing             fold     open-start
+organism       organ        -ism             keep     lexicalized base meaning
+orientation    orient       -ation           fold     orient-result
+original       origin       -al              keep     lexicalized base meaning
+outcome        come         out-             fold     out-come
+output         put          out-             keep     lexicalized base meaning
+outside        side         out-             keep     lexicalized base meaning
+overlap        lap          over-            keep     lexicalized base meaning
+package        pack         -age             keep     lexicalized base meaning
+partial        part         -ial             fold     part-oriented
+particular     particle     -ar              keep     lexicalized base meaning
+passage        pass         -age             keep     lexicalized base meaning
+passenger      passage      -er              keep     lexicalized base meaning
+pastry         paste        -ry              keep     lexicalized base meaning
+patter         pat          -er              keep     unrelated false positive
+peer           pee          -er              keep     unrelated false positive
+personal       person       -al              keep     lexicalized base meaning
+plural         plus         -alis            keep     lexicalized base meaning
+precision      precise      -ion             fold     precise-nature
+predictable    predict      -able            fold     predict-able
+presence       present      -ence            keep     lexicalized base meaning
+product        produce      -t               keep     structure word
+projection     project      -ion             fold     project-result
+property       proper       -ty              keep     lexicalized base meaning
+prophecy       prophet      -cy              keep     lexicalized base meaning
+puzzle         pose         -le              keep     unrelated false positive
+qualify        quality      -fy              keep     lexicalized base meaning
+recover        cover        re-              keep     lexicalized base meaning
+reference      refer        -ence            keep     lexicalized base meaning
+refuse         fuse         re-              keep     unrelated false positive
+regret         greet        re-              keep     unrelated false positive
+remainder      remain       -er              keep     lexicalized base meaning
+remember       member       re-              keep     unrelated false positive
+remove         move         re-              keep     lexicalized base meaning
+repair         pair         re-              keep     unrelated false positive
+replace        place        re-              keep     lexicalized base meaning
+report         port         re-              keep     unrelated false positive
+represent      present      re-              keep     lexicalized base meaning
+reproduce      produce      re-              keep     lexicalized base meaning
+research       search       re-              keep     lexicalized base meaning
+resource       source       re-              keep     lexicalized base meaning
+retire         tire         re-              keep     unrelated false positive
+return         turn         re-              keep     lexicalized base meaning
+review         view         re-              keep     lexicalized base meaning
+ripple         rip          -le              keep     unrelated false positive
+sarcastic      sarcasm      -ic              fold     sarcasm-oriented
+satisfaction   satisfy      -tion            fold     satisfy-state
+seed           see          -d               keep     unrelated false positive
+sensation      sense        -ation           fold     sense-event
+serial         series       -al              fold     series-oriented
+sexual         sex          -ual             fold     sex-oriented
+shiny          shine        -y               fold     shine-full
+sixteen        six          -teen            fold     base-16 compound
+sloth          slow         -th              keep     unrelated false positive
+sodium         soda         -ium             keep     unrelated false positive
+sorry          sore         -y               keep     unrelated false positive
+sparkle        spark        -le              keep     unrelated false positive
+stability      stable       -ity             fold     stable-nature
+stabilize      stable       -ize             fold     stable-make
+standard       stand        -ard             keep     lexicalized base meaning
+stop           top          s-               keep     unrelated false positive
+storage        store        -age             fold     store-place
+stranger       strange      -er              keep     lexicalized base meaning
+strength       strong       -th              keep     lexicalized base meaning
+student        study        -ent             keep     lexicalized base meaning
+summer         sum          -er              keep     unrelated false positive
+suspicion      suspect      -ion             fold     suspect-state
+television     vision       tele-            keep     lexicalized base meaning
+tendency       tend         -ency            keep     structure word
+tension        tense        -ion             keep     lexicalized base meaning
+tickle         tick         -le              keep     unrelated false positive
+today          day          to-              keep     lexicalized base meaning
+together       gather       to#Etymology_2-  keep     lexicalized base meaning
+touching       touch        -ing             fold     touch-progress
+tower          tow          -er              keep     unrelated false positive
+transform      form         trans-           keep     lexicalized base meaning
+triangle       angle        tri-             keep     lexicalized base meaning
+typical        type         -ical            fold     type-oriented
+uncertain      certain      un-              fold     not-certain
+undergo        go           under-           keep     lexicalized base meaning
+understand     stand        under-           keep     lexicalized base meaning
+undo           do           un-              keep     structure word
+uniformity     uniform      -ity             fold     uniform-nature
+universal      universe     -al              keep     lexicalized base meaning
+unpredictable  predictable  un-              fold     not-predict-able
+until          till         un-              keep     lexicalized base meaning
+unusual        usual        un-              fold     not-usual
+upon           up           -on              keep     lexicalized base meaning
+upset          set          up-              keep     lexicalized base meaning
+urgent         urge         -ent             keep     lexicalized base meaning
+variable       vary         -able            keep     lexicalized base meaning
+visual         vision       -ual             fold     vision-oriented
+voltage        volt         -age             fold     volt-measure
+width          wide         -th              keep     lexicalized base meaning
+willing        will         -ing             fold     will-prone
+wisdom         wise         -dom             keep     lexicalized base meaning
+witness        wit          -ness            keep     lexicalized base meaning
+wizard         wise         -ard             keep     unrelated false positive
+worship        worth        -ship            keep     lexicalized base meaning
+yesterday      day          yester-          keep     lexicalized base meaning

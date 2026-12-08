@@ -8,12 +8,12 @@
  *
  *   16^3 = 4,096 words, and there is never going to be a 4,097th
  *
- * Same alphabet, same digit values, same sorting property: the letters are
- * hex digits in order, so alphabetical order and numeric order are one
- * order for free.
+ * Same alphabet and digit values as `code/base.ts`: `m` is 0 and `r` is 15.
+ * Because `CODE` is not in ASCII alphabetical order, always sort codes with
+ * `compareWord` (numeric `readWord` order), never with `<` or `localeCompare`.
  */
 
-import { CODE, SIZE } from '#/code/base'
+import { CODE, SIZE, findStrayLetters } from '#/code/base'
 
 /** Letters in one word. Fixed, never variable. */
 export const WORD_WIDTH = 3
@@ -21,12 +21,20 @@ export const WORD_WIDTH = 3
 /** Every word there will ever be. */
 export const WORD_SPACE = SIZE ** WORD_WIDTH
 
+/** The first word, `mmm`, which is zero. */
+export const WORD_FIRST = CODE[0].repeat(WORD_WIDTH)
+
+/** The last word, `rrr`, which is 4,095. */
+export const WORD_LAST = CODE[SIZE - 1].repeat(WORD_WIDTH)
+
 /**
  * A block is the first letter, so 16 blocks of 256.
  * A shelf is the first two, so 256 shelves of 16.
  */
 export const BLOCK_SIZE = SIZE ** (WORD_WIDTH - 1)
 export const SHELF_SIZE = SIZE
+
+export { CODE, SIZE, findStrayLetters }
 
 const VALUE: Record<string, number> = {}
 for (let i = 0; i < CODE.length; i++) {
@@ -81,6 +89,21 @@ export function blockStart(block: string): number {
     throw new Error(`not a block letter: ${JSON.stringify(block)}`)
   }
   return at * BLOCK_SIZE
+}
+
+/** Compare two three-letter words in canonical numeric order (`mmm`..`rrr`). */
+export function compareWord(left: string, right: string): number {
+  return readWord(left) - readWord(right)
+}
+
+/** Every three-letter word in a block, in canonical numeric order. */
+export function eachWordInBlock(block: string): Array<string> {
+  const start = blockStart(block)
+  const out: Array<string> = []
+  for (let i = 0; i < BLOCK_SIZE; i++) {
+    out.push(makeWord(start + i))
+  }
+  return out
 }
 
 /**

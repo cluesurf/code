@@ -1,96 +1,49 @@
 # The shape of the space
 
-4,096 words, cut by the digits themselves.
+4,096 three-letter words from the sixteen-consonant alphabet
+`mndbtkhsfvzxcwlr` (`m` = 0, `r` = 15), cut by the digits themselves.
 
-```
-1 letter    16 blocks      256 each
-2 letters   256 shelves     16 each
-3 letters   4,096 words      1 each
-```
-
-**Three letters, not four.** The fourth letter used to carry the category
-and made the space 65,536. The category is a word of its own now, so a word
-is three letters and there are 4,096 of them. See `category.md`.
-
-**Nothing in the encoding requires this.** It is what base 16 already gives,
-and using it costs nothing. Allocating by block keeps related concepts near
-each other with no index, no tags and no second file.
-
-## What is allocated
-
-Block `m` only, one shelf per group, all of it carried over from the Tune
-work where it was already settled.
-
-```
-mm   ontology     15 of 256
-mn   phase        15
-md   role         17
-mb   part         10
-mt   quality      15
-mk   life          7
-mh   body         16
-ms   standing     10
-mf   frame         9
-mv   shape         5
-mz   tie           4
-mx   amount        5
-mc   mode          5
-mw   aspect        4
-ml   do            8
-mr   way           2
+```text
+1 letter    16 blocks      256 each   (`m` through `r`)
+2 letters   256 shelves     16 each   (`mm` through `rr`)
+3 letters   4,096 words      1 each   (`mmm` through `rrr`)
 ```
 
-147 used, 3,949 free.
+**Three letters, not four.** The category is an ordinary three-letter word
+rather than a mandatory fourth letter. Every word sorts in canonical
+numeric order (`readWord`: `mmm` = 0 through `rrr` = 4,095), never ASCII
+alphabetical order.
 
-## What the rest is for
+## Block `m`: structure
 
-**The fifteen empty blocks are empty on purpose.** The base concepts are the
-part that needs iterating, and filling them now would only make them harder
-to change.
+Block `m` (256 slots) holds the structural vocabulary sequentially with no
+holes:
 
-**And the space is now smaller than the appetite.** The working estimate was
-4,000 to 16,000 words for ordinary use, and there are 4,096. So the list
-below is no longer a description of the slack, it is a description of the
-competition:
-
-```
-rocks, minerals, metals, soils
-animals, plants, fungi, the parts of each
-diseases, injuries, remedies
-tools, instruments, vessels, materials
-the spiritual, religious, emotional and experiential vocabulary
-  that a technical list skips entirely
+```text
+mm     vibe       15 ontology words (`mmm` is experience, which is zero)
+mn     category   16 formal categories (4 binary axes)
+md     digit      16 base-sixteen digits (`zero` through `fifteen`)
+mb..   kind       head-final derivation kinds packed contiguously by group
 ```
 
-That last line is the one to watch. A list built from a dictionary and a
-frequency table will produce a good inventory of objects and a thin one of
-inner life, and the thin half is not less real.
+`manner` holds one code (`mnc`) and is read both as a formal category and
+as a derivation kind, without spending a second address or leaving a hole
+in the kind shelves.
 
-## Landmarks
+## Blocks `n` through `r`: ordinary concepts
 
-**The scarcest thing in the space is a code you cannot forget.** Three of
-the same letter is 16 of them, and that is the whole supply: a three letter
-word has no mirrors, because a palindrome in three letters is `aba` and
-there are only 240 of those.
+The remaining fifteen blocks (3,840 slots) hold ordinary base concepts,
+packed contiguously by semantic domain in descending domain size and usage
+frequency so related concepts sit adjacent and high-frequency concepts land
+early in each block.
 
-They go to the ontology, by hand, and the letter is chosen so its essence
-matches: `vvv` vibe, `lll` link, `www` weave, `ccc` mind, `rrr` tuning. A
-pair of opposites gets a pair of palindromes, so `mfm` fill against `fmf`
-will, and `mnm` oneness against `nmn` balance.
+## Allocation rules
 
-**The first 4 slots of every shelf are reserved for hand assignment.**
-Counters start at 4. A shelf now holds 16 rather than 256, so the old
-reserve of 32 would have taken the whole shelf twice over. It is not
-optional: the first seed ran without a reserve and the phase counter took
-`mnmn` out from under `tone`.
-
-## Two rules for allocating
-
-**Leave room.** A shelf holds 16 and a block holds 256, so a group that
-outgrows its shelf spills into the block around it. The gap is the point: a
-group can grow without anything moving, and a word that moves after anybody
-has used it is a word with two meanings.
-
-**A retired base keeps its slot.** If a concept turns out to be wrong, its
-code is marked retired and never reused. Reusing it means old data silently
-says something new, which is worse than losing one slot out of 4,096.
+1. **Fixed ceiling.** There are 4,096 base atoms and never a 4,097th.
+   Everything else is composed head-final using the join grammar in
+   `note/join.md`.
+2. **Numeric order.** Always compare codes with `compareWord` (`readWord`),
+   because `mndbtkhsfvzxcwlr` is ordered by hex digit value rather than
+   ASCII codepoint.
+3. **Permanent addresses.** Once published and referenced externally, a
+   retired base keeps its slot rather than being silently reassigned.

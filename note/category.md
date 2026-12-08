@@ -15,10 +15,12 @@ A category is not a letter attached to a stem. **It is one of the 4,096
 words, and you say it after the word it applies to.**
 
 ```text
-mdm        create
-tks        action
+create     one of the 4,096 base concepts
+mnf        action
+mnm        object
 
-mdm tks    create-action, which English writes as "create"
+create-mnf    create as an action
+create-mnm    create as an object
 ```
 
 The first word says **what concept**. The second says **what form of that
@@ -30,7 +32,7 @@ The category is determined by four independent binary distinctions:
 OBJECT       ↔ ACTION
 INDEPENDENT  ↔ DEPENDENT
 UNIVERSAL    ↔ PARTICULAR
-INDIVIDUAL   ↔ COLLECTION
+UNIT         ↔ STUFF
 ```
 
 Together, four binary distinctions produce:
@@ -444,25 +446,22 @@ reserved out of the low end of the space so the bits are legible in the
 code itself:
 
 ```text
-    bit 3   object 0   action 1
+    bit 3   object 0        action 1
     bit 2   independent 0   dependent 1
-    bit 1   universal 0   particular 1
-    bit 0   individual 0   collection 1
+    bit 1   universal 0     particular 1
+    bit 0   unit 0          stuff 1
 ```
 
 **They are still one of the 4,096 and they are still ordinary words.**
 Nothing about a category word makes it different in kind from `dog`. It
-sits in a reserved block so the ordering is readable, and that is the only
-concession.
-
-**Four of the sixteen are worth naming as the ones actually said often**,
-because they are the ones a speaker reaches for:
+sits in shelf `mn` of block `m` so the bit order is legible directly from
+the third consonant:
 
 ```text
-object      independent universal individual   the default thing
-action      independent universal individual   the default happening
-feature     object dependent universal         a property
-manner      action dependent universal         how something happens
+mnm   object      object · independent · universal · unit
+mnb   feature     object · dependent · universal · unit
+mnf   action      action · independent · universal · unit
+mnc   manner      action · dependent · universal · unit
 ```
 
 The other twelve are said when the situation calls for them, which is
@@ -871,9 +870,9 @@ thousand and ninety-six words, of which sixteen are the categories.
 The category is written as a second word:
 
 ```text
-mdm        create
-mdm tks    create-action
-mdm mss    create-object, the thing made
+create       base concept
+create-mnf   create as an action
+create-mnm   create as an object
 ```
 
 The first word answers:

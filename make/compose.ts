@@ -1,0 +1,844 @@
+/**
+ * Build and verify `base/word/alias.{csv,txt,json}` and
+ * `base/word/compound.{csv,txt,json}` strictly over the seated 3-letter bases
+ * in `base/word/base.json`.
+ *
+ *   pnpm compose
+ *
+ * Fail-closed: refuses to write if ANY alias target or ANY leaf inside a
+ * compound expression is missing from `base.json`, if an expression is not
+ * canonical under `code/join.ts`, if a compound exceeds 4 base words, or if
+ * an alias/compound collides with a seated base name.
+ */
+
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { createCatalog, type WordEntry } from '#/code/catalog'
+import { checkName, parse, readUses, serialize } from '#/code/join'
+import { writeTable } from '#/code/table'
+
+const HERE = new URL('..', import.meta.url).pathname
+const WORD = join(HERE, 'base/word')
+const MAX_COMPOUND_LEAVES = 4
+
+export type AliasRow = {
+  alias: string
+  target: string
+  code: string
+  category: string
+  note: string
+}
+
+export type CompoundRow = {
+  name: string
+  expression: string
+  code: string
+  category: string
+  note: string
+}
+
+// Pure 1-to-1 English aliases, spelling doublets, colloquial forms, and inflections
+// pointing directly to one seated base word in `base.json`.
+const ALIAS_SPECS: Array<[string, string, string, string]> = [
+  // Spelling / British-to-American / bound-prefix aliases
+  ['disc', 'disk', 'spelling', 'variant spelling of disk'],
+  ['grey', 'gray', 'spelling', 'British spelling of gray'],
+  ['colour', 'color', 'spelling', 'British spelling of color'],
+  ['centre', 'center', 'spelling', 'British spelling of center'],
+  ['flavour', 'flavor', 'spelling', 'British spelling of flavor'],
+  ['honour', 'honor', 'spelling', 'British spelling of honor'],
+  ['humour', 'humor', 'spelling', 'British spelling of humor'],
+  ['labour', 'labor', 'spelling', 'British spelling of labor'],
+  ['neighbour', 'neighbor', 'spelling', 'British spelling of neighbor'],
+  ['favour', 'favor', 'spelling', 'British spelling of favor'],
+  ['licence', 'license', 'spelling', 'British spelling of license'],
+  ['practise', 'practice', 'spelling', 'British spelling of practice'],
+  ['plough', 'plow', 'spelling', 'British spelling of plow'],
+  ['mould', 'mold', 'spelling', 'British spelling of mold'],
+  ['sulphur', 'sulfur', 'spelling', 'British spelling of sulfur'],
+  ['non', 'not', 'prefix', 'bound negation prefix'],
+  ['anti', 'opposite', 'prefix', 'bound opposition prefix'],
+
+  // Irregular plurals, inflections & case forms of seated bases
+  ['broken', 'break', 'inflection', 'past participle of break'],
+  ['children', 'child', 'inflection', 'plural of child'],
+  ['clothes', 'garment', 'inflection', 'plural clothing term'],
+  ['doing', 'do', 'inflection', 'present participle of do'],
+  ['feet', 'foot', 'inflection', 'plural of foot'],
+  ['geese', 'goose', 'inflection', 'plural of goose'],
+  ['hidden', 'hide', 'inflection', 'past participle of hide'],
+  ['lice', 'louse', 'inflection', 'plural of louse'],
+  ['me', 'i', 'inflection', 'object case of i'],
+  ['men', 'man', 'inflection', 'plural of man'],
+  ['mice', 'mouse', 'inflection', 'plural of mouse'],
+  ['teeth', 'tooth', 'inflection', 'plural of tooth'],
+  ['women', 'woman', 'inflection', 'plural of woman'],
+
+  // Colloquial / register variants of seated bases
+  ['butt', 'back', 'colloquial', 'informal rear/buttocks'],
+  ['chicken', 'fowl', 'colloquial', 'domestic fowl'],
+  ['dad', 'father', 'colloquial', 'informal father'],
+  ['dandy', 'fine', 'colloquial', 'archaic informal fine'],
+  ['fad', 'trend', 'colloquial', 'brief informal trend'],
+  ['flop', 'fail', 'colloquial', 'informal failure'],
+  ['guy', 'person', 'colloquial', 'informal person/man'],
+  ['inhabit', 'dwell', 'synonym', 'live in a place'],
+  ['jumbo', 'big', 'colloquial', 'informal very large'],
+  ['junk', 'waste', 'colloquial', 'informal discarded waste'],
+  ['kid', 'child', 'colloquial', 'informal child'],
+  ['mom', 'mother', 'colloquial', 'informal mother'],
+  ['mush', 'pulp', 'colloquial', 'informal soft pulp'],
+  ['naked', 'bare', 'synonym', 'unclothed / bare'],
+  ['pal', 'friend', 'colloquial', 'informal friend'],
+  ['pee', 'urine', 'colloquial', 'informal urine'],
+  ['poop', 'feces', 'colloquial', 'informal feces'],
+  ['reside', 'dwell', 'synonym', 'live permanently in a place'],
+  ['shit', 'feces', 'colloquial', 'vulgar feces'],
+
+  // Strict zero-loss register / archaic / Latinate synonyms
+  ['acquire', 'get', 'synonym', 'Latinate doublet of get'],
+  ['adequate', 'enough', 'synonym', 'register doublet of enough'],
+  ['adhere', 'stick', 'synonym', 'Latinate doublet of stick'],
+  ['aid', 'help', 'synonym', 'register doublet of help'],
+  ['alter', 'change', 'synonym', 'Latinate doublet of change'],
+  ['appendage', 'limb', 'synonym', 'anatomical doublet of limb'],
+  ['ascend', 'rise', 'synonym', 'Latinate doublet of rise'],
+  ['assert', 'claim', 'synonym', 'register doublet of claim'],
+  ['beverage', 'drink', 'synonym', 'register doublet of drink'],
+  ['bowel', 'intestine', 'synonym', 'archaic doublet of intestine'],
+  ['brag', 'boast', 'synonym', 'register doublet of boast'],
+  ['broad', 'wide', 'synonym', 'register doublet of wide'],
+  ['cease', 'stop', 'synonym', 'Latinate doublet of stop'],
+  ['certain', 'sure', 'synonym', 'register doublet of sure'],
+  ['combat', 'fight', 'synonym', 'Latinate doublet of fight'],
+  ['compel', 'force', 'synonym', 'Latinate doublet of force'],
+  ['confound', 'confuse', 'synonym', 'archaic doublet of confuse'],
+  ['convey', 'carry', 'synonym', 'Latinate doublet of carry'],
+  ['cranium', 'skull', 'synonym', 'Latinate doublet of skull'],
+  ['deity', 'god', 'synonym', 'Latinate doublet of god'],
+  ['delight', 'joy', 'synonym', 'register doublet of joy'],
+  ['diminish', 'reduce', 'synonym', 'Latinate doublet of reduce'],
+  ['disperse', 'scatter', 'synonym', 'Latinate doublet of scatter'],
+  ['dispute', 'argue', 'synonym', 'register doublet of argue'],
+  ['dual', 'two', 'synonym', 'Latinate doublet of two'],
+  ['duplicate', 'copy', 'synonym', 'Latinate doublet of copy'],
+  ['enormous', 'big', 'synonym', 'emphatic doublet of big'],
+  ['entire', 'whole', 'synonym', 'register doublet of whole'],
+  ['entice', 'tempt', 'synonym', 'register doublet of tempt'],
+  ['err', 'error', 'synonym', 'verb form of error'],
+  ['exterior', 'out', 'synonym', 'Latinate doublet of out'],
+  ['external', 'out', 'synonym', 'Latinate doublet of out'],
+  ['fabric', 'cloth', 'synonym', 'register doublet of cloth'],
+  ['feeble', 'weak', 'synonym', 'register doublet of weak'],
+  ['frail', 'weak', 'synonym', 'register doublet of weak'],
+  ['fright', 'fear', 'synonym', 'register doublet of fear'],
+  ['glad', 'happy', 'synonym', 'register doublet of happy'],
+  ['heed', 'listen', 'synonym', 'archaic doublet of listen'],
+  ['hog', 'pig', 'synonym', 'register doublet of pig'],
+  ['huge', 'big', 'synonym', 'emphatic doublet of big'],
+  ['ill', 'sick', 'synonym', 'register doublet of sick'],
+  ['infant', 'baby', 'synonym', 'register doublet of baby'],
+  ['inquire', 'ask', 'synonym', 'Latinate doublet of ask'],
+  ['instruct', 'teach', 'synonym', 'Latinate doublet of teach'],
+  ['interior', 'in', 'synonym', 'Latinate doublet of in'],
+  ['internal', 'in', 'synonym', 'Latinate doublet of in'],
+  ['kin', 'family', 'synonym', 'archaic doublet of family'],
+  ['lady', 'woman', 'synonym', 'register doublet of woman'],
+  ['little', 'small', 'synonym', 'register doublet of small'],
+  ['lone', 'only', 'synonym', 'register doublet of only'],
+  ['masculine', 'male', 'synonym', 'register doublet of male'],
+  ['merry', 'happy', 'synonym', 'archaic doublet of happy'],
+  ['oblige', 'force', 'synonym', 'Latinate doublet of force'],
+  ['obstruct', 'block', 'synonym', 'Latinate doublet of block'],
+  ['obtain', 'get', 'synonym', 'Latinate doublet of get'],
+  ['occur', 'happen', 'synonym', 'Latinate doublet of happen'],
+  ['odor', 'smell', 'synonym', 'register doublet of smell'],
+  ['permit', 'allow', 'synonym', 'Latinate doublet of allow'],
+  ['plait', 'braid', 'synonym', 'dialect doublet of braid'],
+  ['plenty', 'abundant', 'synonym', 'register doublet of abundant'],
+  ['possess', 'own', 'synonym', 'Latinate doublet of own'],
+  ['prohibit', 'forbid', 'synonym', 'Latinate doublet of forbid'],
+  ['purchase', 'buy', 'synonym', 'Latinate doublet of buy'],
+  ['quarrel', 'argue', 'synonym', 'register doublet of argue'],
+  ['quick', 'fast', 'synonym', 'register doublet of fast'],
+  ['rapid', 'fast', 'synonym', 'Latinate doublet of fast'],
+  ['rear', 'back', 'synonym', 'register doublet of back'],
+  ['reply', 'answer', 'synonym', 'register doublet of answer'],
+  ['require', 'need', 'synonym', 'Latinate doublet of need'],
+  ['ridicule', 'mock', 'synonym', 'Latinate doublet of mock'],
+  ['shut', 'close', 'synonym', 'register doublet of close'],
+  ['slender', 'thin', 'synonym', 'register doublet of thin'],
+  ['slim', 'thin', 'synonym', 'register doublet of thin'],
+  ['strive', 'try', 'synonym', 'archaic doublet of try'],
+  ['swift', 'fast', 'synonym', 'register doublet of fast'],
+  ['tale', 'story', 'synonym', 'register doublet of story'],
+  ['though', 'although', 'synonym', 'short doublet of although'],
+  ['thus', 'therefore', 'synonym', 'archaic doublet of therefore'],
+  ['toil', 'work', 'synonym', 'archaic doublet of work'],
+  ['trash', 'waste', 'synonym', 'colloquial doublet of waste'],
+  ['traverse', 'cross', 'synonym', 'Latinate doublet of cross'],
+  ['uterus', 'womb', 'synonym', 'Latinate doublet of womb'],
+  ['wed', 'marry', 'synonym', 'archaic doublet of marry'],
+  ['wicked', 'evil', 'synonym', 'archaic doublet of evil'],
+
+  // Archaisms / direct base equivalents
+  ['await', 'wait', 'synonym', 'archaic doublet of wait'],
+  ['basis', 'base', 'synonym', 'Latinate doublet of base'],
+  ['genesis', 'origin', 'synonym', 'archaic doublet of origin'],
+  ['orb', 'sphere', 'synonym', 'archaic doublet of sphere'],
+  ['relieve', 'ease', 'synonym', 'doublet of ease'],
+  ['revoke', 'cancel', 'synonym', 'formal doublet of cancel'],
+  ['solo', 'single', 'synonym', 'musical loan for single'],
+  ['ware', 'goods', 'synonym', 'archaic doublet of goods'],
+  ['okay', 'yes', 'interjection', 'informal assent'],
+]
+
+// Explicit short head-final concept trees (2-3 base words, max 4 only when needed).
+const COMPOUND_SPECS: Array<[string, string, string, string]> = [
+  // Redundant ontology vibes
+  ['oneness', 'one-nature', 'vibe', 'undivided unity'],
+  ['tuning', 'tune-process', 'vibe', 'act of tuning into harmony'],
+
+  // Pronouns, possessives, contractions, inflections
+  ['agitated', 'disturb-state', 'inflection', 'stirred or restless state'],
+  ['anything', 'any-thing', 'inflection', 'any indefinite thing'],
+  ['born', 'birth-complete', 'inflection', 'brought into life'],
+  ['cannot', 'not-can', 'inflection', 'unable to'],
+  ['its', 'it-own', 'inflection', 'belonging to it'],
+  ['least', 'small-most', 'inflection', 'smallest degree'],
+  ['my', 'i-own', 'inflection', 'belonging to me'],
+  ['neither', 'not-either', 'inflection', 'not one nor the other'],
+  ['nobody', 'no-person', 'inflection', 'no person'],
+  ['nor', 'not-or', 'inflection', 'and not'],
+  ['nothing', 'no-thing', 'inflection', 'no thing at all'],
+  ['our', 'we-own', 'inflection', 'belonging to us'],
+  ['their', 'they-own', 'inflection', 'belonging to them'],
+  ['these', 'this-many', 'inflection', 'plural proximal demonstrative'],
+  ['those', 'that-many', 'inflection', 'plural distal demonstrative'],
+  ['your', 'you-own', 'inflection', 'belonging to you'],
+
+  // Proper-noun / SI / imperial units
+  ['acre', 'land-area-unit', 'unit', 'imperial unit of land area'],
+  ['amp', 'electric-current-unit', 'unit', 'SI unit of electric current'],
+  ['bob', 'hang-mass', 'unit', 'plumb weight or archaic shilling'],
+  ['celsius', 'water-heat-scale', 'unit', 'centigrade temperature scale'],
+  ['dollar', 'nation-money-unit', 'unit', 'national currency unit'],
+  ['fahrenheit', 'heat-scale', 'unit', 'imperial temperature scale'],
+  ['gallon', 'liquid-volume-unit', 'unit', 'imperial volume unit'],
+  ['gram', 'mass-unit', 'unit', 'metric unit of mass'],
+  ['henry', 'magnet-flow-unit', 'unit', 'SI unit of inductance'],
+  ['hertz', 'cycle-rate-unit', 'unit', 'SI unit of frequency'],
+  ['inch', 'short-long-unit', 'unit', 'imperial unit of length'],
+  ['kelvin', 'absolute-heat-unit', 'unit', 'SI thermodynamic temperature unit'],
+  ['mile', 'long-distance-unit', 'unit', 'imperial distance unit'],
+  ['newton', 'force-unit', 'unit', 'SI unit of force'],
+  ['par', 'equal-standard', 'unit', 'nominal parity or golf standard'],
+  ['pascal', 'pressure-unit', 'unit', 'SI unit of pressure'],
+  ['peck', 'dry-volume-unit', 'unit', 'imperial dry measure or beak strike'],
+  ['poise', 'thick-flow-unit', 'unit', 'CGS unit of dynamic viscosity'],
+  ['tesla', 'magnet-field-unit', 'unit', 'SI unit of magnetic flux density'],
+  ['volt', 'electric-potential-unit', 'unit', 'SI unit of electric potential'],
+  ['watt', 'power-unit', 'unit', 'SI unit of power'],
+
+  // Transparent two-base compounds
+  ['abroad', 'foreign-land', 'compound', 'in or to a foreign country'],
+  ['ahead', 'front-direction', 'compound', 'further forward'],
+  ['alike', 'same-like', 'compound', 'resembling one another'],
+  ['asleep', 'sleep-state', 'compound', 'in the state of sleep'],
+  ['awake', 'wake-state', 'compound', 'not asleep'],
+  ['backward', 'back-direction', 'compound', 'toward the rear'],
+  ['beside', 'near-side', 'compound', 'at the side of'],
+  ['century', 'hundred-year', 'compound', 'period of one hundred years'],
+  ['daylight', 'day-light', 'compound', 'natural light of day'],
+  ['eyelash', 'eye-hair', 'compound', 'hair growing on the eyelid edge'],
+  ['foresee', 'before-see', 'compound', 'see or know beforehand'],
+  ['forward', 'front-direction', 'compound', 'toward the front'],
+  ['gateway', 'gate-way', 'compound', 'opening closed by a gate'],
+  ['holiday', 'sacred-day', 'compound', 'day of festival or rest'],
+  ['input', 'in-put', 'compound', 'what is put into a system'],
+  ['into', 'in-to', 'compound', 'toward the inside of'],
+  ['keyboard', 'key-board', 'compound', 'panel of keys for typing or music'],
+  ['network', 'net-work', 'compound', 'interconnected system'],
+  ['noon', 'middle-day', 'compound', 'midday twelve o clock'],
+  ['offspring', 'parent-child', 'compound', 'young produced by a parent'],
+  ['offset', 'off-set', 'compound', 'displacement or counterbalance'],
+  ['onto', 'on-to', 'compound', 'to a position on'],
+  ['output', 'out-put', 'compound', 'what is produced out of a system'],
+  ['outside', 'out-side', 'compound', 'outer surface or exterior space'],
+  ['overlap', 'over-lap', 'compound', 'extend over and partly cover'],
+  ['percent', 'hundred-ratio', 'compound', 'parts per hundred'],
+  ['sunrise', 'sun-rise', 'compound', 'rising of the sun at dawn'],
+  ['sunset', 'sun-set', 'compound', 'setting of the sun at dusk'],
+  ['television', 'far-vision-device', 'compound', 'broadcast moving-image receiver'],
+  ['timestamp', 'time-stamp', 'compound', 'recorded moment mark'],
+  ['today', 'this-day', 'compound', 'the present day'],
+  ['tomorrow', 'next-day', 'compound', 'the day after today'],
+  ['uniform', 'one-form', 'compound', 'same form or standard dress'],
+  ['upon', 'up-on', 'compound', 'on top of'],
+  ['welfare', 'well-state', 'compound', 'health and prosperity'],
+  ['within', 'with-in', 'compound', 'inside the bounds of'],
+  ['without', 'with-out', 'compound', 'lacking or outside'],
+  ['yesterday', 'past-day', 'compound', 'the day before today'],
+
+  // Zero-drift compositional derivations
+  ['accompany', 'with-go', 'derivation', 'go somewhere with someone'],
+  ['acoustic', 'sound-oriented', 'derivation', 'relating to sound or hearing'],
+  ['active', 'act-prone', 'derivation', 'engaged in action'],
+  ['ashamed', 'shame-state', 'derivation', 'feeling shame'],
+  ['assurance', 'sure-state', 'derivation', 'confident certainty or promise'],
+  ['being', 'be-process', 'derivation', 'existence or living entity'],
+  ['bleed', 'blood-flow', 'derivation', 'lose blood'],
+  ['breathe', 'breath-act', 'derivation', 'draw air in and out'],
+  ['central', 'center-oriented', 'derivation', 'at or near the center'],
+  ['clarify', 'clear-make', 'derivation', 'make clear'],
+  ['cleanse', 'clean-make', 'derivation', 'make thoroughly clean'],
+  ['closure', 'close-act', 'derivation', 'act of closing or bringing to an end'],
+  ['comparison', 'compare-act', 'derivation', 'act of comparing'],
+  ['compulsion', 'force-urge', 'derivation', 'irresistible inner urge'],
+  ['configuration', 'arrange-result', 'derivation', 'arrangement of parts'],
+  ['congestion', 'crowd-block-state', 'derivation', 'overcrowded blockage'],
+  ['continuous', 'continue-prone', 'derivation', 'going on without break'],
+  ['deceit', 'deceive-act', 'derivation', 'act of deceiving'],
+  ['defense', 'defend-act', 'derivation', 'action of defending'],
+  ['detach', 'undo-attach', 'derivation', 'disconnect or separate'],
+  ['differ', 'different-act', 'derivation', 'be unlike'],
+  ['distant', 'far-oriented', 'derivation', 'far away in space or time'],
+  ['duration', 'time-span', 'derivation', 'length of time something lasts'],
+  ['enable', 'able-make', 'derivation', 'make able'],
+  ['encourage', 'brave-make', 'derivation', 'give courage or support'],
+  ['enjoy', 'joy-feel', 'derivation', 'take pleasure in'],
+  ['enlighten', 'light-give', 'derivation', 'give insight or knowledge'],
+  ['ensure', 'sure-make', 'derivation', 'make certain'],
+  ['evolution', 'evolve-process', 'derivation', 'gradual development over generations'],
+  ['expansion', 'expand-process', 'derivation', 'process of becoming larger'],
+  ['expression', 'express-result', 'derivation', 'act or form of expressing'],
+  ['extent', 'extend-amount', 'derivation', 'area or degree covered'],
+  ['folly', 'fool-nature', 'derivation', 'lack of good sense'],
+  ['gratitude', 'thank-feel', 'derivation', 'feeling of thankfulness'],
+  ['grieve', 'grief-feel', 'derivation', 'feel deep sorrow'],
+  ['height', 'high-amount', 'derivation', 'vertical measure from base to top'],
+  ['horizontal', 'horizon-oriented', 'derivation', 'parallel to the horizon'],
+  ['identical', 'same-exact', 'derivation', 'exactly the same'],
+  ['independent', 'not-depend', 'derivation', 'free from outside control'],
+  ['infinite', 'not-limit', 'derivation', 'without bound or end'],
+  ['inquisitive', 'curious-prone', 'derivation', 'given to asking questions'],
+  ['intent', 'intend-result', 'derivation', 'aim or purpose'],
+  ['invisible', 'not-see-able', 'derivation', 'unable to be seen'],
+  ['junction', 'join-place', 'derivation', 'point where lines or paths meet'],
+  ['kneel', 'knee-rest', 'derivation', 'rest on the knees'],
+  ['knowledge', 'know-result', 'derivation', 'what is known'],
+  ['leader', 'lead-agent', 'derivation', 'person who leads'],
+  ['legal', 'law-oriented', 'derivation', 'relating to or permitted by law'],
+  ['length', 'long-amount', 'derivation', 'linear measure from end to end'],
+  ['likely', 'chance-high', 'derivation', 'probable'],
+  ['marriage', 'marry-state', 'derivation', 'union of spouses'],
+  ['mechanic', 'machine-repair-agent', 'derivation', 'person who repairs machines'],
+  ['mixture', 'mix-result', 'derivation', 'substance made by mixing'],
+  ['motion', 'move-process', 'derivation', 'process of moving'],
+  ['natural', 'nature-oriented', 'derivation', 'existing in or derived from nature'],
+  ['offense', 'offend-act', 'derivation', 'breach of rule or attack'],
+  ['once', 'one-time', 'derivation', 'on one occasion'],
+  ['packet', 'small-pack', 'derivation', 'small bundle or data unit'],
+  ['personal', 'person-oriented', 'derivation', 'belonging to a specific person'],
+  ['poetry', 'poem-body', 'derivation', 'art or collection of poems'],
+  ['polarity', 'pole-nature', 'derivation', 'having two opposite poles'],
+  ['population', 'people-amount', 'derivation', 'inhabitants of a place'],
+  ['qualify', 'quality-fit', 'derivation', 'meet required conditions'],
+  ['relief', 'ease-state', 'derivation', 'removal of pain or distress'],
+  ['remainder', 'remain-part', 'derivation', 'part left over'],
+  ['repetition', 'repeat-act', 'derivation', 'act of repeating'],
+  ['replace', 'again-place', 'derivation', 'put in place of another'],
+  ['reproduce', 'again-produce', 'derivation', 'produce offspring or copies'],
+  ['response', 'respond-result', 'derivation', 'answer or reaction'],
+  ['review', 'again-view', 'derivation', 'examine again'],
+  ['revive', 'again-live', 'derivation', 'restore to life or vigor'],
+  ['royal', 'king-oriented', 'derivation', 'belonging to a monarch'],
+  ['service', 'serve-act', 'derivation', 'action of helping or serving'],
+  ['sight', 'see-ability', 'derivation', 'faculty or act of seeing'],
+  ['silence', 'silent-state', 'derivation', 'complete absence of sound'],
+  ['social', 'society-oriented', 'derivation', 'relating to society or companionship'],
+  ['speech', 'speak-act', 'derivation', 'faculty or act of speaking'],
+  ['splendid', 'bright-fine', 'derivation', 'magnificent and impressive'],
+  ['splendor', 'bright-beauty', 'derivation', 'great brightness or glory'],
+  ['stranger', 'strange-person', 'derivation', 'person one does not know'],
+  ['strength', 'strong-amount', 'derivation', 'measure of physical or inner power'],
+  ['universal', 'universe-oriented', 'derivation', 'applicable everywhere'],
+  ['urban', 'city-oriented', 'derivation', 'relating to a city'],
+  ['whimsical', 'whim-full', 'derivation', 'playfully quaint or fanciful'],
+  ['width', 'wide-amount', 'derivation', 'measure from side to side'],
+  ['wisdom', 'wise-nature', 'derivation', 'quality of having sound judgment'],
+
+  // Colloquial sounds / social terms / vocalizations
+  ['beep', 'short-tone-sound', 'sound', 'short electronic tone'],
+  ['cock', 'male-fowl', 'colloquial', 'male domestic fowl'],
+  ['jerk', 'sudden-pull', 'colloquial', 'sharp tug or rude person'],
+  ['mope', 'sad-idle', 'colloquial', 'be dejected and listless'],
+  ['ping', 'sharp-ring-sound', 'sound', 'brief high metallic ring'],
+  ['prick', 'sharp-poke', 'colloquial', 'small puncture or rude person'],
+  ['snob', 'proud-status-person', 'colloquial', 'person looking down on lower status'],
+  ['snoop', 'secret-pry', 'colloquial', 'pry quietly into private affairs'],
+  ['snot', 'nose-fluid', 'colloquial', 'nasal mucus'],
+  ['squish', 'wet-crush-sound', 'sound', 'soft wet squelching crush'],
+  ['zap', 'electric-strike', 'sound', 'sudden burst of electric energy'],
+
+  // Interjections
+  ['ah', 'know-sound', 'interjection', 'exclamation of understanding or relief'],
+  ['aha', 'discover-sound', 'interjection', 'exclamation of sudden discovery'],
+  ['alas', 'sorrow-sound', 'interjection', 'exclamation of grief or pity'],
+  ['bravo', 'praise-sound', 'interjection', 'exclamation of approval'],
+  ['hey', 'call-sound', 'interjection', 'informal call for attention'],
+  ['hmm', 'think-sound', 'interjection', 'murmur of thought or hesitation'],
+  ['hooray', 'joy-shout', 'interjection', 'cheer of celebration'],
+  ['huh', 'confuse-sound', 'interjection', 'exclamation of confusion'],
+  ['mmm', 'pleasure-hum', 'interjection', 'murmur of pleasure or agreement'],
+  ['oh', 'surprise-sound', 'interjection', 'exclamation of surprise'],
+  ['oops', 'error-sound', 'interjection', 'exclamation on a small mistake'],
+  ['ouch', 'pain-cry', 'interjection', 'exclamation of sudden pain'],
+  ['ow', 'pain-cry', 'interjection', 'short exclamation of pain'],
+  ['phew', 'ease-breath', 'interjection', 'exhalation of relief'],
+  ['shh', 'quiet-signal', 'interjection', 'hush sound asking for silence'],
+  ['ugh', 'gross-sound', 'interjection', 'grunt of disgust'],
+  ['uh', 'pause-sound', 'interjection', 'spoken hesitation filler'],
+  ['um', 'pause-sound', 'interjection', 'spoken hesitation murmur'],
+  ['whoa', 'awe-stop-sound', 'interjection', 'exclamation of surprise or halt'],
+  ['wow', 'wonder-sound', 'interjection', 'exclamation of amazement'],
+  ['yay', 'joy-sound', 'interjection', 'informal cheer of joy'],
+  ['yuck', 'gross-taste-sound', 'interjection', 'exclamation of strong distaste'],
+  ['yum', 'good-taste-sound', 'interjection', 'exclamation of delicious taste'],
+
+  // Narrow archaic, medical, and dead-end leaves
+  ['alto', 'low-female-voice', 'niche', 'lower female singing range'],
+  ['anesthetic', 'pain-block-medicine', 'niche', 'substance that blocks pain sensation'],
+  ['anus', 'gut-exit-hole', 'niche', 'terminal opening of the digestive tract'],
+  ['appendix', 'book-end-part', 'niche', 'supplementary end section or small gut pouch'],
+  ['bask', 'warm-light-rest', 'niche', 'lie exposed to warmth and light'],
+  ['bile', 'liver-bitter-fluid', 'niche', 'digestive fluid secreted by the liver'],
+  ['blog', 'web-journal', 'niche', 'regularly updated web log'],
+  ['bran', 'grain-shell', 'niche', 'outer layer of cereal grain'],
+  ['cardinal', 'main-count', 'niche', 'primary number or senior church official'],
+  ['char', 'burn-black', 'niche', 'partially burn to black carbon'],
+  ['chuck', 'neck-meat-cut', 'niche', 'shoulder beef cut or casual toss'],
+  ['chute', 'slope-slide-channel', 'niche', 'sloping trough for sliding goods'],
+  ['clitoris', 'female-sex-organ', 'niche', 'sensitive female genital organ'],
+  ['clot', 'blood-lump', 'niche', 'coagulated mass of blood'],
+  ['cob', 'corn-core', 'niche', 'central core of an ear of corn'],
+  ['colon', 'large-intestine', 'niche', 'main part of the large intestine'],
+  ['compact', 'dense-small', 'niche', 'closely and neatly packed'],
+  ['compatible', 'fit-together-able', 'niche', 'able to work together without conflict'],
+  ['conjure', 'magic-summon', 'niche', 'call upon or produce as by magic'],
+  ['cramp', 'pain-muscle-tight', 'niche', 'painful involuntary muscle contraction'],
+  ['crank', 'turn-handle', 'niche', 'bent lever handle for turning a shaft'],
+  ['crotch', 'leg-fork', 'niche', 'angle where legs or branches part'],
+  ['depot', 'store-place', 'niche', 'storage warehouse or transport station'],
+  ['diagnose', 'disease-name', 'niche', 'identify the cause of an illness'],
+  ['elicit', 'draw-out', 'niche', 'evoke a response or fact'],
+  ['ether', 'clear-high-air', 'niche', 'volatile solvent or archaic space medium'],
+  ['feat', 'great-skill-act', 'niche', 'notable achievement of skill or courage'],
+  ['fetter', 'ankle-chain', 'niche', 'chain or shackle binding the feet'],
+  ['feud', 'long-family-fight', 'niche', 'prolonged bitter quarrel'],
+  ['flinch', 'sudden-fear-pull', 'niche', 'quick nervous recoil from pain or fear'],
+  ['gall', 'bitter-liver-fluid', 'niche', 'bitter bile or bold impudence'],
+  ['gill', 'fish-breath-organ', 'niche', 'respiratory organ of aquatic animals'],
+  ['gloss', 'smooth-shine', 'niche', 'surface luster or brief margin note'],
+  ['groin', 'belly-thigh-join', 'niche', 'crease where abdomen meets thigh'],
+  ['hash', 'chop-food-mix', 'niche', 'chopped meat dish or fixed digest value'],
+  ['insure', 'lose-cover-contract', 'niche', 'arrange financial protection against loss'],
+  ['intermittent', 'stop-start-cycle', 'niche', 'occurring at irregular intervals'],
+  ['intrude', 'not-invite-enter', 'niche', 'enter where one is unwelcome'],
+  ['invoke', 'ritual-call', 'niche', 'call upon authority or spirit'],
+  ['kaleidoscope', 'mirror-pattern-tube', 'niche', 'optical tube showing symmetrical patterns'],
+  ['keel', 'ship-bottom-beam', 'niche', 'lengthwise timber along a ship base'],
+  ['knuckle', 'finger-joint', 'niche', 'joint of a finger'],
+  ['lesion', 'tissue-wound', 'niche', 'region of damaged organ or tissue'],
+  ['lewd', 'rude-sex-manner', 'niche', 'crude or indecent sexual behavior'],
+  ['lobe', 'round-organ-part', 'niche', 'rounded projecting division of an organ'],
+  ['mucus', 'wet-body-coat', 'niche', 'slippery protective bodily secretion'],
+  ['nausea', 'vomit-urge-state', 'niche', 'stomach sickness with urge to vomit'],
+  ['navel', 'belly-cord-scar', 'niche', 'central depression on the abdomen'],
+  ['niche', 'wall-hollow', 'niche', 'shallow recess or specialized ecological role'],
+  ['palsy', 'nerve-tremor-disease', 'niche', 'paralysis accompanied by involuntary tremor'],
+  ['pamper', 'excess-comfort-treat', 'niche', 'indulge with excessive care'],
+  ['paramount', 'top-main', 'niche', 'supreme above all others'],
+  ['patter', 'light-tap-sound', 'niche', 'rapid light tapping or glib speech'],
+  ['pimple', 'small-skin-bump', 'niche', 'small inflamed spot on the skin'],
+  ['puck', 'ice-game-disk', 'niche', 'hard rubber disk used in hockey'],
+  ['pus', 'wound-thick-fluid', 'niche', 'thick fluid produced at an infection site'],
+  ['ratchet', 'one-way-gear', 'niche', 'toothed wheel allowing one-way motion'],
+  ['recess', 'wall-hollow-space', 'niche', 'indented space or brief break'],
+  ['reciprocate', 'mutual-return', 'niche', 'respond to an action with a matching one'],
+  ['refrain', 'song-repeat-line', 'niche', 'repeated verse line or hold back'],
+  ['resume', 'pause-continue', 'niche', 'begin again after interruption'],
+  ['sanitary', 'clean-health-oriented', 'niche', 'hygienic and clean'],
+  ['scalp', 'head-skin', 'niche', 'skin covering the top of the head'],
+  ['semen', 'male-seed-fluid', 'niche', 'male reproductive fluid'],
+  ['seminar', 'study-group-meet', 'niche', 'small focused discussion class'],
+  ['serum', 'clear-blood-fluid', 'niche', 'amber liquid separated from clotted blood'],
+  ['sewage', 'pipe-waste-water', 'niche', 'wastewater carried in drains'],
+  ['sizzle', 'hot-fry-hiss', 'niche', 'hissing sound of hot frying'],
+  ['slough', 'dead-skin-shed', 'niche', 'shed dead tissue or deep mud bog'],
+  ['slug', 'no-shell-snail', 'niche', 'shell-less gastropod or heavy bullet'],
+  ['smut', 'black-soot-fungus', 'niche', 'soot smudge or plant fungus'],
+  ['snort', 'loud-nose-breath', 'niche', 'explosive sound through the nose'],
+  ['spar', 'ship-pole', 'niche', 'stout ship pole or practice boxing'],
+  ['sparse', 'thin-scatter', 'niche', 'thinly dispersed or scant'],
+  ['spasm', 'sudden-muscle-pull', 'niche', 'sudden involuntary muscle contraction'],
+  ['sphincter', 'ring-muscle', 'niche', 'ring-shaped muscle closing a passage'],
+  ['spool', 'thread-cylinder', 'niche', 'cylinder onto which thread is wound'],
+  ['spout', 'pour-tube', 'niche', 'projecting lip or tube for pouring'],
+  ['stammer', 'break-speak-manner', 'niche', 'speak with involuntary pauses and repeats'],
+  ['stud', 'metal-knob', 'niche', 'small projecting pin or wall beam'],
+  ['subscribe', 'cycle-pay-join', 'niche', 'arrange recurring delivery or access'],
+  ['tack', 'short-flat-nail', 'niche', 'small sharp nail or sailing course change'],
+  ['tang', 'sharp-taste', 'niche', 'strong sharp flavor or blade shank'],
+  ['tangle', 'mess-knot', 'niche', 'twisted confused mass'],
+  ['tract', 'wide-land-area', 'niche', 'expanse of land or bodily passage'],
+  ['trespass', 'not-allow-enter', 'niche', 'enter land without permission'],
+  ['trinket', 'small-ornament', 'niche', 'small ornament of little value'],
+  ['tuck', 'edge-fold-in', 'niche', 'push or fold an edge neatly in'],
+  ['ulcer', 'open-inside-wound', 'niche', 'open sore on skin or internal membrane'],
+  ['vintage', 'wine-harvest-year', 'niche', 'year or place of wine harvest'],
+  ['wart', 'hard-skin-lump', 'niche', 'small rough growth on the skin'],
+  ['whet', 'blade-sharp-make', 'niche', 'sharpen a blade on stone'],
+  ['whiff', 'slight-smell', 'niche', 'brief faint puff of air or odor'],
+  ['wick', 'lamp-oil-thread', 'niche', 'cord drawing fuel up to a flame'],
+  ['winnow', 'wind-grain-separate', 'niche', 'blow chaff away from grain'],
+
+  // Adjudicated 67 fold.csv derivations
+  ['activity', 'act-process', 'fold', 'state or process of acting'],
+  ['afterward', 'after-time', 'fold', 'at a later time'],
+  ['another', 'one-other', 'fold', 'one more or a different one'],
+  ['anyone', 'any-one', 'fold', 'any person'],
+  ['cautious', 'caution-full', 'fold', 'careful to avoid danger'],
+  ['chaotic', 'chaos-oriented', 'fold', 'in complete disorder'],
+  ['complaint', 'complain-content', 'fold', 'statement of dissatisfaction'],
+  ['computation', 'compute-act', 'fold', 'action of mathematical calculation'],
+  ['confidence', 'confident-nature', 'fold', 'feeling of self-assurance'],
+  ['container', 'contain-holder', 'fold', 'object that holds things'],
+  ['covering', 'cover-thing', 'fold', 'layer placed over something'],
+  ['curiosity', 'curious-nature', 'fold', 'strong desire to know'],
+  ['decode', 'undo-code', 'fold', 'convert coded signal back to plain form'],
+  ['density', 'dense-nature', 'fold', 'mass per unit volume or compactness'],
+  ['dirty', 'dirt-full', 'fold', 'covered or marked with dirt'],
+  ['disconnect', 'undo-connect', 'fold', 'break a connection'],
+  ['diversity', 'diverse-nature', 'fold', 'state of having varied forms'],
+  ['exposure', 'expose-state', 'fold', 'state of being uncovered'],
+  ['famous', 'fame-full', 'fold', 'known about by many people'],
+  ['follower', 'follow-agent', 'fold', 'one who follows a person or teaching'],
+  ['fortunate', 'fortune-full', 'fold', 'favored by good luck'],
+  ['fragrance', 'fragrant-nature', 'fold', 'pleasant sweet smell'],
+  ['grandfather', 'old-father', 'fold', 'father of a parent'],
+  ['grandmother', 'old-mother', 'fold', 'mother of a parent'],
+  ['humility', 'humble-nature', 'fold', 'modest view of one own importance'],
+  ['impermanent', 'not-permanent', 'fold', 'not lasting forever'],
+  ['income', 'in-come', 'fold', 'money received regularly'],
+  ['insensitive', 'not-sensitive', 'fold', 'showing no feeling or awareness'],
+  ['intensity', 'intense-nature', 'fold', 'measurable degree of strength'],
+  ['jewelry', 'jewel-collection', 'fold', 'personal ornaments worn as a set'],
+  ['known', 'know-complete', 'fold', 'recognized or familiar'],
+  ['location', 'locate-place', 'fold', 'particular place or position'],
+  ['lost', 'lose-complete', 'fold', 'unable to be found'],
+  ['loyalty', 'loyal-nature', 'fold', 'strong feeling of faithful support'],
+  ['lucky', 'luck-full', 'fold', 'having good fortune'],
+  ['marker', 'mark-tool', 'fold', 'object used to make a mark'],
+  ['midnight', 'middle-night', 'fold', 'twelve o clock at night'],
+  ['moisture', 'moist-nature', 'fold', 'water diffused in small quantity'],
+  ['obligation', 'duty-state', 'fold', 'moral or legal duty'],
+  ['oneself', 'one-self', 'fold', 'reflexive form of one'],
+  ['opening', 'open-start', 'fold', 'gap or beginning'],
+  ['orientation', 'orient-result', 'fold', 'relative physical or mental direction'],
+  ['outcome', 'out-come', 'fold', 'final result of an event'],
+  ['partial', 'part-oriented', 'fold', 'existing only in part'],
+  ['precision', 'precise-nature', 'fold', 'quality of being repeatable and exact'],
+  ['predictable', 'predict-able', 'fold', 'able to be foretold'],
+  ['projection', 'project-result', 'fold', 'estimate or cast image'],
+  ['sarcastic', 'sarcasm-oriented', 'fold', 'marked by ironic mockery'],
+  ['satisfaction', 'satisfy-state', 'fold', 'fulfillment of a wish or need'],
+  ['sensation', 'sense-event', 'fold', 'physical feeling from a sense'],
+  ['serial', 'series-oriented', 'fold', 'consisting of a sequence'],
+  ['sexual', 'sex-oriented', 'fold', 'relating to biological sex'],
+  ['shiny', 'shine-full', 'fold', 'reflecting bright light'],
+  ['sixteen', 'ten-six', 'fold', 'the number sixteen'],
+  ['stability', 'stable-nature', 'fold', 'state of being steady'],
+  ['stabilize', 'stable-make', 'fold', 'make steady'],
+  ['storage', 'store-place', 'fold', 'action or space for keeping items'],
+  ['suspicion', 'suspect-state', 'fold', 'cautious distrust'],
+  ['touching', 'touch-progress', 'fold', 'in physical contact or emotionally moving'],
+  ['typical', 'type-oriented', 'fold', 'distinctive of a type'],
+  ['uncertain', 'not-sure', 'fold', 'not completely known or sure'],
+  ['uniformity', 'one-form-nature', 'fold', 'quality of being uniform'],
+  ['unpredictable', 'not-predict-able', 'fold', 'not able to be foretold'],
+  ['unusual', 'not-usual', 'fold', 'not habitually occurring'],
+  ['visual', 'vision-oriented', 'fold', 'relating to sight'],
+  ['voltage', 'electric-potential-measure', 'fold', 'electromotive force measured in volts'],
+  ['willing', 'will-prone', 'fold', 'ready and eager to act'],
+
+  // 2026-12-05 subclass verdicts & high-value cross-linguistic / taxonomy concepts
+  ['oak', 'acorn-tree', 'subclass', 'acorn-bearing hardwood tree'],
+  ['melon', 'sweet-gourd-fruit', 'subclass', 'large sweet thick-rind fruit'],
+  ['wasp', 'sting-fly', 'subclass', 'narrow-waisted stinging insect'],
+  ['holly', 'thorn-berry-bush', 'subclass', 'prickly evergreen berry shrub'],
+  ['bracken', 'large-fern', 'subclass', 'tall coarse fern'],
+  ['lily', 'bulb-flower', 'subclass', 'tall trumpet-shaped bulb flower'],
+
+  // High-frequency ordinals, fractions, Chinese, English, and biological taxonomy primitives
+  ['half', 'inverse-two', 'compound', 'one of two equal parts'],
+  ['quarter', 'inverse-four', 'compound', 'one of four equal parts'],
+  ['double', 'two-fold', 'compound', 'consisting of two equal parts'],
+  ['triple', 'three-fold', 'compound', 'consisting of three equal parts'],
+  ['first', 'order-one', 'compound', 'at position one'],
+  ['second_ordinal', 'order-two', 'compound', 'at position two'],
+  ['third', 'order-three', 'compound', 'at position three'],
+  ['fourth', 'order-four', 'compound', 'at position four'],
+  ['fifth', 'order-five', 'compound', 'at position five'],
+  ['bristle', 'stiff-hair', 'compound', 'short stiff hair or spine'],
+  ['forehead', 'front-head', 'compound', 'part of face above the eyebrows'],
+  ['nape', 'back-neck', 'compound', 'back of the neck'],
+  ['pore', 'skin-hole', 'compound', 'minute opening in skin or surface'],
+  ['rump', 'back-hip', 'compound', 'hind part of an animal body'],
+  ['husk', 'grain-shell', 'compound', 'dry outer covering of seed or fruit'],
+  ['furrow', 'plow-groove', 'compound', 'long narrow trench made in soil'],
+  ['vermilion', 'bright-red', 'compound', 'brilliant scarlet-red pigment'],
+  ['shaggy', 'rough-hair', 'compound', 'covered with long rough hair'],
+  ['variegated', 'spot-color', 'compound', 'marked with varied color patches'],
+  ['oblique', 'slant-angle', 'compound', 'neither parallel nor perpendicular'],
+  ['orchid', 'lip-flower', 'subclass', 'diverse flowering plant with lipped petal'],
+  ['ivy', 'climb-vine', 'subclass', 'woody evergreen climbing vine'],
+  ['arum', 'hood-flower', 'subclass', 'hooded spadix flowering plant'],
+  ['willow', 'river-tree', 'subclass', 'slender-leafed riverbank tree'],
+  ['laurel', 'spice-leaf-tree', 'subclass', 'aromatic evergreen tree'],
+  ['cypress', 'tall-cone-tree', 'subclass', 'tall evergreen conifer'],
+  ['cedar', 'scent-pine', 'subclass', 'fragrant coniferous timber tree'],
+  ['birch', 'white-bark-tree', 'subclass', 'slender pale-barked hardwood tree'],
+  ['maple', 'wing-seed-tree', 'subclass', 'tree with winged seeds and sweet sap'],
+  ['elm', 'wide-leaf-tree', 'subclass', 'tall deciduous shade tree'],
+  ['poplar', 'tall-soft-tree', 'subclass', 'fast-growing softwood tree'],
+  ['spruce', 'needle-cone-tree', 'subclass', 'conical needle-leafed conifer'],
+  ['fir', 'needle-pine', 'subclass', 'upright-coned evergreen conifer'],
+  ['yew', 'red-berry-pine', 'subclass', 'toxic red-aril evergreen conifer'],
+  ['hemlock', 'poison-herb', 'subclass', 'poisonous umbel herb'],
+  ['clover', 'three-leaf-herb', 'subclass', 'trefoil meadow legume'],
+  ['thistle', 'thorn-flower', 'subclass', 'prickly purple-headed herb'],
+  ['daisy', 'white-ray-flower', 'subclass', 'composite white-petaled flower'],
+  ['tulip', 'cup-flower', 'subclass', 'cup-shaped spring bulb flower'],
+  ['poppy', 'red-sleep-flower', 'subclass', 'scarlet herbaceous flowering plant'],
+  ['lotus', 'water-flower', 'subclass', 'aquatic sacred flowering plant'],
+  ['algae', 'water-plant', 'subclass', 'photosynthetic aquatic organism'],
+  ['lichen', 'fungus-moss', 'subclass', 'symbiotic fungus-algae crust'],
+  ['peat', 'bog-moss', 'subclass', 'decayed wetland moss fuel'],
+  ['marl', 'clay-lime-soil', 'subclass', 'calcium-rich mudstone soil'],
+  ['beetle', 'hard-wing-bug', 'subclass', 'hard-shelled forewing insect'],
+  ['woodworm', 'wood-worm', 'subclass', 'wood-boring beetle larva'],
+  ['hedgehog', 'spine-mammal', 'subclass', 'small spiny nocturnal mammal'],
+  ['falcon', 'hunt-bird', 'subclass', 'fast-diving bird of prey'],
+  ['donkey', 'long-ear-horse', 'subclass', 'domesticated long-eared equid'],
+  ['passageway', 'pass-way', 'compound', 'narrow corridor connecting spaces'],
+  ['lawsuit', 'law-claim', 'compound', 'dispute brought before a court'],
+  ['generation', 'birth-group', 'compound', 'all people born around one time'],
+  ['literature', 'write-art', 'compound', 'written works of artistic value'],
+  ['throne', 'king-chair', 'compound', 'ceremonial chair of a monarch'],
+  ['upright', 'up-right', 'compound', 'strictly vertical or honorable'],
+  ['eyelet', 'eye-hole', 'compound', 'small round hole for cord or lace'],
+  ['tray', 'flat-plate', 'compound', 'flat shallow vessel for carrying'],
+  ['county', 'region-part', 'compound', 'territorial division of a state'],
+  ['reverse', 'opposite-turn', 'compound', 'move or turn in opposite direction'],
+  ['profession', 'work-role', 'compound', 'paid occupation needing training'],
+  ['article', 'write-piece', 'compound', 'short written composition or item'],
+  ['thought', 'think-result', 'compound', 'idea produced by thinking'],
+  ['bath', 'wash-tub', 'compound', 'immersing the body to wash'],
+  ['smith', 'metal-agent', 'compound', 'worker who shapes hot metal'],
+  ['mill', 'grind-machine', 'compound', 'building or machine for grinding grain'],
+  ['jade', 'green-gem', 'subclass', 'hard green ornamental stone'],
+  ['armor', 'metal-body-coat', 'compound', 'protective metal covering in battle'],
+  ['hemp', 'fiber-plant', 'subclass', 'tall fiber-producing herb'],
+  ['courtyard', 'wall-garden', 'compound', 'open area enclosed by walls'],
+  ['signboard', 'sign-board', 'compound', 'board displaying a public sign'],
+  ['business', 'trade-work', 'compound', 'commercial enterprise or activity'],
+  ['foundation', 'base-support', 'compound', 'lowest load-bearing base'],
+  ['government', 'nation-rule', 'compound', 'governing body of a state'],
+  ['illness', 'sick-state', 'compound', 'period or state of sickness'],
+  ['loosen', 'loose-make', 'compound', 'make less tight or firm'],
+  ['violent', 'force-harm', 'compound', 'using physical force to harm'],
+  ['falsehood', 'false-claim', 'compound', 'untrue statement or lie'],
+  ['flowery', 'flower-full', 'compound', 'full of flowers or ornate'],
+  ['foolish', 'fool-like', 'compound', 'lacking good sense'],
+  ['appearance', 'appear-state', 'compound', 'way someone or something looks'],
+  ['hairy', 'hair-full', 'compound', 'covered with hair'],
+  ['thorny', 'thorn-full', 'compound', 'having many thorns or difficulties'],
+  ['southern', 'south-oriented', 'compound', 'situated in or facing south'],
+  ['northern', 'north-oriented', 'compound', 'situated in or facing north'],
+  ['eastern', 'east-oriented', 'compound', 'situated in or facing east'],
+  ['western', 'west-oriented', 'compound', 'situated in or facing west'],
+  ['visible', 'see-able', 'compound', 'able to be seen'],
+  ['pleasant', 'pleasure-give', 'compound', 'giving a sense of enjoyment'],
+  ['sticky', 'stick-prone', 'compound', 'tending to adhere to surfaces'],
+  ['whiten', 'white-make', 'compound', 'make or become white'],
+  ['eater', 'eat-agent', 'compound', 'one that eats'],
+  ['carrier', 'carry-agent', 'compound', 'one that carries'],
+  ['supportive', 'support-prone', 'compound', 'providing help or encouragement'],
+  ['peaceful', 'peace-full', 'compound', 'free from disturbance or war'],
+  ['beautiful', 'beauty-full', 'compound', 'pleasing the senses or mind'],
+  ['eyebrow', 'eye-brow', 'compound', 'strip of hair above the eye'],
+  ['eyelid', 'eye-cover', 'compound', 'movable fold of skin covering the eye'],
+  ['fingernail', 'finger-nail', 'compound', 'horny plate at the tip of a finger'],
+  ['backbone', 'back-bone', 'compound', 'series of vertebrae forming the spine'],
+  ['waterfall', 'water-fall', 'compound', 'cascade of water falling over a drop'],
+  ['earthquake', 'earth-shake', 'compound', 'sudden shaking of the ground'],
+  ['rainbow', 'rain-arc', 'compound', 'arch of colors in sunlit rain'],
+  ['sunlight', 'sun-light', 'compound', 'light coming from the sun'],
+  ['moonlight', 'moon-light', 'compound', 'light reflected from the moon'],
+  ['footprint', 'foot-print', 'compound', 'impression left by a foot'],
+]
+
+function splitCsv(line: string): string[] {
+  const out: string[] = []
+  let cur = ''
+  let q = false
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i]
+    if (ch === '"') {
+      if (q && line[i + 1] === '"') { cur += '"'; i++ }
+      else q = !q
+    } else if (ch === ',' && !q) { out.push(cur); cur = '' }
+    else cur += ch
+  }
+  out.push(cur)
+  return out
+}
+
+function main() {
+  const words = JSON.parse(readFileSync(join(WORD, 'base.json'), 'utf8')) as WordEntry[]
+  const catalog = createCatalog({ words })
+  const seated = new Set(words.map(w => w.name))
+  const errors: string[] = []
+
+  const aliases: AliasRow[] = []
+  const seenAlias = new Set<string>()
+  const aliasMap = new Map<string, string>()
+
+  for (const [alias, target, category, note] of ALIAS_SPECS) {
+    if (seenAlias.has(alias)) {
+      errors.push(`alias duplicate: ${alias}`)
+      continue
+    }
+    seenAlias.add(alias)
+    if (seated.has(alias)) {
+      errors.push(`alias "${alias}" is already a seated base`)
+      continue
+    }
+    const entry = catalog.byName(target)
+    if (!entry) {
+      errors.push(`alias "${alias}" -> missing target "${target}"`)
+      continue
+    }
+    aliases.push({ alias, target, code: entry.code, category, note })
+    aliasMap.set(alias, target)
+  }
+
+  const compounds: CompoundRow[] = []
+  const seenCompound = new Set<string>()
+
+  function addCompound(name: string, expr: string, category: string, note: string, strict: boolean) {
+    if (seenCompound.has(name) || seenAlias.has(name) || seated.has(name)) {
+      if (strict) {
+        if (seenCompound.has(name)) errors.push(`compound duplicate: ${name}`)
+        else if (seenAlias.has(name)) errors.push(`"${name}" listed in both alias and compound`)
+        else errors.push(`compound "${name}" is already a seated base`)
+      }
+      return
+    }
+    let phrase
+    try {
+      phrase = parse(expr, checkName)
+    } catch (e) {
+      if (strict) errors.push(`compound "${name}" expression "${expr}" failed parse: ${String(e)}`)
+      return
+    }
+    const canon = serialize(phrase, 'unicode')
+    if (canon !== expr) {
+      if (strict) errors.push(`compound "${name}" expression "${expr}" is not canonical (expected "${canon}")`)
+      return
+    }
+    const leaves = readUses(phrase)
+    if (leaves.length < 2 || leaves.length > MAX_COMPOUND_LEAVES) {
+      if (strict) {
+        errors.push(`compound "${name}" ("${expr}") has ${leaves.length} leaves (allowed 2..${MAX_COMPOUND_LEAVES})`)
+      }
+      return
+    }
+    const missing = leaves.map(l => l.name).filter(n => !seated.has(n))
+    if (missing.length) {
+      if (strict) errors.push(`compound "${name}" ("${expr}") has unseated leaf(s): ${missing.join(', ')}`)
+      return
+    }
+    const translated = catalog.translate(expr, { from: 'english', to: 'code' })
+    if (translated.unknown.length) {
+      if (strict) errors.push(`compound "${name}" ("${expr}") unknown code leaf(s): ${translated.unknown.join(', ')}`)
+      return
+    }
+    seenCompound.add(name)
+    compounds.push({ name, expression: expr, code: translated.output, category, note })
+  }
+
+  for (const [name, expr, category, note] of COMPOUND_SPECS) {
+    addCompound(name, expr, category, note, true)
+  }
+
+  // Also absorb clean 2-4 base-word English compounds from base/home/link.csv
+  const homeLinkPath = join(HERE, 'base/home/link.csv')
+  let homeAdded = 0
+  if (existsSync(homeLinkPath)) {
+    const compMap = new Map(compounds.map(c => [c.name, c.expression]))
+    const lines = readFileSync(homeLinkPath, 'utf8').trim().split('\n').slice(1)
+    for (const line of lines) {
+      const [rawName, , parts] = splitCsv(line)
+      const name = rawName.trim().toLowerCase()
+      if (!name || !/^[a-z][a-z0-9_]*$/.test(name) || !parts) continue
+      if (seated.has(name) || seenAlias.has(name) || seenCompound.has(name)) continue
+      const tokens = parts.split('+').map(s => s.trim().toLowerCase()).filter(Boolean)
+      const expanded: string[] = []
+      let ok = true
+      for (const t of tokens) {
+        if (seated.has(t)) expanded.push(t)
+        else if (aliasMap.has(t)) expanded.push(aliasMap.get(t)!)
+        else if (compMap.has(t)) expanded.push(...compMap.get(t)!.split('-'))
+        else { ok = false; break }
+      }
+      if (!ok || expanded.length < 2 || expanded.length > MAX_COMPOUND_LEAVES) continue
+      const expr = expanded.join('-')
+      const before = compounds.length
+      addCompound(name, expr, 'english', `from ${parts}`, false)
+      if (compounds.length > before) homeAdded++
+    }
+  }
+
+  if (errors.length) {
+    console.error(`${errors.length} problem(s):`)
+    for (const err of errors) console.error(`  ${err}`)
+    process.exit(1)
+  }
+
+  aliases.sort((a, b) => (a.alias < b.alias ? -1 : a.alias > b.alias ? 1 : 0))
+  compounds.sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0))
+
+  writeTable(
+    WORD,
+    'alias',
+    ['alias', 'target', 'code', 'category', 'note'],
+    aliases.map(a => [a.alias, a.target, a.code, a.category, a.note]),
+  )
+  writeFileSync(join(WORD, 'alias.json'), JSON.stringify(aliases) + '\n', 'utf8')
+
+  writeTable(
+    WORD,
+    'compound',
+    ['name', 'expression', 'code', 'category', 'note'],
+    compounds.map(c => [c.name, c.expression, c.code, c.category, c.note]),
+  )
+  writeFileSync(join(WORD, 'compound.json'), JSON.stringify(compounds) + '\n', 'utf8')
+
+  console.log(`aliases     ${aliases.length} (all targets verified seated)`)
+  console.log(`compounds   ${compounds.length} (${homeAdded} absorbed from base/home/link.csv; all 2..${MAX_COMPOUND_LEAVES} leaves verified seated & canonical)`)
+  console.log(`total       ${aliases.length + compounds.length} non-base English concepts resolved`)
+}
+
+main()

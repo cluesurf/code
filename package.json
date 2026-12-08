@@ -1,19 +1,37 @@
 {
   "name": "@cluesurf/code",
   "displayName": "code",
-  "description": "A fixed-width notation for concepts",
+  "description": "A fixed-width three-letter concept notation and composition grammar",
   "license": "SEE LICENSE IN license.md",
   "publisher": "cluesurf",
   "repository": {
     "type": "git",
     "url": "https://github.com/cluesurf/code.git"
   },
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "exports": {
+    ".": "./code/index.ts",
+    "./word": "./code/word.ts",
+    "./join": "./code/join.ts",
+    "./catalog": "./code/catalog.ts",
+    "./affix": "./code/affix.ts",
+    "./prefix": "./code/prefix.ts",
+    "./base": "./code/base.ts",
+    "./data/base": "./base/word/base.json",
+    "./data/kind": "./base/word/kind.json",
+    "./data/alias": "./base/word/alias.json",
+    "./data/compound": "./base/word/compound.json"
+  },
   "scripts": {
-    "check": "tsx make/check.ts",
+    "check": "tsx make/check-word.ts",
+    "check:word": "tsx make/check-word.ts",
+    "check:legacy": "tsx make/check.ts",
     "word": "tsx make/word.ts",
     "derive": "tsx make/derive.ts",
+    "compose": "tsx make/compose.ts",
+    "chinese": "tsx make/chinese.ts",
+    "taxonomy": "tsx make/taxonomy.ts",
     "distill": "tsx make/distill.ts",
     "seed": "tsx make/seed.ts",
     "fill": "tsx make/fill.ts",
@@ -23,9 +41,11 @@
     "types": "tsc --noEmit"
   },
   "devDependencies": {
+    "@types/node": "^22.0.0",
     "@types/sax": "^1.2.7",
     "sax": "^1.6.0",
     "tsx": "^4.11.0",
+    "typescript": "^5.8.0",
     "vitest": "^4.1.0"
   }
 }

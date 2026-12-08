@@ -14,10 +14,13 @@ import {
   apply,
   canonical,
   checkCode,
+  checkLegacyCode,
   checkName,
   countScopes,
+  isCanonical,
   join,
   leaf,
+  mapLeaves,
   parse,
   readApplications,
   readDepth,
@@ -483,39 +486,76 @@ describe('what the model has to check', () => {
 })
 
 describe('the same notation over codes', () => {
-  test('a compound of bases', () => {
-    expect(read('nnmd-nmnr')).toBe('nnmd-nmnr')
-    expect(canonical('nnmd-nmnr', { check: checkCode })).toBe('nnmd-nmnr')
+  test('a compound of three-letter bases', () => {
+    expect(read('nvt-hrs')).toBe('nvt-hrs')
+    expect(canonical('nvt-hrs', { check: checkCode })).toBe('nvt-hrs')
   })
 
   test('the grouping a flat list of parts cannot record', () => {
-    expect(read('nmhn-nnmd-nmnr')).toBe('(nmhn-nnmd)-nmnr')
-    expect(read('nmhn-nnmd~nmnr')).toBe('nmhn-(nnmd-nmnr)')
+    expect(read('nmh-nvt-hrs')).toBe('(nmh-nvt)-hrs')
+    expect(read('nmh-nvt~hrs')).toBe('nmh-(nvt-hrs)')
   })
 
-  test('a class over a base is an application', () => {
-    expect(read('mmmm∘mmzz')).toBe('mmzz(mmmm)')
-    expect(read('mmmm∘mndn∘mddm')).toBe('mddm(mndn(mmmm))')
+  test('a category over a base is an application', () => {
+    expect(read('mmm∘mnf')).toBe('mnf(mmm)')
+    expect(read('mmm∘mnd∘mdd')).toBe('mdd(mnd(mmm))')
   })
 
-  test('a class over a whole compound needs no rewrite of the compound', () => {
-    expect(read('nnmd-nmnr∘mmss')).toBe('mmss(nnmd-nmnr)')
-    expect(read('nnmd-⟨nmnr∘mmss⟩')).toBe('nnmd-mmss(nmnr)')
+  test('a category over a whole compound needs no rewrite of the compound', () => {
+    expect(read('nvt-hrs∘mnm')).toBe('mnm(nvt-hrs)')
+    expect(read('nvt-⟨hrs∘mnm⟩')).toBe('nvt-mnm(hrs)')
   })
 
   test('a leaf that is not a base is refused', () => {
     expect(() => parse('smallroom', checkCode)).toThrow(/not in the alphabet/u)
-    expect(() => parse('nmnr-room', checkCode)).toThrow(/not in the alphabet/u)
+    expect(() => parse('nvt-room', checkCode)).toThrow(/not in the alphabet/u)
   })
 
   test('a base of the right letters and the wrong length is refused', () => {
-    expect(() => parse('mmm', checkCode)).toThrow(/3 letters, not 4/u)
-    expect(() => parse('nmnrm', checkCode)).toThrow(/5 letters, not 4/u)
-    expect(() => parse('nnmd∘mmm', checkCode)).toThrow(/3 letters, not 4/u)
+    expect(() => parse('mm', checkCode)).toThrow(/2 letters, not 3/u)
+    expect(() => parse('mmmm', checkCode)).toThrow(/4 letters, not 3/u)
+    expect(() => parse('nvt∘mmmm', checkCode)).toThrow(/4 letters, not 3/u)
+  })
+
+  test('the legacy four-letter checker remains available', () => {
+    expect(canonical('nnmd-nmnr', { check: checkLegacyCode })).toBe('nnmd-nmnr')
+    expect(() => parse('mmm', checkLegacyCode)).toThrow(/3 letters, not 4/u)
   })
 
   test('without a checker anything that is not a joiner is a leaf', () => {
     expect(() => parse('smallroom')).not.toThrow()
+  })
+})
+
+describe('inline contexts and leaf mapping', () => {
+  test('parses and preserves atom-(context) inside an expression', () => {
+    const phrase = parse('fire-(job)·agent', checkName)
+    expect(showPhrase(phrase)).toBe('fire-(job)-agent')
+    expect(serialize(phrase)).toBe('fire-(job)-agent')
+    expect(readUses(phrase)).toEqual([
+      { name: 'fire', context: 'job', form: 'name' },
+      { name: 'agent', form: 'name' },
+    ])
+  })
+
+  test('supports underscore names like category atoms', () => {
+    expect(canonical('create∘action_particular', { check: checkName })).toBe(
+      'create∘action_particular',
+    )
+  })
+
+  test('maps leaves cleanly without touching structure', () => {
+    const map: Record<string, string> = {
+      black: 'nvt',
+      bird: 'hrs',
+      many: 'dtm',
+    }
+    const translated = mapLeaves(parse('black-bird∘many', checkName), name => ({
+      name: map[name] ?? name,
+    }))
+    expect(serialize(translated)).toBe('nvt-hrs∘dtm')
+    expect(isCanonical('black-bird∘many')).toBe(true)
+    expect(isCanonical('black-bird*many')).toBe(false)
   })
 })
 
@@ -542,8 +582,8 @@ describe('the two alphabets', () => {
       loose: '-',
       apply: '*',
       word: '+',
-      open: '(',
-      shut: ')',
+      open: '[',
+      shut: ']',
     })
   })
 
@@ -558,10 +598,10 @@ describe('the two alphabets', () => {
     ['a-b-c~d·e', 'a-b-c~d.e'],
     ['a-b-c∘x-y-z', 'a-b-c*x-y-z'],
     ['a∘x∘y', 'a*x*y'],
-    ['a∘⟨x∘y⟩', 'a*(x*y)'],
-    ['a-⟨b∘x⟩-c', 'a-(b*x)-c'],
-    ['large-⟨black-bird∘many⟩-colony', 'large-(black-bird*many)-colony'],
-    ['a-⟨b-⟨c-d∘x⟩-e∘y⟩-f', 'a-(b-(c-d*x)-e*y)-f'],
+    ['a∘⟨x∘y⟩', 'a*[x*y]'],
+    ['a-⟨b∘x⟩-c', 'a-[b*x]-c'],
+    ['large-⟨black-bird∘many⟩-colony', 'large-[black-bird*many]-colony'],
+    ['a-⟨b-⟨c-d∘x⟩-e∘y⟩-f', 'a-[b-[c-d*x]-e*y]-f'],
     ['a+b-c∘x+d', 'a+b-c*x+d'],
   ]
 
@@ -575,6 +615,13 @@ describe('the two alphabets', () => {
 
   test.each(PAIRS)('%s serializes to %s in unicode', (unicode, ascii) => {
     expect(canonical(ascii, { style: 'unicode' })).toBe(unicode)
+  })
+
+  test('also accepts parenthesized scopes as input for backward compatibility', () => {
+    expect(canonical('large-(black-bird*many)-colony')).toBe(
+      'large-⟨black-bird∘many⟩-colony',
+    )
+    expect(canonical('a*(x*y)')).toBe('a∘⟨x∘y⟩')
   })
 
   test('converting either way loses nothing', () => {
@@ -593,7 +640,7 @@ describe('the two alphabets', () => {
     // tree does not need does. Style and strength are separate
     // questions, and canonicalizing answers both at once.
     expect(canonical('a-b.c*⟨x*y⟩')).toBe('a-b~c∘⟨x∘y⟩')
-    expect(canonical('a-b.c*⟨x*y⟩', { style: 'ascii' })).toBe('a-b~c*(x*y)')
+    expect(canonical('a-b.c*⟨x*y⟩', { style: 'ascii' })).toBe('a-b~c*[x*y]')
   })
 
   test('canonicalizing is idempotent in ascii too', () => {
@@ -610,10 +657,7 @@ describe('the two alphabets', () => {
     expect(showPhrase(parse('a*b'))).toBe('b(a)')
   })
 
-  test('the analytical form is not ascii syntax, though it looks it', () => {
-    // `show` writes round brackets for explanation, and ascii spells a
-    // scope with the same two characters. The two are never fed to
-    // each other, and this is the case that would notice if they were.
+  test('the analytical form is not ascii syntax', () => {
     expect(show(parse('a-b*x')[0])).toBe('x(a-b)')
     expect(canonical('a-b*x', { style: 'ascii' })).toBe('a-b*x')
   })

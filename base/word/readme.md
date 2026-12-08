@@ -1,50 +1,50 @@
 # The words
 
-**The 4,096, and everything built from them.** Three letters from
-`mndbtkhsfvzxcwlr`, so one word is three hex digits and there is never
-going to be a 4,097th.
-
-The reasoning behind every decision here is in `note/library/code/` in the
-ClueSurf notes: `standard-form.md` for which words are bases,
-`derivation.md` for what everything else is, and `concept-database.md` for
-how it is stored.
+**The 4,096 base concepts and everything derived from them.** Every base is three letters from `mndbtkhsfvzxcwlr`, so one word is three hex digits (`0..4095`) and there is never a 4,097th.
 
 ## Building
 
 ```bash
-MORPHY=<eng.derivational.v1.tsv> WORDNET=<english-wordnet-2024.xml.gz> pnpm word
-MORPHY=<eng.derivational.v1.tsv> WORDNET=<english-wordnet-2024.xml.gz> pnpm derive
+TUNE=<tune-form.csv> WORDNET=<english-wordnet-2024.xml.gz> MORPHY=<eng.derivational.v1.tsv> pnpm word
+WORDNET=<english-wordnet-2024.xml.gz> MORPHY=<eng.derivational.v1.tsv> pnpm derive
+pnpm check:word
 ```
 
-**Neither dataset ships with this repository** and both are separately
-licensed.
+External lexicons do not ship with this repository and are separately licensed:
 
 ```text
 WORDNET   Open English WordNet, WN-LMF XML, gzipped
           github.com/globalwordnet/english-wordnet/releases
 MORPHY    MorphyNet, the English derivational table
           github.com/kbatsuren/MorphyNet
+TUNE      Optional Tune spoken-form table (columns: concept, form)
 ```
 
-**`word` before `derive`.** The second reads `base.csv`, which the first
-writes, and it refuses to run against an affix table naming a kind or a
-base that does not exist.
+Both `pnpm word` and `pnpm derive` also support deterministic offline reruns when `WORDNET` or `MORPHY` is omitted: `word` preserves existing domain assignments and adjudicated `fold.csv` verdicts, and `derive` re-evaluates existing `derive.csv` joins against updated `base.csv` and `kind.csv` signatures.
+
+Always run `pnpm word` before `pnpm derive`. `derive` reads `base.csv` and refuses to run if the affix table names a kind or base that is not seated.
 
 ## The files
 
 | file | rows | what |
 | --- | --- | --- |
-| `english.csv` | 3,811 | INPUT. A snapshot of Tune's own base vocabulary, `deck/tune/case/v24/base/term/english.csv`. Not edited here |
-| `kind.csv` | 132 | INPUT. The kinds, with `makes` and `applies`, from `note/project/tune/research/concept/kind.csv` |
-| `base.csv` | 3,838 | the allocation. Every word that holds one of the 4,096 |
-| `derive.csv` | 71,476 | every derived concept, one row per join |
-| `derive.json` | 3,655 | the same rows grouped by base, one base per line |
-| `affix.csv` | 165 | the operator table from `code/affix.ts`, readable without TypeScript |
-| `fold.csv` | 272 | REVIEW QUEUE. Words that look derived from another word in the list. Verdicts blank on purpose |
+| `english.csv` | 3,453 | INPUT. Curated English base concept list (with cross-linguistic primitives) |
+| `kind.csv` | 134 | INPUT. Derivation kinds with `makes` and `applies` type signatures |
+| `base.csv` | 3,413 | OUTPUT. Allocated three-letter bases in canonical numeric order (`mmm..w__`), 683 free |
+| `base.json` | 3,413 | OUTPUT. Runtime JSON index including aligned Tune spoken forms (2,541 populated) |
+| `kind.json` | 134 | OUTPUT. Runtime JSON index of kind signatures and tests |
+| `derive.csv` | 66,192 | OUTPUT. Derived English concepts, one row per head-final join |
+| `derive.json` | 3,229 | OUTPUT. Derived rows grouped by base, one line per base |
+| `alias.csv` | 142 | OUTPUT. Exact 1-to-1 English aliases, spelling doublets, and inflections pointing to one seated base (`.txt`, `.json`) |
+| `compound.csv` | 881 | OUTPUT. Canonical 2–4 base-word English compounds, cut definitions, folded derivations, and subclasses (`.txt`, `.json`) |
+| `chinese.base.csv` | 14,931 | OUTPUT. Chinese Han morphemes mapped onto 1–3 seated base words |
+| `chinese.csv` | 67,417 | OUTPUT. Chinese compounds compiled into canonical 2–4 base-word Code expressions (`84.5%` coverage) |
+| `taxonomy.genus.csv` | 147,446 | OUTPUT. Biological genera compiled into canonical 1–3 base-word Code expressions |
+| `taxonomy.species.tsv.gz` | 1,388,058 | OUTPUT. Biological species compiled into canonical 2–4 base-word Code expressions (gzipped TSV) |
+| `affix.csv` | 174 | OUTPUT. Operator table exported from `code/affix.ts` |
+| `fold.csv` | 272 | INPUT/OUTPUT. Adjudicated derivation verdicts (67 `fold`, 205 `keep`, 0 blank) |
 
-**Every file is written twice**, as a `.csv` which is the source of truth
-and a column-aligned `.txt` which is what gets read. The TXT is
-regenerated and the two are never edited apart.
+Every CSV table has a generated column-aligned `.txt` mirror beside it. Edit CSV inputs only, then rebuild so `.csv`, `.txt`, and `.json` stay exact mirrors.
 
 ## base.csv
 
@@ -54,22 +54,17 @@ code,name,group,domain,role,note
 
 ```text
 group      count   what
---------   -----   ----------------------------------------------
-vibe          15   the ontology. `mmm` is experience, which is zero
-category      16   the four questions crossed, `mn` shelf
-digit         16   base sixteen, because the notation is
-kind         131   the head-final readings, `mb` onward
-concept    3,660   everything else, blocks `n` through `r`
+--------   -----   ----------------------------------------------------
+vibe          13   ontology (`mmm` = experience, `mm` shelf)
+category      16   four binary axes crossed (`mn` shelf)
+digit         16   base-16 numerals `zero`..`fifteen` (`md` shelf)
+kind         133   head-final derivation kinds (`mb` onward, zero holes)
+concept    3,235   base concepts packed by domain (`n` through `w`)
 ```
 
-**Block `m` is the structure and the other fifteen are concepts**, packed
-by domain so a domain's words sit adjacent, and inside a domain the
-commonest first, so the low codes in a block are the words said most.
+`manner` holds one address (`mnc`) and is read both as a formal category and as one of the 134 kinds, avoiding duplicate codes for one concept.
 
-**`manner` holds one code and is read two ways**, as a category and as one
-of the 132 kinds. They are the same concept, so a second address for it
-would mean every consumer had to know both. This is the same exception the
-four-letter files make for `experience`, `tone` and `link`.
+Block `m` (`178` of `256` slots used, `78` free) holds structure. Blocks `n` through `r` (`3,235` of `3,840` slots used, `605` free) hold ordinary base concepts packed by semantic domain in descending domain size and usage frequency.
 
 ## derive.csv
 
@@ -77,71 +72,37 @@ four-letter files make for `experience`, `tone` and `link`.
 base,code,english,from,affix,join,mark,head,settled,depth,tier,type,variant
 ```
 
-**One row is one join, written head final.**
+One row is one head-final join:
 
 ```text
 creation   from create   mark create   head result   a suffix heads
 nontree    from tree     mark not      head tree     a prefix marks
 ```
 
-A chain of four is four rows, each naming its own parent in `from`, which
-is the same shape `concept_join` holds in the database.
-
 | column | what |
 | --- | --- |
-| `join` | `kind` if the head is one of the 132, `compound` if it is an ordinary base |
-| `head` | the operator, or the CANDIDATES where English does not say. `-ion` is six kinds |
-| `settled` | one kind, where there is only one. Blank where a person has to choose |
-| `tier` | 3 in a curated lexicon, 2 attested in a large dictionary. Nothing lower is emitted |
-| `type` | `ok`, or `ill` where the kind's `applies` column says it cannot apply here |
-| `variant` | the other spelling of one concept: `nationalise` beside `nationalize` |
+| `join` | `kind` when the head is one of the 134 kinds, `compound` when it is an ordinary base |
+| `head` | the operator, or pipe-separated candidates when an English affix is ambiguous |
+| `settled` | single kind when unambiguous, blank when a human or sense table must choose |
+| `tier` | `3` in a curated lexicon, `2` attested in a broad dictionary |
+| `type` | `ok` when the base passes the kind's `applies` signature, `ill` otherwise |
+| `variant` | alternate spelling of the same concept (`nationalise` beside `nationalize`) |
 
-### What the numbers say
+### Current numbers
 
 ```text
-71,476   derived concepts from 3,655 bases, 19.6 each
-14,397   tier 3, which is what a page prints by default
-57,079   tier 2, which answers "does English have a word for this"
+66,192   derived concepts across 3,227 bases
+13,266   tier 3 (curated lexicon)
+52,926   tier 2 (broad dictionary)
 
-41,159   kind joins
-30,317   compound joins
+51,877   settled to one kind by the affix alone
+14,315   unsettled (ambiguous English affix)
 
-56,022   settled to one kind by the affix alone
-15,454   unsettled, where English names a set and not a value
-
-54,859   pass the signature test
-11,400   fail it, 17.2%, and that is evidence about the KIND
+62,373   pass the kind signature test
+ 3,555   fail it (5.4% ill-typed)
+   264   untyped
 ```
-
-**The 17.2% is the number to watch and it is meant to fall.** A form that
-is attested and ill typed says the kind's `applies` column is too narrow,
-never that the word is wrong. Twelve pairs account for most of it and four
-fixes clear them, none of which needs a new kind. The list is in
-`note/project/language/concept/derivation.md`.
 
 ## fold.csv
 
-**272 words that look derived from another word in the base list.**
-Reported, never applied.
-
-```text
-RIGHT                         WRONG
-activity   <- active -ity     stop     <- top s-
-location   <- locate -ion     king     <- kin -ing
-information <- inform -ation  not      <- no -t
-computer   <- compute -er     seed     <- see -d
-```
-
-**About half of them are wrong**, which is why the `verdict` column is
-blank and why nothing reads this file. A wrong base word is permanent.
-Work it by hand, twenty rows at a time.
-
-## Known defects in the input
-
-- **`lily` is listed twice in `english.csv`**, at lines 3247 and 3809. The
-  second is dropped and reported.
-- **1,100 affix strings are not in the operator table**, covering 16,155
-  edges. Most are inflections the table deliberately refuses (`-eth`,
-  `-s`, `-ed` and `-ing` on a verb) and technical combining forms
-  (`bio-`, `photo-`, `neuro-`, `immuno-`). Adding one is one line in
-  `code/affix.ts`.
+All 272 MorphyNet candidate derivations inside the base list have explicit verdicts (`67 fold`, `205 keep`, `0 blank`). Words marked `fold` (such as `activity <- active -ity`, `location <- locate -ion`, `computer <- compute -er`) are excluded from `base.csv` so they live exclusively as composed joins, while false MorphyNet splits (`stop <- top`, `king <- kin`, `seed <- see`, `liver <- live`) are marked `keep`.

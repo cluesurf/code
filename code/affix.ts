@@ -28,9 +28,10 @@
  *    running`). `take` says which role pairs an entry answers for, as
  *    MorphyNet writes them: N noun, V verb, J adjective, R adverb.
  *
- * Kind names must exist in `base/word/kind.csv`. Mark names must exist in
- * `code/mark.ts`. `make/derive.ts` refuses the build if one does not,
- * which is what stops a typo becoming a silent unclassified pile.
+ * Kind names must exist in `base/word/kind.csv`. Base names referenced by
+ * `code/prefix.ts` must exist in `base/word/base.csv`. `make/derive.ts`
+ * refuses the build if one does not, which is what stops a typo becoming a
+ * silent unclassified pile.
  */
 
 import { COMPARISON, PREFIX } from '#/code/prefix'
@@ -118,6 +119,13 @@ const TO_THING: Array<Affix> = [
   { form: '-ian', join: 'kind', take: ['agent', 'language'], show: 'historian' },
   { form: '-an', join: 'kind', take: ['agent', 'language'], role: ['N>N'], show: 'republican' },
   { form: '-ite', join: 'kind', take: ['agent', 'unit'], show: 'luddite' },
+  { form: '-phobia', join: 'kind', take: ['aversion'], show: 'claustrophobia' },
+  { form: '-phobe', join: 'kind', take: ['aversion', 'agent'], show: 'xenophobe' },
+  { form: '-philia', join: 'kind', take: ['affinity'], show: 'bibliophilia' },
+  { form: '-phile', join: 'kind', take: ['affinity', 'agent'], show: 'anglophile' },
+  { form: '-graphy', join: 'kind', take: ['record', 'study'], show: 'biography' },
+  { form: '-metry', join: 'kind', take: ['measure', 'study'], show: 'geometry' },
+  { form: '-meter', join: 'kind', take: ['tool', 'measure'], show: 'thermometer' },
 ]
 
 /** Suffixes that make a FEATURE. */
@@ -155,6 +163,8 @@ const TO_FEATURE: Array<Affix> = [
   { form: '-worthy', join: 'kind', take: ['worthy'], show: 'noteworthy' },
   { form: '-fold', join: 'kind', take: ['measure'], show: 'twofold' },
   { form: '-ine', join: 'kind', take: ['oriented', 'material'], role: ['N>J'], show: 'canine' },
+  { form: '-phobic', join: 'kind', take: ['aversion'], show: 'claustrophobic' },
+  { form: '-philic', join: 'kind', take: ['affinity'], show: 'hydrophilic' },
 ]
 
 /** Affixes that make an ACTION or a MANNER. */

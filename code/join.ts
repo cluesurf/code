@@ -11,14 +11,15 @@
  *   loose join     -        -      level 1
  *   application    ∘        *      X∘F is F(X)
  *   word           +        +      absolute
- *   open scope     ⟨        (
- *   shut scope     ⟩        )
+ *   open scope     ⟨        [
+ *   shut scope     ⟩        ]
  *
  * THE PARSER READS BOTH AND NEVER CARES WHICH. It works in ROLES, and a
  * character is turned into one the moment it is scanned, so `a.b*c` and
- * `a·b∘c` are the same phrase and compare equal. The serializer picks a
- * style and writes every mark from it, so a round trip through either
- * spelling is stable.
+ * `a·b∘c` are the same phrase and compare equal. Parentheses `(` `)` are
+ * also accepted as scope input when not attached to an atom as an inline
+ * context (`fire-(job)`). The serializer picks a style and writes every
+ * mark from it, so a round trip through either spelling is stable.
  *
  * THE THREE LEVELS ARE RELATIVE, NOT MEANINGFUL. `~` does not mean
  * modifier. It says only that this boundary binds more tightly than `-`
@@ -59,7 +60,12 @@
  * rule, is in note/join.md.
  */
 
-import { isCode, findStrayLetters, WIDTH } from '#/code/base'
+import {
+  isCode as isLegacyCode,
+  findStrayLetters,
+  WIDTH as LEGACY_WIDTH,
+} from '#/code/base'
+import { isWord, WORD_WIDTH } from '#/code/word'
 
 /**
  * What a mark does.
@@ -125,8 +131,8 @@ export const MARKS: Record<Style, Record<Role, string>> = {
     loose: LOOSE,
     apply: '*',
     word: WORD,
-    open: '(',
-    shut: ')',
+    open: '[',
+    shut: ']',
   },
 }
 
@@ -135,11 +141,19 @@ export const STYLE: Style = 'unicode'
 
 /** Every character either alphabet reserves. A leaf may hold none of them. */
 export const JOINERS = Array.from(
-  new Set([...Object.values(MARKS.unicode), ...Object.values(MARKS.ascii)]),
+  new Set([
+    ...Object.values(MARKS.unicode),
+    ...Object.values(MARKS.ascii),
+    '(',
+    ')',
+  ]),
 )
 
 /** Which role each character plays, over both alphabets at once. */
-const ROLE_OF: Record<string, Role> = {}
+const ROLE_OF: Record<string, Role> = {
+  '(': 'open',
+  ')': 'shut',
+}
 
 for (const marks of Object.values(MARKS)) {
   for (const [role, mark] of Object.entries(marks)) {
@@ -175,8 +189,8 @@ export type Level = 1 | 2 | 3
  * `form` is the discriminant.
  */
 export type Node =
-  /** One name, carrying no structure. */
-  | { form: 'leaf'; name: string }
+  /** One name, carrying no structure, with an optional inline context atom. */
+  | { form: 'leaf'; name: string; context?: string }
   /**
    * A binary compound.
    *
@@ -213,9 +227,9 @@ export type Phrase = Array<Node>
  */
 export type Check = (name: string) => string | undefined
 
-/** A name with nothing structural in it. */
-export function leaf(name: string): Node {
-  return { form: 'leaf', name }
+/** A name with nothing structural in it, optionally disambiguated by a context atom. */
+export function leaf(name: string, context?: string): Node {
+  return context ? { form: 'leaf', name, context } : { form: 'leaf', name }
 }
 
 /** A compound of two constituents. */
@@ -229,7 +243,7 @@ export function apply(base: Node, operator: Node): Node {
 }
 
 /**
- * Every leaf is a four-letter base.
+ * Every leaf is a three-letter base word (`16^3 = 4,096`).
  *
  * The strict one, and the reason the parser takes a checker at all. A
  * code layer that accepts `smallroom` as a leaf has silently stopped
@@ -237,7 +251,7 @@ export function apply(base: Node, operator: Node): Node {
  * name nothing can resolve.
  */
 export const checkCode: Check = name => {
-  if (isCode(name)) {
+  if (isWord(name)) {
     return undefined
   }
 
@@ -247,7 +261,25 @@ export const checkCode: Check = name => {
     return `${JSON.stringify(name)} uses ${stray.join('')}, not in the alphabet`
   }
 
-  return `${JSON.stringify(name)} is ${name.length} letters, not ${WIDTH}`
+  return `${JSON.stringify(name)} is ${name.length} letters, not ${WORD_WIDTH}`
+}
+
+/** Alias of `checkCode` for explicit 3-letter word-space callers. */
+export const checkWord: Check = checkCode
+
+/** Legacy four-letter checker (`16^4 = 65,536`), retained for archive tests. */
+export const checkLegacyCode: Check = name => {
+  if (isLegacyCode(name)) {
+    return undefined
+  }
+
+  const stray = findStrayLetters(name)
+
+  if (stray.length) {
+    return `${JSON.stringify(name)} uses ${stray.join('')}, not in the alphabet`
+  }
+
+  return `${JSON.stringify(name)} is ${name.length} letters, not ${LEGACY_WIDTH}`
 }
 
 /**
@@ -258,8 +290,19 @@ export const checkCode: Check = name => {
  * in a path segment, and says nothing about meaning.
  */
 export const checkName: Check = name => {
-  if (!/^[a-z0-9]+$/u.test(name)) {
+  if (!/^[a-z0-9][a-z0-9_]*$/u.test(name)) {
     return `${JSON.stringify(name)} is not a lowercase name`
+  }
+
+  return undefined
+}
+
+/**
+ * Every leaf is a Tune spoken root (`a-z` plus uppercase `C` for `/ð/`).
+ */
+export const checkTune: Check = name => {
+  if (!/^[a-zC]+$/u.test(name)) {
+    return `${JSON.stringify(name)} is not a Tune form`
   }
 
   return undefined
@@ -290,7 +333,7 @@ const RANK: Partial<Record<Role, number>> = {
 const EXPRESSION = 0
 
 type Token =
-  | { form: 'name'; text: string; at: number }
+  | { form: 'name'; text: string; context?: string; at: number }
   | { form: 'mark'; text: string; role: Role; at: number }
 
 /**
@@ -302,6 +345,9 @@ type Token =
  * concept can be written without spaces, so a space in the middle of
  * one means the writer meant a word mark.
  *
+ * An inline context attaches to an atom as `atom-(context)`, where the
+ * context is a single bare atom with no marks or spaces inside `(...)`.
+ *
  * Nothing structural is judged here. Two marks in a row, a scope that
  * never closes, a mark where a name was wanted: the parser reports all
  * of those, because it is the half that knows what it was expecting.
@@ -311,7 +357,7 @@ function scan(input: string, check?: Check): Array<Token> {
   let name = ''
   let start = 0
 
-  function keep(): void {
+  function keep(context?: string): void {
     if (!name) {
       return
     }
@@ -322,7 +368,15 @@ function scan(input: string, check?: Check): Array<Token> {
       throw new Error(`${why}, at ${start} in ${JSON.stringify(input)}`)
     }
 
-    out.push({ form: 'name', text: name, at: start })
+    if (context !== undefined) {
+      const ctxWhy = check?.(context)
+      if (ctxWhy) {
+        throw new Error(`${ctxWhy}, at ${start} in ${JSON.stringify(input)}`)
+      }
+      out.push({ form: 'name', text: name, context, at: start })
+    } else {
+      out.push({ form: 'name', text: name, at: start })
+    }
     name = ''
   }
 
@@ -333,6 +387,28 @@ function scan(input: string, check?: Check): Array<Token> {
       throw new Error(
         `whitespace at ${at}, and a word boundary is written ${WORD}`,
       )
+    }
+
+    // Inline context on an atom: `fire-(job)` when `(` holds one bare name
+    // with no marks or spaces inside. A compound like `a-(b*x)` falls
+    // through and scans as a loose join followed by a scope.
+    if (name && one === '-' && input[at + 1] === '(') {
+      const close = input.indexOf(')', at + 2)
+      if (close > at + 2) {
+        const inner = input.slice(at + 2, close)
+        let bare = true
+        for (const ch of inner) {
+          if (/\s/u.test(ch) || ROLE_OF[ch]) {
+            bare = false
+            break
+          }
+        }
+        if (bare) {
+          keep(inner)
+          at = close
+          continue
+        }
+      }
     }
 
     const role = ROLE_OF[one]
@@ -386,7 +462,7 @@ function readPrimary(reader: Reader): Node {
   if (one.form === 'name') {
     reader.at++
 
-    return leaf(one.text)
+    return leaf(one.text, one.context)
   }
 
   if (one.role === 'open') {
@@ -564,7 +640,7 @@ function write(
   marks: Record<Role, string>,
 ): string {
   if (node.form === 'leaf') {
-    return node.name
+    return node.context ? `${node.name}-(${node.context})` : node.name
   }
 
   if (node.form === 'apply') {
@@ -658,7 +734,7 @@ export function canonical(
  */
 export function show(node: Node): string {
   if (node.form === 'leaf') {
-    return node.name
+    return node.context ? `${node.name}-(${node.context})` : node.name
   }
 
   if (node.form === 'apply') {
@@ -698,7 +774,10 @@ export function showPhrase(phrase: Phrase): string {
  */
 export function same(left: Node, right: Node): boolean {
   if (left.form === 'leaf' && right.form === 'leaf') {
-    return left.name === right.name
+    return (
+      left.name === right.name &&
+      (left.context ?? undefined) === (right.context ?? undefined)
+    )
   }
 
   if (left.form === 'join' && right.form === 'join') {
@@ -722,7 +801,7 @@ export function samePhrase(left: Phrase, right: Phrase): boolean {
 }
 
 /** One leaf, and which side of an application it was written on. */
-export type Use = { name: string; form: 'name' | 'operator' }
+export type Use = { name: string; context?: string; form: 'name' | 'operator' }
 
 /**
  * Every leaf a phrase uses, in reading order, marking the ones written
@@ -738,7 +817,15 @@ export function readUses(phrase: Phrase): Array<Use> {
 
   function walk(node: Node, operator: boolean): void {
     if (node.form === 'leaf') {
-      out.push({ name: node.name, form: operator ? 'operator' : 'name' })
+      out.push(
+        node.context
+          ? {
+              name: node.name,
+              context: node.context,
+              form: operator ? 'operator' : 'name',
+            }
+          : { name: node.name, form: operator ? 'operator' : 'name' },
+      )
 
       return
     }
@@ -840,4 +927,35 @@ export function countScopes(phrase: Phrase): number {
   }
 
   return total
+}
+
+/**
+ * Transform every leaf in a phrase while preserving exact tree structure.
+ *
+ * Used to translate a parsed semantic tree between English atoms, 3-letter
+ * Code atoms, and Tune atoms without touching join or application structure.
+ */
+export function mapLeaves(
+  phrase: Phrase,
+  transform: (name: string, context?: string) => { name: string; context?: string },
+): Phrase {
+  function walk(node: Node): Node {
+    if (node.form === 'leaf') {
+      const next = transform(node.name, node.context)
+      return leaf(next.name, next.context)
+    }
+
+    if (node.form === 'apply') {
+      return apply(walk(node.base), walk(node.operator))
+    }
+
+    return join(walk(node.left), walk(node.right))
+  }
+
+  return phrase.map(walk)
+}
+
+/** Whether a written expression is already in canonical Unicode form. */
+export function isCanonical(input: string, check?: Check): boolean {
+  return canonical(input, { check, style: 'unicode' }) === input
 }

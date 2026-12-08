@@ -54,6 +54,13 @@ form,join,head,role,show
 -ian,kind,agent language,,historian
 -an,kind,agent language,N>N,republican
 -ite,kind,agent unit,,luddite
+-phobia,kind,aversion,,claustrophobia
+-phobe,kind,aversion agent,,xenophobe
+-philia,kind,affinity,,bibliophilia
+-phile,kind,affinity agent,,anglophile
+-graphy,kind,record study,,biography
+-metry,kind,measure study,,geometry
+-meter,kind,tool measure,,thermometer
 -able,kind,able,,creatable
 -ible,kind,able,,visible
 -ful,kind,full,,joyful
@@ -87,6 +94,8 @@ form,join,head,role,show
 -worthy,kind,worthy,,noteworthy
 -fold,kind,measure,,twofold
 -ine,kind,oriented material,N>J,canine
+-phobic,kind,aversion,,claustrophobic
+-philic,kind,affinity,,hydrophilic
 -ize,kind,make,,nationalize
 -ise,kind,make,,nationalise
 -ify,kind,make,,clarify

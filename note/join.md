@@ -35,18 +35,21 @@ medium join        ~        ~
 loose join         -        -
 application        ∘        *
 word               +        +
-open scope         ⟨        (
-shut scope         ⟩        )
+open scope         ⟨        [
+shut scope         ⟩        ]
 ```
 
-Only four differ. `~`, `-` and `+` are one character in both.
+Only four differ. `~`, `-` and `+` are one character in both. Square
+brackets `[` `]` are the canonical ASCII scope delimiters so parentheses
+remain free for inline disambiguating contexts (`fire-(job)-agent`), while
+parenthesized scopes are still accepted on input.
 
 ```text
 a-b~c·d              a-b~c.d
 a-b-c∘x-y-z          a-b-c*x-y-z
-a∘⟨x∘y⟩              a*(x*y)
+a∘⟨x∘y⟩              a*[x*y]
 large-⟨black-bird∘many⟩-colony
-                     large-(black-bird*many)-colony
+                     large-[black-bird*many]-colony
 ```
 
 **The parser reads either, and a mixture of the two.** It works in

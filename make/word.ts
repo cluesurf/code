@@ -1,39 +1,47 @@
 /**
- * Allocate the 4,096.
+ * Allocate the 4,096 three-letter base concepts.
  *
  *   pnpm word
- *   WORDNET=<english-wordnet-2024.xml.gz> pnpm word
+ *   WORDNET=<english-wordnet-2024.xml.gz> MORPHY=<eng.derivational.tsv> pnpm word
+ *   TUNE=<tune-form.csv> pnpm word
  *
- * Writes `base/word/base.csv` and its aligned mirror, plus
- * `base/word/fold.csv`, which is the hand-review queue and is not applied.
+ * Writes `base/word/base.csv`, `base/word/base.txt`, `base/word/base.json`,
+ * `base/word/kind.json`, and preserves or refreshes `base/word/fold.csv`.
  *
- * THE SHAPE OF THE SPACE. Block `m`, the first 256, is the structure:
- * the ontology, the sixteen categories, the sixteen digits and the 132
- * kinds. The other fifteen blocks are ordinary concepts, packed by domain
- * so related words sit adjacent for free.
+ * THE SHAPE OF THE SPACE. Block `m` (256 slots) holds structure:
+ *   mm   15 ontology vibes (`mmm` = experience)
+ *   mn   16 formal categories (4 binary axes: object/action, independent/dependent,
+ *        universal/particular, unit/stuff)
+ *   md   16 hex digits (`zero`..`fifteen`)
+ *   mb.. 133+ derivation kinds packed contiguously without holes
+ * The remaining fifteen blocks (`n..r`) hold ordinary base concepts packed
+ * by domain in descending domain size and usage frequency.
  *
- * WHAT IS NOT DONE HERE. Nothing is folded, cut or merged. `fold.csv`
- * reports the words that LOOK derived from another word in the list, with
- * a blank verdict column, because that test is about 50% right and a wrong
- * base word is permanent. See `note/project/language/concept/standard-form.md`, test 4.
+ * All output tables are sorted strictly in canonical numeric order
+ * (`compareWord`: `mmm`..`rrr`), never ASCII lexicographic order.
  */
 
-import { existsSync, mkdirSync, readFileSync } from 'node:fs'
-import { createReadStream } from 'node:fs'
-import { createGunzip } from 'node:zlib'
+import {
+  createReadStream,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  writeFileSync,
+} from 'node:fs'
 import { join } from 'node:path'
-import sax from 'sax'
+import { createGunzip } from 'node:zlib'
 import { writeTable } from '#/code/table'
 import {
   BLOCK_SIZE,
+  CODE,
   STRUCTURE,
   STRUCTURE_BLOCK,
   WORD_SPACE,
   blockStart,
+  compareWord,
   makeWord,
   readWordBlock,
 } from '#/code/word'
-import { CODE } from '#/code/base'
 
 const HERE = new URL('..', import.meta.url).pathname
 const WORD = join(HERE, 'base/word')
@@ -43,14 +51,17 @@ export type Word = {
   name: string
   /** vibe | category | digit | kind | concept */
   group: string
-  /** The shelf its neighbours share: a kind group, or a WordNet domain. */
+  /** The shelf its neighbors share: a kind group, or a semantic domain. */
   domain: string
   role: string
   note: string
+  tune?: string
 }
 
 function readCsv(path: string): Array<Record<string, string>> {
+  if (!existsSync(path)) return []
   const lines = readFileSync(path, 'utf8').split('\n').filter(line => line.length)
+  if (!lines.length) return []
   const head = splitCsv(lines[0])
   return lines.slice(1).map(line => {
     const bit = splitCsv(line)
@@ -82,12 +93,11 @@ function splitCsv(line: string): Array<string> {
 }
 
 /**
- * The sixteen categories, named systematically from their own four bits.
- *
- * Four are settled in `note/category.md` and carry ordinary names. The
- * other twelve are named by what they ARE rather than given an invented
- * word, because an invented word is a decision and this file should not be
- * making it. Renaming one later costs nothing: they are reserved, not used.
+ * The sixteen formal categories, named systematically from their four bits:
+ *   bit 3: object (0) / action (1)
+ *   bit 2: independent (0) / dependent (1)
+ *   bit 1: universal (0) / particular (1)
+ *   bit 0: unit (0) / stuff (1)
  */
 function everyCategory(): Array<{ name: string; note: string }> {
   const base = ['object', 'feature', 'action', 'manner']
@@ -96,9 +106,9 @@ function everyCategory(): Array<{ name: string; note: string }> {
     const isAction = (n & 8) !== 0
     const isDependent = (n & 4) !== 0
     const isParticular = (n & 2) !== 0
-    const isCollection = (n & 1) !== 0
+    const isStuff = (n & 1) !== 0
     const stem = base[(isAction ? 2 : 0) + (isDependent ? 1 : 0)]
-    const tail = [isParticular ? 'particular' : '', isCollection ? 'collection' : '']
+    const tail = [isParticular ? 'particular' : '', isStuff ? 'stuff' : '']
       .filter(Boolean)
       .join('_')
     out.push({
@@ -107,7 +117,7 @@ function everyCategory(): Array<{ name: string; note: string }> {
         isAction ? 'action' : 'object',
         isDependent ? 'dependent' : 'independent',
         isParticular ? 'particular' : 'universal',
-        isCollection ? 'collection' : 'individual',
+        isStuff ? 'stuff' : 'unit',
       ].join(' · '),
     })
   }
@@ -115,12 +125,7 @@ function everyCategory(): Array<{ name: string; note: string }> {
 }
 
 /**
- * The sixteen digits.
- *
- * Base sixteen, because the notation is base sixteen. These are ordinary
- * concepts and they are not reserved out of some other budget: `two` the
- * digit and `two` the word are one concept, so the English base list has
- * its copies removed rather than a second address minted.
+ * The sixteen digits (`0`..`15`), matching base sixteen.
  */
 const DIGIT = [
   'zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven',
@@ -128,31 +133,14 @@ const DIGIT = [
 ]
 
 /**
- * WordNet's lexfile names, tidied.
- *
- * Stripping the part of speech off `adj.all` leaves `all`, which names
- * nothing and was the largest domain in the first run. The three that need
- * a real name get one and the rest lose only their prefix.
- */
-/**
- * Words the English base list lacks that the model needs, with the reason.
- *
- * Kept as a named list rather than edited into `english.csv`, because that
- * file is a snapshot of Tune's own decisions and an addition made here
- * should stay visibly ours until it is taken up there.
- *
- * ONE ENTRY, and finding it is what the affix table's gate is for. 34
- * operators were proposed for what English writes as prefixes and 32 turned
- * out to be a base word or one of the 132 kinds already. `meta` is the one
- * that is neither, and `make/derive.ts` refuses to build without it rather
- * than filing every `meta-` word as unclassified.
+ * Words added directly to the Code base list beyond `english.csv`.
  */
 const ADD: Array<{ name: string; role: string; domain: string; why: string }> = [
   {
     name: 'meta',
     role: 'adjective',
     domain: 'cognition',
-    why: 'about a thing rather than of it. The only prefix English writes that no base word and no kind already carries',
+    why: 'about a thing rather than of it. The one prefix operator no base word or kind already carries',
   },
 ]
 
@@ -164,10 +152,11 @@ const DOMAIN_NAME: Record<string, string> = {
   'noun.Tops': 'top',
 }
 
-/** WordNet's own 45-way hand classification, which is the domain system. */
+/** WordNet's 45-way classification, loaded lazily when WORDNET is present. */
 async function readDomain(
   file: string,
 ): Promise<Map<string, { domain: string; role: string }>> {
+  const { default: sax } = await import('sax')
   const out = new Map<string, { domain: string; role: string }>()
   const lexfile = new Map<string, string>()
   const pending: Array<{ word: string; synset: string; role: string; proper: boolean }> = []
@@ -182,11 +171,6 @@ async function readDomain(
       if (node.name === 'Lemma') {
         const written = at.writtenForm ?? ''
         word = written.toLowerCase()
-        // A CAPITALISED LEMMA IS A PROPER NAME AND IT SORTS FIRST.
-        // Entries are ordered by id, so `Tree` the surname arrives before
-        // `tree` the plant, and reading the first sense filed `tree` under
-        // the `person` domain. Capitalisation is the only signal in the
-        // file that separates them, and it is a reliable one.
         proper = written.length > 0 && written[0] !== word[0]
         role = at.partOfSpeech ?? ''
       } else if (node.name === 'Sense' && word) {
@@ -200,15 +184,28 @@ async function readDomain(
     createReadStream(file).pipe(createGunzip()).pipe(parser)
   })
 
-  // Two passes, so a common-noun sense always beats a proper-name one and
-  // a proper name is still better than nothing.
   for (const proper of [false, true]) {
     for (const one of pending) {
       if (one.proper !== proper || out.has(one.word)) continue
-      const file = lexfile.get(one.synset)
-      if (!file) continue
-      const domain = DOMAIN_NAME[file] ?? file.replace(/^(noun|verb|adj|adv)\./, '')
+      const fileKey = lexfile.get(one.synset)
+      if (!fileKey) continue
+      const domain = DOMAIN_NAME[fileKey] ?? fileKey.replace(/^(noun|verb|adj|adv)\./, '')
       out.set(one.word, { domain, role: one.role })
+    }
+  }
+  return out
+}
+
+function readTuneMap(): Map<string, string> {
+  const file = process.env.TUNE
+  if (!file || !existsSync(file)) return new Map()
+  const out = new Map<string, string>()
+  for (const row of readCsv(file)) {
+    const english = (row.concept ?? row.english ?? row.name ?? '').trim().toLowerCase()
+    // Preserve case in Tune forms (`C` is /ð/, distinct from `c` = /θ/).
+    const form = (row.form ?? row.tune ?? '').trim()
+    if (english && form && !out.has(english)) {
+      out.set(english, form)
     }
   }
   return out
@@ -217,10 +214,24 @@ async function readDomain(
 async function main() {
   mkdirSync(WORD, { recursive: true })
 
+  // Preserve previous WordNet domain assignments when regenerating offline.
+  const prevDomain = new Map<string, string>()
+  const prevBasePath = join(WORD, 'base.csv')
+  for (const row of readCsv(prevBasePath)) {
+    if (row.name && row.domain && row.group === 'concept') {
+      prevDomain.set(row.name, row.domain)
+    }
+  }
+
   // ---- the structure block ------------------------------------------
   const kinds = readCsv(join(WORD, 'kind.csv'))
-  const vibes = readCsv(join(HERE, 'base/base.csv')).filter(r => r.layer === 'vibe')
+  // `oneness` (`one-nature`) and `tuning` (`tune-process`) compose cleanly from seated bases.
+  const derivedVibes = new Set(['oneness', 'tuning'])
+  const vibes = readCsv(join(HERE, 'base/base.csv')).filter(
+    r => r.layer === 'vibe' && !derivedVibes.has(r.name),
+  )
   const categories = everyCategory()
+  const tuneMap = readTuneMap()
 
   const held = new Map<string, Word>()
   const claimed = new Map<string, Word>()
@@ -228,15 +239,6 @@ async function main() {
   const twice: Array<string> = []
   let trouble = 0
 
-  /**
-   * Seat a word, and say whether a seat was spent.
-   *
-   * A NAME THAT IS ALREADY SEATED SHARES THE CODE rather than getting a
-   * second one. `manner` is a category and one of the 132 kinds and it is
-   * ONE concept, so two addresses for it would mean every consumer had to
-   * know both. This is the same exception the four-letter files already
-   * make for `experience`, `tone` and `link`.
-   */
   function place(at: number, word: Omit<Word, 'code'>): boolean {
     const code = makeWord(at)
     if (held.has(code)) {
@@ -251,7 +253,8 @@ async function main() {
       else share.push(line)
       return false
     }
-    const seated = { code, ...word }
+    const tune = tuneMap.get(word.name)
+    const seated: Word = tune ? { code, ...word, tune } : { code, ...word }
     held.set(code, seated)
     claimed.set(word.name, seated)
     return true
@@ -265,52 +268,84 @@ async function main() {
     return CODE.indexOf(block) * BLOCK_SIZE + CODE.indexOf(shelf) * 16
   }
 
-  vibes.forEach((row, n) => {
-    place(shelfStart('vibe') + n, {
-      name: row.name,
-      group: 'vibe',
-      domain: 'ontology',
-      role: '',
-      note: row.note,
-    })
-  })
+  let vibeAt = shelfStart('vibe')
+  for (const row of vibes) {
+    if (
+      place(vibeAt, {
+        name: row.name,
+        group: 'vibe',
+        domain: 'ontology',
+        role: '',
+        note: row.note,
+      })
+    ) {
+      vibeAt++
+    }
+  }
 
-  categories.forEach((one, n) => {
-    place(shelfStart('category') + n, {
-      name: one.name,
-      group: 'category',
-      domain: 'category',
-      role: '',
-      note: one.note,
-    })
-  })
+  let catAt = shelfStart('category')
+  for (const one of categories) {
+    if (
+      place(catAt, {
+        name: one.name,
+        group: 'category',
+        domain: 'category',
+        role: '',
+        note: one.note,
+      })
+    ) {
+      catAt++
+    }
+  }
 
-  DIGIT.forEach((name, n) => {
-    place(shelfStart('digit') + n, {
-      name,
-      group: 'digit',
-      domain: 'number',
-      role: 'value',
-      note: `the digit ${n}`,
-    })
-  })
+  let digitAt = shelfStart('digit')
+  for (let n = 0; n < DIGIT.length; n++) {
+    if (
+      place(digitAt, {
+        name: DIGIT[n],
+        group: 'digit',
+        domain: 'number',
+        role: 'value',
+        note: `the digit ${n}`,
+      })
+    ) {
+      digitAt++
+    }
+  }
 
-  // Kinds are packed in `kind.csv` order, which is grouped already, so a
-  // group's members land adjacent without anything sorting them.
-  const kindAt = shelfStart('kind')
-  kinds.forEach((row, n) => {
-    place(kindAt + n, {
+  // Kinds pack contiguously starting at shelf `mb`. Shared names (such as
+  // `manner`, already seated as a category) do not advance the cursor so no
+  // empty slot is left behind.
+  const kindStart = shelfStart('kind')
+  const kindLimit = kindStart + (room.get('kind')?.room ?? 144)
+  let kindAt = kindStart
+  for (const row of kinds) {
+    if (kindAt >= kindLimit) {
+      console.log(`  OVERFLOW in kind shelf at ${row.kind}`)
+      trouble++
+      break
+    }
+    const spent = place(kindAt, {
       name: row.kind,
       group: 'kind',
       domain: row.group,
       role: '',
-      note: `${row.gloss}. makes a ${row.makes} out of ${row.applies === 'thing action' ? 'a thing or an action' : 'a ' + row.applies}`,
+      note: `${row.gloss}. makes a ${row.makes} out of ${row.applies}`,
     })
-  })
+    if (spent) kindAt++
+  }
 
   // ---- the concepts -------------------------------------------------
   const structureNames = new Set(claimed.keys())
-  const english = readCsv(join(WORD, 'english.csv'))
+  const englishRaw = readCsv(join(WORD, 'english.csv'))
+  const seenEnglish = new Set<string>()
+  const english = englishRaw.filter(row => {
+    const key = row.english.trim()
+    if (!key || seenEnglish.has(key)) return false
+    seenEnglish.add(key)
+    return true
+  })
+
   const home = readCsv(join(HERE, 'base/home/base.csv'))
   const homeDomain = new Map<string, string>()
   for (const row of home) if (!homeDomain.has(row.name)) homeDomain.set(row.name, row.domain)
@@ -318,23 +353,44 @@ async function main() {
   const wordnet = process.env.WORDNET ?? join(HERE, 'data/english-wordnet.xml.gz')
   const netDomain = existsSync(wordnet) ? await readDomain(wordnet) : new Map()
   if (!netDomain.size) {
-    console.log(`no WordNet at ${wordnet}, falling back to the home domains`)
+    console.log(
+      `no WordNet at ${wordnet}, preserving domains from base.csv (${prevDomain.size}) and home fallback`,
+    )
+  }
+
+  // Read fold.csv verdicts: any word explicitly marked `fold` is skipped as a
+  // derived form rather than seated as a base atom.
+  const foldExisting = readCsv(join(WORD, 'fold.csv'))
+  const foldVerdicts = new Map<string, { verdict: string; why: string }>()
+  for (const row of foldExisting) {
+    if (row.name && (row.verdict || row.why)) {
+      foldVerdicts.set(row.name, { verdict: row.verdict.trim(), why: row.why.trim() })
+    }
   }
 
   type Seat = { name: string; role: string; domain: string; uses: number; head: number }
   const seats: Array<Seat> = []
   let already = 0
+  let foldedOut = 0
   for (const row of english) {
     if (structureNames.has(row.english)) {
       already++
       continue
     }
+    if (foldVerdicts.get(row.english)?.verdict === 'fold') {
+      foldedOut++
+      continue
+    }
     const domain =
-      netDomain.get(row.english)?.domain ?? homeDomain.get(row.english) ?? 'other'
+      netDomain.get(row.english)?.domain ||
+      (row.domain ?? '').trim() ||
+      prevDomain.get(row.english) ||
+      homeDomain.get(row.english) ||
+      'other'
     seats.push({
       name: row.english,
       role: row.role,
-      domain,
+      domain: domain || 'other',
       uses: Number(row.uses) || 0,
       head: Number(row.head) || 0,
     })
@@ -346,8 +402,6 @@ async function main() {
     console.log(`added ${one.name}: ${one.why}`)
   }
 
-  // Domains in descending size, and inside a domain the commonest first,
-  // so the low codes in a block are the words said most.
   const bySize = new Map<string, number>()
   for (const seat of seats) bySize.set(seat.domain, (bySize.get(seat.domain) ?? 0) + 1)
   seats.sort((a, b) => {
@@ -375,42 +429,58 @@ async function main() {
     if (spent) at++
   }
 
-  // ---- the fold queue, reported and never applied -------------------
-  const fold = readFold(new Set(english.map(r => r.english)))
+  // ---- the fold queue, preserving any adjudicated verdicts ----------
+  const morphyFold = readFold(new Set(english.map(r => r.english)))
+  const foldRows = morphyFold.length
+    ? morphyFold.map(f => {
+        const prev = foldVerdicts.get(f.name)
+        return [f.name, f.from, f.affix, prev?.verdict ?? '', prev?.why ?? '']
+      })
+    : foldExisting.map(r => [r.name, r.from, r.affix, r.verdict, r.why])
 
-  // ---- write --------------------------------------------------------
-  const rows = [...held.values()].sort((a, b) => (a.code < b.code ? -1 : 1))
+  // ---- write strictly in canonical numeric order (`mmm`..`rrr`) ------
+  const rows = [...held.values()].sort((a, b) => compareWord(a.code, b.code))
   writeTable(
     WORD,
     'base',
     ['code', 'name', 'group', 'domain', 'role', 'note'],
     rows.map(r => [r.code, r.name, r.group, r.domain, r.role, r.note]),
   )
-  writeTable(
-    WORD,
-    'fold',
-    ['name', 'from', 'affix', 'verdict', 'why'],
-    fold.map(f => [f.name, f.from, f.affix, '', '']),
+
+  writeFileSync(
+    join(WORD, 'base.json'),
+    JSON.stringify(rows, null, 0) + '\n',
+    'utf8',
   )
 
-  // ---- the budget, which is the thing to read -----------------------
+  const kindJson = kinds.map(k => ({
+    kind: k.kind,
+    group: k.group,
+    makes: k.makes,
+    applies: k.applies.split(' ').filter(Boolean),
+    gloss: k.gloss,
+    test: k.test,
+    examples: k.examples,
+  }))
+  writeFileSync(
+    join(WORD, 'kind.json'),
+    JSON.stringify(kindJson, null, 0) + '\n',
+    'utf8',
+  )
+
+  if (foldRows.length) {
+    writeTable(WORD, 'fold', ['name', 'from', 'affix', 'verdict', 'why'], foldRows)
+  }
+
+  // ---- budget report ------------------------------------------------
   console.log(`\nallocated   ${rows.length} of ${WORD_SPACE}`)
   console.log(`free        ${WORD_SPACE - rows.length}`)
+  console.log(`folded out  ${foldedOut}`)
   console.log(`\nby group`)
   const byGroup = new Map<string, number>()
   for (const row of rows) byGroup.set(row.group, (byGroup.get(row.group) ?? 0) + 1)
   for (const [group, n] of [...byGroup.entries()].sort((a, b) => b[1] - a[1])) {
     console.log(`  ${group.padEnd(10)} ${String(n).padStart(5)}`)
-  }
-  console.log(`\nby domain, the twelve largest`)
-  const byDomain = new Map<string, number>()
-  for (const row of rows) {
-    if (row.group !== 'concept') continue
-    byDomain.set(row.domain, (byDomain.get(row.domain) ?? 0) + 1)
-  }
-  console.log(`  ${byDomain.size} domains`)
-  for (const [name, n] of [...byDomain.entries()].sort((a, b) => b[1] - a[1]).slice(0, 12)) {
-    console.log(`  ${name.padEnd(14)} ${String(n).padStart(4)}`)
   }
   console.log(`\nby block`)
   const byBlock = new Map<string, number>()
@@ -433,23 +503,19 @@ async function main() {
     console.log(`\n${twice.length} names listed twice INSIDE one group, which is a defect`)
     for (const line of twice) console.log(`  ${line}`)
   }
-  console.log(`\n${fold.length} words LOOK derived from another. fold.csv, verdicts blank`)
-  if (trouble) console.log(`\n${trouble} problems. Nothing here is safe to use yet.`)
-  else console.log('\nno code is used twice')
+  if (trouble) {
+    console.log(`\n${trouble} problems. Nothing here is safe to use yet.`)
+    process.exit(1)
+  } else {
+    console.log('\nno code is used twice')
+  }
 }
 
-/**
- * Words in the list that some affix rule relates to another word in the
- * list. Reported, never applied: measured against the current list this
- * test is right about half the time, and `stop <- top s-`, `king <- kin
- * -ing` and `not <- no -t` are all in it.
- */
 function readFold(
   names: Set<string>,
 ): Array<{ name: string; from: string; affix: string }> {
   const file = process.env.MORPHY ?? join(HERE, 'data/eng.derivational.tsv')
   if (!existsSync(file)) {
-    console.log(`no derivation table at ${file}, fold.csv will be empty`)
     return []
   }
   const seen = new Set<string>()

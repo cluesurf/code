@@ -1,0 +1,883 @@
+name            expression                  code             category      note
+--------------  --------------------------  ---------------  ------------  ---------------------------------------------
+abroad          foreign-land                dwm-zfd          compound      in or to a foreign country
+accompany       with-go                     cfl-ndh          derivation    go somewhere with someone
+acoustic        sound-oriented              mhw-mvf          derivation    relating to sound or hearing
+acre            land-area-unit              zfd-xlf-mkk      unit          imperial unit of land area
+active          act-prone                   mbm-mzd          derivation    engaged in action
+activity        act-process                 mbm-mbn          fold          state or process of acting
+afterward       after-time                  nkx-mtk          fold          at a later time
+agitated        disturb-state               wnm-mbk          inflection    stirred or restless state
+ah              know-sound                  hvx-mhw          interjection  exclamation of understanding or relief
+aha             discover-sound              wtz-mhw          interjection  exclamation of sudden discovery
+ahead           front-direction             nff-xll          compound      further forward
+airspace        air-space                   fnx-wsf          english       from air + space
+airtight        air-tight                   fnx-ndc          english       from air + tight
+airway          air-way                     fnx-vtt          english       from air + way
+alas            sorrow-sound                xtm-mhw          interjection  exclamation of grief or pity
+alderman        male-member                 mhz-sbc          english       from male + member
+algae           water-plant                 fnz-bvh          subclass      photosynthetic aquatic organism
+alike           same-like                   ntx-mvb          compound      resembling one another
+alto            low-female-voice            nzw-mhx-vtc      niche         lower female singing range
+amp             electric-current-unit       wkw-ncs-mkk      unit          SI unit of electric current
+ampere          past-unit                   mzf-mkk          english       from past + unit
+anecdote        small-account               nbt-kbf          english       from small + account
+anesthetic      pain-block-medicine         szc-bvc-hxw      niche         substance that blocks pain sensation
+another         one-other                   mdn-mmt          fold          one more or a different one
+anus            gut-exit-hole               fvl-ttd-zcn      niche         terminal opening of the digestive tract
+anyone          any-one                     dhn-mdn          fold          any person
+anything        any-thing                   dhn-mhf          inflection    any indefinite thing
+aorta           large-trunk                 nzc-xdw          english       from large + trunk
+appearance      appear-state                wtk-mbk          compound      way someone or something looks
+appendix        book-end-part               trb-xlz-mkm      niche         supplementary end section or small gut pouch
+armor           metal-body-coat             ndx-ffk-bzw      compound      protective metal covering in battle
+armpit          arm-pit                     ffr-zwh          english       from arm + pit
+article         write-piece                 wbn-bvm          compound      short written composition or item
+arum            hood-flower                 sfr-xmm          subclass      hooded spadix flowering plant
+ashamed         shame-state                 xbl-mbk          derivation    feeling shame
+ashtray         ash-flat-plate              fbs-nkl-bxz      english       from ash + tray
+asleep          sleep-state                 sxf-mbk          compound      in the state of sleep
+assurance       sure-state                  nkv-mbk          derivation    confident certainty or promise
+awake           wake-state                  cfz-mbk          compound      not asleep
+axon            large-nerve                 nzc-fzt          english       from large + nerve
+baba            small-cake                  nbt-bxr          english       from small + cake
+babysit         baby-sit                    std-cwt          english       from baby + sit
+backbone        back-bone                   nmd-ndf          compound      series of vertebrae forming the spine
+backfire        back-fire                   nmd-vzb          english       from back + fire
+background      back-ground                 nmd-zcd          english       from back + ground
+backhand        back-hand                   nmd-ffx          english       from back + hand
+backpedal       back-pedal                  nmd-wht          english       from back + pedal
+backside        back-side                   nmd-nmc          english       from back + side
+backstage       back-stage                  nmd-mbz          english       from back + stage
+backward        back-direction              nmd-xll          compound      toward the rear
+bale            large-bundle                nzc-frl          english       from large + bundle
+ballgame        ball-game                   bzb-msr          english       from ball + game
+ballpark        ball-park                   bzb-cmr          english       from ball + park
+ballroom        ball-room                   bzb-bvt          english       from ball + room
+bandstand       band-stand                  flw-bvz          english       from band + stand
+bankroll        bank-roll                   zwf-vxn          english       from bank + roll
+barkeep         bar-keep                    bcd-zfv          english       from bar + keep
+barnyard        barn-yard                   bwx-wmd          english       from barn + yard
+barroom         bar-room                    bcd-bvt          english       from bar + room
+baseball        base-ball                   ndd-bzb          english       from base + ball
+bask            warm-light-rest             nsz-nms-wft      niche         lie exposed to warmth and light
+basketball      basket-ball                 bww-bzb          english       from basket + ball
+bath            wash-tub                    tmr-tml          compound      immersing the body to wash
+bathhouse       wash-tub-house              tmr-tml-bvs      english       from bath + house
+bathroom        wash-tub-room               tmr-tml-bvt      english       from bath + room
+battlefield     battle-field                hnc-xlw          english       from battle + field
+beanbag         bean-bag                    zhk-bvx          english       from bean + bag
+beautiful       beauty-full                 vkt-mvc          compound      pleasing the senses or mind
+bedroom         bed-room                    bzt-bvt          english       from bed + room
+bedtime         bed-time                    bzt-mtk          english       from bed + time
+beehive         bee-hive                    zmk-vbd          english       from bee + hive
+beep            short-tone-sound            nlk-mmd-mhw      sound         short electronic tone
+beetle          hard-wing-bug               nds-vrz-vrk      subclass      hard-shelled forewing insect
+being           be-process                  cnt-mbn          derivation    existence or living entity
+bellboy         bell-boy                    brv-stf          english       from bell + boy
+belle           young-woman                 mhv-sbz          english       from young + woman
+berg            large-mass                  nzc-ntz          english       from large + mass
+beside          near-side                   nfr-nmc          compound      at the side of
+bile            liver-bitter-fluid          fvr-nrk-ntd      niche         digestive fluid secreted by the liver
+bimbo           young-woman                 mhv-sbz          english       from young + woman
+birch           white-bark-tree             nll-xmf-xmb      subclass      slender pale-barked hardwood tree
+blackberry      black-berry                 nxc-ztl          english       from black + berry
+blackbird       black-bird                  nxc-vrt          english       from black + bird
+blacksmith      black-metal-agent           nxc-ndx-mbr      english       from black + smith
+bleed           blood-flow                  fvh-vvl          derivation    lose blood
+blockbuster     large-bomb                  nzc-brz          english       from large + bomb
+blog            web-journal                 zwn-khr          niche         regularly updated web log
+bloodshed       blood-shed                  fvh-nxb          english       from blood + shed
+bloodstream     blood-stream                fvh-zcz          english       from blood + stream
+blowfish        blow-fish                   hdh-vrv          english       from blow + fish
+blueberry       blue-berry                  nrs-ztl          english       from blue + berry
+bluebird        blue-bird                   nrs-vrt          english       from blue + bird
+bluegrass       blue-grass                  nrs-xmh          english       from blue + grass
+blueprint       blue-print                  nrs-kmv          english       from blue + print
+boardroom       board-room                  flx-bvt          english       from board + room
+boardwalk       board-walk                  flx-krv          english       from board + walk
+boathouse       boat-house                  bxs-bvs          english       from boat + house
+bob             hang-mass                   smf-ntz          unit          plumb weight or archaic shilling
+bombshell       bomb-shell                  brz-bzl          english       from bomb + shell
+bongo           small-drum                  nbt-ttn          english       from small + drum
+bookcase        book-case                   trb-vzd          english       from book + case
+bookshelf       book-shelf                  trb-thd          english       from book + shelf
+bookshop        book-shop                   trb-bcx          english       from book + shop
+bookstore       book-store                  trb-bzr          english       from book + store
+bookworm        book-worm                   trb-znk          english       from book + worm
+borderline      border-line                 xrw-flf          english       from border + line
+born            birth-complete              xxw-mzs          inflection    brought into life
+bottleneck      bottle-neck                 blm-fwt          english       from bottle + neck
+boxcar          box-car                     bvd-bzc          english       from box + car
+bracken         large-fern                  nzc-xnw          subclass      tall coarse fern
+bran            grain-shell                 zcf-bzl          niche         outer layer of cereal grain
+bravo           praise-sound                kmf-mhw          interjection  exclamation of approval
+breathe         breath-act                  hmm-mbm          derivation    draw air in and out
+briefcase       brief-case                  nsm-vzd          english       from brief + case
+bristle         stiff-hair                  bht-ffh          compound      short stiff hair or spine
+brochure        small-book                  nbt-trb          english       from small + book
+broomstick      broom-stick                 bld-bvk          english       from broom + stick
+buckshot        small-lead                  nbt-vtf          english       from small + lead
+bulldog         bull-dog                    znz-vrf          english       from bull + dog
+bullfrog        bull-frog                   znz-zdh          english       from bull + frog
+bungalow        small-house                 nbt-bvs          english       from small + house
+burnside        burn-side                   sxb-nmc          english       from burn + side
+burro           small-long-ear-horse        nbt-nbb-fvm-vrc  english       from small + donkey
+busboy          male-restaurant             mhz-tcl          english       from male + restaurant
+business        trade-work                  msc-kll          compound      commercial enterprise or activity
+buttermilk      butter-milk                 zhf-ztx          english       from butter + milk
+cabana          small-tent                  nbt-tmz          english       from small + tent
+cabin           small-room                  nbt-bvt          english       from small + room
+cafe            small-restaurant            nbt-tcl          english       from small + restaurant
+campfire        camp-fire                   nzd-vzb          english       from camp + fire
+cannot          not-can                     cxk-tnd          inflection    unable to
+cardinal        main-count                  nwh-cls          niche         primary number or senior church official
+carrier         carry-agent                 hmd-mbr          compound      one that carries
+catfish         cat-fish                    vrx-vrv          english       from cat + fish
+cautious        caution-full                vsw-mvc          fold          careful to avoid danger
+cedar           scent-pine                  hxd-xds          subclass      fragrant coniferous timber tree
+cellblock       cell-block                  bvw-bvc          english       from cell + block
+celsius         water-heat-scale            fnz-chh-wfb      unit          centigrade temperature scale
+centerfold      center-fold                 nth-xvt          english       from center + fold
+centerpiece     center-piece                nth-bvm          english       from center + piece
+central         center-oriented             nth-mvf          derivation    at or near the center
+century         hundred-year                clr-xcd          compound      period of one hundred years
+chad            small-piece                 nbt-bvm          english       from small + piece
+chaotic         chaos-oriented              sws-mvf          fold          in complete disorder
+char            burn-black                  sxb-nxc          niche         partially burn to black carbon
+checkbook       check-book                  zft-trb          english       from check + book
+checklist       check-list                  zft-trv          english       from check + list
+cheesecake      cheese-cake                 zhx-bxr          english       from cheese + cake
+chestnut        chest-nut                   fzf-xmx          english       from chest + nut
+chopstick       chop-stick                  csk-bvk          english       from chop + stick
+chuck           neck-meat-cut               fwt-mhl-nml      niche         shoulder beef cut or casual toss
+chute           slope-slide-channel         zwc-bxw-kdv      niche         sloping trough for sliding goods
+clarify         clear-make                  nnn-mzz          derivation    make clear
+classroom       class-room                  flz-bvt          english       from class + room
+cleanse         clean-make                  ndw-mzz          derivation    make thoroughly clean
+clipboard       clip-board                  tbf-flx          english       from clip + board
+clitoris        female-sex-organ            mhx-hnd-ffw      niche         sensitive female genital organ
+cloakroom       cloak-room                  blt-bvt          english       from cloak + room
+closet          small-room                  nbt-bvt          english       from small + room
+closure         close-act                   nnc-mbm          derivation    act of closing or bringing to an end
+clot            blood-lump                  fvh-vmm          niche         coagulated mass of blood
+clover          three-leaf-herb             mdb-xmn-xnr      subclass      trefoil meadow legume
+clubhouse       club-house                  vnb-bvs          english       from club + house
+cob             corn-core                   xmr-vnt          niche         central core of an ear of corn
+cock            male-fowl                   mhz-zmz          colloquial    male domestic fowl
+cockpit         male-fowl-pit               mhz-zmz-zwh      english       from cock + pit
+coffeehouse     small-restaurant            nbt-tcl          english       from small + restaurant
+collarbone      collar-bone                 tbz-ndf          english       from collar + bone
+colon           large-intestine             nzc-fcr          niche         main part of the large intestine
+colt            young-horse                 mhv-vrc          english       from young + horse
+combo           small-band                  nbt-flw          english       from small + band
+commandant      command-ant                 knr-znh          english       from command + ant
+compact         dense-small                 dvl-nbt          niche         closely and neatly packed
+comparison      compare-act                 vhx-mbm          derivation    act of comparing
+compatible      fit-together-able           nnl-nmb-mzn      niche         able to work together without conflict
+complaint       complain-content            kkz-mtf          fold          statement of dissatisfaction
+compulsion      force-urge                  mhh-wvx          derivation    irresistible inner urge
+computation     compute-act                 hrf-mbm          fold          action of mathematical calculation
+confidence      confident-nature            dfb-mkz          fold          feeling of self-assurance
+configuration   arrange-result              ccx-mbb          derivation    arrangement of parts
+congestion      crowd-block-state           flc-bvc-mbk      derivation    overcrowded blockage
+conjure         magic-summon                nst-klt          niche         call upon or produce as by magic
+container       contain-holder              cnb-mtl          fold          object that holds things
+continuous      continue-prone              cnl-mzd          derivation    going on without break
+cookbook        cook-book                   sbw-trb          english       from cook + book
+cooter          large-river                 nzc-zws          english       from large + river
+copyright       copy-right                  trl-mfm          english       from copy + right
+corkscrew       cork-screw                  fbv-skx          english       from cork + screw
+cornbread       corn-bread                  xmr-zts          english       from corn + bread
+cornerstone     corner-stone                xlr-ndk          english       from corner + stone
+cornfield       corn-field                  xmr-xlw          english       from corn + field
+cottage         small-house                 nbt-bvs          english       from small + house
+county          region-part                 xrt-mkm          compound      territorial division of a state
+courthouse      court-house                 vnk-bvs          english       from court + house
+courtroom       court-room                  vnk-bvt          english       from court + room
+courtyard       wall-garden                 bxh-nwn          compound      open area enclosed by walls
+covering        cover-thing                 mkt-mhf          fold          layer placed over something
+coyote          small-wolf                  nbt-ztm          english       from small + wolf
+cramp           pain-muscle-tight           szc-ffc-ndc      niche         painful involuntary muscle contraction
+crank           turn-handle                 xvn-bzf          niche         bent lever handle for turning a shaft
+crib            young-bed                   mhv-bzt          english       from young + bed
+croft           small-farm                  nbt-bxf          english       from small + farm
+crotch          leg-fork                    ffv-tvr          niche         angle where legs or branches part
+cubicle         small-room                  nbt-bvt          english       from small + room
+cupboard        small-room                  nbt-bvt          english       from small + room
+cupcake         cup-cake                    blh-bxr          english       from cup + cake
+curiosity       curious-nature              dvb-mkz          fold          strong desire to know
+cutthroat       cut-throat                  nml-fvb          english       from cut + throat
+cypress         tall-cone-tree              dtk-tfz-xmb      subclass      tall evergreen conifer
+dagger          small-knife                 nbt-bcn          english       from small + knife
+daisy           white-ray-flower            nll-cst-xmm      subclass      composite white-petaled flower
+darkroom        dark-room                   nrl-bvt          english       from dark + room
+daybreak        day-break                   xxc-vzn          english       from day + break
+daycare         day-care                    xxc-krb          english       from day + care
+daylight        day-light                   xxc-nms          compound      natural light of day
+daytime         day-time                    xxc-mtk          english       from day + time
+deadwood        dead-wood                   ncf-fdk          english       from dead + wood
+deathbed        death-bed                   vzh-bzt          english       from death + bed
+deb             young-woman                 mhv-sbz          english       from young + woman
+deceit          deceive-act                 xfn-mbm          derivation    act of deceiving
+decode          undo-code                   mzx-trz          fold          convert coded signal back to plain form
+defense         defend-act                  kzk-mbm          derivation    action of defending
+density         dense-nature                dvl-mkz          fold          mass per unit volume or compactness
+depot           store-place                 bzr-mtt          niche         storage warehouse or transport station
+detach          undo-attach                 mzx-cwx          derivation    disconnect or separate
+diagnose        disease-name                mhs-mvm          niche         identify the cause of an illness
+dice            small-cube                  nbt-xvr          english       from small + cube
+differ          different-act               dzd-mbm          derivation    be unlike
+dinghy          small-boat                  nbt-bxs          english       from small + boat
+dirty           dirt-full                   nbf-mvc          fold          covered or marked with dirt
+disconnect      undo-connect                mzx-ccc          fold          break a connection
+distant         far-oriented                nsn-mvf          derivation    far away in space or time
+diversity       diverse-nature              dzv-mkz          fold          state of having varied forms
+dixie           large-metal                 nzc-ndx          english       from large + metal
+doghouse        dog-house                   vrf-bvs          english       from dog + house
+dollar          nation-money-unit           vmn-zfb-mkk      unit          national currency unit
+donkey          long-ear-horse              nbb-fvm-vrc      subclass      domesticated long-eared equid
+doorbell        door-bell                   ttm-brv          english       from door + bell
+doorknob        door-knob                   ttm-tnl          english       from door + knob
+doormat         door-mat                    ttm-nzl          english       from door + mat
+doornail        door-nail                   ttm-fzc          english       from door + nail
+doorpost        door-post                   ttm-xrd          english       from door + post
+doorstep        door-step                   ttm-krs          english       from door + step
+doorway         door-way                    ttm-vtt          english       from door + way
+dory            small-boat                  nbt-bxs          english       from small + boat
+double          two-fold                    mdd-xvt          compound      consisting of two equal parts
+doughboy        dough-boy                   zkk-stf          english       from dough + boy
+drainpipe       drain-pipe                  hbw-bxt          english       from drain + pipe
+drawbridge      draw-bridge                 zcb-tsv          english       from draw + bridge
+driftwood       drift-wood                  csc-fdk          english       from drift + wood
+duration        time-span                   mtk-xws          derivation    length of time something lasts
+earlobe         ear-round-organ-part        fvm-nkm-ffw-mkm  english       from ear + lobe
+earpiece        ear-piece                   fvm-bvm          english       from ear + piece
+earring         ear-ring                    fvm-vkb          english       from ear + ring
+earthquake      earth-shake                 zcs-fnw          compound      sudden shaking of the ground
+earwax          ear-wax                     fvm-ffd          english       from ear + wax
+eastern         east-oriented               dms-mvf          compound      situated in or facing east
+eater           eat-agent                   wfx-mbr          compound      one that eats
+eggplant        egg-plant                   zmm-bvh          english       from egg + plant
+elicit          draw-out                    zcb-nmm          niche         evoke a response or fact
+elm             wide-leaf-tree              nhb-xmn-xmb      subclass      tall deciduous shade tree
+enable          able-make                   mzn-mzz          derivation    make able
+encourage       brave-make                  nxl-mzz          derivation    give courage or support
+endgame         end-game                    xlz-msr          english       from end + game
+enjoy           joy-feel                    xbt-hzk          derivation    take pleasure in
+enlighten       light-give                  nms-mzl          derivation    give insight or knowledge
+ensure          sure-make                   nkv-mzz          derivation    make certain
+errand          small-trip                  nbt-hnh          english       from small + trip
+ether           clear-high-air              nnn-nbk-fnx      niche         volatile solvent or archaic space medium
+evolution       evolve-process              wbl-mbn          derivation    gradual development over generations
+ewe             female-sheep                mhx-znn          english       from female + sheep
+expansion       expand-process              wdx-mbn          derivation    process of becoming larger
+exposure        expose-state                kxd-mbk          fold          state of being uncovered
+expression      express-result              dct-mbb          derivation    act or form of expressing
+extent          extend-amount               ckk-zfn          derivation    area or degree covered
+eyeball         eye-ball                    fvf-bzb          english       from eye + ball
+eyebrow         eye-brow                    fvf-fcb          compound      strip of hair above the eye
+eyelash         eye-hair                    fvf-ffh          compound      hair growing on the eyelid edge
+eyelet          eye-hole                    fvf-zcn          compound      small round hole for cord or lace
+eyelid          eye-cover                   fvf-mkt          compound      movable fold of skin covering the eye
+fahrenheit      heat-scale                  chh-wfb          unit          imperial temperature scale
+falcon          hunt-bird                   flr-vrt          subclass      fast-diving bird of prey
+falsehood       false-claim                 nzh-mfh          compound      untrue statement or lie
+famous          fame-full                   swz-mvc          fold          known about by many people
+farmhouse       farm-house                  bxf-bvs          english       from farm + house
+feat            great-skill-act             nbv-hvv-mbm      niche         notable achievement of skill or courage
+fetter          ankle-chain                 fxw-fll          niche         chain or shackle binding the feet
+feud            long-family-fight           nbb-frv-krt      niche         prolonged bitter quarrel
+fifth           order-five                  trd-mdk          compound      at position five
+filly           young-horse                 mhv-vrc          english       from young + horse
+fingernail      finger-nail                 fcx-fzc          compound      horny plate at the tip of a finger
+fingerprint     finger-print                fcx-kmv          english       from finger + print
+fir             needle-pine                 xdb-xds          subclass      upright-coned evergreen conifer
+fireball        fire-ball                   vzb-bzb          english       from fire + ball
+firehouse       fire-house                  vzb-bvs          english       from fire + house
+fireplace       fire-place                  vzb-mtt          english       from fire + place
+firepower       fire-power                  vzb-vts          english       from fire + power
+firewall        fire-wall                   vzb-bxh          english       from fire + wall
+firewood        fire-wood                   vzb-fdk          english       from fire + wood
+first           order-one                   trd-mdn          compound      at position one
+firstborn       order-one-birth-complete    trd-mdn-xxw-mzs  english       from first + born
+fishhook        fish-hook                   vrv-tnw          english       from fish + hook
+fishnet         fish-net                    vrv-nvn          english       from fish + net
+flagpole        flag-pole                   tvx-bcv          english       from flag + pole
+flagship        flag-ship                   tvx-bxk          english       from flag + ship
+flagstaff       flag-staff                  tvx-vbc          english       from flag + staff
+flatfoot        flat-foot                   nkl-ffz          english       from flat + foot
+flinch          sudden-fear-pull            nlv-xbk-hmz      niche         quick nervous recoil from pain or fear
+flowery         flower-full                 xmm-mvc          compound      full of flowers or ornate
+foal            young-horse                 mhv-vrc          english       from young + horse
+folklore        folk-lore                   vnf-snb          english       from folk + lore
+follower        follow-agent                wnl-mbr          fold          one who follows a person or teaching
+folly           fool-nature                 stv-mkz          derivation    lack of good sense
+foolish         fool-like                   stv-mvb          compound      lacking good sense
+football        foot-ball                   ffz-bzb          english       from foot + ball
+foothold        foot-hold                   ffz-klr          english       from foot + hold
+footprint       foot-print                  ffz-kmv          compound      impression left by a foot
+forehead        front-head                  nff-fff          compound      part of face above the eyebrows
+foresee         before-see                  cxn-xlx          compound      see or know beforehand
+forklift        fork-lift                   tvr-hnm          english       from fork + lift
+fortunate       fortune-full                csb-mvc          fold          favored by good luck
+forward         front-direction             nff-xll          compound      toward the front
+foundation      base-support                ndd-krk          compound      lowest load-bearing base
+fourth          order-four                  trd-mdt          compound      at position four
+fragrance       fragrant-nature             dwt-mkz          fold          pleasant sweet smell
+freestyle       free-style                  mzk-mvk          english       from free + style
+freshwater      fresh-water                 nwm-fnz          english       from fresh + water
+friar           male-member                 mhz-sbc          english       from male + member
+fruitcake       fruit-cake                  xmt-bxr          english       from fruit + cake
+furrow          plow-groove                 tct-xzl          compound      long narrow trench made in soil
+gall            bitter-liver-fluid          nrk-fvr-ntd      niche         bitter bile or bold impudence
+gallon          liquid-volume-unit          nnm-crd-mkk      unit          imperial volume unit
+gateway         gate-way                    tnv-vtt          compound      opening closed by a gate
+generation      birth-group                 xxw-wsh          compound      all people born around one time
+gill            fish-breath-organ           vrv-hmm-ffw      niche         respiratory organ of aquatic animals
+girlfriend      girl-friend                 sth-sbf          english       from girl + friend
+gloss           smooth-shine                nvv-vtl          niche         surface luster or brief margin note
+goldfish        gold-fish                   nzf-vrv          english       from gold + fish
+government      nation-rule                 vmn-mfb          compound      governing body of a state
+gram            mass-unit                   ntz-mkk          unit          metric unit of mass
+grandfather     old-father                  bnh-shb          fold          father of a parent
+grandmother     old-mother                  bnh-skv          fold          mother of a parent
+grapefruit      grape-fruit                 zks-xmt          english       from grape + fruit
+grapevine       grape-vine                  zks-xdr          english       from grape + vine
+gratitude       thank-feel                  kts-hzk          derivation    feeling of thankfulness
+grieve          grief-feel                  xtv-hzk          derivation    feel deep sorrow
+groin           belly-thigh-join            fvz-flm-xvb      niche         crease where abdomen meets thigh
+grotto          small-cave                  nbt-zwl          english       from small + cave
+guesthouse      guest-house                 skb-bvs          english       from guest + house
+gunboat         gun-boat                    bcm-bxs          english       from gun + boat
+gunfight        gun-fight                   bcm-krt          english       from gun + fight
+gunfire         gun-fire                    bcm-vzb          english       from gun + fire
+gunpoint        gun-point                   bcm-hvb          english       from gun + point
+hairball        hair-ball                   ffh-bzb          english       from hair + ball
+hairbrush       hair-brush                  ffh-vmk          english       from hair + brush
+haircut         hair-cut                    ffh-nml          english       from hair + cut
+hairline        hair-line                   ffh-flf          english       from hair + line
+hairstyle       hair-style                  ffh-mvk          english       from hair + style
+hairy           hair-full                   ffh-mvc          compound      covered with hair
+half            inverse-two                 dlc-mdd          compound      one of two equal parts
+halftime        inverse-two-time            dlc-mdd-mtk      english       from half + time
+handball        hand-ball                   ffx-bzb          english       from hand + ball
+handbook        hand-book                   ffx-trb          english       from hand + book
+handgun         hand-gun                    ffx-bcm          english       from hand + gun
+handshake       hand-shake                  ffx-fnw          english       from hand + shake
+hardwood        hard-wood                   nds-fdk          english       from hard + wood
+hart            male-deer                   mhz-zmf          english       from male + deer
+hash            chop-food-mix               csk-wsv-ztb      niche         chopped meat dish or fixed digest value
+haystack        hay-stack                   zsk-vnm          english       from hay + stack
+haywire         hay-wire                    zsk-brs          english       from hay + wire
+headache        head-ache                   fff-sch          english       from head + ache
+headband        head-band                   fff-flw          english       from head + band
+headstone       head-stone                  fff-ndk          english       from head + stone
+heartbeat       heart-beat                  mkb-mmk          english       from heart + beat
+hedgehog        spine-mammal                fzr-zdr          subclass      small spiny nocturnal mammal
+heifer          young-cow                   mhv-zdm          english       from young + cow
+height          high-amount                 nbk-zfn          derivation    vertical measure from base to top
+hellfire        hell-fire                   cms-vzb          english       from hell + fire
+hemlock         poison-herb                 fnr-xnr          subclass      poisonous umbel herb
+hemp            fiber-plant                 fbx-bvh          subclass      tall fiber-producing herb
+henry           magnet-flow-unit            tmt-vvl-mkk      unit          SI unit of inductance
+hertz           cycle-rate-unit             mbx-mtz-mkk      unit          SI unit of frequency
+hey             call-sound                  trc-mhw          interjection  informal call for attention
+highland        high-land                   nbk-zfd          english       from high + land
+hilltop         hill-top                    zcl-nnx          english       from hill + top
+hmm             think-sound                 hvt-mhw          interjection  murmur of thought or hesitation
+hoagie          large-sandwich              nzc-zkw          english       from large + sandwich
+holiday         sacred-day                  dbd-xxc          compound      day of festival or rest
+holly           thorn-berry-bush            sbn-ztl-nxr      subclass      prickly evergreen berry shrub
+homesick        home-sick                   mhc-nbw          english       from home + sick
+hometown        home-town                   mhc-xrs          english       from home + town
+honeycomb       honey-comb                  dwl-tbx          english       from honey + comb
+hooray          joy-shout                   xbt-kmz          interjection  cheer of celebration
+horizontal      horizon-oriented            cmf-mvf          derivation    parallel to the horizon
+horseback       horse-back                  vrc-nmd          english       from horse + back
+horsepower      horse-power                 vrc-vts          english       from horse + power
+horseshoe       horse-shoe                  vrc-thb          english       from horse + shoe
+hotline         hot-line                    dnb-flf          english       from hot + line
+housewife       house-wife                  bvs-skn          english       from house + wife
+huh             confuse-sound               hxt-mhw          interjection  exclamation of confusion
+humility        humble-nature               dlm-mkz          fold          modest view of one own importance
+husk            grain-shell                 zcf-bzl          compound      dry outer covering of seed or fruit
+identical       same-exact                  ntx-dmv          derivation    exactly the same
+illness         sick-state                  nbw-mbk          compound      period or state of sickness
+impermanent     not-permanent               cxk-bdt          fold          not lasting forever
+inch            short-long-unit             nlk-nbb-mkk      unit          imperial unit of length
+income          in-come                     nmh-fvs          fold          money received regularly
+independent     not-depend                  cxk-cns          derivation    free from outside control
+infinite        not-limit                   cxk-vkn          derivation    without bound or end
+input           in-put                      nmh-mxm          compound      what is put into a system
+inquisitive     curious-prone               dvb-mzd          derivation    given to asking questions
+insensitive     not-sensitive               cxk-btx          fold          showing no feeling or awareness
+insure          lose-cover-contract         zfc-mkt-kbx      niche         arrange financial protection against loss
+intensity       intense-nature              dlx-mkz          fold          measurable degree of strength
+intent          intend-result               sml-mbb          derivation    aim or purpose
+intermittent    stop-start-cycle            vzt-mbf-mbx      niche         occurring at irregular intervals
+into            in-to                       nmh-cfw          compound      toward the inside of
+intrude         not-invite-enter            cxk-kdn-wnr      niche         enter where one is unwelcome
+invisible       not-see-able                cxk-xlx-mzn      derivation    unable to be seen
+invoke          ritual-call                 whh-trc          niche         call upon authority or spirit
+isle            small-island                nbt-zwt          english       from small + island
+its             it-own                      snd-nkt          inflection    belonging to it
+ivy             climb-vine                  zwb-xdr          subclass      woody evergreen climbing vine
+jade            green-gem                   dnm-tts          subclass      hard green ornamental stone
+jailbreak       jail-break                  ttw-vzn          english       from jail + break
+jenny           female-long-ear-horse       mhx-nbb-fvm-vrc  english       from female + donkey
+jerk            sudden-pull                 nlv-hmz          colloquial    sharp tug or rude person
+jewelry         jewel-collection            tzr-msk          fold          personal ornaments worn as a set
+joyride         joy-ride                    xbt-hnn          english       from joy + ride
+junction        join-place                  xvb-mtt          derivation    point where lines or paths meet
+junkyard        waste-yard                  mks-wmd          english       from junk + yard
+kaleidoscope    mirror-pattern-tube         txx-hxv-bzk      niche         optical tube showing symmetrical patterns
+keel            ship-bottom-beam            bxk-nfn-knm      niche         lengthwise timber along a ship base
+kelvin          absolute-heat-unit          dtr-chh-mkk      unit          SI thermodynamic temperature unit
+keyboard        key-board                   nkb-flx          compound      panel of keys for typing or music
+keyhole         key-hole                    nkb-zcn          english       from key + hole
+keynote         key-note                    nkb-trh          english       from key + note
+keypad          key-pad                     nkb-fdn          english       from key + pad
+kitten          young-cat                   mhv-vrx          english       from young + cat
+kneecap         knee-cap                    fxk-bct          english       from knee + cap
+kneel           knee-rest                   fxk-wft          derivation    rest on the knees
+knowledge       know-result                 hvx-mbb          derivation    what is known
+known           know-complete               hvx-mzs          fold          recognized or familiar
+knuckle         finger-joint                fcx-nwt          niche         joint of a finger
+lamppost        lamp-post                   txd-xrd          english       from lamp + post
+landslide       land-slide                  zfd-bxw          english       from land + slide
+laptop          lap-top                     fwn-nnx          english       from lap + top
+laurel          spice-leaf-tree             fsz-xmn-xmb      subclass      aromatic evergreen tree
+lawsuit         law-claim                   msl-mfh          compound      dispute brought before a court
+leader          lead-agent                  vtf-mbr          derivation    person who leads
+least           small-most                  nbt-dnw          inflection    smallest degree
+legal           law-oriented                msl-mvf          derivation    relating to or permitted by law
+length          long-amount                 nbb-zfn          derivation    linear measure from end to end
+lesion          tissue-wound                fvt-bfr          niche         region of damaged organ or tissue
+lewd            rude-sex-manner             nlb-hnd-mnc      niche         crude or indecent sexual behavior
+lichen          fungus-moss                 xmc-xdd          subclass      symbiotic fungus-algae crust
+lifeboat        life-boat                   szv-bxs          english       from life + boat
+likely          chance-high                 mbw-nbk          derivation    probable
+lily            bulb-flower                 xnf-xmm          subclass      tall trumpet-shaped bulb flower
+lipstick        lip-stick                   fzx-bvk          english       from lip + stick
+literature      write-art                   wbn-msv          compound      written works of artistic value
+lobe            round-organ-part            nkm-ffw-mkm      niche         rounded projecting division of an organ
+location        locate-place                zxs-mtt          fold          particular place or position
+locksmith       lock-metal-agent            tmb-ndx-mbr      english       from lock + smith
+longtime        long-time                   nbb-mtk          english       from long + time
+loophole        loop-hole                   tnr-zcn          english       from loop + hole
+loosen          loose-make                  dnv-mzz          compound      make less tight or firm
+lost            lose-complete               zfc-mzs          fold          unable to be found
+lotus           water-flower                fnz-xmm          subclass      aquatic sacred flowering plant
+lovesick        love-sick                   xbb-nbw          english       from love + sick
+loyalty         loyal-nature                nfc-mkz          fold          strong feeling of faithful support
+lucky           luck-full                   sxw-mvc          fold          having good fortune
+magnum          large-wine                  nzc-zhd          english       from large + wine
+mailbox         mail-box                    ksm-bvd          english       from mail + box
+manhole         man-hole                    sbk-zcn          english       from man + hole
+maple           wing-seed-tree              vrz-zrr-xmb      subclass      tree with winged seeds and sweet sap
+marker          mark-tool                   mkv-mtd          fold          object used to make a mark
+marl            clay-lime-soil              ftm-fhs-sxv      subclass      calcium-rich mudstone soil
+marriage        marry-state                 xhc-mbk          derivation    union of spouses
+matchbook       match-book                  bzh-trb          english       from match + book
+meantime        mean-time                   nnf-mtk          english       from mean + time
+meatball        meat-ball                   mhl-bzb          english       from meat + ball
+meatloaf        meat-loaf                   mhl-zsv          english       from meat + loaf
+mechanic        machine-repair-agent        bzn-hsf-mbr      derivation    person who repairs machines
+melon           sweet-gourd-fruit           nhr-tzk-xmt      subclass      large sweet thick-rind fruit
+merlin          small-hunt-bird             nbt-flr-vrt      english       from small + falcon
+midnight        middle-night                nzr-xct          fold          twelve o clock at night
+mile            long-distance-unit          nbb-vkk-mkk      unit          imperial distance unit
+milestone       long-distance-unit-stone    nbb-vkk-mkk-ndk  english       from mile + stone
+milkshake       milk-shake                  ztx-fnw          english       from milk + shake
+mill            grind-machine               sfw-bzn          compound      building or machine for grinding grain
+minefield       mine-field                  tkk-xlw          english       from mine + field
+mixture         mix-result                  ztb-mbb          derivation    substance made by mixing
+mmm             pleasure-hum                xbc-sww          interjection  murmur of pleasure or agreement
+moisture        moist-nature                dnc-mkz          fold          water diffused in small quantity
+moonlight       moon-light                  zlt-nms          compound      light reflected from the moon
+moonshine       moon-shine                  zlt-vtl          english       from moon + shine
+moonwalk        moon-walk                   zlt-krv          english       from moon + walk
+mope            sad-idle                    nks-dlt          colloquial    be dejected and listless
+morsel          small-quantity              nbt-wfn          english       from small + quantity
+motion          move-process                klw-mbn          derivation    process of moving
+motorboat       motor-boat                  bms-bxs          english       from motor + boat
+motorcar        motor-car                   bms-bzc          english       from motor + car
+motorcycle      motor-cycle                 bms-mbx          english       from motor + cycle
+mousetrap       mouse-trap                  zml-tmc          english       from mouse + trap
+mouthpiece      mouth-piece                 ffl-bvm          english       from mouth + piece
+mouthwash       mouth-wash                  ffl-tmr          english       from mouth + wash
+mucus           wet-body-coat               nvl-ffk-bzw      niche         slippery protective bodily secretion
+my              i-own                       dld-nkt          inflection    belonging to me
+nape            back-neck                   nmd-fwt          compound      back of the neck
+natural         nature-oriented             mkz-mvf          derivation    existing in or derived from nature
+nausea          vomit-urge-state            ftr-wvx-mbk      niche         stomach sickness with urge to vomit
+navel           belly-cord-scar             fvz-brc-fmc      niche         central depression on the abdomen
+needlepoint     needle-point                xdb-hvb          english       from needle + point
+neither         not-either                  cxk-cxr          inflection    not one nor the other
+network         net-work                    nvn-kll          compound      interconnected system
+newborn         new-birth-complete          nbd-xxw-mzs      english       from new + born
+newton          force-unit                  mhh-mkk          unit          SI unit of force
+niche           wall-hollow                 bxh-nwb          niche         shallow recess or specialized ecological role
+nightcap        night-cap                   xct-bct          english       from night + cap
+nightclub       night-club                  xct-vnb          english       from night + club
+nighttime       night-time                  xct-mtk          english       from night + time
+nobody          no-person                   ddd-wsk          inflection    no person
+noon            middle-day                  nzr-xxc          compound      midday twelve o clock
+nor             not-or                      cxk-cmx          inflection    and not
+northeast       north-east                  bnb-dms          english       from north + east
+northern        north-oriented              bnb-mvf          compound      situated in or facing north
+northwest       north-west                  bnb-nxs          english       from north + west
+nosebleed       nose-blood-flow             fzw-fvh-vvl      english       from nose + bleed
+notebook        note-book                   trh-trb          english       from note + book
+nothing         no-thing                    ddd-mhf          inflection    no thing at all
+nub             small-lump                  nbt-vmm          english       from small + lump
+nutshell        nut-shell                   xmx-bzl          english       from nut + shell
+oak             acorn-tree                  xnk-xmb          subclass      acorn-bearing hardwood tree
+oatmeal         oat-meal                    xdt-ztd          english       from oat + meal
+obligation      duty-state                  mfn-mbk          fold          moral or legal duty
+oblique         slant-angle                 sdv-xvm          compound      neither parallel nor perpendicular
+oddball         odd-ball                    ddt-bzb          english       from odd + ball
+offense         offend-act                  wnh-mbm          derivation    breach of rule or attack
+offset          off-set                     nnd-nns          compound      displacement or counterbalance
+offspring       parent-child                sts-sbs          compound      young produced by a parent
+oh              surprise-sound              xts-mhw          interjection  exclamation of surprise
+once            one-time                    mdn-mtk          derivation    on one occasion
+oneness         one-nature                  mdn-mkz          vibe          undivided unity
+oneself         one-self                    mdn-mms          fold          reflexive form of one
+onto            on-to                       ndt-cfw          compound      to a position on
+oops            error-sound                 hdb-mhw          interjection  exclamation on a small mistake
+opening         open-start                  nnb-mbf          fold          gap or beginning
+orchid          lip-flower                  fzx-xmm          subclass      diverse flowering plant with lipped petal
+orientation     orient-result               cmw-mbb          fold          relative physical or mental direction
+ouch            pain-cry                    szc-kms          interjection  exclamation of sudden pain
+our             we-own                      czh-nkt          inflection    belonging to us
+outcome         out-come                    nmm-fvs          fold          final result of an event
+output          out-put                     nmm-mxm          compound      what is produced out of a system
+outside         out-side                    nmm-nmc          compound      outer surface or exterior space
+overlap         over-lap                    ndm-fwn          compound      extend over and partly cover
+ow              pain-cry                    szc-kms          interjection  short exclamation of pain
+packet          small-pack                  nbt-clc          derivation    small bundle or data unit
+padlock         pad-lock                    fdn-tmb          english       from pad + lock
+paintball       paint-ball                  blz-bzb          english       from paint + ball
+paintbrush      paint-brush                 blz-vmk          english       from paint + brush
+palsy           nerve-tremor-disease        fzt-hkd-mhs      niche         paralysis accompanied by involuntary tremor
+pamper          excess-comfort-treat        mhn-scv-ztt      niche         indulge with excessive care
+pamphlet        small-book                  nbt-trb          english       from small + book
+pancake         pan-cake                    tdd-bxr          english       from pan + cake
+paperclip       paper-clip                  fnc-tbf          english       from paper + clip
+par             equal-standard              nfk-nsh          unit          nominal parity or golf standard
+paramount       top-main                    nnx-nwh          niche         supreme above all others
+partial         part-oriented               mkm-mvf          fold          existing only in part
+pascal          pressure-unit               chx-mkk          unit          SI unit of pressure
+passageway      pass-way                    nbh-vtt          compound      narrow corridor connecting spaces
+pathology       path-study                  mtr-msn          english       from path + study
+pathway         path-way                    mtr-vtt          english       from path + way
+patter          light-tap-sound             nms-vxb-mhw      niche         rapid light tapping or glib speech
+paycheck        pay-check                   zfk-zft          english       from pay + check
+payday          pay-day                     zfk-xxc          english       from pay + day
+peaceful        peace-full                  sxs-mvc          compound      free from disturbance or war
+peanut          pea-nut                     zsw-xmx          english       from pea + nut
+peat            bog-moss                    zlx-xdd          subclass      decayed wetland moss fuel
+peck            dry-volume-unit             dmt-crd-mkk      unit          imperial dry measure or beak strike
+percent         hundred-ratio               clr-wfv          compound      parts per hundred
+personal        person-oriented             wsk-mvf          derivation    belonging to a specific person
+pew             large-bench                 nzc-bwl          english       from large + bench
+phew            ease-breath                 vhc-hmm          interjection  exhalation of relief
+piccolo         small-flute                 nbt-tvc          english       from small + flute
+pickpocket      pick-pocket                 hxl-tkx          english       from pick + pocket
+pillowcase      pillow-case                 tcb-vzd          english       from pillow + case
+pimple          small-skin-bump             nbt-mhr-sxz      niche         small inflamed spot on the skin
+pinball         pin-ball                    tmk-bzb          english       from pin + ball
+pinecone        pine-cone                   xds-tfz          english       from pine + cone
+ping            sharp-ring-sound            nlt-vkb-mhw      sound         brief high metallic ring
+pinpoint        pin-point                   tmk-hvb          english       from pin + point
+pistachio       small-tree                  nbt-xmb          english       from small + tree
+playbook        play-book                   hdt-trb          english       from play + book
+playground      play-ground                 hdt-zcd          english       from play + ground
+playhouse       play-house                  hdt-bvs          english       from play + house
+playpen         play-pen                    hdt-tdb          english       from play + pen
+playroom        play-room                   hdt-bvt          english       from play + room
+playtime        play-time                   hdt-mtk          english       from play + time
+pleasant        pleasure-give               xbc-mzl          compound      giving a sense of enjoyment
+pocketbook      pocket-book                 tkx-trb          english       from pocket + book
+poetry          poem-body                   kdb-ffk          derivation    art or collection of poems
+poise           thick-flow-unit             dts-vvl-mkk      unit          CGS unit of dynamic viscosity
+polarity        pole-nature                 bcv-mkz          derivation    having two opposite poles
+popcorn         pop-corn                    ddf-xmr          english       from pop + corn
+poplar          tall-soft-tree              dtk-nkf-xmb      subclass      fast-growing softwood tree
+poppy           red-sleep-flower            nkh-sxf-xmm      subclass      scarlet herbaceous flowering plant
+population      people-amount               flv-zfn          derivation    inhabitants of a place
+pore            skin-hole                   mhr-zcn          compound      minute opening in skin or surface
+precision       precise-nature              bdl-mkz          fold          quality of being repeatable and exact
+predictable     predict-able                kcc-mzn          fold          able to be foretold
+prick           sharp-poke                  nlt-xml          colloquial    small puncture or rude person
+prince          male-member                 mhz-sbc          english       from male + member
+profession      work-role                   kll-hnx          compound      paid occupation needing training
+projection      project-result              hts-mbb          fold          estimate or cast image
+puck            ice-game-disk               fbb-msr-xvx      niche         hard rubber disk used in hockey
+pus             wound-thick-fluid           bfr-dts-ntd      niche         thick fluid produced at an infection site
+qualify         quality-fit                 nmv-nnl          derivation    meet required conditions
+quarter         inverse-four                dlc-mdt          compound      one of four equal parts
+quicksand       fast-sand                   ndb-fst          english       from quick + sand
+racetrack       race-track                  vzx-zcc          english       from race + track
+rainbow         rain-arc                    chc-csd          compound      arch of colors in sunlit rain
+raincoat        rain-coat                   chc-bzw          english       from rain + coat
+rainstorm       rain-storm                  chc-chl          english       from rain + storm
+ratchet         one-way-gear                mdn-vtt-bwt      niche         toothed wheel allowing one-way motion
+rattlesnake     rattle-snake                vwr-vrr          english       from rattle + snake
+rawhide         raw-hide                    bbx-fbd          english       from raw + hide
+recess          wall-hollow-space           bxh-nwb-wsf      niche         indented space or brief break
+reciprocate     mutual-return               bmz-kbb          niche         respond to an action with a matching one
+redwood         red-wood                    nkh-fdk          english       from red + wood
+refrain         song-repeat-line            klm-mbc-flf      niche         repeated verse line or hold back
+reindeer        rein-deer                   tkl-zmf          english       from rein + deer
+reinstate       rein-state                  tkl-mbk          english       from rein + state
+relief          ease-state                  vhc-mbk          derivation    removal of pain or distress
+remainder       remain-part                 ctf-mkm          derivation    part left over
+repetition      repeat-act                  mbc-mbm          derivation    act of repeating
+replace         again-place                 mzc-mtt          derivation    put in place of another
+reproduce       again-produce               mzc-zkz          derivation    produce offspring or copies
+response        respond-result              sdh-mbb          derivation    answer or reaction
+resume          pause-continue              mbl-cnl          niche         begin again after interruption
+reverse         opposite-turn               bnz-xvn          compound      move or turn in opposite direction
+review          again-view                  mzc-hvk          derivation    examine again
+revive          again-live                  mzc-ndr          derivation    restore to life or vigor
+riddance        rid-dance                   zvr-kdz          english       from rid + dance
+riverbank       river-bank                  zws-zwf          english       from river + bank
+roadblock       road-block                  bzz-bvc          english       from road + block
+roadhouse       road-house                  bzz-bvs          english       from road + house
+rooftop         roof-top                    blw-nnx          english       from roof + top
+rowboat         row-boat                    vmd-bxs          english       from row + boat
+royal           king-oriented               skt-mvf          derivation    belonging to a monarch
+rump            back-hip                    nmd-dww          compound      hind part of an animal body
+safeguard       safe-guard                  ndn-stb          english       from safe + guard
+samba           large-west                  nzc-nxs          english       from large + west
+sandbox         sand-box                    fst-bvd          english       from sand + box
+sandstorm       sand-storm                  fst-chl          english       from sand + storm
+sanitary        clean-health-oriented       ndw-szr-mvf      niche         hygienic and clean
+sarcastic       sarcasm-oriented            kwk-mvf          fold          marked by ironic mockery
+satisfaction    satisfy-state               cnk-mbk          fold          fulfillment of a wish or need
+scalp           head-skin                   fff-mhr          niche         skin covering the top of the head
+schoolboy       school-boy                  msx-stf          english       from school + boy
+schoolgirl      school-girl                 msx-sth          english       from school + girl
+schoolmaster    school-master               msx-nws          english       from school + master
+schoolyard      school-yard                 msx-wmd          english       from school + yard
+scoreboard      score-board                 sdf-flx          english       from score + board
+seaboard        sea-board                   zcv-flx          english       from sea + board
+seahorse        sea-horse                   zcv-vrc          english       from sea + horse
+seashell        sea-shell                   zcv-bzl          english       from sea + shell
+seatbelt        seat-belt                   brn-tss          english       from seat + belt
+second_ordinal  order-two                   trd-mdd          compound      at position two
+semen           male-seed-fluid             mhz-zrr-ntd      niche         male reproductive fluid
+seminar         study-group-meet            msn-wsh-ntb      niche         small focused discussion class
+sensation       sense-event                 hvw-mbd          fold          physical feeling from a sense
+serial          series-oriented             vmb-mvf          fold          consisting of a sequence
+serum           clear-blood-fluid           nnn-fvh-ntd      niche         amber liquid separated from clotted blood
+service         serve-act                   hnr-mbm          derivation    action of helping or serving
+sewage          pipe-waste-water            bxt-mks-fnz      niche         wastewater carried in drains
+sexual          sex-oriented                hnd-mvf          fold          relating to biological sex
+shaggy          rough-hair                  dbm-ffh          compound      covered with long rough hair
+sheepdog        sheep-dog                   znn-vrf          english       from sheep + dog
+shellfish       shell-fish                  bzl-vrv          english       from shell + fish
+shh             quiet-signal                nkr-nxt          interjection  hush sound asking for silence
+shiny           shine-full                  vtl-mvc          fold          reflecting bright light
+shipwreck       ship-wreck                  bxk-fnv          english       from ship + wreck
+shipyard        ship-yard                   bxk-wmd          english       from ship + yard
+shoeshine       shoe-shine                  thb-vtl          english       from shoe + shine
+shortcake       short-cake                  nlk-bxr          english       from short + cake
+showtime        show-time                   krd-mtk          english       from show + time
+sidecar         side-car                    nmc-bzc          english       from side + car
+sideshow        side-show                   nmc-krd          english       from side + show
+sidewalk        side-walk                   nmc-krv          english       from side + walk
+sight           see-ability                 xlx-mkl          derivation    faculty or act of seeing
+signboard       sign-board                  nmr-flx          compound      board displaying a public sign
+silence         silent-state                bkd-mbk          derivation    complete absence of sound
+sixpence        small-coin                  nbt-zzb          english       from small + coin
+sixteen         ten-six                     mdz-mdh          fold          the number sixteen
+sizzle          hot-fry-hiss                dnb-sht-vwf      niche         hissing sound of hot frying
+slough          dead-skin-shed              ncf-mhr-nxb      niche         shed dead tissue or deep mud bog
+slug            no-shell-snail              ddd-bzl-zbc      niche         shell-less gastropod or heavy bullet
+smith           metal-agent                 ndx-mbr          compound      worker who shapes hot metal
+smut            black-soot-fungus           nxc-fsv-xmc      niche         soot smudge or plant fungus
+snip            small-piece                 nbt-bvm          english       from small + piece
+snob            proud-status-person         nhz-sck-wsk      colloquial    person looking down on lower status
+snoop           secret-pry                  ntt-tch          colloquial    pry quietly into private affairs
+snort           loud-nose-breath            nsb-fzw-hmm      niche         explosive sound through the nose
+snot            nose-fluid                  fzw-ntd          colloquial    nasal mucus
+snowball        snow-ball                   csn-bzb          english       from snow + ball
+snowbell        small-tree                  nbt-xmb          english       from small + tree
+snowboard       snow-board                  csn-flx          english       from snow + board
+snowflake       snow-flake                  csn-cfd          english       from snow + flake
+snowstorm       snow-storm                  csn-chl          english       from snow + storm
+social          society-oriented            msd-mvf          derivation    relating to society or companionship
+softball        soft-ball                   nkf-bzb          english       from soft + ball
+soundtrack      sound-track                 mhw-zcc          english       from sound + track
+southeast       south-east                  nls-dms          english       from south + east
+southern        south-oriented              nls-mvf          compound      situated in or facing south
+southwest       south-west                  nls-nxs          english       from south + west
+spar            ship-pole                   bxk-bcv          niche         stout ship pole or practice boxing
+sparse          thin-scatter                nsv-vhd          niche         thinly dispersed or scant
+spasm           sudden-muscle-pull          nlv-ffc-hmz      niche         sudden involuntary muscle contraction
+speech          speak-act                   trs-mbm          derivation    faculty or act of speaking
+speedway        speed-way                   xcn-vtt          english       from speed + way
+sphincter       ring-muscle                 vkb-ffc          niche         ring-shaped muscle closing a passage
+splendid        bright-fine                 nbr-nfs          derivation    magnificent and impressive
+splendor        bright-beauty               nbr-vkt          derivation    great brightness or glory
+spool           thread-cylinder             bvr-xzz          niche         cylinder onto which thread is wound
+spout           pour-tube                   wdk-bzk          niche         projecting lip or tube for pouring
+springtime      spring-time                 xcl-mtk          english       from spring + time
+spruce          needle-cone-tree            xdb-tfz-xmb      subclass      conical needle-leafed conifer
+squish          wet-crush-sound             nvl-fbz-mhw      sound         soft wet squelching crush
+stability       stable-nature               nhc-mkz          fold          state of being steady
+stabilize       stable-make                 nhc-mzz          fold          make steady
+stag            male-deer                   mhz-zmf          english       from male + deer
+stairway        stair-way                   twl-vtt          english       from stair + way
+stairwell       stair-well                  twl-nbl          english       from stair + well
+stammer         break-speak-manner          vzn-trs-mnc      niche         speak with involuntary pauses and repeats
+steamboat       steam-boat                  fsw-bxs          english       from steam + boat
+sticky          stick-prone                 bvk-mzd          compound      tending to adhere to surfaces
+stingray        sting-ray                   slk-cst          english       from sting + ray
+stomachache     stomach-ache                fzk-sch          english       from stomach + ache
+storage         store-place                 bzr-mtt          fold          action or space for keeping items
+storeroom       store-room                  bzr-bvt          english       from store + room
+storybook       story-book                  mvd-trb          english       from story + book
+stranger        strange-person              bhh-wsk          derivation    person one does not know
+strawberry      straw-berry                 dtd-ztl          english       from straw + berry
+strength        strong-amount               nmz-zfn          derivation    measure of physical or inner power
+stud            metal-knob                  ndx-tnl          niche         small projecting pin or wall beam
+sub             large-sandwich              nzc-zkw          english       from large + sandwich
+subscribe       cycle-pay-join              mbx-zfk-xvb      niche         arrange recurring delivery or access
+succubus        female-demon                mhx-sft          english       from female + demon
+summertime      summer-time                 xwf-mtk          english       from summer + time
+sunburn         sun-burn                    zcr-sxb          english       from sun + burn
+sunflower       sun-flower                  zcr-xmm          english       from sun + flower
+sunlight        sun-light                   zcr-nms          compound      light coming from the sun
+sunrise         sun-rise                    zcr-vzz          compound      rising of the sun at dawn
+sunset          sun-set                     zcr-nns          compound      setting of the sun at dusk
+sunshine        sun-shine                   zcr-vtl          english       from sun + shine
+suntan          sun-tan                     zcr-bsd          english       from sun + tan
+sup             small-amount                nbt-zfn          english       from small + amount
+supportive      support-prone               krk-mzd          compound      providing help or encouragement
+surfboard       surf-board                  vlz-flx          english       from surf + board
+suspicion       suspect-state               bsm-mbk          fold          cautious distrust
+swordfish       sword-fish                  brb-vrv          english       from sword + fish
+tablecloth      table-cloth                 frc-bvn          english       from table + cloth
+tack            short-flat-nail             nlk-nkl-fzc      niche         small sharp nail or sailing course change
+tang            sharp-taste                 nlt-hxn          niche         strong sharp flavor or blade shank
+tangle          mess-knot                   scn-frh          niche         twisted confused mass
+teacup          tea-cup                     zhm-blh          english       from tea + cup
+teahouse        tea-house                   zhm-bvs          english       from tea + house
+teapot          tea-pot                     zhm-bzv          english       from tea + pot
+teenage         teen-age                    nlz-vkm          english       from teen + age
+television      far-vision-device           nsn-hcn-bvf      compound      broadcast moving-image receiver
+tesla           magnet-field-unit           tmt-xlw-mkk      unit          SI unit of magnetic flux density
+textbook        text-book                   kmh-trb          english       from text + book
+their           they-own                    czn-nkt          inflection    belonging to them
+these           this-many                   czd-nfw          inflection    plural proximal demonstrative
+third           order-three                 trd-mdb          compound      at position three
+thistle         thorn-flower                sbn-xmm          subclass      prickly purple-headed herb
+thorny          thorn-full                  sbn-mvc          compound      having many thorns or difficulties
+those           that-many                   cvr-nfw          inflection    plural distal demonstrative
+thought         think-result                hvt-mbb          compound      idea produced by thinking
+throne          king-chair                  skt-tbh          compound      ceremonial chair of a monarch
+thumbprint      thumb-print                 fln-kmv          english       from thumb + print
+thunderbolt     thunder-bolt                vlc-csf          english       from thunder + bolt
+thunderclap     thunder-clap                vlc-vcc          english       from thunder + clap
+thunderstorm    thunder-storm               vlc-chl          english       from thunder + storm
+timestamp       time-stamp                  mtk-xxs          compound      recorded moment mark
+timetable       time-table                  mtk-frc          english       from time + table
+tiptoe          tip-toe                     xrh-fzs          english       from tip + toe
+today           this-day                    czd-xxc          compound      the present day
+toddler         young-child                 mhv-sbs          english       from young + child
+toenail         toe-nail                    fzs-fzc          english       from toe + nail
+tombstone       tomb-stone                  tbm-ndk          english       from tomb + stone
+tomcat          male-cat                    mhz-vrx          english       from male + cat
+tomorrow        next-day                    ddn-xxc          compound      the day after today
+toolbox         tool-box                    mtd-bvd          english       from tool + box
+toothache       tooth-ache                  fxn-sch          english       from tooth + ache
+toothbrush      tooth-brush                 fxn-vmk          english       from tooth + brush
+toothpaste      tooth-paste                 fxn-fhw          english       from tooth + paste
+toothpick       tooth-pick                  fxn-hxl          english       from tooth + pick
+topology        top-study                   nnx-msn          english       from top + study
+tot             small-amount                nbt-zfn          english       from small + amount
+touching        touch-progress              vzk-mzh          fold          in physical contact or emotionally moving
+toxicology      toxic-study                 bsf-msn          english       from toxic + study
+tract           wide-land-area              nhb-zfd-xlf      niche         expanse of land or bodily passage
+tray            flat-plate                  nkl-bxz          compound      flat shallow vessel for carrying
+treadmill       tread-grind-machine         hkn-sfw-bzn      english       from tread + mill
+trespass        not-allow-enter             cxk-xhd-wnr      niche         enter land without permission
+trinket         small-ornament              nbt-tdn          niche         small ornament of little value
+triple          three-fold                  mdb-xvt          compound      consisting of three equal parts
+trowel          small-hand                  nbt-ffx          english       from small + hand
+tuck            edge-fold-in                mkd-xvt-nmh      niche         push or fold an edge neatly in
+tulip           cup-flower                  blh-xmm          subclass      cup-shaped spring bulb flower
+tuning          tune-process                knt-mbn          vibe          act of tuning into harmony
+typical         type-oriented               hvd-mvf          fold          distinctive of a type
+ugh             gross-sound                 dwz-mhw          interjection  grunt of disgust
+uh              pause-sound                 mbl-mhw          interjection  spoken hesitation filler
+ulcer           open-inside-wound           nnb-nbz-bfr      niche         open sore on skin or internal membrane
+um              pause-sound                 mbl-mhw          interjection  spoken hesitation murmur
+uncertain       not-sure                    cxk-nkv          fold          not completely known or sure
+uniform         one-form                    mdn-tll          compound      same form or standard dress
+uniformity      one-form-nature             mdn-tll-mkz      fold          quality of being uniform
+universal       universe-oriented           zlf-mvf          derivation    applicable everywhere
+unpredictable   not-predict-able            cxk-kcc-mzn      fold          not able to be foretold
+unusual         not-usual                   cxk-nvw          fold          not habitually occurring
+upon            up-on                       nmn-ndt          compound      on top of
+upright         up-right                    nmn-mfm          compound      strictly vertical or honorable
+urban           city-oriented               xrm-mvf          derivation    relating to a city
+variegated      spot-color                  xlv-nmx          compound      marked with varied color patches
+vermilion       bright-red                  nbr-nkh          compound      brilliant scarlet-red pigment
+vial            small-bottle                nbt-blm          english       from small + bottle
+vintage         wine-harvest-year           zhd-xnl-xcd      niche         year or place of wine harvest
+violent         force-harm                  mhh-szw          compound      using physical force to harm
+visible         see-able                    xlx-mzn          compound      able to be seen
+visual          vision-oriented             hcn-mvf          fold          relating to sight
+volt            electric-potential-unit     wkw-bdx-mkk      unit          SI unit of electric potential
+voltage         electric-potential-measure  wkw-bdx-mtv      fold          electromotive force measured in volts
+wad             small-mass                  nbt-ntz          english       from small + mass
+wallpaper       wall-paper                  bxh-fnc          english       from wall + paper
+warlock         male-witch                  mhz-szf          english       from male + witch
+wart            hard-skin-lump              nds-mhr-vmm      niche         small rough growth on the skin
+wartime         war-time                    hdd-mtk          english       from war + time
+wasp            sting-fly                   slk-ntf          subclass      narrow-waisted stinging insect
+watchdog        watch-dog                   bzx-vrf          english       from watch + dog
+waterfall       water-fall                  fnz-xxr          compound      cascade of water falling over a drop
+watermelon      water-sweet-gourd-fruit     fnz-nhr-tzk-xmt  english       from water + melon
+watt            power-unit                  vts-mkk          unit          SI unit of power
+welfare         well-state                  nbl-mbk          compound      health and prosperity
+western         west-oriented               nxs-mvf          compound      situated in or facing west
+wheelchair      wheel-chair                 bxl-tbh          english       from wheel + chair
+whet            blade-sharp-make            xmd-nlt-mzz      niche         sharpen a blade on stone
+whiff           slight-smell                nlh-hzw          niche         brief faint puff of air or odor
+whimsical       whim-full                   xhn-mvc          derivation    playfully quaint or fanciful
+whiplash        whip-lash                   tlc-fxh          english       from whip + lash
+whiten          white-make                  nll-mzz          compound      make or become white
+whitewood       white-wood                  nll-fdk          english       from white + wood
+whoa            awe-stop-sound              xkk-vzt-mhw      interjection  exclamation of surprise or halt
+wick            lamp-oil-thread             txd-fdm-bvr      niche         cord drawing fuel up to a flame
+width           wide-amount                 nhb-zfn          derivation    measure from side to side
+willing         will-prone                  mmf-mzd          fold          ready and eager to act
+willow          river-tree                  zws-xmb          subclass      slender-leafed riverbank tree
+windmill        wind-grind-machine          chs-sfw-bzn      english       from wind + mill
+winnow          wind-grain-separate         chs-zcf-btc      niche         blow chaff away from grain
+wiretap         wire-tap                    brs-vxb          english       from wire + tap
+wisdom          wise-nature                 nsc-mkz          derivation    quality of having sound judgment
+within          with-in                     cfl-nmh          compound      inside the bounds of
+without         with-out                    cfl-nmm          compound      lacking or outside
+woodland        wood-land                   fdk-zfd          english       from wood + land
+woodworm        wood-worm                   fdk-znk          subclass      wood-boring beetle larva
+workload        work-load                   kll-bzm          english       from work + load
+workplace       work-place                  kll-mtt          english       from work + place
+wormhole        worm-hole                   znk-zcn          english       from worm + hole
+wow             wonder-sound                xbr-mhw          interjection  exclamation of amazement
+wristwatch      wrist-watch                 fls-bzx          english       from wrist + watch
+yay             joy-sound                   xbt-mhw          interjection  informal cheer of joy
+yearbook        year-book                   xcd-trb          english       from year + book
+yesterday       past-day                    mzf-xxc          compound      the day before today
+yew             red-berry-pine              nkh-ztl-xds      subclass      toxic red-aril evergreen conifer
+your            you-own                     czc-nkt          inflection    belonging to you
+yuck            gross-taste-sound           dwz-hxn-mhw      interjection  exclamation of strong distaste
+yum             good-taste-sound            nnv-hxn-mhw      interjection  exclamation of delicious taste
+zap             electric-strike             wkw-hmx          sound         sudden burst of electric energy

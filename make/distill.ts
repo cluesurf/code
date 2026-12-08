@@ -55,7 +55,7 @@ const HOME = join(HERE, 'base/home')
  * cannot see the witness instead of failing, and says how to get it. A
  * check that cannot evaluate a case must not answer clean.
  */
-const TERM = join(HERE, '../tune/case/v24/base/term')
+const TERM = process.env.TUNE_TERM ?? join(HERE, 'data/tune')
 
 const COMMIT = process.argv.includes('--commit')
 const SHOW = (() => {
