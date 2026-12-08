@@ -368,7 +368,14 @@ async function main() {
     }
   }
 
-  type Seat = { name: string; role: string; domain: string; uses: number; head: number }
+  type Seat = {
+    name: string
+    role: string
+    domain: string
+    uses: number
+    head: number
+    note: string
+  }
   const seats: Array<Seat> = []
   let already = 0
   let foldedOut = 0
@@ -393,12 +400,13 @@ async function main() {
       domain: domain || 'other',
       uses: Number(row.uses) || 0,
       head: Number(row.head) || 0,
+      note: (row.note ?? '').trim(),
     })
   }
 
   for (const one of ADD) {
     if (structureNames.has(one.name) || seats.some(s => s.name === one.name)) continue
-    seats.push({ name: one.name, role: one.role, domain: one.domain, uses: 0, head: 0 })
+    seats.push({ name: one.name, role: one.role, domain: one.domain, uses: 0, head: 0, note: one.why })
     console.log(`added ${one.name}: ${one.why}`)
   }
 
@@ -424,7 +432,7 @@ async function main() {
       group: 'concept',
       domain: seat.domain,
       role: seat.role,
-      note: '',
+      note: seat.note,
     })
     if (spent) at++
   }
