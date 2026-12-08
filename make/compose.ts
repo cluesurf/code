@@ -58,6 +58,12 @@ const ALIAS_SPECS: Array<[string, string, string, string]> = [
   ['sulphur', 'sulfur', 'spelling', 'British spelling of sulfur'],
   ['non', 'not', 'prefix', 'bound negation prefix'],
   ['anti', 'opposite', 'prefix', 'bound opposition prefix'],
+  ['upon', 'on', 'preposition', 'spatial doublet of on'],
+  ['onto', 'on', 'preposition', 'spatial doublet of on'],
+  ['into', 'in', 'preposition', 'spatial doublet of in'],
+  ['within', 'inside', 'preposition', 'spatial doublet of inside'],
+  ['without', 'no', 'preposition', 'privative doublet of no'],
+  ['beside', 'near', 'preposition', 'spatial doublet of near'],
 
   // Irregular plurals, inflections & case forms of seated bases
   ['broken', 'break', 'inflection', 'past participle of break'],
@@ -247,7 +253,6 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['asleep', 'sleep-state', 'compound', 'in the state of sleep'],
   ['awake', 'wake-state', 'compound', 'not asleep'],
   ['backward', 'back-direction', 'compound', 'toward the rear'],
-  ['beside', 'near-side', 'compound', 'at the side of'],
   ['century', 'hundred-year', 'compound', 'period of one hundred years'],
   ['daylight', 'day-light', 'compound', 'natural light of day'],
   ['eyelash', 'eye-hair', 'compound', 'hair growing on the eyelid edge'],
@@ -256,13 +261,11 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['gateway', 'gate-way', 'compound', 'opening closed by a gate'],
   ['holiday', 'sacred-day', 'compound', 'day of festival or rest'],
   ['input', 'in-put', 'compound', 'what is put into a system'],
-  ['into', 'in-to', 'compound', 'toward the inside of'],
   ['keyboard', 'key-board', 'compound', 'panel of keys for typing or music'],
   ['network', 'net-work', 'compound', 'interconnected system'],
   ['noon', 'middle-day', 'compound', 'midday twelve o clock'],
   ['offspring', 'parent-child', 'compound', 'young produced by a parent'],
   ['offset', 'off-set', 'compound', 'displacement or counterbalance'],
-  ['onto', 'on-to', 'compound', 'to a position on'],
   ['output', 'out-put', 'compound', 'what is produced out of a system'],
   ['outside', 'out-side', 'compound', 'outer surface or exterior space'],
   ['overlap', 'over-lap', 'compound', 'extend over and partly cover'],
@@ -274,10 +277,7 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['today', 'this-day', 'compound', 'the present day'],
   ['tomorrow', 'next-day', 'compound', 'the day after today'],
   ['uniform', 'one-form', 'compound', 'same form or standard dress'],
-  ['upon', 'up-on', 'compound', 'on top of'],
   ['welfare', 'well-state', 'compound', 'health and prosperity'],
-  ['within', 'with-in', 'compound', 'inside the bounds of'],
-  ['without', 'with-out', 'compound', 'lacking or outside'],
   ['yesterday', 'past-day', 'compound', 'the day before today'],
 
   // Zero-drift compositional derivations
@@ -687,6 +687,7 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['sunlight', 'sun-light', 'compound', 'light coming from the sun'],
   ['moonlight', 'moon-light', 'compound', 'light reflected from the moon'],
   ['footprint', 'foot-print', 'compound', 'impression left by a foot'],
+  ['watermelon', 'sweet-water-gourd', 'subclass', 'large juicy red-fleshed melon'],
 ]
 
 function splitCsv(line: string): string[] {
@@ -784,6 +785,10 @@ function main() {
   }
 
   // Also absorb clean 2-4 base-word English compounds from base/home/link.csv
+  // Skip folk-etymology puns, surnames, and broken splits from legacy link.csv.
+  const HOME_SKIP = new Set([
+    'ampere', 'baba', 'burnside', 'riddance', 'watermelon',
+  ])
   const homeLinkPath = join(HERE, 'base/home/link.csv')
   let homeAdded = 0
   if (existsSync(homeLinkPath)) {
@@ -792,7 +797,7 @@ function main() {
     for (const line of lines) {
       const [rawName, , parts] = splitCsv(line)
       const name = rawName.trim().toLowerCase()
-      if (!name || !/^[a-z][a-z0-9_]*$/.test(name) || !parts) continue
+      if (!name || !/^[a-z][a-z0-9_]*$/.test(name) || !parts || HOME_SKIP.has(name)) continue
       if (seated.has(name) || seenAlias.has(name) || seenCompound.has(name)) continue
       const tokens = parts.split('+').map(s => s.trim().toLowerCase()).filter(Boolean)
       const expanded: string[] = []

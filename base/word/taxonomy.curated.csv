@@ -1,0 +1,306 @@
+genus,kingdom,expression,note
+Homo,animal,human,modern human species
+Panthera,animal,roar-big-cat,roaring big cats (lion tiger leopard jaguar)
+Canis,animal,dog,wolves and dogs
+Felis,animal,cat,small wild and domestic cats
+Ursus,animal,bear,large bears
+Vulpes,animal,fox,true foxes
+Equus,animal,horse,horses donkeys and zebras
+Bos,animal,cow,wild and domestic cattle
+Sus,animal,pig,pigs and wild boars
+Ovis,animal,sheep,wild and domestic sheep
+Capra,animal,goat,wild and domestic goats
+Cervus,animal,branch-horn-deer,red deer and elk
+Elephas,animal,trunk-giant-mammal,Asian elephant
+Loxodonta,animal,wide-ear-mammal,African elephant
+Balaena,animal,ice-sea-whale,bowhead right whale
+Delphinus,animal,leap-sea-whale,common ocean dolphin
+Myotis,animal,mouse-ear-bat,mouse-eared vesper bats
+Mus,animal,mouse,house and field mice
+Rattus,animal,rat,true rats
+Sciurus,animal,bush-tail-rodent,tree squirrels
+Lepus,animal,long-leg-rabbit,hares and jackrabbits
+Erinaceus,animal,spine-night-mammal,European hedgehogs
+Sorex,animal,tiny-snout-mammal,long-tailed shrews
+Crocidura,animal,white-tooth-mammal,white-toothed shrews
+Macropus,animal,kangaroo,kangaroos and wallabies
+Peromyscus,animal,deer-field-mouse,North American deer mice
+Corvus,animal,crow,crows and ravens
+Aquila,animal,gold-hunt-eagle,true eagles
+Falco,animal,dive-hunt-bird,falcons and kestrels
+Bubo,animal,horn-night-owl,horned eagle-owls
+Anas,animal,duck,dabbling ducks
+Anser,animal,goose,gray geese
+Cygnus,animal,long-neck-bird,swans
+Columba,animal,dove,pigeons and doves
+Passer,animal,sparrow,true sparrows
+Gallus,animal,comb-jungle-fowl,junglefowl and domestic chicken
+Phasianus,animal,pheasant,common pheasants
+Meleagris,animal,turkey,turkeys
+Struthio,animal,fast-run-bird,ostriches
+Aptenodytes,animal,ice-swim-bird,emperor and king penguins
+Larus,animal,sea-coast-gull,large sea gulls
+Crocodylus,animal,crocodile,true crocodiles
+Chelonia,animal,green-sea-turtle,green sea turtle
+Naja,animal,hood-poison-snake,true cobras
+Python,animal,coil-crush-snake,constricting pythons
+Vipera,animal,tooth-poison-snake,Old World vipers
+Anolis,animal,throat-fan-lizard,anole lizards
+Gekko,animal,cling-wall-lizard,true geckos
+Liolaemus,animal,mountain-sun-lizard,South American tree iguanas
+Ctenotus,animal,comb-ear-lizard,Australian striped skinks
+Cyrtodactylus,animal,bend-toe-lizard,bent-toed forest geckos
+Rana,animal,frog,brown pond frogs
+Bufo,animal,rough-skin-frog,true toads
+Salamandra,animal,fire-spot-lizard,fire salamanders
+Pristimantis,animal,rain-forest-frog,neotropical rain frogs
+Eleutherodactylus,animal,free-toe-frog,robber frogs
+Carcharodon,animal,great-white-shark,great white shark
+Salmo,animal,leap-river-fish,Atlantic salmon and trout
+Thunnus,animal,tuna,true tunas
+Cyprinus,animal,carp,common carp
+Clupea,animal,herring,Atlantic and Pacific herrings
+Gadus,animal,cod,Atlantic cod
+Anguilla,animal,eel,freshwater eels
+Danio,animal,stripe-stream-fish,zebrafish and danios
+Barbus,animal,beard-river-fish,barbel river fish
+Haplochromis,animal,mouth-brood-fish,African rift lake cichlids
+Hippocampus,animal,curl-tail-fish,seahorses
+Octopus,animal,octopus,eight-armed octopuses
+Loligo,animal,dart-ink-octopus,pencil squids
+Helix,animal,spiral-land-snail,common garden land snails
+Conus,animal,poison-cone-snail,venomous marine cone snails
+Cerithium,animal,tower-horn-snail,high-spired marine horn snails
+Cypraea,animal,shine-dome-shell,marine cowrie shells
+Murex,animal,spine-dye-snail,spiny rock snails
+Mytilus,animal,blue-rock-clam,marine blue mussels
+Ostrea,animal,rough-pearl-clam,true edible oysters
+Homarus,animal,lobster,clawed marine lobsters
+Cancer,animal,rock-sea-crab,edible rock crabs
+Penaeus,animal,sea-swim-shrimp,marine tiger prawns
+Araneus,animal,round-web-spider,garden orb-weaver spiders
+Latrodectus,animal,red-poison-spider,widow spiders
+Salticus,animal,stripe-jump-spider,jumping spiders
+Theridion,animal,knot-web-spider,comb-footed cobweb spiders
+Scorpio,animal,claw-sting-scorpion,burrowing scorpions
+Tetranychus,animal,web-plant-bug,spider mites
+Apis,animal,bee,honeybees
+Bombus,animal,fuzz-ground-bee,bumblebees
+Halictus,animal,sweat-earth-bee,ground-nesting sweat bees
+Lasioglossum,animal,line-earth-bee,metallic sweat bees
+Andrena,animal,sand-mine-bee,solitary mining bees
+Vespa,animal,giant-sting-fly,true hornets
+Pompilus,animal,spider-hunt-bee,spider-hunting wasps
+Ichneumon,animal,long-tail-bee,parasitoid ichneumon wasps
+Bracon,animal,tiny-host-bee,braconid parasitoid wasps
+Formica,animal,ant,wood ants
+Camponotus,animal,wood-tunnel-ant,carpenter ants
+Pheidole,animal,big-head-ant,big-headed soldier ants
+Papilio,animal,swallow-tail-moth,swallowtail butterflies
+Danaus,animal,travel-milk-moth,monarch and tiger butterflies
+Bombyx,animal,silk-thread-moth,domestic silk moth
+Zygaena,animal,red-spot-moth,day-flying burnet moths
+Eupithecia,animal,tiny-bark-moth,pug geometer moths
+Gelechia,animal,twist-leaf-moth,twirler moths
+Athetis,animal,dull-night-moth,rustic owlet moths
+Drosophila,animal,fruit-wine-fly,vinegar fruit flies
+Musca,animal,house-wing-fly,common houseflies
+Culex,animal,night-house-mosquito,common house mosquitoes
+Anopheles,animal,fever-marsh-mosquito,malaria mosquitoes
+Tipula,animal,long-leg-fly,crane flies
+Dolichopus,animal,shine-long-fly,long-legged metallic flies
+Tachina,animal,stiff-hair-fly,parasitic tachinid flies
+Carabus,animal,run-ground-bug,predatory ground beetles
+Agrilus,animal,jewel-bark-bug,metallic wood-boring jewel beetles
+Atheta,animal,tiny-soil-bug,tiny rove beetles
+Bembidion,animal,shore-run-bug,small riverbank ground beetles
+Anomala,animal,shine-leaf-bug,shining leaf chafer beetles
+Philonthus,animal,shine-wander-bug,predatory rove beetles
+Stenus,animal,pop-eye-bug,big-eyed shore rove beetles
+Aleochara,animal,burrow-wander-bug,parasitic rove beetles
+Otiorhynchus,animal,notch-snout-bug,broad-nosed weevils
+Curculio,animal,acorn-snout-bug,long-snouted nut weevils
+Onthophagus,animal,horn-feces-bug,horned dung beetles
+Scarabaeus,animal,ball-feces-bug,sacred dung-rolling beetles
+Coccinella,animal,spot-dome-bug,ladybird beetles
+Chrysolina,animal,metal-leaf-bug,metallic leaf beetles
+Trechus,animal,cave-run-bug,small cave and soil ground beetles
+Sphenoptera,animal,wedge-jewel-bug,wedge-shaped jewel beetles
+Euconnus,animal,ant-nest-bug,tiny ant-loving stone beetles
+Epilachna,animal,plant-spot-bug,plant-eating lady beetles
+Lampyris,animal,glow-night-bug,glowworm fireflies
+Aphis,animal,sap-suck-bug,plant aphids
+Cicada,animal,loud-song-bug,singing cicadas
+Locusta,animal,swarm-jump-bug,migratory locusts
+Mantis,animal,pray-hunt-bug,praying mantises
+Libellula,animal,pond-dart-fly,skimmer dragonflies
+Pulex,animal,jump-blood-bug,human and mammal fleas
+Pediculus,animal,louse,head and body lice
+Lumbricus,animal,soil-earth-worm,common earthworms
+Hirudo,animal,blood-suck-leech,medicinal leeches
+Aurelia,animal,moon-bell-jelly,moon jellyfish
+Acropora,animal,branch-sea-coral,staghorn reef corals
+Quercus,plant,acorn-tree,oak trees
+Pinus,plant,pine,true pines
+Picea,plant,needle-cone-tree,spruce trees
+Abies,plant,erect-cone-pine,true fir trees
+Cedrus,plant,scent-pine,true cedars
+Cupressus,plant,tall-cone-tree,true cypresses
+Taxus,plant,red-berry-pine,yew trees
+Sequoia,plant,giant-red-tree,coast redwood
+Ginkgo,plant,fan-leaf-tree,maidenhair tree
+Betula,plant,white-bark-tree,birch trees
+Acer,plant,wing-seed-tree,maple trees
+Ulmus,plant,wide-leaf-tree,elm trees
+Salix,plant,river-tree,willow trees
+Populus,plant,tall-soft-tree,poplar and aspen trees
+Fagus,plant,smooth-nut-tree,beech trees
+Fraxinus,plant,wing-ash-tree,ash trees
+Ficus,plant,hollow-fruit,fig and banyan trees
+Acacia,plant,thorn-umbrella-tree,wattle and thorn acacias
+Eucalyptus,plant,gum-oil-tree,Australian gum trees
+Citrus,plant,citrus,orange lemon and lime trees
+Malus,plant,apple,apple trees
+Pyrus,plant,bell-fruit-tree,pear trees
+Prunus,plant,stone-pit-tree,cherry plum peach and almond trees
+Vitis,plant,grape,grapevines
+Olea,plant,oil-berry-tree,olive trees
+Coffea,plant,roast-bean-tree,coffee shrubs
+Theobroma,plant,chocolate-pod-tree,cacao chocolate tree
+Camellia,plant,tea-leaf-bush,tea and camellia shrubs
+Hevea,plant,stretch-sap-tree,natural rubber tree
+Cocos,plant,palm-nut-tree,coconut palm
+Phoenix,plant,date-palm-tree,date palm
+Musa,plant,banana,banana and plantain
+Bambusa,plant,thorn-joint-reed,clumping bamboo
+Oryza,plant,rice,cultivated rice
+Triticum,plant,wheat,bread wheat
+Zea,plant,corn-grain-grass,maize corn
+Hordeum,plant,barley,barley grain
+Avena,plant,oat,oats
+Saccharum,plant,sugar-reed-grass,sugarcane
+Solanum,plant,potato,nightshades potato tomato eggplant
+Ipomoea,plant,morning-vine-flower,morning glory and sweet potato
+Brassica,plant,cabbage,cabbage mustard broccoli
+Allium,plant,onion,onion garlic leek chive
+Capsicum,plant,hot-spice-pepper,chili and bell peppers
+Cucumis,plant,cucumber,cucumber and muskmelon
+Cucurbita,plant,winter-gourd,squash and pumpkin
+Phaseolus,plant,pod-crop-bean,common kidney and snap beans
+Glycine,plant,oil-crop-bean,soybean
+Pisum,plant,pea,garden pea
+Arachis,plant,ground-shell-nut,peanut
+Gossypium,plant,cotton,cotton shrub
+Linum,plant,flax,flax linen plant
+Cannabis,plant,fiber-sap-herb,hemp and cannabis
+Nicotiana,plant,smoke-leaf-herb,tobacco
+Papaver,plant,red-sleep-flower,opium and corn poppies
+Rosa,plant,rose,roses
+Tulipa,plant,cup-flower,tulips
+Lilium,plant,bulb-flower,true lilies
+Iris,plant,blade-flag-flower,irises
+Epidendrum,plant,bark-star-flower,epiphytic star orchids
+Dendrobium,plant,tree-lip-flower,tree-perching orchids
+Bulbophyllum,plant,bulb-leaf,bulb-bearing tropical orchids
+Phalaenopsis,plant,moth-wing-flower,moth orchids
+Habenaria,plant,spur-bog-flower,rein orchids
+Lepanthes,plant,tiny-scale-flower,miniature cloud-forest orchids
+Tillandsia,plant,air-leaf-plant,epiphytic air plants and Spanish moss
+Anthurium,plant,wax-heart-flower,flamingo tailflowers
+Peperomia,plant,thick-leaf-herb,radiator herbs
+Piper,plant,pepper,black pepper vines
+Croton,plant,oil-seed-bush,purge-oil croton shrubs
+Euphorbia,plant,burn-milk,spurges with acrid white latex
+Astragalus,plant,milk-pod-herb,milkvetch legumes
+Miconia,plant,soft-leaf-tree,tropical velvet-leafed shrubs and trees
+Psychotria,plant,forest-berry-bush,tropical understory coffee-family shrubs
+Syzygium,plant,spice-berry-tree,clove and rose-apple trees
+Hieracium,plant,milk-ray-flower,hawkweeds
+Taraxacum,plant,tooth-leaf,dandelions
+Aster,plant,star-ray-flower,Michaelmas asters
+Helianthus,plant,sun-disk-flower,sunflowers
+Centaurea,plant,blue-thorn-flower,knapweeds and cornflowers
+Vernonia,plant,purple-iron-herb,ironweeds
+Eupatorium,plant,marsh-plume-herb,bonesets and hemp-agrimony
+Senecio,plant,white-head,groundsels and ragworts
+Artemisia,plant,bitter-silver-herb,wormwood and sagebrush
+Salvia,plant,gray-lip-herb,sages
+Mentha,plant,mint,mints
+Lavandula,plant,purple-scent-herb,lavenders
+Thymus,plant,tiny-spice-herb,thymes
+Ocimum,plant,sweet-cook-herb,basils
+Oxalis,plant,sour-leaf-herb,wood sorrels
+Viola,plant,heart-leaf-violet,violets and pansies
+Begonia,plant,crooked-leaf,begonias
+Impatiens,plant,snap-pod-flower,touch-me-nots
+Mimosa,plant,shy-fold-herb,sensitive plants
+Galium,plant,cling-ring-herb,bedstraws and cleavers
+Ranunculus,plant,gold-cup-flower,buttercups
+Aconitum,plant,hood-flower,monkshood wolfsbane
+Epilobium,plant,river-leaf-herb,willowherbs and fireweed
+Arenaria,plant,sand-star-herb,sandworts
+Nymphaea,plant,float-pond-flower,water lilies
+Nelumbo,plant,sacred-mud-flower,sacred lotus
+Aloe,plant,gel-blade-plant,medicinal aloes
+Agave,plant,spike-fiber-plant,century plants
+Opuntia,plant,flat-pad-cactus,prickly pear cacti
+Rhododendron,plant,rose-tree,rhododendrons and azaleas
+Erica,plant,wild-bell-bush,heaths
+Vaccinium,plant,wild-acid-berry,blueberries and cranberries
+Rubus,plant,hook-berry,brambles blackberries and raspberries
+Fragaria,plant,seed-skin-berry,strawberries
+Potentilla,plant,five-leaf,cinquefoils
+Polygala,plant,milk-wing-herb,milkworts
+Phyllanthus,plant,leaf-bottom-berry,leafflowers
+Justicia,plant,lip-flower,shrimp plants and water-willows
+Silene,plant,stick-prone-flower,campions and catchflies
+Carex,plant,edge-grass,true sedges
+Poa,plant,meadow-grass,bluegrasses and meadow-grasses
+Festuca,plant,bunch-dry-grass,fescues
+Panicum,plant,spread-grain,panicgrasses and millet
+Cyperus,plant,paper-reed-grass,flatsedges and papyrus
+Sphagnum,plant,bog-moss,peat mosses
+Bryum,plant,green-bunch-moss,thread mosses
+Hypnum,plant,sheet-mat-moss,sheet mosses
+Fissidens,plant,flat-tooth-moss,pocket mosses
+Takakia,plant,horn-water-moss,ancient alpine bryophyte
+Plagiochila,plant,feather-moss,feathery leafy liverworts
+Polypodium,plant,rock-foot-fern,polypody ferns
+Dryopteris,plant,wood-shield-fern,wood ferns
+Asplenium,plant,iron-horn-fern,spleenwort ferns
+Thelypteris,plant,marsh-woman-fern,marsh ferns
+Pteridium,plant,large-fern,bracken fern
+Selaginella,plant,curl-moss,spikemosses
+Equisetum,plant,hollow-joint-reed,horsetails
+Amanita,fungus,ring-poison-fungus,amanita mushrooms
+Agaricus,fungus,meadow-blade-fungus,button and field mushrooms
+Boletus,fungus,hole-cap-fungus,porcini bolete mushrooms
+Cantharellus,fungus,gold-funnel-fungus,chanterelle mushrooms
+Russula,fungus,brittle-blade-fungus,brittlegill mushrooms
+Cortinarius,fungus,web-veil-fungus,webcap mushrooms
+Polyporus,fungus,wood-shelf-fungus,polypore bracket fungi
+Ganoderma,fungus,shine-shelf-fungus,reishi lacquered bracket fungi
+Puccinia,fungus,plant-rust-fungus,cereal and plant rust fungi
+Ustilago,fungus,grain-black-fungus,corn and grain smut fungi
+Phoma,fungus,stem-spot-fungus,plant stem-canker sac fungi
+Mycosphaerella,fungus,leaf-spot-fungus,leaf-spot sac fungi
+Phyllosticta,fungus,leaf-rot-fungus,foliar blight sac fungi
+Saccharomyces,fungus,sugar-wine-yeast,baker and brewer yeast
+Aspergillus,fungus,brush-dust-mold,aspergillus filamentous molds
+Penicillium,fungus,blue-medicine-mold,penicillin and cheese molds
+Candida,fungus,white-body-yeast,opportunistic yeasts
+Fusarium,fungus,fade-soil-fungus,soil plant-wilt fungi
+Claviceps,fungus,black-grain-fungus,rye ergot fungi
+Laminaria,algae,giant-sea-plant,kelp seaweeds
+Sargassum,algae,float-berry-plant,floating gulfweed
+Chlorella,algae,tiny-green-cell,single-cell green algae
+Spirulina,algae,spiral-blue-cell,spiral cyanobacteria
+Amoeba,protist,shift-single-cell,shape-shifting amoebae
+Paramecium,protist,hair-swim-cell,ciliated freshwater protists
+Plasmodium,protist,blood-fever-cell,malaria parasites
+Escherichia,bacteria,gut-rod-germ,gut rod bacteria
+Bacillus,bacteria,dust-rod-germ,endospore rod bacteria
+Streptococcus,bacteria,chain-round-germ,chain-forming spherical bacteria
+Staphylococcus,bacteria,cluster-round-germ,cluster-forming spherical bacteria
+Mycobacterium,bacteria,wax-coat-germ,acid-fast waxy bacteria
+Rhizobium,bacteria,root-knot-germ,nitrogen-fixing root bacteria

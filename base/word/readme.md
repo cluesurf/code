@@ -35,12 +35,13 @@ Always run `pnpm word` before `pnpm derive`. `derive` reads `base.csv` and refus
 | `kind.json` | 134 | OUTPUT. Runtime JSON index of kind signatures and tests |
 | `derive.csv` | 66,192 | OUTPUT. Derived English concepts, one row per head-final join |
 | `derive.json` | 3,229 | OUTPUT. Derived rows grouped by base, one line per base |
-| `alias.csv` | 142 | OUTPUT. Exact 1-to-1 English aliases, spelling doublets, and inflections pointing to one seated base (`.txt`, `.json`) |
-| `compound.csv` | 881 | OUTPUT. Canonical 2–4 base-word English compounds, cut definitions, folded derivations, and subclasses (`.txt`, `.json`) |
-| `chinese.base.csv` | 14,931 | OUTPUT. Chinese Han morphemes mapped onto 1–3 seated base words |
-| `chinese.csv` | 67,417 | OUTPUT. Chinese compounds compiled into canonical 2–4 base-word Code expressions (`84.5%` coverage) |
-| `taxonomy.genus.csv` | 147,446 | OUTPUT. Biological genera compiled into canonical 1–3 base-word Code expressions |
-| `taxonomy.species.tsv.gz` | 1,388,058 | OUTPUT. Biological species compiled into canonical 2–4 base-word Code expressions (gzipped TSV) |
+| `alias.csv` | 148 | OUTPUT. Exact 1-to-1 English aliases, spelling doublets, and inflections pointing to one seated base (`.txt`, `.json`) |
+| `compound.csv` | 871 | OUTPUT. Canonical 2–4 base-word English compounds, cut definitions, folded derivations, and subclasses (`.txt`, `.json`) |
+| `chinese.base.csv` | 14,573 | OUTPUT. Chinese Han morphemes mapped onto 1–3 seated base words |
+| `chinese.csv` | 65,184 | OUTPUT. Chinese compounds compiled into canonical 2–4 base-word Code expressions (`81.7%` coverage, 0 stacked prepositions) |
+| `taxonomy.curated.csv` | 305 | INPUT. Hand-verified standout biological genera across animals, plants, fungi, algae, protists, and bacteria |
+| `taxonomy.genus.csv` | 1,126 | OUTPUT. High-trust 100% unique biological genera (`305` curated, `173` ask-hard, `648` Chinese-clade; 0 prepositions, 0 collisions) |
+| `taxonomy.species.tsv.gz` | 43,918 | OUTPUT. High-trust 100% unique 2–4 base-word biological species (gzipped TSV; 0 prepositions, 0 collisions, 0 repeated words) |
 | `affix.csv` | 174 | OUTPUT. Operator table exported from `code/affix.ts` |
 | `fold.csv` | 272 | INPUT/OUTPUT. Adjudicated derivation verdicts (67 `fold`, 205 `keep`, 0 blank) |
 

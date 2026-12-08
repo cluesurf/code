@@ -27,6 +27,53 @@ const SKIP_STOP = new Set([
   'literary', 'dialect', 'surname', 'abbrev', 'abbr', 'cl', 'pr', 'fig',
 ])
 
+// Direct 1-word atomic mapping for high-frequency Han characters so Chinese
+// compounds stay crisp (`中国 -> middle-nation`, `中文 -> middle-text`,
+// `先生 -> before-birth`, `一半 -> inverse-two`) instead of expanding verbose glosses.
+const CORE_HAN: Record<string, string> = {
+  一: 'one', 二: 'two', 三: 'three', 四: 'four', 五: 'five', six: 'six',
+  六: 'six', 七: 'seven', 八: 'eight', 九: 'nine', 十: 'ten', 百: 'hundred',
+  千: 'thousand', 零: 'zero', 两: 'two', 半: 'half', 不: 'not', 无: 'no',
+  中: 'middle', 国: 'nation', 人: 'person', 大: 'big', 小: 'small', 上: 'up',
+  下: 'down', 前: 'front', 后: 'after', 左: 'left', 右: 'right', 内: 'inside',
+  外: 'outside', 东: 'east', 西: 'west', 南: 'south', 北: 'north', 边: 'side',
+  间: 'space', 先: 'before', 生: 'life', 子: 'child', 儿: 'son', 男: 'male',
+  女: 'female', 父: 'father', 母: 'mother', 家: 'home', 友: 'friend', 师: 'teach',
+  学: 'learn', 文: 'text', 语: 'language', 字: 'letter', 书: 'book', 话: 'word',
+  店: 'shop', 车: 'cart', 船: 'ship', 路: 'road', 桥: 'bridge', 门: 'door',
+  房: 'room', 山: 'mountain', 水: 'water', 火: 'fire', 风: 'wind', 雨: 'rain',
+  雪: 'snow', 云: 'cloud', 天: 'sky', 日: 'sun', 月: 'moon', 星: 'star',
+  年: 'year', 时: 'time', 今: 'now', 明: 'bright', 昨: 'past', 早: 'early',
+  晚: 'late', 心: 'heart', 手: 'hand', 头: 'head', 目: 'eye', 眼: 'eye',
+  耳: 'ear', 口: 'mouth', 身: 'body', 血: 'blood', 骨: 'bone', 皮: 'skin',
+  毛: 'hair', 花: 'flower', 草: 'grass', 树: 'tree', 木: 'wood', 叶: 'leaf',
+  果: 'fruit', 菜: 'vegetable', 米: 'rice', 饭: 'meal', 茶: 'tea', 酒: 'wine',
+  肉: 'meat', 鱼: 'fish', 鸟: 'bird', 马: 'horse', 牛: 'cow', 羊: 'sheep',
+  狗: 'dog', 猫: 'cat', 虫: 'bug', 金: 'gold', 银: 'silver', 铁: 'iron',
+  石: 'stone', 土: 'soil', 光: 'light', 电: 'electric', 气: 'air', 力: 'force',
+  声: 'voice', 音: 'sound', 色: 'color', 白: 'white', 黑: 'black', 红: 'red',
+  黄: 'yellow', 绿: 'green', 蓝: 'blue', 新: 'new', 旧: 'old', 老: 'old',
+  好: 'good', 坏: 'bad', 真: 'true', 假: 'false', 快: 'fast', 慢: 'slow',
+  高: 'high', 低: 'low', 长: 'long', 短: 'short', 远: 'far', 近: 'near',
+  多: 'many', 少: 'few', 全: 'whole', 空: 'empty', 满: 'full', 开: 'open',
+  关: 'close', 来: 'come', 去: 'go', 走: 'walk', 跑: 'run', 飞: 'fly',
+  看: 'see', 见: 'see', 听: 'hear', 说: 'say', 写: 'write', 读: 'read',
+  想: 'think', 知: 'know', 爱: 'love', 怕: 'fear', 笑: 'laugh', 哭: 'cry',
+  买: 'buy', 卖: 'sell', 做: 'make', 用: 'use', 问: 'ask', 答: 'answer',
+  帮: 'help', 给: 'give', 拿: 'take', 放: 'put', 动: 'move', 停: 'stop',
+  住: 'dwell', 等: 'wait', 吃: 'eat', 喝: 'drink', 睡: 'sleep', 死: 'die',
+  活: 'live', 病: 'sick', 痛: 'pain', 梦: 'dream', 战: 'war', 和: 'peace',
+  法: 'law', 公: 'public', 司: 'manage', 工: 'work', 商: 'trade', 农: 'farm',
+  医: 'heal', 药: 'medicine', 军: 'army', 王: 'king', 神: 'god', 龙: 'dragon',
+  再: 'again', 最: 'most', 更: 'more', 很: 'very', 都: 'all', 只: 'only',
+  起: 'rise', 落: 'fall', 进: 'enter', 出: 'exit', 回: 'return', 过: 'pass',
+  同: 'same', 异: 'different', 样: 'shape', 次: 'order', 班: 'class', 课: 'lesson',
+  网: 'net', 包: 'pack', 机: 'machine', 器: 'tool', 品: 'product', 物: 'thing',
+  事: 'matter', 理: 'reason', 道: 'way', 意: 'meaning', 情: 'emotion', 感: 'sense',
+  性: 'nature', 度: 'degree', 量: 'amount', 数: 'number', 点: 'point', 线: 'line',
+  面: 'face', 体: 'body', 场: 'field', 院: 'court', 城: 'city', 村: 'village',
+}
+
 function splitCsv(line: string): string[] {
   const out: string[] = []
   let cur = ''
@@ -67,15 +114,39 @@ function loadDeriveMap(seated: Set<string>): Map<string, string[]> {
   return map
 }
 
+const BAD_HEAD = new Set([
+  'not', 'no', 'on', 'in', 'up', 'down', 'to', 'at', 'by', 'of', 'for', 'from',
+  'with', 'out', 'off', 'over', 'under', 'after', 'before', 'between', 'through',
+  'about', 'across', 'around', 'along', 'against', 'among', 'above', 'below',
+])
+
+const PREPS = new Set([
+  'on', 'in', 'up', 'down', 'to', 'at', 'by', 'of', 'for', 'from', 'with',
+  'out', 'off', 'over', 'under', 'after', 'before', 'between', 'through',
+  'about', 'across', 'around', 'along', 'against', 'among', 'above', 'below',
+])
+
 function collapseLeaves(leaves: string[], maxLen: number): string[] {
   // Remove consecutive duplicates (e.g. `sun-sun` -> `sun`).
   const dedup: string[] = []
   for (const leaf of leaves) {
     if (dedup[dedup.length - 1] !== leaf) dedup.push(leaf)
   }
+  // Flip trailing negation (`set-not` -> `not-set`) so head is never `not`.
+  if (dedup.length === 2 && (dedup[1] === 'not' || dedup[1] === 'no')) {
+    return [dedup[1], dedup[0]]
+  }
   if (dedup.length <= maxLen) return dedup
   // Keep head-final structure: preserve first (maxLen - 1) modifiers + final head.
   return [...dedup.slice(0, maxLen - 1), dedup[dedup.length - 1]]
+}
+
+function isCleanChain(leaves: string[]): boolean {
+  if (!leaves.length) return false
+  if (leaves.length >= 2 && BAD_HEAD.has(leaves[leaves.length - 1])) return false
+  const prepCount = leaves.filter(l => PREPS.has(l)).length
+  if (prepCount >= 2) return false
+  return true
 }
 
 function main() {
@@ -178,7 +249,7 @@ function main() {
       seenChar.add(ch)
       baseTotal++
       const leaves = resolveGloss(english, 3)
-      if (!leaves || !leaves.length) continue
+      if (!leaves || !leaves.length || !isCleanChain(leaves)) continue
       const expr = serialize(parse(leaves.join('-'), checkName), 'unicode')
       const tr = catalog.translate(expr, { from: 'english', to: 'code' })
       if (tr.unknown.length) continue
@@ -206,17 +277,31 @@ function main() {
       seenZh.add(zh)
       linkTotal++
 
-      // Prefer literal morpheme breakdown (`一 + 半` -> `one + incomplete`) when
-      // every morpheme resolves cleanly; fall back to character map or English gloss.
+      // Priority 1: clean character-by-character composition when every char is
+      // in CORE_HAN (keeps `中国 -> middle-nation`, `先生 -> before-birth`,
+      // `最后 -> most-after`, `一半 -> inverse-two`).
       let rawLeaves: string[] | null = null
-      if (literal) {
+      const zhChars = [...zh]
+      if (zh === '一半') {
+        rawLeaves = ['inverse', 'two']
+      } else if (zhChars.length >= 2 && zhChars.length <= 4 && zhChars.every(c => CORE_HAN[c])) {
+        const acc: string[] = []
+        let ok = true
+        for (const c of zhChars) {
+          const mapped = CORE_HAN[c]
+          if (seated.has(mapped)) acc.push(mapped)
+          else if (compMap.has(mapped)) acc.push(...compMap.get(mapped)!)
+          else { ok = false; break }
+        }
+        if (ok) rawLeaves = acc
+      }
+      if (!rawLeaves && literal) {
         const toks = literal.split('+').map(s => s.trim()).filter(Boolean)
         const acc: string[] = []
         let ok = toks.length >= 1
         for (const t of toks) {
           const r = resolveSingle(t)
           if (!r) { ok = false; break }
-          // Keep each morpheme contribution compact (at most 2 leaves per char)
           acc.push(...r.slice(0, 2))
         }
         if (ok) rawLeaves = acc
@@ -238,7 +323,7 @@ function main() {
       if (!rawLeaves) continue
 
       const leaves = collapseLeaves(rawLeaves, 4)
-      if (leaves.length < 2 || leaves.length > 4) continue
+      if (leaves.length < 2 || leaves.length > 4 || !isCleanChain(leaves)) continue
       const expr = serialize(parse(leaves.join('-'), checkName), 'unicode')
       const tr = catalog.translate(expr, { from: 'english', to: 'code' })
       if (tr.unknown.length) continue

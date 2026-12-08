@@ -20,7 +20,6 @@ algae           water-plant                 fnz-bvh          subclass      photo
 alike           same-like                   ntx-mvb          compound      resembling one another
 alto            low-female-voice            nzw-mhx-vtc      niche         lower female singing range
 amp             electric-current-unit       wkw-ncs-mkk      unit          SI unit of electric current
-ampere          past-unit                   mzf-mkk          english       from past + unit
 anecdote        small-account               nbt-kbf          english       from small + account
 anesthetic      pain-block-medicine         szc-bvc-hxw      niche         substance that blocks pain sensation
 another         one-other                   mdn-mmt          fold          one more or a different one
@@ -40,7 +39,6 @@ asleep          sleep-state                 sxf-mbk          compound      in th
 assurance       sure-state                  nkv-mbk          derivation    confident certainty or promise
 awake           wake-state                  cfz-mbk          compound      not asleep
 axon            large-nerve                 nzc-fzt          english       from large + nerve
-baba            small-cake                  nbt-bxr          english       from small + cake
 babysit         baby-sit                    std-cwt          english       from baby + sit
 backbone        back-bone                   nmd-ndf          compound      series of vertebrae forming the spine
 backfire        back-fire                   nmd-vzb          english       from back + fire
@@ -77,7 +75,6 @@ being           be-process                  cnt-mbn          derivation    exist
 bellboy         bell-boy                    brv-stf          english       from bell + boy
 belle           young-woman                 mhv-sbz          english       from young + woman
 berg            large-mass                  nzc-ntz          english       from large + mass
-beside          near-side                   nfr-nmc          compound      at the side of
 bile            liver-bitter-fluid          fvr-nrk-ntd      niche         digestive fluid secreted by the liver
 bimbo           young-woman                 mhv-sbz          english       from young + woman
 birch           white-bark-tree             nll-xmf-xmb      subclass      slender pale-barked hardwood tree
@@ -121,7 +118,6 @@ buckshot        small-lead                  nbt-vtf          english       from 
 bulldog         bull-dog                    znz-vrf          english       from bull + dog
 bullfrog        bull-frog                   znz-zdh          english       from bull + frog
 bungalow        small-house                 nbt-bvs          english       from small + house
-burnside        burn-side                   sxb-nmc          english       from burn + side
 burro           small-long-ear-horse        nbt-nbb-fvm-vrc  english       from small + donkey
 busboy          male-restaurant             mhz-tcl          english       from male + restaurant
 business        trade-work                  msc-kll          compound      commercial enterprise or activity
@@ -416,7 +412,6 @@ insure          lose-cover-contract         zfc-mkt-kbx      niche         arran
 intensity       intense-nature              dlx-mkz          fold          measurable degree of strength
 intent          intend-result               sml-mbb          derivation    aim or purpose
 intermittent    stop-start-cycle            vzt-mbf-mbx      niche         occurring at irregular intervals
-into            in-to                       nmh-cfw          compound      toward the inside of
 intrude         not-invite-enter            cxk-kdn-wnr      niche         enter where one is unwelcome
 invisible       not-see-able                cxk-xlx-mzn      derivation    unable to be seen
 invoke          ritual-call                 whh-trc          niche         call upon authority or spirit
@@ -545,7 +540,6 @@ oh              surprise-sound              xts-mhw          interjection  excla
 once            one-time                    mdn-mtk          derivation    on one occasion
 oneness         one-nature                  mdn-mkz          vibe          undivided unity
 oneself         one-self                    mdn-mms          fold          reflexive form of one
-onto            on-to                       ndt-cfw          compound      to a position on
 oops            error-sound                 hdb-mhw          interjection  exclamation on a small mistake
 opening         open-start                  nnb-mbf          fold          gap or beginning
 orchid          lip-flower                  fzx-xmm          subclass      diverse flowering plant with lipped petal
@@ -643,7 +637,6 @@ resume          pause-continue              mbl-cnl          niche         begin
 reverse         opposite-turn               bnz-xvn          compound      move or turn in opposite direction
 review          again-view                  mzc-hvk          derivation    examine again
 revive          again-live                  mzc-ndr          derivation    restore to life or vigor
-riddance        rid-dance                   zvr-kdz          english       from rid + dance
 riverbank       river-bank                  zws-zwf          english       from river + bank
 roadblock       road-block                  bzz-bvc          english       from road + block
 roadhouse       road-house                  bzz-bvs          english       from road + house
@@ -824,7 +817,6 @@ uniformity      one-form-nature             mdn-tll-mkz      fold          quali
 universal       universe-oriented           zlf-mvf          derivation    applicable everywhere
 unpredictable   not-predict-able            cxk-kcc-mzn      fold          not able to be foretold
 unusual         not-usual                   cxk-nvw          fold          not habitually occurring
-upon            up-on                       nmn-ndt          compound      on top of
 upright         up-right                    nmn-mfm          compound      strictly vertical or honorable
 urban           city-oriented               xrm-mvf          derivation    relating to a city
 variegated      spot-color                  xlv-nmx          compound      marked with varied color patches
@@ -844,7 +836,7 @@ wartime         war-time                    hdd-mtk          english       from 
 wasp            sting-fly                   slk-ntf          subclass      narrow-waisted stinging insect
 watchdog        watch-dog                   bzx-vrf          english       from watch + dog
 waterfall       water-fall                  fnz-xxr          compound      cascade of water falling over a drop
-watermelon      water-sweet-gourd-fruit     fnz-nhr-tzk-xmt  english       from water + melon
+watermelon      sweet-water-gourd           nhr-fnz-tzk      subclass      large juicy red-fleshed melon
 watt            power-unit                  vts-mkk          unit          SI unit of power
 welfare         well-state                  nbl-mbk          compound      health and prosperity
 western         west-oriented               nxs-mvf          compound      situated in or facing west
@@ -864,8 +856,6 @@ windmill        wind-grind-machine          chs-sfw-bzn      english       from 
 winnow          wind-grain-separate         chs-zcf-btc      niche         blow chaff away from grain
 wiretap         wire-tap                    brs-vxb          english       from wire + tap
 wisdom          wise-nature                 nsc-mkz          derivation    quality of having sound judgment
-within          with-in                     cfl-nmh          compound      inside the bounds of
-without         with-out                    cfl-nmm          compound      lacking or outside
 woodland        wood-land                   fdk-zfd          english       from wood + land
 woodworm        wood-worm                   fdk-znk          subclass      wood-boring beetle larva
 workload        work-load                   kll-bzm          english       from work + load

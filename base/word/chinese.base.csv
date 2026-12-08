@@ -85,7 +85,6 @@ character,pinyin,english,expression,code,hsk
 空,kōng,empty,empty,dmf,3
 神,shén,god,god,stn,5
 主,zhǔ,"master, chief owner",master,nws,7
-通,tōng,pass through,pass-through,nbh-ndz,2
 入,rù,"enter, come in , join",enter,wnr,4
 国,guó,"nation, country, nation-state",nation,vmn,1
 新,xīn,new,new,nbd,1
@@ -311,7 +310,6 @@ character,pinyin,english,expression,code,hsk
 满,mǎn,full,full,mvc,2
 任,rèn,"trust to, rely on, appoint",appoint,xsw,3
 微,wēi,"small, prefix micro-, trifling",small,nbt,4
-脱,tuō,take off,take-off,mzr-nnd,4
 轮,lún,"revolve, turn",revolve,wdl,4
 价,jià,"price, value",price,vkh,5
 除,chú,"eliminate, remove, except",remove,vtw,5
@@ -390,12 +388,10 @@ character,pinyin,english,expression,code,hsk
 掉,diào,fall,fall,xxr,2
 药,yào,medicine,medicine,hxw,2
 鸟,niǎo,bird,bird,vrt,2
-折,zhé,"break off, snap",break-off,vzn-nnd,4
 後,hòu,behind; rear; back,behind,nzm,
 改,gǎi,"change, alter",change,vvw,2
 查,chá,"investigate, examine, seek into",investigate,kcb,2
 笔,bǐ,pen,pen,tdb,2
-断,duàn,"sever, cut off",cut-off,nml-nnd,3
 照,zhào,"shine, illumine, reflect",shine,vtl,3
 味,wèi,"taste, smell, odor",taste,hxn,4
 引,yǐn,"pull, draw out, attract",pull,hmz,4
@@ -537,8 +533,6 @@ character,pinyin,english,expression,code,hsk
 蛋,dàn,egg,egg,zmm,2
 类,lèi,"class, group, kind, category",class,flz,3
 圆,yuán,round,round,nkm,4
-抽,chōu,"draw out, pull out",draw-out,zcb-nmm,4
-翻,fān,"flip over, upset, capsize",flip-over,dcw-ndm,4
 丁,dīng,male adult,male-adult,mhz-nlr,5
 于,yú,"in, on, at",in,nmh,6
 吊,diào,"condole, mourn, pity",mourn,wnt,6
@@ -607,7 +601,6 @@ character,pinyin,english,expression,code,hsk
 藏,cáng,hide,hide,fbd,5
 托,tuō,hold up with palm,hold-up-palm,klr-nmn-fxv,6
 泥,ní,mud,mud,ftz,6
-消,xiāo,"vanish, die out",die-out,tbr-nmm,7
 線,xiàn,thread,thread,bvr,
 藥,yào,medicine; drug; pharmaceutical,medicine,hxw,
 號,hào,name; alias,name,mvm,
@@ -625,7 +618,6 @@ character,pinyin,english,expression,code,hsk
 枪,qiāng,gun,gun,bcm,5
 胶,jiāo,gum,gum,zst,5
 英,yīng,"petal, flower, leaf",petal,xdh,5
-超,chāo,"jump over, leap over",jump-over,vzl-ndm,5
 派,pài,"school of thought, sect, branch",school-think-result,msx-hvt-mbb,3
 群,qún,group,group,wsh,3
 减,jiǎn,"decrease, subtract, diminish",decrease,vwm,4
@@ -697,7 +689,6 @@ character,pinyin,english,expression,code,hsk
 婆,pó,old woman,old-woman,bnh-sbz,5
 模,mó,"model, standard, pattern",model,mfz,5
 井,jǐng,"well, mine shaft, pit",well,nbl,6
-塞,sāi,"stop up, block, seal, cork",stop-up,vzt-nmn,6
 旗,qí,flag,flag,tvx,6
 皇,huáng,"royal, imperial",king-oriented,skt-mvf,6
 蒙,méng,cover,cover,mkt,6
@@ -849,7 +840,6 @@ character,pinyin,english,expression,code,hsk
 供,gōng,"supply, provide for",supply,clv,7
 置,zhì,"place, lay out",place,mtt,7
 良,liáng,"good, virtuous, respectable",good,nnv,7
-议,yì,"consult, talk over, discuss",talk-over,tlr-ndm,7
 蟲,chóng,"bug, including insects, worms, etc.",bug,vrk,
 話,huà,words; talk; what somebody says,word,trm,
 八,bā,eight,eight,mdf,1
@@ -949,13 +939,11 @@ character,pinyin,english,expression,code,hsk
 益,yì,"profit, benefit",profit,zvh,5
 怒,nù,"anger, rage, passion",anger,xbv,6
 杆,gān,pole,pole,bcv,6
-铺,pù,"spread out, arrange",spread-out,nbs-nmm,6
 镇,zhèn,town,town,xrs,6
 陈,chén,"exhibit, display",display,knn,6
 限,xiàn,"boundary, limit, line",boundary,xrl,6
 设,shè,build,build,vtv,7
 當,dǎng,face; to turn towards,face,ffs,
-約,yuē,bundle up; to bind,bundle-up,frl-nmn,
 記,jì,record; to mark; to note,record,mtc,
 質,zhí,matter; material; substance,matter,hvr,
 医,yī,"cure, heal",cure,brw,1
@@ -1052,7 +1040,6 @@ character,pinyin,english,expression,code,hsk
 疏,shū,neglect,neglect,snf,6
 盲,máng,blind,blind,nrh,6
 优,yōu,"superior, excellent",superior,bhl,7
-垂,chuí,let down,let-down,hsn-nmk,7
 码,mǎ,"number, numerals",number,vtz,7
 傳,zhuàn,transfer; to deliver; to transmit; to pass on,transfer,hkm,
 種,zhòng,seed; kernel; cereal,seed,zrr,
@@ -1188,7 +1175,6 @@ character,pinyin,english,expression,code,hsk
 含,hán,hold in mouth,hold-mouth,klr-ffl,4
 授,shòu,"give to, transmit",transmit,zxr,4
 摆,bǎi,"put, place",put,mxm,4
-夹,jiā,be wedged or inserted between,wedge-insert-between,xxx-khw-cxb,5
 怨,yuàn,"hatred, enmity, resentment",hate-red,xbw-nkh,5
 据,jù,"occupy, take possession of",occupy,xhw,5
 欠,qiàn,owe,owe,zzh,5
@@ -1208,7 +1194,6 @@ character,pinyin,english,expression,code,hsk
 卵,luǎn,horn,horn,bxv,7
 汁,zhī,"juice, liquor, fluid, sap, gravy, sauce",juice,ztv,7
 缝,fèng,sew,sew,cwk,7
-裁,cái,cut out,cut-out,nml-nmm,7
 验,yàn,"test, examine, inspect",test,hzd,7
 喙,huì,"beak, bill, snout",beak,znv,
 權,quán,power; authority,power,vts,
@@ -1234,7 +1219,6 @@ character,pinyin,english,expression,code,hsk
 翼,yì,wing,wing,vrz,6
 觉,jué,wake up from sleep,wake-up-sleep,cfz-nmn-sxf,6
 创,chuàng,"establish, create",establish,xsk,7
-卧,wò,lie down,lie-down,kdl-nmk,7
 损,sǔn,diminish,reduce,ctn,7
 丘,qiū,mountain,mountain,zwk,
 導,dǎo,direct; to guide; to lead; to conduct,direct,dmn,
@@ -1252,7 +1236,7 @@ character,pinyin,english,expression,code,hsk
 膏,gāo,"grease, fat",grease,fhn,4
 辣,là,"peppery, pungent, hot",hot,dnb,4
 遇,yù,"meet, come across, encounter",meet,ntb,4
-避,bì,turn aside,turn-not,xvn-cxk,4
+避,bì,turn aside,not-turn,cxk-xvn,4
 阵,zhèn,"column, row or file of troops",column,vdw,4
 冒,mào,"risk, brave, dare",risk,mfk,5
 冻,dòng,freeze,freeze,whv,5
@@ -1306,7 +1290,6 @@ character,pinyin,english,expression,code,hsk
 規,guī,dividers; measuring compass,measure-compass,mtv-tff,
 試,shì,test,test,hzd,
 論,lùn,discuss; to reason; to debate; to argue,discuss,kzc,
-議,yì,talk over; to discuss,talk-over,tlr-ndm,
 遺,wèi,lose; to lose track of,lose,zfc,
 領,lǐng,neck,neck,fwt,
 鼎,dǐng,"large, three-legged bronze caldron",large,nzc,
@@ -1324,7 +1307,6 @@ character,pinyin,english,expression,code,hsk
 梦,mèng,dream,dream,hch,4
 污,wū,"filthy, dirty, impure, polluted",dirt-full,nbf-mvc,4
 促,cù,"urge, press, hurry",urge,wvx,5
-媒,méi,"go-between, matchmaker",go-between,ndh-cxb,5
 岸,àn,shore,shore,zlh,5
 幻,huàn,"illusion, fantasy, mirage",illusion,smz,5
 恋,liàn,love,love,xbb,5
@@ -1374,7 +1356,6 @@ character,pinyin,english,expression,code,hsk
 稳,wěn,"stable, firm, solid, steady",stable,nhc,4
 辛,xīn,bitter,bitter,nrk,4
 兄,xiōng,elder brother,elder-brother,dxk-shm,5
-喷,pēn,"spurt, blow out, puff out",blow-out,hdh-nmm,5
 宴,yàn,"entertain, feast",entertain,xst,5
 币,bì,"currency, coins, legal tender",currency,zxn,5
 惠,huì,"favor, benefit, confer kindness",favor,hnv,5
@@ -1459,7 +1440,6 @@ character,pinyin,english,expression,code,hsk
 赏,shǎng,"reward, grant, bestow",reward,vxx,4
 兔,tù,"rabbit, hare",rabbit,zbf,5
 扇,shàn,fan,fan,brr,5
-拆,chāi,"break up, split apart, rip open",break-up,vzn-nmn,5
 晕,yūn,halo in sky,halo-sky,vfh-zls,5
 柔,róu,rub,rub,hwb,5
 毫,háo,fine hair,fine-hair,nfs-ffh,5
@@ -1475,7 +1455,6 @@ character,pinyin,english,expression,code,hsk
 纹,wén,"line, streak, stripe",line,flf,6
 苍,cāng,blue,blue,nrs,6
 闭,bì,"shut, close",close,nnc,6
-摊,tān,"spread out, open",spread-out,nbs-nmm,7
 玄,xuán,"deep, profound, abstruse",deep,nts,7
 罩,zhào,hood,hood,sfr,7
 融,róng,"melt, fuse",melt,whw,7
@@ -1519,7 +1498,6 @@ character,pinyin,english,expression,code,hsk
 顾,gù,look back,look-back,vth-nmd,6
 凹,āo,"concave, hollow, depressed",hollow,nwb,7
 壮,zhuàng,"big, large",big,ntl,7
-截,jié,"cut off, stop, obstruct, intersect",cut-off,nml-nnd,7
 拨,bō,move,move,klw,7
 映,yìng,project,project,hts,7
 漆,qī,"varnish, lacquer, paint",paint,blz,7
@@ -1539,7 +1517,6 @@ character,pinyin,english,expression,code,hsk
 饮,yǐn,drink,drink,ztn,
 始,shǐ,"begin, start",begin,ctb,2
 邻,lín,neighbor,neighbor,stw,3
-撞,zhuàng,"knock against, bump into, collide",knock-against,vxz-cfr,4
 研,yán,"grind, rub",grind,sfw,4
 龄,líng,age,age,vkm,4
 似,sì,"resemble, similar to",resemble,cbf,5
@@ -1626,7 +1603,6 @@ character,pinyin,english,expression,code,hsk
 驳,bó,"varicolored, variegated",spot-color,xlv-nmx,6
 仿,fǎng,"imitate, copy",imitate,wbv,7
 兼,jiān,"unite, combine",unite,xsz,7
-凸,tū,"protrude, bulge out, convex",bulge-out,xvz-nmm,7
 忌,jì,"jealous, envious",jealous,dll,7
 扯,chě,pull,pull,hmz,7
 粪,fèn,"manure, dung, excrement, night soil",night-soil,xct-sxv,7
@@ -1656,12 +1632,10 @@ character,pinyin,english,expression,code,hsk
 哭,kū,"weep, cry, wail",weep,flh,2
 汽,qì,"steam, vapor, gas",steam,fsw,2
 颜,yán,"face, facial appearance",face,ffs,2
-填,tián,"fill in, fill up",fill-up,mmn-nmn,4
 孙,sūn,"grandchild, descendent",grand,dwf,4
 抄,chāo,"copy, confiscate, seize",copy,trl,4
 替,tì,"change, replace, substitute for",change,vvw,4
 秒,miǎo,beard of grain or corn,beard-grain-corn,fxl-zcf-xmr,4
-骗,piàn,"swindle, cheat out of, defraud",cheat-out,xnz-nmm,4
 催,cuī,"press, urge",press,scd,5
 其,qí,"his, her, its, their",it-own,snd-nkt,5
 凌,líng,pure,pure,nsk,5
@@ -1697,7 +1671,6 @@ character,pinyin,english,expression,code,hsk
 東,dōng,east,east,dms,
 栗,lì,"shiver, shudder, tremble",shiver,fzm,
 積,jī,store up crops; to store cereal crops,store-up-crop,bzr-nmn-xmv,
-絕,jué,break off; to cut off; to sever,break-off,vzn-nnd,
 總,zǒng,collect,collect,ncn,
 脊,jǐ,"spine, backbone",spine,fzr,
 蕨,jué,"Pteris aquilina, common bracken",common-large-fern,dfm-nzc-xnw,
@@ -1781,7 +1754,6 @@ character,pinyin,english,expression,code,hsk
 献,xiàn,"offer, present",offer,kdr,5
 范,fàn,bee-like insect,bee-like-insect,zmk-mvb-vrh,5
 衡,héng,"measure, weigh, judge, consider",measure,mtv,5
-仗,zhàng,rely upon,rely-up-on,hlv-nmn-ndt,6
 妄,wàng,"absurd, foolish, reckless",absurd,dkn,6
 屁,pì,break wind,break-wind,vzn-chs,6
 恒,héng,"constant, regular, persistent",constant,dfh,6
@@ -1793,7 +1765,6 @@ character,pinyin,english,expression,code,hsk
 晋,jìn,"advance, increase",advance,nrm,6
 棍,gùn,"stick, cudgel",stick,bvk,6
 浸,jìn,"soak, immerse, dip, percolate",soak,whs,6
-滞,zhì,"block up, obstruct",block-up,bvc-nmn,6
 畅,chàng,"smoothly, freely, unrestrained",smooth-manner,nvv-mnc,6
 砖,zhuān,"tile, brick",tile,thx,6
 织,zhī,"weave, knit",weave,mmx,6
@@ -1847,11 +1818,9 @@ character,pinyin,english,expression,code,hsk
 埋,mái,"bury, secrete, conceal",bury,wtw,6
 崇,chóng,"esteem, honor, revere, venerate",honor,kmm,6
 廊,láng,"corridor, porch, veranda",porch,tkw,6
-抑,yì,"press down, repress",press-down,scd-nmk,6
 晨,chén,"early morning, daybreak",early-morning,dmh-xld,6
 栏,lán,"railing, balustrade",rail,tmh,6
 渔,yú,fish,fish,vrv,6
-滤,lǜ,"strain out, filter",strain-out,csr-nmm,6
 瘤,liú,"tumor, lump, goiter",tumor,slv,6
 秤,chèng,"balance, scale, steelyard",balance,mmb,6
 稻,dào,"rice growing in field, rice plant",rice-grow-field,zsr-cbr-xlw,6
@@ -1866,20 +1835,17 @@ character,pinyin,english,expression,code,hsk
 園,yuán,garden; orchard,garden,nwn,
 幾,jī,how much; how many,how-much,cvd-mvl,
 攘,rǎng,"seize, take by force",seize,cwz,
-滅,miè,obliterate; to wipe out; to eradicate; to conquer,wipe-out,hvm-nmm,
 爿,pán,half of tree trunk,inverse-two-trunk,dlc-mdd-xdw,
 玛,mǎ,agate,not,cxk,
 碼,mǎ,digit; number; code,digit,crz,
 绮,qǐ,fine thin silk,fine-thin-silk,nfs-nsv-thk,
 翠,cuì,color green,color-green,nmx-dnm,
-脫,tuō,take off ; to peel off; to strip,take-off,mzr-nnd,
 茄,jiā,eggplant,egg-plant,zmm-bvh,
 荷,hé,"lotus, water lily",water-flower,fnz-xmm,
 菲,fēi,"fragrant, luxuriant",fragrant,dwt,
-讀,dòu,say aloud; to tell,say-not,szx-cxk,
+讀,dòu,say aloud; to tell,not-say,cxk-szx,
 適,dí,go; to proceed,go,ndh,
-還,hái,have or have not; do or do not; will or will not,have-not,stt-cxk,
-遍,biàn,"everywhere, all over, throughout",all-over,nvr-ndm,2
+還,hái,have or have not; do or do not; will or will not,not-have,cxk-stt,
 骑,qí,ride,ride,hnn,2
 各,gè,"each, individually, every, all",each,dxd,3
 糕,gāo,"cakes, pastry",cake,bxr,3
@@ -1909,9 +1875,7 @@ character,pinyin,english,expression,code,hsk
 诺,nuò,promise,promise,kmt,6
 贤,xián,"virtuous, worthy, good",worthy,mzb,6
 隙,xì,"crack, split, fissure",crack,nft,6
-削,xuē,"scrape off, pare, trim",scrape-off,vlb-nnd,7
 帆,fān,sail,sail,tdz,7
-涌,yǒng,"surge up, bubble up, gush forth",surge-up,vlx-nmn,7
 碑,bēi,stone tablet,stone-tablet,ndk-thz,7
 碳,tàn,carbon,carbon,fdd,7
 葱,cōng,"scallions, leeks, green onions",green-onion,dnm-xmw,7
@@ -1944,7 +1908,6 @@ character,pinyin,english,expression,code,hsk
 爬,pá,climb,climb,zwb,2
 瘦,shòu,"thin, emaciated, lean",thin,nsv,3
 矮,ǎi,"short, dwarf",short,nlk,3
-舒,shū,"open up, unfold, stretch out",open-up,nnb-nmn,3
 况,kuàng,"condition, situation",condition,szz,4
 拒,jù,"ward off with hand, defend",ward-off-hand,szk-nnd-ffx,4
 确,què,"sure, certain",sure,nkv,4
@@ -1965,7 +1928,7 @@ character,pinyin,english,expression,code,hsk
 渣,zhā,"refuse, dregs, lees, sediment",refuse,fbc,6
 舱,cāng,hold of ship,hold-ship,klr-bxk,6
 茎,jīng,"stem, stalk",stem,kdf,6
-莫,mò,"do not, is not, can not",do-not,vzm-cxk,6
+莫,mò,"do not, is not, can not",not-do,cxk-vzm,6
 锤,chuí,hammer,hammer,tnx,6
 且,qiě,"moreover, also",also,cxx,7
 妥,tuǒ,"satisfactory, appropriate",appropriate,dhb,7
@@ -2037,7 +2000,6 @@ character,pinyin,english,expression,code,hsk
 嗣,sì,"connect, inherit",connect,ccc,
 塵,chén,dust; dirt; ashes; cinders,dust,fbm,
 壽,shòu,old age; long life,old-age,bnh-vkm,
-層,céng,pile up; to overlap,pile-up,frd-nmn,
 戲,hū,play; to amuse; to have fun,play,hdt,
 戶,hù,door,door,ttm,
 擊,jí,strike; to hit; to beat,strike,hmx,
@@ -2083,7 +2045,6 @@ character,pinyin,english,expression,code,hsk
 霉,méi,"mildew, mold",mold,xvw,5
 丛,cóng,"bush, shrub",bush,nxr,6
 予,yǔ,"I, me",i,dld,6
-伐,fá,"cut down, subjugate, attack",cut-down,nml-nmk,6
 储,chǔ,"save money, store, reserve",save-money,hdc-zfb,6
 屑,xiè,"bits, scraps, crumbs, fragments",bit,clx,6
 崖,yá,"cliff, precipice",cliff,zrn,6
@@ -2099,11 +2060,9 @@ character,pinyin,english,expression,code,hsk
 艇,tǐng,"small boat, dugout, punt",small-boat,nbt-bxs,6
 谐,xié,"harmonize, agree",harmony-make,vhl-mzz,6
 辱,rǔ,"humiliate, insult, abuse",humiliate,wnd,6
-卸,xiè,lay down,lay-down,nmw-nmk,7
 屯,tún,"village, hamlet",village,vtd,7
 庙,miào,"temple, shrine",temple,brt,7
 敷,fū,"spread, diffuse",spread,nbs,7
-渗,shèn,"soak through, infiltrate",soak-through,whs-ndz,7
 癌,ái,cancer,cancer,srb,7
 債,zhài,debt; loan; liabilities,debt,mfs,
 冶,yě,"smelt, fuse metals",fuse-metal,tth-ndx,
@@ -2152,7 +2111,6 @@ character,pinyin,english,expression,code,hsk
 厅,tīng,"hall, central room",hall,tmn,5
 培,péi,bank up with dirt,bank-up-dirt,zwf-nmn-nbf,5
 括,kuò,"include, embrace, enclose",include,cnf,5
-拾,shí,"pick up, collect, tidy up",pick-up,hxl-nmn,5
 旬,xún,ten-day period,ten-day-period,mdz-xxc-mss,5
 昆,kūn,elder brother,elder-brother,dxk-shm,5
 殊,shū,"different, special, unusual",different,dzd,5
@@ -2215,7 +2173,6 @@ character,pinyin,english,expression,code,hsk
 篮,lán,basket,basket,bww,2
 较,jiào,compare,compare,vhx,3
 笨,bèn,"foolish, stupid, dull",fool-like,stv-mvb,4
-虑,lǜ,"be concerned, worry about",worry-about,hzb-nht,4
 乏,fá,lack,lack,mhm,5
 夸,kuā,"extravagant, luxurious",extravagant,dcs,5
 嫩,nèn,"soft, tender, delicate",soft,nkf,5
@@ -2229,7 +2186,6 @@ character,pinyin,english,expression,code,hsk
 阶,jiē,"stairs, steps",stair,twl,5
 僻,pì,"out-of-the-way, remote",out-way,nmm-vtt,6
 吟,yín,"sing, hum",sing,wbt,6
-妆,zhuāng,"adorn oneself, dress up, use make-up",dress-up,nhs-nmn,6
 庇,bì,"cover, shield, shelter, protect",cover,mkt,6
 弊,bì,"evil, wrong, bad",evil,ncc,6
 恰,qià,"just, exactly, precisely",just,dnh,6
@@ -2241,18 +2197,15 @@ character,pinyin,english,expression,code,hsk
 畏,wèi,"fear, dread, awe, reverence",fear,xbk,6
 疆,jiāng,"boundary, border, frontier",boundary,xrl,6
 秃,tū,"bald, bare, stripped",bald,nfm,6
-翘,qiào,"turn up, lift, elevate, raise",turn-up,xvn-nmn,6
 萌,méng,"bud, sprout",bud,xns,6
 虐,nüè,"cruel, harsh, oppressive",cruel,nch,6
 衍,yǎn,"overflow, spill over, spread out",over,ndm,6
 跪,guì,kneel,knee-rest,fxk-wft,6
 辟,pì,"law, rule",law,msl,6
-遭,zāo,"come across, meet with, encounter",come-across,fvs-czr,6
 凿,záo,chisel,chisel,tfb,7
 剥,bō,peel,peel,cwm,7
 哑,yǎ,"dumb, mute",dumb,dzr,7
 唯,wéi,only,only,bns,7
-坠,zhuì,"fall down, drop, sink, go to ruin",fall-down,xxr-nmk,7
 抖,dǒu,"tremble, shake, rouse",tremble,hfz,7
 暂,zàn,temporary,temporary,dth,7
 皱,zhòu,"wrinkles, creases, folds",wrinkle,xvl,7
@@ -2293,7 +2246,6 @@ character,pinyin,english,expression,code,hsk
 賓,bìn,visitor; guest,guest,skb,
 跋,bá,go by foot,go-foot,ndh-ffz,
 這,zhè,this,this,czd,
-遂,suì,"comply with, follow along",follow-along,wnl-cxm,
 邑,yì,area,area,xlf,
 锥,zhuī,"gimlet, awl, drill, auger",drill,tvk,
 鐘,zhōng,bell,bell,brv,
@@ -2414,11 +2366,9 @@ character,pinyin,english,expression,code,hsk
 泼,pō,"pour, splash, water, sprinkle",pour,wdk,5
 烫,tàng,"scald, heat",heat,chh,5
 荐,jiàn,"repeat, reoccur",repeat,mbc,5
-询,xún,"inquire into, ask about",ask-in-to,kmd-nmh-cfw,5
 勉,miǎn,"endeavor, make effort",make-effort,mzz-hmh,6
 勘,kān,investigate,investigate,kcb,6
 奢,shē,"extravagant, wasteful",extravagant,dcs,6
-岔,chà,"diverge, branch off",branch-off,frw-nnd,6
 巷,xiàng,"alley, lane",alley,thr,6
 沫,mò,"froth, foam, bubbles, suds",foam,zcw,6
 泊,pō,park,park,cmr,6
@@ -2465,7 +2415,7 @@ character,pinyin,english,expression,code,hsk
 栓,shuān,"wooden peg, post or stick",wood-material-peg,fdk-mvz-tcd,
 棱,léng,squared timber,square-timber,dbr-ffm,
 榆,yú,elm tree,wide-leaf-tree,nhb-xmn-xmb,
-毋,wú,do not,do-not,vzm-cxk,
+毋,wú,do not,not-do,cxk-vzm,
 涡,wō,"swirl, whirlpool, eddy",swirl,xxf,
 焚,fén,burn,burn,sxb,
 爐,lú,"fireplace, stove, oven, furnace",fire-place,vzb-mtt,
@@ -2515,12 +2465,9 @@ character,pinyin,english,expression,code,hsk
 综,zōng,arrange threads for weaving,arrange-thread-weave,ccx-bvr-mmx,5
 谨,jǐn,"prudent, cautious",prudent,bbh,5
 蹲,dūn,squat,squat,bhn,5
-辑,jí,"gather up, collect",gather-up,bxb-nmn,5
-俯,fǔ,"bow down, face down, look down",bow-down,bwn-nmk,6
 劈,pī,"cut apart, split, chop",cut-apart,nml-nnk,6
 呵,hē,scold,scold,shx,6
 拢,lǒng,"collect, bring together",collect,ncn,6
-挫,cuò,push down,push-down,hmc-nmk,6
 殖,zhí,"breed, spawn",breed,vmt,6
 牲,shēng,sacrificial animal,sacrifice-oriented-animal,hsw-mvf-nnt,6
 窜,cuàn,run away,run-away,hmn-nmt,6
@@ -2535,7 +2482,6 @@ character,pinyin,english,expression,code,hsk
 拌,bàn,toss,toss,htr,7
 搅,jiǎo,"disturb, agitate, stir up",disturb,wnm,7
 撇,piē,"discard, abandon, throw away",not,cxk,7
-泻,xiè,"drain off, leak",drain-off,hbw-nnd,7
 熏,xūn,"smoke, fog, vapor",smoke,csl,7
 盼,pàn,"look, gaze",look,vth,7
 筛,shāi,"sieve, filter, screen",filter,tvz,7
@@ -2550,7 +2496,6 @@ character,pinyin,english,expression,code,hsk
 帕,pà,"turban, kerchief, veil",veil,tlv,
 憂,yōu,sad; grieved,sad,nks,
 憲,xiàn,law; statute,law,msl,
-拂,fú,"shake off, brush away",shake-off,fnw-nnd,
 掃,sǎo,clean with a broom; to sweep clean,clean-broom,ndw-bld,
 撰,zhuàn,compose,compose,cdh,
 晦,huì,"dark, unclear, obscure",dark,nrl,
@@ -2598,7 +2543,6 @@ character,pinyin,english,expression,code,hsk
 拦,lán,"obstruct, impede, bar, hinder",block,bvc,5
 握,wò,grip,grip,hnt,5
 砍,kǎn,"hack, chop, cut, fell",chop,csk,5
-络,luò,"enmesh, wrap around",wrap-around,bwm-czw,5
 侦,zhēn,"spy, reconnoiter",spy,szt,6
 侨,qiáo,"sojourn, lodge",lodge,vbk,6
 券,quàn,"certificate, ticket",certificate,kvh,6
@@ -2643,7 +2587,6 @@ character,pinyin,english,expression,code,hsk
 墩,dūn,"heap, mound, block of stone",heap,vmw,
 夙,sù,"early in morning, dawn",early-morning,dmh-xld,
 夯,hāng,"heavy load, burden",heavy-load,nwd-bzm,
-夾,jiā,squeeze between; to pinch; to clamp; to hold between,squeeze-between,hbk-cxb,
 姊,zǐ,elder sister,elder-sister,dxk-szb,
 娼,chāng,"prostitute, harlot",prostitute,svx,
 寬,kuān,wide,wide,nhb,
@@ -2728,10 +2671,8 @@ character,pinyin,english,expression,code,hsk
 蔽,bì,"cover, hide, conceal",cover,mkt,6
 诞,dàn,"bear children, give birth",bear-child,vrs-sbs,6
 诵,sòng,"recite, chant, repeat",chant,kkh,6
-趴,pā,"lying prone, leaning over",lean-over,nwk-ndm,6
 踪,zōng,"footprints, traces, tracks",trace,mkf,6
 蹦,bèng,"hop, leap, jump",hop,htn,6
-逢,féng,"come upon, happen meet",come-up-on,fvs-nmn-ndt,6
 遥,yáo,"far away, distant, remote",far-away,nsn-nmt,6
 颠,diān,"top, peak, summit",top,nnx,6
 鸦,yā,"crow, raven",crow,zdn,6
@@ -2761,7 +2702,6 @@ character,pinyin,english,expression,code,hsk
 幫,bāng,sides of an object,side-object,nmc-mnm,
 廠,chǎng,shack,shack,twf,
 弛,chí,"loosen, relax, unstring a bow",loose-make,dnv-mzz,
-慮,lǜ,"be concerned, worry about",worry-about,hzb-nht,
 掘,jué,dig,dig,xrx,
 撈,lāo,dredge up; to scoop out of water; to fish for,scoop-out-water,crk-nmm-fnz,
 昭,zhāo,"bright, luminous",bright,nbr,
@@ -2781,7 +2721,6 @@ character,pinyin,english,expression,code,hsk
 矫,jiǎo,"correct, rectify, straighten out",correct,nct,
 窥,kuī,"peep, watch, spy on, pry",watch,bzx,
 窦,dòu,"hole, burrow",hole,zcn,
-綴,zhuì,stitch up,stitch-up,bcc-nmn,
 緊,jǐn,tense; tight; taut; tightly,tense,bst,
 绽,zhàn,"ripped seam, rend, crack",rip-seam,szn-twh,
 緩,huǎn,loose; slack,loose,dnv,
@@ -2814,7 +2753,7 @@ character,pinyin,english,expression,code,hsk
 允,yǔn,"grant, to allow, to consent",grant,zvx,4
 歉,qiàn,"deficient, lacking, insufficient",lack-progress,mhm-mzh,4
 葡,pú,grapes,grape,zks,4
-傍,bàng,"by side of, beside, near, close",near-side,nfr-nmc,5
+傍,bàng,"by side of, beside, near, close",near,nfr,5
 匹,pǐ,bolt of cloth,bolt-cloth,csf-bvn,5
 嗓,sǎng,voice,voice,vtc,5
 届,jiè,"numerary adjunct for time, term",term,kmx,5
@@ -2837,7 +2776,6 @@ character,pinyin,english,expression,code,hsk
 歧,qí,fork of road,fork-road,tvr-bzz,6
 氢,qīng,ammonia,ammonia,fkm,6
 淹,yān,drown,drown,cwl,6
-熬,áo,"cook down, to boil",cook-down,sbw-nmk,6
 疤,bā,"scar, cicatrix",scar,fmc,6
 砸,zá,"smash, crush, break",smash,vlh,6
 纺,fǎng,"spin, reel, weave",spin,vck,6
@@ -2855,21 +2793,19 @@ character,pinyin,english,expression,code,hsk
 倫,lún,same type/kind/class; equal; match,same-type,ntx-hvd,
 傾,kēng,lean; to tilt; to incline,lean,nwk,
 儀,yí,ceremony; rite,ceremony,vxt,
-冇,mǎo,have not,have-not,stt-cxk,
+冇,mǎo,have not,not-have,cxk-stt,
 勸,quàn,encourage; to recommend,brave-make,nxl-mzz,
 卦,guà,fortune telling,fortune-tell,csb-trw,
 叱,chì,"scold, shout at, bawl out",scold,shx,
 吾,wú,"i, my, our",i,dld,
 呫,tiè,whisper,whisper,klx,
 咯,gē,final particle,final-particle,ncr-fdt,
-噴,pēn,spurt; to gush; to jet out,jet-out,nzx-nmm,
 妃,fēi,"wife, spouse",wife,skn,
 嫡,dí,"legal wife, child of legal wife",law-oriented-wife,msl-mvf-skn,
 孑,jié,"remaining, left-over",remain-progress,ctf-mzh,
 幔,màn,"curtain, screen, tent",curtain,tfl,
 庐,lú,"hut, cottage",hut,tzx,
 弗,fú,"not, negative",not,cxk,
-徛,jì,cross over,cross-over,nck-ndm,
 惶,huáng,"fearful, afraid, anxious, nervous",fear-full,xbk-mvc,
 慾,yù,"lust, desire, passion",lust,xkx,
 戇,zhuàng,stupid and honest; simple,stupid-honest,dtt-dnd,
@@ -2892,7 +2828,6 @@ character,pinyin,english,expression,code,hsk
 淨,jìng,"pure, clean, unspoiled",pure,nsk,
 準,zhǔn,water-level; flat; level,water-level,fnz-nnz,
 濁,zhuó,muddy; turbid; dirty; filthy,dirt-full,nbf-mvc,
-濯,zhuó,"wash out, rinse",wash-out,tmr-nmm,
 爺,yé,father,father,shb,
 牡,mǔ,male of animals,male-animal,mhz-nnt,
 狸,lí,fox,fox,zmx,
@@ -2917,7 +2852,6 @@ character,pinyin,english,expression,code,hsk
 與,yù,and,and,cvh,
 舷,xián,"sides of a boat, bulwarks",side-boat,nmc-bxs,
 茸,róng,"soft, downy",soft,nkf,
-虞,yú,"concerned about, anxious, worried",concern-about,hcr-nht,
 蠟,là,wax,wax,ffd,
 衷,zhōng,"heart, from bottom of one's heart",heart,mkb,
 訊,xùn,inquire; to ask,ask,kmd,
@@ -2961,7 +2895,7 @@ character,pinyin,english,expression,code,hsk
 践,jiàn,"trample, tread upon, walk on",trample,vrm,5
 骤,zhòu,procedure,procedure,hst,5
 剖,pōu,"split in two, slice",split-two,nhn-mdd,6
-勿,wù,"must not, do not",do-not,vzm-cxk,6
+勿,wù,"must not, do not",not-do,cxk-vzm,6
 喇,lǎ,"horn, bugle",horn,bxv,6
 喧,xuān,"lively, noisy",live-like,ndr-mvb,6
 壤,rǎng,"soil, loam, earth",soil,sxv,6
@@ -2987,7 +2921,6 @@ character,pinyin,english,expression,code,hsk
 痰,tán,"phlegm, mucus, spittle",wet-body-coat,nvl-ffk-bzw,7
 稠,chóu,"dense, crowded, packed",dense,dvl,7
 窑,yáo,coal mine pit,coal-mine-pit,fdz-tkk-zwh,7
-豁,huō,"open up, clear",open-up,nnb-nmn,7
 赎,shú,"buy, redeem",buy,zff,7
 並,bàng,be side by side; to be in a row,side,nmc,
 亢,kàng,"high, proud",high,nbk,
@@ -3011,10 +2944,7 @@ character,pinyin,english,expression,code,hsk
 慶,qìng,celebrate; to congratulate,celebrate,xsl,
 戍,shù,"defend borders, guard frontiers",defend-border,kzk-xrw,
 拚,pàn,"risk, disregard",risk,mfk,
-挹,yì,bale out,large-bundle-out,nzc-frl-nmm,
 撐,chēng,prop up; to support,support,krk,
-撩,liāo,"lift up, raise",lift-up,hnm-nmn,
-攤,tān,spread something out; to lay out,spread-out,nbs-nmm,
 啟,qǐ,open,open,nnb,
 晝,zhòu,daytime; day; daylight,day-time,xxc-mtk,
 枢,shū,door hinge,door-hinge,ttm-tzv,
@@ -3038,7 +2968,6 @@ character,pinyin,english,expression,code,hsk
 窘,jiǒng,embarrassed,embarrass,wmf,
 竄,cuàn,flee; to go in exile,flee,wdc,
 竊,qiè,steal,steal,zvv,
-絡,lào,enmesh; to wrap around,wrap-around,bwm-czw,
 綱,gāng,guiding principle,guide-principle,sbv-hlh,
 織,zhī,weave; to knit,weave,mmx,
 罵,mà,chide; to blame,blame,mff,
@@ -3064,8 +2993,6 @@ character,pinyin,english,expression,code,hsk
 鈍,dùn,dull,dull,dzl,
 钝,dùn,dull,dull,dzl,
 鉤,gōu,hook; barb,hook,tnw,
-鋪,pū,spread out; to arrange,spread-out,nbs-nmm,
-鎮,zhèn,press down; to suppress; to repress; to subdue,press-down,scd-nmk,
 閘,zhá,sluice; floodgate,flood-gate,css-tnv,
 陳,chén,exhibit; to display,display,knn,
 際,jì,border; boundary; juncture,border,xrw,
@@ -3119,7 +3046,6 @@ character,pinyin,english,expression,code,hsk
 阐,chǎn,"explain, clarify, elucidate",explain,knv,6
 隘,ài,"narrow, confined",narrow,dnr,6
 馅,xiàn,"pastry filling, stuffing",pastry-fill,zsc-mmn,6
-扮,bàn,dress up,dress-up,nhs-nmn,7
 掀,xiān,"lift, raise",lift,hnm,7
 榨,zhà,squeeze,squeeze,hbk,7
 煲,bāo,heat,heat,chh,7
@@ -3130,7 +3056,6 @@ character,pinyin,english,expression,code,hsk
 傘,sǎn,umbrella; parasol,umbrella,dtz,
 傭,yōng,servant; maid,serve-ant,hnr-znh,
 僱,gù,"employ, hire",employ,scx,
-劃,huá,delimit; to differentiate；to divide; to mark off,mark-off,mkv-nnd,
 吡,bǐ,blame,blame,mff,
 喃,nán,"keep talking, chattering",keep-talk,zfv-tlr,
 圃,pǔ,"garden, cultivated field",garden,nwn,
@@ -3279,7 +3204,6 @@ character,pinyin,english,expression,code,hsk
 惟,wéi,"but, however, nevertheless",but,cxl,
 慘,cǎn,cruel; vicious; malicious,cruel,nch,
 憎,zēng,"hate, detest, abhor",hate,xbw,
-憑,píng,lean on; to lean against,lean-against,nwk-cfr,
 憨,hān,"foolish, silly, coquettish",fool-like,stv-mvb,
 懈,xiè,"idle, relaxed, remiss",idle,dlt,
 挟,xié,clasp under arm,clasp-under-arm,tbs-nvx-ffr,
@@ -3288,7 +3212,6 @@ character,pinyin,english,expression,code,hsk
 擂,léi,"rub, grind",rub,hwb,
 擬,nǐ,compare,compare,vhx,
 擺,bǎi,get rid of; to break free from; to push aside,get-rid,htm-zvr,
-敖,áo,"ramble, play about",play-about,hdt-nht,
 暇,xiá,"leisure, relaxation, spare time",leisure,xln,
 榮,róng,glory; honour,glory,swc,
 槛,kǎn,"threshold, door-sill",threshold,xlt,
@@ -3297,14 +3220,11 @@ character,pinyin,english,expression,code,hsk
 歷,lì,experience; to go through; to undergo,experience,mmm,
 殚,dān,"utmost, entirely, quite",quite,cck,
 氫,qīng,hydrogen,hydrogen,fhb,
-沁,qìn,"soak into, seep in, percolate",soak-in-to,whs-nmh-cfw,
 沓,dá,"connected, joined",connect,ccc,
 涎,xián,saliva,saliva,fwz,
 涓,juān,"brook, stream",stream,zcz,
 渍,zì,"soak, steep",soak,whs,
 渎,dú,"ditch, sluice, gutter, drain",ditch,tnk,
-湧,yǒng,well up,well-up,nbl-nmn,
-溯,sù,"go upstream, go against current",go-up,ndh-nmn,
 漚,ōu,soak for a prolonged period of time; to steep,steep,bhb,
 漲,zhǎng,rise; to go up; to increase,rise,vzz,
 濃,nóng,thick; concentrated,thick,dts,
@@ -3337,7 +3257,6 @@ character,pinyin,english,expression,code,hsk
 膣,zhì,vagina,vagina,flb,
 臍,qí,navel,belly-cord-scar,fvz-brc-fmc,
 臟,zàng,internal organs; viscera,in-organ,nmh-ffw,
-臥,wò,lie down,lie-down,kdl-nmk,
 臼,jiù,bone joint socket,bone-joint-socket,ndf-nwt-fww,
 舀,yǎo,"dip, ladle",dip,xvv,
 茜,qiàn,"madder, Rubia cordifolia",mad-more,nhv-nbc,
@@ -3352,7 +3271,7 @@ character,pinyin,english,expression,code,hsk
 誰,shéi,who,who,vtb,
 谒,yè,"visit, pay respects to",visit,hdw,
 谛,dì,"careful, attentive",care-full,krb-mvc,
-謠,yáo,) to sing without instruments,sing-with-instrument,wbt-cfl-bcs,
+謠,yáo,) to sing without instruments,sing-no-instrument,wbt-ddd-bcs,
 販,fàn,deal in; to trade in; to traffic,traffic,vtm,
 貸,dài,lend,lend,zzt,
 赃,zāng,"booty, loot, stolen goods",loot,zxf,
@@ -3393,7 +3312,6 @@ character,pinyin,english,expression,code,hsk
 浇,jiāo,"spray, water, sprinkle",spray,fds,5
 秩,zhì,order,order,trd,5
 亦,yì,"also, too",also,cxx,6
-剔,tī,pick out,pick-out,hxl-nmm,6
 哆,duō,"tremble, shiver, shudder, quiver",tremble,hfz,6
 哼,hēng,sing softly,sing-soft-manner,wbt-nkf-mnc,6
 嗦,suō,suck,suck,hbh,6
@@ -3412,7 +3330,6 @@ character,pinyin,english,expression,code,hsk
 涛,tāo,large waves,large-wave,nzc-vzs,6
 炫,xuàn,"shine, glitter",shine,vtl,6
 煌,huáng,"bright, shining, luminous",bright,nbr,6
-熄,xī,"put out, extinguish, quash",put-out,mxm-nmm,6
 皆,jiē,"all, every, everybody",all,nvr,6
 缔,dì,"tie, join, connect",tie,bcr,6
 谴,qiǎn,"reprimand, scold, abuse",scold,shx,6
@@ -3474,12 +3391,9 @@ character,pinyin,english,expression,code,hsk
 掣,chè,"drag, pull",drag,cfn,
 揄,yú,"lift, raise",lift,hnm,
 揩,kāi,wipe,wipe,hvm,
-搪,táng,"ward off, evade",ward-off,szk-nnd,
 搶,qiāng,snatch away,snatch-away,kfm-nmt,
 摒,bìng,"expel, cast off",expel,xft,
-撥,bō,"turn around; to move in a ""waving"", scattering way,",turn-around,xvn-czw,
 擇,zé,select; to choose; to pick out,select,dbt,
-擢,zhuó,"pull up, draw up",pull-up,hmz-nmn,
 旭,xù,rising sun,rise-sun,vzz-zcr,
 晌,shǎng,"noon, midday",middle-day,nzr-xxc,
 暹,xiān,rise,rise,vzz,
@@ -3488,7 +3402,6 @@ character,pinyin,english,expression,code,hsk
 柚,yòu,"pomelo, grapefruit",grape-fruit,zks-xmt,
 楠,nán,"name of tree, Machilus nanmu",name-tree,mvm-xmb,
 槲,hú,type of oak,type-acorn-tree,hvd-xnk-xmb,
-歼,jiān,"annihilate, wipe out, kill off",wipe-out,hvm-nmm,
 毡,zhān,"rug, carpet",rug,twd,
 汪,wāng,"vast, extensive, deep",vast,bft,
 汲,jí,draw water from well,draw-water-well,zcb-fnz-nbl,
@@ -3500,7 +3413,6 @@ character,pinyin,english,expression,code,hsk
 漱,shù,"gargle, rinse",rinse,fbw,
 潛,qián,hide,hide,fbd,
 潤,rùn,wet; moist; damp,wet,nvl,
-瀉,xiè,"drain off, leak",drain-off,hbw-nnd,
 灣,wān,bend in a river; riverbend,bend-river,xvk-zws,
 烽,fēng,signal fire,signal-fire,nxt-vzb,
 煜,yù,"bright, shining, brilliant",bright,nbr,
@@ -3566,7 +3478,6 @@ character,pinyin,english,expression,code,hsk
 譽,yù,fame; reputation,fame,swz,
 豈,qǐ,how; how can it be that,how,cvd,
 豎,shù,erect; to make vertical,erect,dxc,
-贻,yí,"give to, hand down, bequeath",hand-down,ffx-nmk,
 賴,lài,bad,bad,ndv,
 贊,zàn,help; to support,help,krn,
 踞,jù,"crouch, squat",crouch,hkr,
@@ -3630,8 +3541,6 @@ character,pinyin,english,expression,code,hsk
 惕,tì,"be cautious, careful, alert",care-full,krb-mvc,6
 惫,bèi,"tired, weary, fatigued",tire,brk,6
 拧,níng,pinch,pinch,slm,6
-捍,hàn,"ward off, guard against, defend",ward-off,szk-nnd,6
-掏,tāo,take out,take-out,mzr-nmm,6
 揍,zòu,hit,hit,krh,6
 曝,pù,"sun, air in sun, expose or dry in the sun",sun,zcr,6
 殴,ōu,"beat, fight with fists, hit",beat,mmk,6
@@ -3689,7 +3598,6 @@ character,pinyin,english,expression,code,hsk
 坞,wù,"entrenchment, bank, low wall",bank,zwf,
 垛,duǒ,"heap, pile",heap,vmw,
 堰,yàn,"embankment, dike, bank",bank,zwf,
-墜,zhuì,fall down; to drop; to sink; to go to ruin,fall-down,xxr-nmk,
 妊,rèn,"conceive, be pregnant",conceive,wbx,
 妞,niū,girl,girl,sth,
 妮,nī,"maid, servant girl",serve-ant-girl,hnr-znh-sth,
@@ -3723,7 +3631,6 @@ character,pinyin,english,expression,code,hsk
 挈,qiè,"assist, help, lead by hand",help,krn,
 挞,tà,"flog, whip",whip,tlc,
 捌,bā,"break open, split open",break-open,vzn-nnb,
-捨,shě,give up; to abandon,give-up,mzl-nmn,
 搔,sāo,scratch,scratch,swk,
 摈,bìn,"exclude, expel, reject",exclude,smb,
 擾,rǎo,disturb; to trouble,disturb,wnm,
@@ -3756,7 +3663,6 @@ character,pinyin,english,expression,code,hsk
 潼,tóng,"high, lofty",high,nbk,
 濤,táo,billows; large waves,large-wave,nzc-vzs,
 濱,bīn,shore; beach; coast; bank,shore,zlh,
-濾,lǜ,strain out; to filter,strain-out,csr-nmm,
 瀆,dú,ditch; sluice; gutter; drain,ditch,tnk,
 瀕,bīn,water's edge; waterside,water-side,fnz-nmc,
 瀛,yíng,"sea, ocean",sea,zcv,
@@ -3781,7 +3687,6 @@ character,pinyin,english,expression,code,hsk
 疡,yáng,"ulcers, sores",sore,nxk,
 盪,dàng,toss; to swing; to rock; to sway; to wave,toss,htr,
 睏,kùn,sleepy; tired,tire,brk,
-睪,yì,spy out,spy-out,szt-nmm,
 瞓,fen4,sleep,sleep,sxf,
 矇,mēng,cheat; to deceive; to dupe,cheat,xnz,
 碩,shuò,"great, eminent",great,nbv,
@@ -3791,7 +3696,6 @@ character,pinyin,english,expression,code,hsk
 秆,gǎn,straw,straw,dtd,
 秸,jiē,"stalks of millet, corn",corn,xmr,
 稃,fū,bran,grain-shell,zcf-bzl,
-窒,zhì,"stop up, obstruct",stop-up,vzt-nmn,
 竇,dòu,hole; burrow,hole,zcn,
 筲,shāo,"basket, bucket",basket,bww,
 篦,bì,fine-toothed comb,fine-tooth-comb,nfs-fxn-tbx,
@@ -3804,7 +3708,6 @@ character,pinyin,english,expression,code,hsk
 绰,chuò,"graceful, delicate",grace-full,scc-mvc,
 縊,yì,hang; to strangle,hang,smf,
 缜,chēn,"detailed, fine",detail,hzl,
-缪,móu,"wind around, bind",wind-around,chs-czw,
 罅,xià,"crack, fissure, split",crack,nft,
 羔,gāo,"lamb, kid",lamb,zdc,
 翩,piān,"fly, flutter",fly,ntf,
@@ -3832,7 +3735,6 @@ character,pinyin,english,expression,code,hsk
 讫,qì,finish,finish,mbv,
 詈,lì,"scold, abuse verbally, curse",scold,shx,
 詐,zhǎ,cheat; to defraud; to swindle,cheat,xnz,
-詢,xún,inquire into; to ask about; to consult with,ask-in-to,kmd-nmh-cfw,
 诠,quán,"explain, expound, comment on",explain,knv,
 誌,zhì,"records, annals",record,mtc,
 諍,zhēng,remonstrate; to admonish; to expostulate; to criticize,critic-make,sfm-mzz,
@@ -3850,11 +3752,9 @@ character,pinyin,english,expression,code,hsk
 趺,fū,sit cross-legged,sit-cross-leg,cwt-nck-ffv,
 跛,bǒ,lame,lame,dlr,
 蹙,cù,"urgent, suddenly",urgent,bsr,
-輯,jí,gather up; to collect,gather-up,bxb-nmn,
 輻,fú,spoke,spoke,tmf,
 輿,yú,cart; carriage,cart,bwd,
 轅,yuán,shafts,shaft,kwf,
-逾,yú,"go over, pass over, exceed",go-over,ndh-ndm,
 遑,huáng,"leisure, leisurely",leisure,xln,
 遞,dì,take turns; to do something in turns; to alternate; to,take-turn,mzr-xvn,
 邱,qiū,hill,hill,zcl,
@@ -3934,7 +3834,6 @@ character,pinyin,english,expression,code,hsk
 蘸,zhàn,dip,dip,xvv,7
 丕,pī,"great, grand, glorious, distinguished",great,nbv,
 乩,jī,divine,divine,dzz,
-亘,gèn,"extend across, through",extend-across,ckk-czr,
 侗,dòng,big,big,ntl,
 俪,lì,"spouse, couple, pair",spouse,stk,
 俾,bǐ,"so that, in order that",so-that,kwr-cvr,
@@ -3945,7 +3844,6 @@ character,pinyin,english,expression,code,hsk
 冏,jiǒng,"light, bright",light,nms,
 刣,zhōng,pare; to scrape,scrape,vlb,
 劑,jì,trim; to prune,trim,dtv,
-劾,hé,"examine into, impeach, charge",examine-in-to,hcc-nmh-cfw,
 勼,jiū,"hook, entice, inveigle",hook,tnw,
 匝,zā,full circle,full-circle,mvc-xvh,
 匡,kuāng,"correct, restore, revise",correct,nct,
@@ -4054,7 +3952,6 @@ character,pinyin,english,expression,code,hsk
 攲,qī,up,up,nmn,
 攸,yōu,"distant, far",far-oriented,nsn-mvf,
 斂,liàn,draw back; to fold back,draw-back,zcb-nmd,
-斃,bì,fall down; to collapse,fall-down,xxr-nmk,
 斐,fěi,"graceful, elegant, beautiful",grace-full,scc-mvc,
 晉,jìn,advance; to increase,advance,nrm,
 晔,yè,bright,bright,nbr,
@@ -4099,7 +3996,6 @@ character,pinyin,english,expression,code,hsk
 烩,huì,"ragout, cook, braise",cook,sbw,
 烬,jìn,"cinders, ashes, embers",ash,fbs,
 焕,huàn,shining,shine-progress,vtl-mzh,
-煽,shān,"stir up, incite, agitate, provoke",stir-up,slh-nmn,
 燮,xiè,"harmonize, blend",harmony-make,vhl-mzz,
 牍,dú,writing tablet,write-tablet,wbn-thz,
 牝,pìn,female of species,female-species,mhx-vbx,
@@ -4215,7 +4111,7 @@ character,pinyin,english,expression,code,hsk
 詭,guǐ,sly; cunning; tricky; deceitful,sly,bkz,
 詰,jié,ask; to enquire,ask,kmd,
 诘,jié,"question, interrogate",question,kml,
-誦,sòng,read aloud,read-not,trr-cxk,
+誦,sòng,read aloud,not-read,cxk-trr,
 诲,huì,"teach, instruct",teach,kmk,
 谀,yú,flatter,flatter,kht,
 諾,nuò,you,you,czc,
@@ -4348,7 +4244,6 @@ character,pinyin,english,expression,code,hsk
 佇,zhù,stand,stand,bvz,
 佗,tuó,"other, he",other,mmt,
 侏,zhū,"small, little, tiny, dwarf",small,nbt,
-侩,kuài,"go-between, broker, proxy",go-between,ndh-cxb,
 侬,nóng,I,i,dld,
 侷,jú,"narrow, cramped, confined",narrow,dnr,
 俟,qí,"wait for, wait until, as soon as",wait-until,xck-czt,
@@ -4364,7 +4259,6 @@ character,pinyin,english,expression,code,hsk
 儕,chái,all; completely; each and every one out of a,all,nvr,
 冽,liè,cold and raw,cold-raw,nfb-bbx,
 凛,lǐn,shiver with cold or fear,shiver-cold-fear,fzm-nfb-xbk,
-刈,yì,"cut off, reap, mow",cut-off,nml-nnd,
 刎,wěn,"behead, cut throat",cut-throat,nml-fvb,
 刪,shān,delete,delete,cww,
 剁,duò,"chop by pounding, mince, hash",chop-pound,csk-crl,
@@ -4403,7 +4297,7 @@ character,pinyin,english,expression,code,hsk
 噤,jìn,close,close,nnc,
 噬,shì,bite,bite,sxh,
 噭,jiào,shout,shout,kmz,
-噱,xué,"laugh heartily, laugh aloud",laugh-not,knd-cxk,
+噱,xué,"laugh heartily, laugh aloud",not-laugh,cxk-knd,
 嚥,yàn,"swallow, gulp",swallow,zkr,
 嚮,xiàng,turn toward; to approach,approach,hbf,
 囫,hú,"entire, whole",whole,mkn,
@@ -4478,19 +4372,13 @@ character,pinyin,english,expression,code,hsk
 抉,jué,"choose, select",choose,hck,
 㧑,huī,"to wave, to assist",wave,vzs,
 拮,jié,"laboring hard, occupied",labor-hard,vml-nds,
-挓,zhā,open out,open-out,nnb-nmm,
 挝,wō,beat,beat,mmk,
 挩,tuō,clean; to wipe,clean,ndw,
 捩,liè,twist with hands,twist-hand,vzc-ffx,
-捱,ái,"put off, procrastinate",put-off,mxm-nnd,
 掳,lǔ,"capture, seize",capture,hns,
 揆,kuí,prime minister,prime-minister,bbm-shf,
 揦,lá,clutch,clutch,hkc,
-揾,wèn,wipe off,wipe-off,hvm-nnd,
-搢,jìn,stick into,stick-in-to,bvk-nmh-cfw,
 搦,nuò,"grasp, seize, take in hand",grasp,hxf,
-摞,luò,pile up,pile-up,frd-nmn,
-撂,liào,"put down, put aside",put-down,mxm-nmk,
 撠,jǐ,"catch, to grasp",catch,vkd,
 撳,qìn,press ; to push down,press,scd,
 撵,niǎn,"drive away, expel, oust",drive-away,hmf-nmt,
@@ -4527,7 +4415,6 @@ character,pinyin,english,expression,code,hsk
 檸,níng,lemon,lemon,zss,
 檻,jiàn,fence,fence,tmm,
 櫞,yuán,citrus,citrus,zhw,
-殲,jiān,annihilate; to wipe out; to kill off; to destroy,wipe-out,hvm-nmm,
 氅,chǎng,overcoat,over,ndm,
 氤,yīn,"hanging fog, misty",hang-fog,smf-csm,
 氹,dàng,ditch,ditch,tnk,
@@ -4667,7 +4554,6 @@ character,pinyin,english,expression,code,hsk
 膋,liáo,fat on intestines,fat-intestine,ntn-fcr,
 膑,bìn,kneecap,knee-cap,fxk-bct,
 膭,guī,loose; large,loose,dnv,
-臃,yōng,swell up,swell-up,ntc-nmn,
 舐,shì,lick with tongue,lick-tongue,ccr-fzd,
 舫,fǎng,"fancy boat, yacht",fancy-boat,dmz-bxs,
 艋,měng,small boat,small-boat,nbt-bxs,
@@ -4749,7 +4635,6 @@ character,pinyin,english,expression,code,hsk
 谶,chèn,"prophecy, hint, omen",prophecy,sdm,
 讚,zàn,praise; to commend; to eulogize,praise,kmf,
 豨,xī,"pig, hog",pig,zmr,
-貯,zhǔ,store up; to stockpile; to hoard,store-up,bzr-nmn,
 貰,shì,borrow,borrow,zzr,
 貿,mào,commerce; trade; barter,trade,msc,
 贲,bì,forge ahead,forge-front-direction,tvl-nff-xll,
@@ -4763,7 +4648,6 @@ character,pinyin,english,expression,code,hsk
 跆,tái,trample,trample,vrm,
 跖,zhí,sole,sole,dbz,
 跣,xiǎn,bare footed,bare-foot,nxz-ffz,
-踅,xué,walk around,walk-around,krv-czw,
 踐,jiàn,trample; to tread upon; to walk on,trample,vrm,
 踵,zhǒng,follow,follow,wnl,
 蹂,róu,"trample under foot, tread on",trample-under-foot,vrm-nvx-ffz,
@@ -4772,7 +4656,6 @@ character,pinyin,english,expression,code,hsk
 躞,xiè,walk,walk,krv,
 軒,xuān,"a kind of high-fronted, curtained carriage in ancient",kind-high-front,nmf-nbk-nff,
 輓,wǎn,pull; to draw,pull,hmz,
-辗,zhǎn,"turn over, roll",turn-over,xvn-ndm,
 轟,hōng,bang; boom,bang,vcs,
 遜,xùn,humble; modest,humble,dlm,
 邁,mài,go on a long journey,go-long-journey,ndh-nbb-hnz,
@@ -4818,7 +4701,6 @@ character,pinyin,english,expression,code,hsk
 雺,wù,fog,fog,csm,
 靚,jìng,call in a subordinate; to invite,invite,kdn,
 韌,rèn,strong; tough; robust; sturdy,strong,nmz,
-頡,jié,fly up,fly-up,ntf-nmn,
 顱,lú,skull,skull,fxx,
 飐,zhǎn,sway in wind,sway-wind,vvf-chs,
 飕,sōu,sound of wind,sound-wind,mhw-chs,
@@ -4826,7 +4708,6 @@ character,pinyin,english,expression,code,hsk
 飫,yù,"full , surfeited, satiated",full,mvc,
 饴,yí,sweet-meats,sweet-meat,nhr-mhl,
 餚,yáo,meat dish,meat-dish,mhl-bzs,
-餞,jiàn,give a farewell party; to see off; to send off,see-off,xlx-nnd,
 餡,xiàn,filling,fill,mmn,
 馄,hún,"dumpling soup, wonton",dumpling-soup,zsm-zfm,
 饅,mán,steamed bun,steam-bun,fsw-zkd,
@@ -4883,7 +4764,6 @@ character,pinyin,english,expression,code,hsk
 徊,huái,"linger, walk to and fro, hesitate",linger,cbt,6
 徘,pái,"walk back and forth, hesitate",hesitate,cbd,6
 惮,dàn,"dread, shrink from, shirk, fear",dread,dmd,6
-擎,qíng,"lift up, hold up, support",lift-up,hnm-nmn,6
 晾,liàng,air-dry,air-dry,fnx-dmt,6
 暧,ài,"obscure, dim, ambiguous, vague",obscure,bnk,6
 涮,shuàn,rinse,rinse,fbw,6
@@ -4997,7 +4877,6 @@ character,pinyin,english,expression,code,hsk
 囤,dùn,"grain basket, bin for grain",grain-basket,zcf-bww,
 囪,cōng,"chimney, funnel",funnel,xzw,
 囵,lún,"all, complete, entire",all,nvr,
-囿,yòu,pen up,pen-up,tdb-nmn,
 圄,yǔ,"prison, jail",prison,tdt,
 圊,qīng,rest room,rest-room,wft-bvt,
 圜,huán,"circle, surround",circle,xvh,
@@ -5029,7 +4908,6 @@ character,pinyin,english,expression,code,hsk
 奡,ào,arrogant,arrogant,dhh,
 奭,shì,red,red,nkh,
 奰,bì,anger,anger,xbv,
-妁,shuò,act as go-between,act-go-between,mbm-ndh-cxb,
 妩,wǔ,"charming, enchanting",charm-progress,vkv-mzh,
 妪,yù,"old woman, hag",old-woman,bnh-sbz,
 姣,jiāo,"beautiful, handsome, pretty",beauty-full,vkt-mvc,
@@ -5041,7 +4919,6 @@ character,pinyin,english,expression,code,hsk
 娣,dì,"younger sister, sister-in-law",sister-law,szb-msl,
 娭,āi,amuse,amuse,xsc,
 媕,ān,undecided,not,cxk,
-媲,pì,"marry off, pair, match",marry-off,xhc-nnd,
 嫦,cháng,name of a moon goddess,name-moon-female,mvm-zlt-mhx,
 嬈,rǎo,"graceful, charming, fascinating",grace-full,scc-mvc,
 嬋,chán,"beautiful, lovely, pretty, graceful",beauty-full,vkt-mvc,
@@ -5126,7 +5003,6 @@ character,pinyin,english,expression,code,hsk
 戆,gàng,"stupid, simple, simple-minded",stupid,dtt,
 戗,qiāng,support,support,krk,
 扂,diàn,door latch,door-latch,ttm-tkm,
-扞,hàn,"ward off, withstand, resist",ward-off,szk-nnd,
 抏,wán,consume,consume,wfc,
 抻,chēn,pull,pull,hmz,
 㧒,yù,beat,beat,mmk,
@@ -5150,7 +5026,6 @@ character,pinyin,english,expression,code,hsk
 撋,ruán,rub between the hands,rub-between-hand,hwb-cxb-ffx,
 撣,dǎn,dust,dust,fbm,
 撨,fǔ,select,select,dbt,
-撷,xié,"pick up, gather up",pick-up,hxl-nmn,
 撺,cuān,hurry,hurry,swb,
 擞,sǒu,"shake, tremble, quake",shake,fnw,
 擼,lǔ,move,move,klw,
@@ -5253,7 +5128,6 @@ character,pinyin,english,expression,code,hsk
 浒,hǔ,"riverbank, shore",river-bank,zws-zwf,
 浜,bāng,"creek, stream",creek,zrb,
 淜,péng,roar of dashing waves,roar-dash-wave,vln-vsl-vzs,
-淩,líng,"pass over, cross, traverse",pass-over,nbh-ndm,
 淯,yù,name of river,name-river,mvm-zws,
 淴,hū,"wash, bathe",wash,tmr,
 渜,nuǎn,hot water,hot-water,dnb-fnz,
@@ -5383,7 +5257,6 @@ character,pinyin,english,expression,code,hsk
 磯,jī,pound against rocks,pound-against-rock,crl-cfr-zck,
 磴,dèng,"steps on ledge, cliff, or hill",step-ledge,krs-zwv,
 礅,dūn,a stone block,stone-block,ndk-bvc,
-礌,léi,roll a stone downhill,roll-stone-down,vxn-ndk-nmk,
 礓,jiāng,a small stone,small-stone,nbt-ndk,
 礴,bó,"fill, extend",fill,mmn,
 祂,tā,he,he,kxc,
@@ -5449,7 +5322,6 @@ character,pinyin,english,expression,code,hsk
 縹,piǎo,light blue silk,light-blue-silk,nms-nrs-thk,
 缥,piǎo,light blue silk,light-blue-silk,nms-nrs-thk,
 繕,shàn,repair; to mend,repair,hsf,
-繞,rào,entwine; to wind around; to coil,wind-around,chs-czw,
 缬,xié,patterned silk,pattern-silk,hxv-thk,
 繹,yì,unravel; to draw out,unravel,clh,
 缱,qiǎn,"attached to, inseparable",not,cxk,
@@ -5468,13 +5340,11 @@ character,pinyin,english,expression,code,hsk
 翮,hé,stem of feather,stem-feather,kdf-zmv,
 耘,yún,weed,weed,xbm,
 耜,sì,spade-shaped tool,spade-shaped-tool,ths-mvs-mtd,
-耷,dā,ears hanging down,ear-hang-down,fvm-smf-nmk,
-聃,dān,ears without rims,ear-with-rim,fvm-cfl-xzt,
+聃,dān,ears without rims,ear-no-rim,fvm-ddd-xzt,
 聍,níng,earwax,ear-wax,fvm-ffd,
 聹,níng,earwax,ear-wax,fvm-ffd,
 聾,lóng,deaf,deaf,dvv,
 肮,āng,dirty,dirt-full,nbf-mvc,
-肸,xī,spread out,spread-out,nbs-nmm,
 胈,bá,hair on the thigh,hair-thigh,ffh-flm,
 胗,zhēn,lip ulcer,lip-open-wound,fzx-nnb-bfr,
 胝,zhī,"callous, corn",corn,xmr,
@@ -5672,7 +5542,6 @@ character,pinyin,english,expression,code,hsk
 跏,jiā,sit cross-legged,sit-cross-leg,cwt-nck-ffv,
 跚,shān,"stagger, limp",limp,drh,
 跶,da,"stumble, slip",stumble,hft,
-跹,xiān,"wander about, walk around",wander-about,wdt-nht,
 跻,jī,"ascend, go up, rise",rise,vzz,
 踉,liàng,"hop, jump",hop,htn,
 踌,chóu,"hesitate, falter",hesitate,cbd,
@@ -5683,18 +5552,13 @@ character,pinyin,english,expression,code,hsk
 踯,zhí,"waver, hesitate, be irresolute",wave-more,vzs-nbc,
 踱,duó,"stroll, pace, walk slowly",stroll,htl,
 踶,dì,paw,paw,zbh,
-蹒,pán,jump over,jump-over,vzl-ndm,
 蹕,bì,"clear way, make room for",clear-way,nnn-vtt,
 蹛,dài,surround; to circle,surround,cnd,
 蹟,jī,"trace, tracks",trace,mkf,
 蹩,bié,limp,limp,drh,
 蹰,chú,"hesitate, waver, falter",hesitate,cbd,
 躊,chóu,"hesitate, falter",hesitate,cbd,
-躏,lìn,"trample down, oppress, overrun",trample-down,vrm-nmk,
 躑,zhí,kick,kick,hhl,
-躝,lán,surpass; to cross over,cross-over,nck-ndm,
-躥,cuān,leap up,leap-up,hsm-nmn,
-躪,lìn,tread on; to trample over,trample-over,vrm-ndm,
 輒,zhé,at once; immediately; then,immediate-manner,dlh-mnc,
 辄,zhé,then,then,bsk,
 輞,wǎng,rim of a wheel,rim-wheel,xzt-bxl,
@@ -5703,10 +5567,9 @@ character,pinyin,english,expression,code,hsk
 辋,wǎng,"exterior rim of wheel, felly",out-rim-wheel,nmm-xzt-bxl,
 辎,zī,"a supply cart, covered wagon, dray",supply-cart,clv-bwd,
 辔,pèi,"bridle of horse, reins",rein,tkl,
-輾,niǎn,"turn over, roll",turn-over,xvn-ndm,
 轢,lì,run over with a vehicle,run-over-vehicle,hmn-ndm-bvv,
 迮,zé,rise,rise,vzz,
-逅,hòu,meet unexpectedly,meet-not,ntb-cxk,
+逅,hòu,meet unexpectedly,not-meet,cxk-ntb,
 逋,bū,"flee, run away, leave debt unsettled",flee,wdc,
 逍,xiāo,"ramble, stroll, jaunt, loiter",stroll,htl,
 逡,qūn,"retreat, withdraw, fall back",retreat,wdb,
@@ -5722,7 +5585,6 @@ character,pinyin,english,expression,code,hsk
 邋,lā,rags,rag,tcx,
 邏,luó,patrol; to inspect; to watch,inspect,wkd,
 邐,lǐ,"meandering, winding",wind,chs,
-郅,zhì,go up to,go-up,ndh-nmn,
 酕,máo,drunk,drunk,dmb,
 酩,mǐng,drunk,drunk,dmb,
 䣸,rǎn,"tasteless, light, soybean sauce",taste-less,hxn-mvw,
@@ -5907,7 +5769,6 @@ character,pinyin,english,expression,code,hsk
 黾,miǎn,strive,try,hdm,
 鼋,yuán,"large turtle, sea turtle",large-turtle,nzc-tlf,
 齁,hōu,snore loudly,snore-loud-manner,fzn-nsb-mnc,
-齌,jì,become fired up,become-fire-up,mzw-vzb-nmn,
 齟,jǔ,irregular teeth,not-tooth,cxk-fxn,
 齣,chū,"Classifier for plays and operas: act; stanza; time,",time,mtk,
 龃,jǔ,irregular teeth,not-tooth,cxk-fxn,
@@ -5964,7 +5825,6 @@ character,pinyin,english,expression,code,hsk
 亓,qí,"his, her, its, their",it-own,snd-nkt,
 亖,sì,four,four,mdt,
 亗,suì,harvest,harvest,xnl,
-亙,gèn,"extend across, through",extend-across,ckk-czr,
 亝,qí,"even, regular, uniform all alike",even,dxl,
 㐩,xíng,wine cups,wine-cup,zhd-blh,
 亠,tóu,head,head,fff,
@@ -5977,7 +5837,7 @@ character,pinyin,english,expression,code,hsk
 亶,dǎn,sincere,sincere,bkt,
 亷,lián,"upright, honorable, honest",up-right,nmn-mfm,
 㐮,xiāng,to help,help,krn,
-亸,duǒ,"read aloud, recite, chant",read-not,trr-cxk,
+亸,duǒ,"read aloud, recite, chant",not-read,cxk-trr,
 㐯,yōng,to employ,employ,scx,
 亼,jí,assemble. to gather together,assemble-gather-together,wbz-bxb-nmb,
 亾,wáng,"death, destroyed",death,vzh,
@@ -5992,7 +5852,6 @@ character,pinyin,english,expression,code,hsk
 㐱,zhěn,"bushy, black hair",black-hair,nxc-ffh,
 㐲,dài,name of an island,name-island,mvm-zwt,
 㐳,wù,high and level on the top,high-level-top,nbk-nnz-nnx,
-㐴,pān,to drag down,drag-down,cfn-nmk,
 仮,fǎn,"falsehood, deception",false-claim,nzh-mfh,
 仯,chào,child,child,sbs,
 仴,wò,An ancient place name.,ancient-place-name,dhm-mtt-mvm,
@@ -6038,7 +5897,6 @@ character,pinyin,english,expression,code,hsk
 佰,bǎi,hundred,hundred,clr,
 佶,jí,"strong, robust",strong,nmz,
 佸,huó,meet,meet,ntb,
-佹,guǐ,depend upon,depend-up-on,cns-nmn-ndt,
 佺,quán,fairy,fairy,sfz,
 佼,jiǎo,"beautiful, handsome, good-looking",beauty-full,vkt-mvc,
 佽,cì,aid,help,krn,
@@ -6124,7 +5982,6 @@ character,pinyin,english,expression,code,hsk
 偒,tǎng,"pond, pool",pond,zrf,
 偓,wò,fuss,fuss,swx,
 偔,è,many,many,nfw,
-偖,chě,"rip up, tear down",rip-up,szn-nmn,
 偗,shěng,straight,straight,nhl,
 偘,kǎn,ancient family name,ancient-family-name,dhm-frv-mvm,
 偛,chā,wrinkle,wrinkle,xvl,
@@ -6147,7 +6004,6 @@ character,pinyin,english,expression,code,hsk
 傃,sù,face; to; towards,face,ffs,
 傇,rǒng,"masses, the people at large",mass,ntz,
 傌,mǎ,horse; knight: 🩣,horse,vrc,
-傏,táng,ward off,ward-off,szk-nnd,
 傒,xī,personal name,person-oriented-name,wsk-mvf-mvm,
 傔,qiàn,servant,serve-ant,hnr-znh,
 傖,chéng,"vulgar person, country man",country-man,frf-sbk,
@@ -6177,7 +6033,6 @@ character,pinyin,english,expression,code,hsk
 働,dòng,labor,labor,vml,
 㑻,mà,"strong, robust, vigorous",strong,nmz,
 㑼,lüè,name of a god,name-god,mvm-stn,
-㑽,táng,to ward off,ward-off,szk-nnd,
 㑾,yáo,"joy, delight, gratification",joy,xbt,
 㑿,zhào,"long, of space or time, profitable, excelling",long,nbb,
 㒀,zhāi,do not fear to,do-not-fear,vzm-cxk-xbk,
@@ -6197,7 +6052,6 @@ character,pinyin,english,expression,code,hsk
 㒄,rǎn,"brittle and friable, fear",fear,xbk,
 㒅,qǐ,unbind the collar,undo-collar,mzx-tbz,
 㒆,chì,to gather the harvest,gather-harvest,bxb-xnl,
-㒇,wǔ,to skip about,skip-about,hsr-nht,
 㒉,tǎng,alarmed,alarm,xkn,
 㒌,qióng,along,along,cxm,
 㒎,sà,"evil, wicked, wrong, foul",evil,ncc,
@@ -6209,12 +6063,10 @@ character,pinyin,english,expression,code,hsk
 儁,jùn,"outstanding, fine",out,nmm,
 儃,chán,"manner, air",manner,mnc,
 儅,dang1,stop,stop,vzt,
-儈,kuài,"go-between, broker, proxy",go-between,ndh-cxb,
 儊,chù,rough and rugged,rough-rug,dbm-twd,
 儌,jiǎo,"lucky, fortunate",luck-full,sxw-mvc,
 儍,shǎ,"foolish, silly, an imbecile",fool-like,stv-mvb,
 儎,zài,"carry, contain, load",carry,hmd,
-㒑,kuǐ,"grow up, commodity prices",grow-up,cbr-nmn,
 㒔,shú,"shake one's head, ugly, not in peace",ugly,bsc,
 㒖,ǒu,the root-stock of the lotus,root-stock-flower,xmk-dtn-xmm,
 儑,án,humorous remark; joke,joke,kdd,
@@ -6222,7 +6074,6 @@ character,pinyin,english,expression,code,hsk
 儔,chóu,companion; mate; colleague,mate,stc,
 儙,qiàn,open; to unlatch; to unfasten,open,nnb,
 儚,méng,", fleeting, momentary, ephemeral",fleet-progress,dcc-mzh,
-儛,wǔ,"skip about, to dance for joy",skip-about,hsr-nht,
 儜,níng,weak,weak,nsx,
 儝,qióng,stay,stay,cnv,
 㒙,mián,hand or bow the head,hand-bow-head,ffx-bwn-fff,
@@ -6328,27 +6179,22 @@ character,pinyin,english,expression,code,hsk
 㓜,yòu,young,young,mhv,
 刐,dǎn,chop; to hack; to hew; to lop,chop,csk,
 刓,wán,trim,trim,dtv,
-刔,jué,scoop out,scoop-out,crk-nmm,
 刕,lí,Original form of 剺 .,original-form,ddk-tll,
 㓝,xíng,"a law, to punish",punish,xfz,
 刜,fú,chop,chop,csk,
 刡,mǐn,scrape,scrape,vlb,
 刦,jié,"take by force, coerce",take-force,mzr-mhh,
 刧,jié,"disaster, misfortune",disaster,swn,
-刬,chǎn,level off,level-off,nnz-nnd,
 刭,jǐng,cut throat,cut-throat,nml-fvb,
 㓟,pí,"peel, to pare, to trim, to split, to open",peel,cwm,
 刱,chuàng,"establish, create",establish,xsk,
 刲,kuī,"cut, slice off",cut,nml,
-刳,kū,"cut out, dig, rip up, scoop out",cut-out,nml-nmm,
 刴,duò,"chop by pounding, mince, hash",chop-pound,csk-crl,
 刼,jié,plunder,plunder,zvd,
-刽,guì,"amputate, cut off",cut-off,nml-nnd,
 刾,cí,to pierce,pierce,clb,
 刿,guì,"cut, injure, stab, stick on",cut,nml,
 㓡,fǔ,the middle part of a bow,middle-part-bow,nzr-mkm-bwn,
 㓢,luò,cut the flesh from the bones,cut-flesh-bone,nml-fzv-ndf,
-㓣,qià,sink into,sink-in-to,twv-nmh-cfw,
 㓤,qià,strip the skin of the face,strip-skin-face,zcx-mhr-ffs,
 㓥,tāng,to kill,kill,krf,
 㓦,bāi,deliberate and plan,deliberate-plan,dvc-hvf,
@@ -6361,7 +6207,6 @@ character,pinyin,english,expression,code,hsk
 㓪,lǎng,"bright, clear, intelligent, light, brilliant, to",bright,nbr,
 剒,cuò,to jerk,sudden-pull,nlv-hmz,
 剕,fèi,cut off the feet,cut-off-foot,nml-nnd-ffz,
-剗,chǎn,level off,level-off,nnz-nnd,
 剙,chuàng,"establish, create",establish,xsk,
 剚,zì,stab,stab,xth,
 剜,wān,"cut, cut out, pick out, scoop out",cut,nml,
@@ -6385,7 +6230,6 @@ character,pinyin,english,expression,code,hsk
 㓸,zhuō,to cut to pieces,cut-piece,nml-bvm,
 㓹,ruì,"a sharp-pointed weapon, acute",sharp-point-weapon,nlt-hvb-bvl,
 㓻,,tough,tough,bss,
-剷,chǎn,"level off, cut off, pare down, raze",level-off,nnz-nnd,
 剺,lí,mark,mark,mkv,
 㓽,chóng,a kind of farm tool,kind-farm-tool,nmf-bxf-mtd,
 劄,zhá,brief note,brief-note,nsm-trh,
@@ -6397,14 +6241,12 @@ character,pinyin,english,expression,code,hsk
 㔆,zàn,cut,cut,nml,
 㔇,put3,a kind of farm tool,kind-farm-tool,nmf-bxf-mtd,
 㔉,zhǔ,dig,dig,xrx,
-劊,kuài,sever; to cut off; to chop off,cut-off,nml-nnd,
 劋,jiǎo,Original form of 剿 .,original-form,ddk-tll,
 劎,jiàn,"sword, dagger",sword,brb,
 㔊,zhǎn,cut,cut,nml,
 劒,jiàn,"sword, dagger, saber",sword,brb,
 劓,yì,cut off nose,cut-off-nose,nml-nnd-fzw,
 劔,jiàn,"sword, dagger, saber",sword,brb,
-㔌,zòu,cut off,cut-off,nml-nnd,
 㔎,xiè,cut apart,cut-apart,nml-nnk,
 㔏,lì,"to cut open, to strike against",cut-open,nml-nnb,
 㔐,cim1,cut,cut,nml,
@@ -6477,7 +6319,6 @@ character,pinyin,english,expression,code,hsk
 卋,shì,generation,birth-group,xxw-wsh,
 㔻,,great,great,nbv,
 単,dān,"single, individual, only",single,bkk,
-㔼,sǔn,"to fit into, a tenon, connected",fit-in-to,nnl-nmh-cfw,
 卝,kuàng,hair style,hair-style,ffh-mvk,
 卣,yǒu,wine pot,wine-pot,zhd-bzv,
 卨,xie4,character used in old names,character-old-name,stm-bnh-mvm,
@@ -6493,7 +6334,6 @@ character,pinyin,english,expression,code,hsk
 厀,xī,knee,knee,fxk,
 厃,wěi,look upward,look-up-route,vth-nmn-mxd,
 㕂,yín,to hum,hum,sww,
-㕃,xī,fall over,fall-over,xxr-ndm,
 厎,dǐ,settle,settle,tms,
 㕅,jiá,big,big,ntl,
 㕆,hù,fine stone,fine-stone,nfs-ndk,
@@ -6508,7 +6348,6 @@ character,pinyin,english,expression,code,hsk
 厞,fèi,hide,hide,fbd,
 㕋,qín,rock land,rock-land,zck-zfd,
 㕌,ài,"raise the curtain, a kind of rock",raise-curtain,vkc-tfl,
-㕍,,to heap up,heap-up,vmw-nmn,
 厣,yǎn,shell,shell,bzl,
 厤,lì,calculate,calculate,hwz,
 㕎,kè,caves,cave,zwl,
@@ -6548,7 +6387,6 @@ character,pinyin,english,expression,code,hsk
 呏,shēng,gallon,liquid-volume-unit,nnm-crd-mkk,
 呑,tūn,swallow,swallow,zkr,
 呙,guō,"chat, jaw, gossip, talk",chat,knw,
-呚,wen,"use up, to exhaust",use-up,krm-nmn,
 㕫,fǎng,"to imitate, like",imitate,wbv,
 㕬,gōng,"public opinion, to go to law, to dispute, to demand",public-opinion,nln-hzc,
 㕭,āo,"to bark as a dog, obscene expressions, an interjection",bark-dog,xmf-vrf,
@@ -6568,7 +6406,6 @@ character,pinyin,english,expression,code,hsk
 呺,xiāo,"voice of anger vast, spacious",voice-anger-vast,vtc-xbv-bft,
 呿,qù,yawn,yawn,hvn,
 咁,hán,"like this, in this way",like-this,mvb-czd,
-咅,pǒu,spit out,spit-out,zrc-nmm,
 咇,bì,fragrant,fragrant,dwt,
 咈,fú,oppose,oppose,kst,
 咉,yāng,"an echo, a sound to vomit, as an infant",sound-vomit,mhw-ftr,
@@ -6589,7 +6426,7 @@ character,pinyin,english,expression,code,hsk
 咭,jī,to guard,guard,stb,
 咲,xiào,"smile, laugh, giggle",smile,kds,
 咼,kuāi,slanting,slant-progress,sdv-mzh,
-哃,tóng,"talk nonsense, to rave, to rant",talk-not,tlr-cxk,
+哃,tóng,"talk nonsense, to rave, to rant",not-talk,cxk-tlr,
 哊,yòu,vomit,vomit,ftr,
 哋,diè,plural,plural,bdf,
 哙,kuài,"swallow, gulp down",swallow,zkr,
@@ -6619,8 +6456,6 @@ character,pinyin,english,expression,code,hsk
 㖒,tí,to cry,cry,kms,
 㖓,hóng,to shout,shout,kmz,
 㖔,tǔn,"silly, foolish",fool-like,stv-mvb,
-㖕,niè,spit out,spit-out,zrc-nmm,
-㖖,niè,to spit out,spit-out,zrc-nmm,
 㖗,yín,high ridges of cliffs,high-ridge-cliff,nbk-zrz-zrn,
 㖘,zhēn,"to startle, to alarm",alarm,xkn,
 唫,jìn,"hum, to intone, etc. to close, to shut",hum,sww,
@@ -6644,7 +6479,6 @@ character,pinyin,english,expression,code,hsk
 啯,guō,"gurgling sound, chattering",chatter,knl,
 㖠,nuò,"an auxiliary , that, there, a final particle.",that,cvr,
 㖢,qí,to reject food,reject-food,sdt-wsv,
-㖣,tòu,to spit out,spit-out,zrc-nmm,
 㖥,jùn,spit,spit,zrc,
 㖧,hūn,"can not see clear, lips",lip,fzx,
 㖨,lù,"Indistinct nasal utterance, laugh, sound of birds",laugh,knd,
@@ -6659,7 +6493,6 @@ character,pinyin,english,expression,code,hsk
 喒,zá,"a dual pronoun, I, you and me, we two",i,dld,
 喓,yāo,"chirping, buzzing",buzz,vcv,
 喠,zhǒng,mute,mute,nfl,
-喣,xù,breathe upon,breath-act-on,hmm-mbm-ndt,
 喤,huáng,ah,know-sound,hvx-mhw,
 喨,liàng,"wail, cry, yell",cry,kms,
 喩,yù,metaphor,metaphor,kcs,
@@ -6672,7 +6505,6 @@ character,pinyin,english,expression,code,hsk
 㖺,chǔn,blow,blow,hdh,
 㖻,niú,"whisper, bad language",whisper,klx,
 㖼,duǒ,to scheme,scheme,hlz,
-㖽,zé,to call out,call-out,trc-nmm,
 㖾,è,to beat a drum,beat-drum,mmk-ttn,
 㗀,yōu,"the bleating of the deer, sound of insects",sound-insect,mhw-vrh,
 㗁,è,"the roof of the mouth, the palate",roof-mouth,blw-ffl,
@@ -6746,7 +6578,6 @@ character,pinyin,english,expression,code,hsk
 㗷,sǎi,to eat,eat,wfx,
 噮,yuàn,sweet,sweet,nhr,
 噰,yōng,choke,choke,tft,
-噲,kuài,swallow down,swallow-down,zkr-nmk,
 噳,yǔ,many,many,nfw,
 噹,dāng,sound of bells,sound-bell,mhw-brv,
 噺,xīn,"story, talk",story,mvd,
@@ -6775,7 +6606,6 @@ character,pinyin,english,expression,code,hsk
 嚭,pǐ,"mound, lump",mound,bwk,
 㘐,pào,loud,loud,nsb,
 㘑,lì,"curse, to swear and oath, incantations",curse,kkw,
-嚲,duǒ,hang down; to droop,hang-down,smf-nmk,
 嚶,yīng,call of a bird,call-bird,trc-vrt,
 嚽,cuòi,this,this,czd,
 囀,zhuǎn,"sing, chirp, warble, twitter",sing,wbt,
@@ -6858,15 +6688,12 @@ character,pinyin,english,expression,code,hsk
 㘸,zàng,"to bury, to sit, a seat",bury,wtw,
 㘹,cí,"to spread soil on the road, pave the road with soil,",spread-soil-road,nbs-sxv-bzz,
 㘺,fá,cultivated land,cultivate-land,wbc-zfd,
-㘻,,stop up,stop-up,vzt-nmn,
 垹,bāng,A type of ancient medicine.,type-ancient-medicine,hvd-dhm-hxw,
-埀,chuí,let down,let-down,hsn-nmk,
 埄,běng,whirling of dust in the wind,whirl-progress-wind,vrn-mzh-chs,
 埈,jùn,"high, steep, towering",high,nbk,
 埌,làng,waste,waste,mks,
 埘,shí,roost,roost,twn,
 埙,xūn,instrument,instrument,bcs,
-㘿,niè,"to fill up, as a hole, black mud",fill-up,mmn-nmn,
 㙀,liù,"a vegetable-plot, to plough",vegetable-plot,ztw-hcv,
 㙁,méi,dust,dust,fbm,
 㙂,duì,wall,wall,bxh,
@@ -6920,7 +6747,6 @@ character,pinyin,english,expression,code,hsk
 塜,zhǒng,"dusty, dirt",dirt,nbf,
 塝,bàng,"flat bank, plateau",flat-bank,nkl-zwf,
 塟,zàng,bury,bury,wtw,
-塡,tián,"fill in, fill up",fill-up,mmn-nmn,
 塥,gé,dry clay lump,dry-clay-lump,dmt-ftm-vmm,
 塩,yán,salt,salt,nkn,
 㙙,lǒng,smear,smear,kwl,
@@ -6959,7 +6785,6 @@ character,pinyin,english,expression,code,hsk
 壈,lǎn,disappointed,disappoint,wml,
 壊,huài,"bad, spoil , ruin, destroy",bad,ndv,
 壌,rǎng,"soil, loam, earth",soil,sxv,
-㙲,yǒng,to stop up,stop-up,vzt-nmn,
 㙴,chàn,conceal,conceal,wtl,
 壎,xūn,instrument,instrument,bcs,
 壏,hǎn,stay; to reside ; to wait at a place,stay,cnv,
@@ -6992,7 +6817,6 @@ character,pinyin,english,expression,code,hsk
 夊,suī,go slowly,go-slow-manner,ndh-nvf-mnc,
 変,biàn,"change, transform, alter",change,vvw,
 㚆,fù,do something in an old way,do-old-way,vzm-bnh-vtt,
-㚇,zōng,draw the feet up,draw-foot-up,zcb-ffz-nmn,
 夐,xiòng,"long, faraway",long,nbb,
 夒,náo,"a kind of monkey, macaque",kind-monkey,nmf-zbn,
 夘,mǎo,fourth earthly branch,order-four-branch,trd-mdt-frw,
@@ -7126,7 +6950,6 @@ character,pinyin,english,expression,code,hsk
 媍,fù,"woman, wife",woman,sbz,
 媔,mián,"beautiful, clear eyes",beauty-full,vkt-mvc,
 媖,yīng,beauty,beauty,vkt,
-媟,xiè,"lust after, act indecently",lust-after,xkx-nkx,
 媠,tuǒ,beautiful,beauty-full,vkt-mvc,
 媥,piān,lightly circling,light-manner-circle,nms-mnc-xvh,
 媪,ǎo,old woman,old-woman,bnh-sbz,
@@ -7187,7 +7010,6 @@ character,pinyin,english,expression,code,hsk
 嬅,hua2,beautiful,beauty-full,vkt-mvc,
 嬎,fàn,"bear multiple, identical, offspring",bear-multiple,vrs-bmf,
 㜣,rán,"a last name, carriage",last-name,nhf-mvm,
-㜤,niǎn,"fooling around, weak, slender",fool-around,stv-czw,
 㜥,mái,"crafty, artful",art-full,msv-mvc,
 㜧,yuè,"plump, womanly",plump,bds,
 㜨,nái,beautiful,beauty-full,vkt-mvc,
@@ -7277,7 +7099,7 @@ character,pinyin,english,expression,code,hsk
 㝣,yì,still,still,nss,
 寖,jìn,"gradually, step by step, little",gradual-manner,dmr-mnc,
 寗,níng,peaceful,peace-full,sxs-mvc,
-寘,zhì,"put aside, put down",put-not,mxm-cxk,
+寘,zhì,"put aside, put down",not-put,cxk-mxm,
 寙,yǔ,bad,bad,ndv,
 寚,bǎo,precious,precious,bdw,
 寛,kuān,broad,wide,nhb,
@@ -7295,14 +7117,12 @@ character,pinyin,english,expression,code,hsk
 寳,bǎo,"treasure, jewel",treasure,zzz,
 㝲,qǐn,to sleep,sleep,sxf,
 対,duì,"correct, right",correct,nct,
-㝴,wán,a round off,round-off,nkm-nnd,
 尀,pǒ,cannot,not-can,cxk-tnd,
 㝵,dé,"to get, complacent, to obstruct, to hinder, to stop",get,htm,
 専,zhuān,"monopolize, take sole possession",monopoly-make,swl-mzz,
 尃,fū,"state to, to announce",announce,ktw,
 尅,kè,"subdue, destroy, overcome",destroy,wbb,
 㝶,ài,"to get, complacent",get,htm,
-尌,shù,standing up,stand-up,bvz-nmn,
 尐,jié,few,few,dcv,
 尒,ěr,"you, your",you,czc,
 尓,ěr,you,you,czc,
@@ -7367,7 +7187,6 @@ character,pinyin,english,expression,code,hsk
 屻,rèn,sharp,sharp,nlt,
 屼,wù,mountain,mountain,zwk,
 屾,shēn,two mountains,two-mountain,mdd-zwk,
-岀,chū,go out,go-out,ndh-nmm,
 岃,rèn,hill,hill,zcl,
 㞨,zǐ,name of a mountain,name-mountain,mvm-zwk,
 㞩,lán,mountain vapor,mountain-vapor,zwk-ffn,
@@ -7405,7 +7224,7 @@ character,pinyin,english,expression,code,hsk
 峎,ěn,name of a mountain,name-mountain,mvm-zwk,
 峓,yí,place name,place-name,mtt-mvm,
 峗,wéi,steep,steep,bhb,
-峞,wéi,high and uneven,high-not,nbk-cxk,
+峞,wéi,high and uneven,not-high,cxk-nbk,
 峠,qiǎ,mountain pass,mountain-pass,zwk-nbh,
 峣,yáo,high or tall,high-tall,nbk-dtk,
 峤,jiào,high pointed mountain,high-point-mountain,nbk-hvb-zwk,
@@ -7522,10 +7341,10 @@ character,pinyin,english,expression,code,hsk
 㠟,lí,a mountain in ancient times,mountain-ancient-time,zwk-dhm-mtk,
 巃,lóng,steep,steep,bhb,
 㠠,lú,name of a mountain,name-mountain,mvm-zwk,
-㠢,huái,"rugged and uneven, to shrink",rug-not,twd-cxk,
+㠢,huái,"rugged and uneven, to shrink",not-rug,cxk-twd,
 巋,kuī,"grand, stately",grand,dwf,
 巌,yán,"cliff, precipice",cliff,zrn,
-㠥,lǜ,"rugged and uneven, high and lofty, to roll stones down",rug-not,twd-cxk,
+㠥,lǜ,"rugged and uneven, high and lofty, to roll stones down",not-rug,cxk-twd,
 㠦,fēng,name of a mountain,name-mountain,mvm-zwk,
 巒,luán,pointed mountain,point-mountain,hvb-zwk,
 巓,diān,summit of mountain,summit-mountain,fnm-zwk,
@@ -7566,7 +7385,6 @@ character,pinyin,english,expression,code,hsk
 㡅,nuǒ,storage room,store-place-room,bzr-mtt-bvt,
 帯,dài,belt,belt,tss,
 帰,guī,return,return,kbb,
-帱,chóu,cover up,cover-up,mkt-nmn,
 㡇,zhé,"collar, the front of a Chinese gown, lapel of a Chinese",collar,tbz,
 帲,píng,shelter,shelter,bcz,
 帴,cán,swaddling clothes ; underwear,under,nvx,
@@ -7595,8 +7413,6 @@ character,pinyin,english,expression,code,hsk
 幦,mì,cover,cover,mkt,
 幨,chān,curtain,curtain,tfl,
 㡣,lóng,"dragon, or the emperor",dragon,sfh,
-幬,dào,cover up,cover-up,mkt-nmn,
-㡥,yìn,curl up,curl-up,xzv-nmn,
 㡦,pīn,mess,mess,scn,
 幭,miè,cover,cover,mkt,
 幯,jié,wipe,wipe,hvm,
@@ -7674,12 +7490,10 @@ character,pinyin,english,expression,code,hsk
 㢟,chān,walk slowly,walk-slow-manner,krv-nvf-mnc,
 廸,dí,"enlighten, advance",light-give,nms-mzl,
 㢠,jiǒng,far,far,nsn,
-廻,huí,circle around,circle-around,xvh-czw,
 廼,nǎi,"then, thereupon, only then",then,bsk,
 廽,huí,"return, turn around",return,kbb,
 廾,gǒng,two hands,two-hand,mdd-ffx,
 弆,jǔ,collect,collect,ncn,
-弇,yǎn,"cover over, hide",cover-over,mkt-ndm,
 弉,zàng,"large, powerful, stout, thick",large,nzc,
 㢣,jìng,to lift,lift,hnm,
 弌,yī,number one,number-one,vtz-mdn,
@@ -7767,18 +7581,14 @@ character,pinyin,english,expression,code,hsk
 㣣,shàn,walk in an unsteady way,walk-not-way,krv-cxk-vtt,
 徖,cóng,calm; peaceful; tranquil; quiet,calm,nhh,
 徝,zhì,give; to bestow,give,mzl,
-㣤,jiàn,to tread upon,tread-up-on,hkn-nmn-ndt,
-㣥,zhì,"to store up, savings and/or reserves, complete with",store-up,bzr-nmn,
 㣦,wēi,a winding path,wind-path,chs-mtr,
 徚,dōng,pick; to choose; to select,pick,hxl,
 徤,jiàn,"strong, robust",strong,nmz,
 徦,jiǎ,reach; to arrive,reach,xrn,
-徧,biàn,"everywhere, all over, all around",all-over,nvr-ndm,
 㣪,huǎn,walk with slow steps,walk-slow-step,krv-nvf-krs,
 㣫,zhǒng,"the heel, to follow, to call personally at",follow,wnl,
 㣬,qì,walk,walk,krv,
 㣭,zōng,"number, several",number,vtz,
-徬,páng,"wander about, walk along side of",wander-about,wdt-nht,
 㣯,xiè,"dresses toss and flying about in the wind, to shake",shake,fnw,
 徱,piào,light and fast,light-fast,nms-ndb,
 徳,dé,virtue,virtue,vvc,
@@ -7798,7 +7608,6 @@ character,pinyin,english,expression,code,hsk
 忄,xin,heart,heart,mkb,
 㣺,xīn,"the heart, the moral nature, the mind, the affections,",moral-nature,nwv-mkz,
 忊,dìng,regret; to hate; to resent,regret,xtd,
-忓,gān,concerned about,concern-about,hcr-nht,
 忔,qì,like,like,mvb,
 㣼,rěn,to endure,endure,hwl,
 㣽,shù,to forgive,forgive,kbr,
@@ -7914,7 +7723,6 @@ character,pinyin,english,expression,code,hsk
 悿,tiǎn,weak,weak,nsx,
 惁,xī,sorrow,sorrow,xtm,
 惇,dūn,"be kind, cordial, sincere",sincere,bkt,
-惌,yuān,bear a grudge against,bear-grudge-against,vrs-xtc-cfr,
 惎,jì,"injure, harm, murder",injure,fzb,
 惐,yù,pained; distressed; grieved,pain,szc,
 惓,quán,"careful, sincere, candid",care-full,krb-mvc,
@@ -7990,7 +7798,6 @@ character,pinyin,english,expression,code,hsk
 慂,yǒng,"urge, incite, egg-on",urge,wvx,
 慅,sāo,agitated,disturb-state,wnm-mbk,
 慇,yīn,"careful, anxious, attentive",care-full,krb-mvc,
-慉,xù,bring up,bring-up,wnw-nmn,
 慊,qiàn,resent,resent,wmv,
 慍,yùn,be angry; to resent,resent,wmv,
 㥬,páng,fear,fear,xbk,
@@ -7998,7 +7805,6 @@ character,pinyin,english,expression,code,hsk
 㥯,yǐn,careful,care-full,krb-mvc,
 㥰,sāo,mournful,mourn-full,wnt-mvc,
 㥲,chēn,anger,anger,xbv,
-㥶,sè,to fill up,fill-up,mmn-nmn,
 㥷,yè,quiet,quiet,nkr,
 㥹,fěn,move,move,klw,
 㥺,hé,to blow a fire,blow-fire,hdh-vzb,
@@ -8105,7 +7911,6 @@ character,pinyin,english,expression,code,hsk
 戓,gē,A place name.,place-name,mtt-mvm,
 㦮,qián,money,money,zfb,
 戔,jiān,Original form of 殘／残 .,original-form,ddk-tll,
-㦰,jiān,break off,break-off,vzn-nnd,
 㦲,,"a particle expressing surprise, admiration, or grief,",particle-express-surprise,fdt-dct-xts,
 戙,dòng,to trap,trap,tmc,
 㦵,zhū,kill,kill,krf,
@@ -8116,7 +7921,6 @@ character,pinyin,english,expression,code,hsk
 戠,zhi2,gather,gather,bxb,
 戢,jí,put away,put-away,mxm-nmt,
 戧,qiàng,support,support,krk,
-戩,jiǎn,annihilate; to eradicate; to wipe out,wipe-out,hvm-nmm,
 戫,yù,fast,fast,ndb,
 戬,jiǎn,"exterminate, destroy",destroy,wbb,
 戭,yǎn,spear,spear,tdc,
@@ -8133,20 +7937,16 @@ character,pinyin,english,expression,code,hsk
 扆,yǐ,screen,screen,blr,
 扌,shou,hand,hand,ffx,
 扐,lè,divine,divine,dzz,
-払,fǎn,"shake off, brush away",shake-off,fnw-nnd,
 㧃,shōu,to receive what is due,receive-what-due,zfw-czs-dmk,
 㧄,qiǎn,take,take,mzr,
-㧅,mù,turn upside down,turn-up-down,xvn-nmn-nmk,
 扚,diǎo,hit or strike rapidly; to hit or strike the side of,hit-strike-side,krh-hmx-nmc,
 扝,kū,spreading; scattering; winnowing,spread,nbs,
-扡,tuō,drag along,drag-along,cfn-cxm,
 扤,wù,thrust,thrust,cfm,
 扪,mén,"stoke, pat, feel by hand, grope",pat,bdd,
 㧆,jīn,"cover something with a piece of cloth, a kind of cloth",cover-piece-cloth,mkt-bvm-bvn,
 㧇,mǎo,hold,hold,klr,
 㧈,yǐn,to pull,pull,hmz,
 扱,xī,"collect, draw in, gather",collect,ncn,
-扲,qián,to pull out,pull-out,hmz-nmm,
 扴,jiá,"shave, pare off, scrape",scrape,vlb,
 扵,yú,"in, on, at, by, from",in,nmh,
 扻,zhì,strike,strike,hmx,
@@ -8156,7 +7956,6 @@ character,pinyin,english,expression,code,hsk
 抆,wěn,"wipe, rub off",wipe,hvm,
 抈,yuè,bend,bend,xvk,
 抌,dǎn,"bale out water, to dip",large-bundle-water,nzc-frl-fnz,
-抍,zhěng,lift up,lift-up,hnm-nmn,
 抜,bá,"uproot, pull out",up,nmn,
 抝,ǎo,"bend, break",bend,xvk,
 択,zé,"select, choose, pick out",select,dbt,
@@ -8181,7 +7980,6 @@ character,pinyin,english,expression,code,hsk
 拃,zhǎ,"grope, press, span",press,scd,
 拏,ná,take,take,mzr,
 拑,qián,"clamp, tie down or pin down",clamp,tfs,
-拕,tuō,"drag after, to drag out, from which comes:to involve,",drag-after,cfn-nkx,
 拝,bài,"do obeisance, bow, kowtow",bow,bwn,
 拠,jù,"occupy, take possession of",occupy,xhw,
 拡,kuò,"expand, enlarge, stretch",expand,wdx,
@@ -8211,7 +8009,6 @@ character,pinyin,english,expression,code,hsk
 挙,jǔ,"raise, lift up",raise,vkc,
 挜,yà,take,take,mzr,
 挢,jiǎo,correct,correct,nct,
-挦,xián,"pull out, pluck",pull-out,hmz-nmm,
 㧡,hài,move,move,klw,
 㧣,zhū,"stop, to detain",stop,vzt,
 㧤,chòng,to jump,jump,vzl,
@@ -8225,9 +8022,7 @@ character,pinyin,english,expression,code,hsk
 㧯,lǎo,"a bucket made of willow, to lift",lift,hnm,
 㧰,lì,to strike,strike,hmx,
 㧱,chèn,"to bring, to take, to apprehend, to grasp",bring,wnw,
-挬,bó,pull out,pull-out,hmz-nmm,
 挭,gěng,"fish-bones, things that stick in the throat",fish-bone,vrv-ndf,
-挳,kēng,dig out; to pick out with one's finger or fingernails,dig-out,xrx-nmm,
 挵,nòng,"play with, handle things",handle-thing,bzf-mhf,
 挶,jū,hold in hands,hold-hand,klr-ffx,
 挸,jiǎn,wipe with a damp cloth,wipe-damp-cloth,hvm-dvf-bvn,
@@ -8235,7 +8030,6 @@ character,pinyin,english,expression,code,hsk
 挿,chā,"insert, stick into",insert,khw,
 捀,féng,"Serve with both hands, offer respectfully.",serve-both-hand,hnr-nrv-ffx,
 捁,jiǎo,roast; to bake; to toast,roast,ddr,
-捃,jùn,"pick up, collect",pick-up,hxl-nmn,
 捄,jiù,long and curved,long-curve,nbb-xvs,
 捊,póu,gather; to accumulate,gather,bxb,
 捑,zè,hit lightly; to tap,hit-light-manner,krh-nms-mnc,
@@ -8254,22 +8048,19 @@ character,pinyin,english,expression,code,hsk
 捦,qín,seize,seize,cwz,
 捫,mén,"stoke, pat, feel by hand, grope",pat,bdd,
 捭,bǎi,open,open,nnb,
-捹,bèn,"fumble things over, mix up",fumble-thing-over,hhv-mhf-ndm,
 捼,ruó,rub,rub,hwb,
 捽,zuó,"clutch, grasp",clutch,hkc,
 捾,wò,hold; to carry,hold,klr,
 掁,chéng,touch,touch,vzk,
 掄,lūn,swing; to brandish,swing,fnn,
-掅,qìng,to lift up,lift-up,hnm-nmn,
 掊,póu,extract,extract,ftb,
 掍,hùn,edging,edge,mkd,
-掎,jǐ,"drag aside, pull",drag-not,cfn-cxk,
+掎,jǐ,"drag aside, pull",not-drag,cxk-cfn,
 掗,yǎ,make someone buy or take something,make-buy-take,mzz-zff-mzr,
 掜,yì,be analogous to; to imitate,imitate,wbv,
 掞,yàn,"easy, smooth",smooth,nvv,
 掟,zhěng,"law, commandments, regulations",law,msl,
 掤,bīng,quiver,quiver,wdd,
-掦,tì,take up,take-up,mzr-nmn,
 掫,zhōu,be on night watch,night-watch,xct-bzx,
 掯,kèn,"oppress, extort, take by force",oppress,xhk,
 掱,pá,pickpocket,pick-pocket,hxl-tkx,
@@ -8298,17 +8089,13 @@ character,pinyin,english,expression,code,hsk
 揔,zǒng,collect,collect,ncn,
 揕,zhèn,roll up the sleeves,roll-up-sleeve,vxn-nmn-twx,
 揗,xún,"strike, hit with hand",strike,hmx,
-揜,yǎn,cover up,cover-up,mkt-nmn,
 揝,zǎn,"hold in the hand, to grasp",hold-hand,klr-ffx,
 揞,ǎn,cover,cover,mkt,
 揟,xū,catch fish,catch-fish,vkd-vrv,
-揠,yà,"pull up, to eradicate",pull-up,hmz-nmn,
 揢,ké,seize,seize,cwz,
 揤,jí,press,press,scd,
 揫,jiū,"grasp with hand, pinch",grasp-hand,hxf-ffx,
-揬,tú,lay up,lay-up,nmw-nmn,
 揯,gèn,"tight, distended",tight,ndc,
-揰,chòng,push in or poke out,push-poke-out,hmc-xml-nmm,
 揳,xiē,wipe,wipe,hvm,
 揵,qián,carry,carry,hmd,
 揷,chā,insert,insert,khw,
@@ -8349,7 +8136,6 @@ character,pinyin,english,expression,code,hsk
 搨,tà,"rub, make rubbings of inscription",rub,hwb,
 搩,zhǎ,be antagonistic to; to be unfriendly with; to set,set,nns,
 搫,pán,"move, remove, transport",move,klw,
-搯,tāo,"take out, pull out",take-out,mzr-nmm,
 搰,hú,dig,dig,xrx,
 搲,wā,"seize, to grasp",seize,cwz,
 搳,huá,boxing,box,bvd,
@@ -8364,7 +8150,6 @@ character,pinyin,english,expression,code,hsk
 㨚,xún,select,select,dbt,
 㨜,qián,"help each other, to shoulder",help-each-other,krn-dxd-mmt,
 㨝,xiē,"very hard stuff, to sort out of divining stalks",very-hard-stuff,bfh-nds-fnl,
-㨞,sù,feel about,feel-about,hzk-nht,
 㨟,hāi,touch,touch,vzk,
 㨠,mì,to smear,smear,kwl,
 㨡,hún,"push with hands, to hold",push-hand,hmc-ffx,
@@ -8388,25 +8173,18 @@ character,pinyin,english,expression,code,hsk
 摠,zǒng,general,general,dmc,
 摡,gài,irrigate,irrigate,ckv,
 摦,huà,wide,wide,nhb,
-摭,zhí,"pick up, gather",pick-up,hxl-nmn,
 摮,áo,rattle,rattle,vwr,
 摰,niè,seize with the hand,seize-hand,cwz-ffx,
 摱,màn,"to climb, hold on to, cling to",climb,zwb,
-摲,shàn,cut down,cut-down,nml-nmk,
 摳,kōu,scratch,scratch,swk,
-摴,chū,"stretch out, to unroll",stretch-out,nsf-nmm,
 摵,shè,"to pull, lift up",pull,hmz,
 摻,chān,hold; to grasp,hold,klr,
 摼,kēng,strike; to hit with a hard object,strike,hmx,
-摽,biào,throw out,throw-out,hml-nmm,
 撃,jī,"strike, hit, beat",strike,hmx,
 撄,yīng,"oppose, offend, run counter to",oppose,kst,
 㨭,hù,"unreasonable, to distribute",not,cxk,
-㨮,dōu,lift up,lift-up,hnm-nmn,
 㨰,gǔn,turn,turn,xvn,
 㨱,yáo,"shake, to wave, to row",shake,fnw,
-㨲,cè,back up,back-up,nmd-nmn,
-㨴,jiàn,turn over,turn-over,xvn-ndm,
 㨵,jiǎn,to cut away,cut-away,nml-nmt,
 㨷,jìn,wipe,wipe,hvm,
 㨸,mà,hit,hit,krh,
@@ -8421,7 +8199,6 @@ character,pinyin,english,expression,code,hsk
 撆,piē,"skim off, cast away",cast-away,frb-nmt,
 撉,dūn,"squat, crouch",squat,bhn,
 撍,zǎn,"hold in the hand, to grasp",hold-hand,klr-ffx,
-撏,xún,"pull out, pluck",pull-out,hmz-nmm,
 撓,náo,disturb; to bother; to upset,disturb,wnm,
 撗,guàng,fill,fill,mmn,
 撘,dā,"to strike, pound",strike,hmx,
@@ -8429,8 +8206,6 @@ character,pinyin,english,expression,code,hsk
 撝,huī,"wave, brandish",wave,vzs,
 撟,jiào,raise the hand,raise-hand,vkc-ffx,
 撢,dǎn,dust,dust,fbm,
-撦,chě,"rip up, tear down",rip-up,szn-nmn,
-撧,juē,break off,break-off,vzn-nnd,
 撪,bèn,arched top of a cart,arch-top-cart,nrd-nnx-bwd,
 撱,wěi,"shorten, to clip",clip,tbf,
 撴,dūn,jolt,jolt,vcm,
@@ -8438,21 +8213,17 @@ character,pinyin,english,expression,code,hsk
 擆,zhuó,put; to place; to plant,put,mxm,
 㩃,qiān,"take or capture , to gather or to collect",take-capture,mzr-hns,
 㩄,shāi,strike,strike,hmx,
-㩅,cau1,to draw out,draw-out,zcb-nmm,
 㩇,huò,"thumb, to split",thumb,fln,
 㩉,dá,"to take a rubbing of an inscription on stone, etc., to",to,cfw,
 㩋,xiāo,beat,beat,mmk,
 㩌,fèi,strike,strike,hmx,
-㩍,cè,back up,back-up,nmd-nmn,
 㩎,yè,to press with a finger,press-finger,scd-fcx,
 㩐,dèn,"move, shake",move,klw,
 撽,qiào,"strike, attack",strike,hmx,
 撾,zhuā,beat; to strike,beat,mmk,
 擀,gǎn,roll flat,roll-flat,vxn-nkl,
-擃,nǎng,ward off,ward-off,szk-nnd,
 擄,lǔ,capture; to seize,capture,hns,
 擉,chuò,pierce,pierce,clb,
-擏,qíng,"to guard against, take precautions",guard-against,stb-cfr,
 擓,kuǎi,scratch,scratch,swk,
 擕,xié,lead by the hand,lead-hand,vtf-ffx,
 擖,kā,scrape,scrape,vlb,
@@ -8463,7 +8234,6 @@ character,pinyin,english,expression,code,hsk
 擝,mēng,to pull,pull,hmz,
 㩓,huǐ,wound,wound,bfr,
 㩔,tún,"a tool to make a bow, to beat",tool-make-bow,mtd-mzz-bwn,
-㩖,qiáng,back up,back-up,nmd-nmn,
 㩗,xí,"to lead by the hand, to conduct to",lead-hand,vtf-ffx,
 擡,tái,"carry, raise, lift",carry,hmd,
 擣,dǎo,stir,stir,slh,
@@ -8471,7 +8241,6 @@ character,pinyin,english,expression,code,hsk
 擧,jǔ,"raise, lift up",raise,vkc,
 擩,rǔ,"stain, to dye",stain,vht,
 擪,yè,press,press,scd,
-擫,yè,tuck,edge-fold-in,mkd-xvt-nmh,
 擭,wò,"trap catch animals, snare",trap-catch-animal,tmc-vkd-nnt,
 擯,bìn,"exclude, expel, reject",exclude,smb,
 擰,nǐng,pinch,pinch,slm,
@@ -8479,11 +8248,9 @@ character,pinyin,english,expression,code,hsk
 㩛,tuán,"to roll round with the hand, to rely on, to take or",roll-round-hand,vxn-nkm-ffx,
 㩜,lǎn,monopolize; seize; to take into one's arms; to take on,monopoly-make,swl-mzz,
 㩝,háo,compare,compare,vhx,
-㩞,cì,to back up,back-up,nmd-nmn,
 擥,lan3,"drive away, expel, oust",drive-away,hmf-nmt,
 擳,zit1,tickle,tickle,sbd,
 擵,mó,"touch, feel with the hand",touch,vzk,
-擷,jié,"pick up, gather up",pick-up,hxl-nmn,
 擸,liè,"hold, to grasp",hold,klr,
 擻,sòu,"shake, tremble, quake",shake,fnw,
 擽,lüè,"grasp, take hold of",grasp,hxf,
@@ -8511,7 +8278,6 @@ character,pinyin,english,expression,code,hsk
 攓,qiān,seize,seize,cwz,
 攖,yīng,"oppose, offend, run counter to",oppose,kst,
 攙,chān,stab; to insert,stab,xth,
-㩮,qián,lift up or off,lift-up-off,hnm-nmn-nnd,
 㩯,pó,to move,move,klw,
 㩰,jiǎo,stab,stab,xth,
 攛,cuān,hurry,hurry,swb,
@@ -8520,8 +8286,6 @@ character,pinyin,english,expression,code,hsk
 㩲,kǔn,"a fist, to clasp",clasp,tbs,
 㩳,sǒng,push,push,hmc,
 㩴,jú,"seize, as a bird of prey, to seize and carry off, to",seize,cwz,
-攟,jùn,"pick up, collect",pick-up,hxl-nmn,
-攦,lì,snap something off; to break something,snap-off,hfm-nnd,
 攧,diān,fall,fall,xxr,
 攩,dǎng,"obstruct, impede",block,bvc,
 㩵,è,beat,beat,mmk,
@@ -8557,7 +8321,6 @@ character,pinyin,english,expression,code,hsk
 敚,duó,"take by force, rob",take-force,mzr-mhh,
 㪋,hàn,to resist,resist,cdm,
 㪍,bó,"suddenly, to change, as the countenance, a kind of",sudden-manner,nlv-mnc,
-敜,niè,fill up,fill-up,mmn-nmn,
 敠,duō,weigh,weigh,cbc,
 敡,yì,rebuke,again,mzc,
 敥,yàn,scatter or disperse something by hand,scatter-hand,vhd-ffx,
@@ -8594,7 +8357,6 @@ character,pinyin,english,expression,code,hsk
 㪦,yìn,beat,beat,mmk,
 敽,jiǎo,bind,bind,hzf,
 敾,shàn,rule,rule,mfb,
-敿,jiao3,tie up,tie-up,bcr-nmn,
 㪧,xī,beat,beat,mmk,
 㪨,shàn,mend,mend,txz,
 㪩,sù,strike,strike,hmx,
@@ -8621,12 +8383,10 @@ character,pinyin,english,expression,code,hsk
 斠,jiào,measure,measure,mtv,
 㪹,lǒu,rob,rob,zzs,
 斢,tiǎo,to exchange,exchange,chr,
-㪺,jū,bale out,large-bundle-out,nzc-frl-nmm,
 斨,qiāng,axe,axe,bwz,
 㪼,kě,pull,pull,hmz,
 㪾,luò,cut the flesh from the bone,cut-flesh-bone,nml-fzv-ndf,
 㪿,zhé,break,break,vzn,
-斮,cuò,cut off,cut-off,nml-nnd,
 斱,zhuó,hack; to chop,chop,csk,
 斲,zhuó,"cut, chop, hack",cut,nml,
 㫁,duàn,"to cut apart, to sever, to break",cut-apart,nml-nnk,
@@ -8648,7 +8408,6 @@ character,pinyin,english,expression,code,hsk
 旜,zhān,flag,flag,tvx,
 旞,suì,"in ancient times, referring to multicolored feathers",ancient-time,dhm-mtk,
 旣,jì,already,already,cxz,
-㫐,yǎo,distant and indistinguishable,far-oriented-not,nsn-mvf-cxk,
 㫑,zhǐ,purpose,purpose,hxx,
 旲,tái,daylight; sunlight,day-light,xxc-nms,
 旴,xū,dawn,dawn,xwm,
@@ -8672,7 +8431,6 @@ character,pinyin,english,expression,code,hsk
 㫘,mì,"disappeared, not supported by, to avoid, unable to see",not-support,cxk-krk,
 㫙,fú,sun,sun,zcr,
 㫚,hū,"early morning, daylight",early-morning,dmh-xld,
-昜,yáng,"open out, to expand",open-out,nnb-nmm,
 昝,zǎn,"a dual pronoun, I, you and me, we two",i,dld,
 昞,bǐng,"bright, luminous",bright,nbr,
 昡,xuàn,long day,long-day,nbb-xxc,
@@ -8800,10 +8558,8 @@ character,pinyin,english,expression,code,hsk
 㬧,bó,"a collar, the neck, to connect collars to the clothes",connect-collar-garment,ccc-tbz-tnf,
 曡,dié,"repeat, duplicate",repeat,mbc,
 㬩,huì,"a tiny star, numerous stars",tiny-star,dtf-nhw,
-㬪,dié,"to fold up, to repeat, to duplicate",fold-up,xvt-nmn,
 曣,yàn,fair weather,fair-weather,nkw-nlw,
 曤,huò,bright; light; brilliant,bright,nbr,
-曧,róng,sun being directly overhead; midday,sun-direct-over,zcr-dmn-ndm,
 曨,lóng,"vague, dim",vague,bfn,
 㬫,yàn,"clear sky, a fine day",clear-sky,nnn-zls,
 曩,nǎng,"in ancient times, of old, former",ancient-time,dhm-mtk,
@@ -8823,7 +8579,6 @@ character,pinyin,english,expression,code,hsk
 㬲,tiān,increase,increase,crm,
 朌,fén,"distribute, large head",large-head,nzc-fff,
 㬳,wǔ,light,light,nms,
-朎,líng,raise up,raise-up,vkc-nmn,
 朏,fěi,light of crescent moon,light-crescent-moon,nms-dfc-zlt,
 朓,tiǎo,sacrifice,sacrifice,hsw,
 㬴,hǒng,moon is dimmed,moon-dim,zlt-dzh,
@@ -8939,7 +8694,6 @@ character,pinyin,english,expression,code,hsk
 梂,qiú,acorn cup,acorn-cup,xnk-blh,
 梄,yǒu,a soft wood,soft-wood,nkf-fdk,
 梈,pēng,wooden crossbow,wood-material-cross,fdk-mvz-nck,
-梊,dì,squeeze out of,squeeze-out,hbk-nmm,
 梍,zào,tree name,tree-name,xmb-mvm,
 梎,āo,"sickle handle, branch",branch,frw,
 梖,bèi,a palm-tree,palm-tree,fxv-xmb,
@@ -9107,7 +8861,7 @@ character,pinyin,english,expression,code,hsk
 樾,yuè,shade of trees,shade-tree,sxk-xmb,
 橁,chūn,tree,tree,xmb,
 橃,fa2,large boat,large-boat,nzc-bxs,
-橆,wǔ,"without, apart from, none",with-out,cfl-nmm,
+橆,wǔ,"without, apart from, none",no,ddd,
 橎,fán,a kind of tree,kind-tree,nmf-xmb,
 橑,liáo,beam; rafter,beam,knm,
 橒,yún,wood streaks,wood-streak,fdk-vbw,
@@ -9139,7 +8893,6 @@ character,pinyin,english,expression,code,hsk
 㯭,lǔ,"a lookout turret on a city wall, moveable wooden tower",move-able-tower,klw-mzn-tlb,
 㯯,gòng,"small cup, chest",small-cup,nbt-blh,
 㯰,zhé,to plant,plant,bvh,
-㯱,pāo,"an enlarged bag, to wrap up, a parcel",wrap-up,bwm-nmn,
 㯲,jìn,a wooden framework,wood-material-work,fdk-mvz-kll,
 檲,tuán,big tree,big-tree,ntl-xmb,
 檴,huò,tree,tree,xmb,
@@ -9192,7 +8945,6 @@ character,pinyin,english,expression,code,hsk
 欦,qiān,wear a smile,wear-smile,scm-kds,
 㰟,jì,hope,hope,xbf,
 㰢,kēng,cough,cough,fvc,
-欨,xū,blow or breathe upon,blow-breath-on,hdh-hmm-ndt,
 㰣,zī,vomit,vomit,ftr,
 㰥,xì,laugh,laugh,knd,
 㰦,qù,breath with mouth open,breath-mouth-open,hmm-ffl-nnb,
@@ -9206,7 +8958,6 @@ character,pinyin,english,expression,code,hsk
 欹,qī,fierce dog,fierce-dog,dcz-vrf,
 欻,xū,"sudden, abrupt, quick",sudden,nlv,
 欼,chǐ,drink,drink,ztn,
-㰲,yū,"blow off, to blow",blow-off,hdh-nnd,
 㰴,pǒu,to grate on the ear,grate-ear,ttf-fvm,
 㰵,zú,"suck, to drink, to swallow",suck,hbh,
 㰶,yǒu,"wrinkle the nose with sorrowful , to vomit",wrinkle-nose-full,xvl-fzw-mvc,
@@ -9288,7 +9039,6 @@ character,pinyin,english,expression,code,hsk
 㱵,fèn,"die, to open, as an ulcer or sore",die,tbr,
 㱶,péng,"a swollen corpse, swell",swell,ntc,
 㱸,bì,exhaust,exhaust,fkc,
-殱,jiān,"annihilate, wipe out, kill off",wipe-out,hvm-nmm,
 㱹,lì,die from disease,die-disease,tbr-mhs,
 㱻,luò,"diseases of dumb creatures, diseases of animals, illness",disease-dumb-creature,mhs-dzr-wsx,
 殳,shū,name of old weapon,name-old-weapon,mvm-bnh-bvl,
@@ -9299,11 +9049,9 @@ character,pinyin,english,expression,code,hsk
 殸,qìng,stone chimes,stone-chime,ndk-tfd,
 殻,qiao4,"casing, shell, husk, hull, skin",case,vzd,
 㲀,zhēn,beat,beat,mmk,
-殽,xiáo,"mixed up, confused",mix-up,ztb-nmn,
 㲁,kōng,beat,beat,mmk,
 㲂,chéng,"push, unceremoniously",push,hmc,
 㲃,jiù,"smooth and curved, to strike or beat heavily",smooth-curve,nvv-xvs,
-毄,jí,hit against; to collide with; to strike,hit-against,krh-cfr,
 㲅,jì,"bind, to exhaust",bind,hzf,
 毈,duàn,infertile eggs,not-egg,cxk-zmm,
 㲆,líng,noise,noise,vvr,
@@ -9315,7 +9063,6 @@ character,pinyin,english,expression,code,hsk
 毌,guàn,old form of 貫,old-form,bnh-tll,
 毎,měi,every,every,dxr,
 毑,jiě,"grandmother, older woman",old-mother,bnh-skv,
-毖,bì,"guard against, take care",guard-against,stb-cfr,
 毘,pí,"help, assist",help,krn,
 㲋,chuò,a kind of animals,kind-animal,nmf-nnt,
 毚,chán,cunning,cunning,dvd,
@@ -9402,10 +9149,8 @@ character,pinyin,english,expression,code,hsk
 沲,tuó,float,float,xwl,
 沷,fā,remove evil,remove-evil,vtw-ncc,
 泂,jiǒng,clear and deep,clear-deep,nnn-nts,
-泏,zhú,exude; to seep; to trickle out; to squeeze out,squeeze-out,hbk-nmm,
 泖,mǎo,still waters,still-water,nss-fnz,
 泙,píng,roar,roar,vln,
-泝,sù,go upstream,go-up,ndh-nmn,
 泠,líng,"nice and cool, mild and comfortable",nice-cool,nvd-ncb,
 泩,shēng,rising of water,rise-water,vzz-fnz,
 泫,xuàn,weep,weep,flh,
@@ -9414,7 +9159,6 @@ character,pinyin,english,expression,code,hsk
 㳍,bù,a place in ancient times,place-ancient-time,mtt-dhm-mtk,
 㳏,shì,a river in ancient times,river-ancient-time,zws-dhm-mtk,
 㳐,zhá,"flowing of the water, sound of the flowing water",flow-water,vvl-fnz,
-㳑,yì,to flow over,flow-over,vvl-ndm,
 㳒,biàn,"statutes, laws, regulations, a rule, legal standard,",law,msl,
 㳔,duì,soak or be soaked,soak,whs,
 㳕,lán,"water in which rice has been washed, a great wave",great-wave,nbv-vzs,
@@ -9423,7 +9167,6 @@ character,pinyin,english,expression,code,hsk
 洊,jiàn,flowing water,flow-water,vvl-fnz,
 洎,jì,until,until,czt,
 洏,ér,tears,tear,fzh,
-洔,zhǐ,"block up, obstruct",block-up,bvc-nmn,
 洕,yìn,small quantity of water,small-quantity-water,nbt-wfn-fnz,
 洝,àn,hot or warm water,hot-warm-water,dnb-nsz-fnz,
 洟,tì,"snivel, mucus from nose",wet-body-nose,nvl-ffk-fzw,
@@ -9478,11 +9221,8 @@ character,pinyin,english,expression,code,hsk
 涹,wō,soak for a long time,soak-long-time,whs-nbb-mtk,
 涺,jū,name of a river,name-river,mvm-zws,
 涻,shè,name of a river,name-river,mvm-zws,
-涾,tà,boil over,boil-over,scf-ndm,
 淂,dé,name of a river.,name-river,mvm-zws,
-淈,gǔ,stir up; to muddy; to agitate; to disturb,stir-up,slh-nmn,
 淉,guǒ,name of a river,name-river,mvm-zws,
-淍,zhōu,"circle around, to encircle, to surround",circle-around,xvh-czw,
 淎,pěng,name of a river,name-river,mvm-zws,
 淏,hào,clear,clear,nnn,
 淐,chāng,name of an ancient river,name-ancient-river,mvm-dhm-zws,
@@ -9497,7 +9237,6 @@ character,pinyin,english,expression,code,hsk
 渌,lù,strain,strain,csr,
 渒,pài,name of an ancient river,name-ancient-river,mvm-dhm-zws,
 渓,xī,"mountain stream, creek",mountain-stream,zwk-zcz,
-渕,yuān,"surge up, bubble up, gush forth",surge-up,vlx-nmn,
 渖,shěn,juice,juice,ztv,
 湴,bàn,"mud, mire",mud,ftz,
 㳴,mì,mud,mud,ftz,
@@ -9653,7 +9392,6 @@ character,pinyin,english,expression,code,hsk
 潗,jí,friendly,friend-like,sbf-mvb,
 潚,xiāo,deep and clear,deep-clear,nts-nnn,
 潝,xī,agree,agree,trf,
-潠,xùn,blow out,blow-out,hdh-nmm,
 潣,mǐn,water flowing,water-flow,fnz-vvl,
 潥,sù,name of a river,name-river,mvm-zws,
 潨,cóng,gather,gather,bxb,
@@ -9663,7 +9401,6 @@ character,pinyin,english,expression,code,hsk
 潷,bì,drain,drain,hbw,
 潸,shān,weep,weep,flh,
 潻,shǔ,name of a river,name-river,mvm-zws,
-潽,pū,boil over,boil-over,scf-ndm,
 潾,lín,clear water,clear-water,nnn-fnz,
 澂,chéng,clear and still water,clear-still-water,nnn-nss-fnz,
 澃,jiǒng,clear,clear,nnn,
@@ -9707,7 +9444,6 @@ character,pinyin,english,expression,code,hsk
 濇,sè,grating,grate-progress,ttf-mzh,
 濈,jí,many,many,nfw,
 濋,chǔ,name of an ancient river,name-ancient-river,mvm-dhm-zws,
-濌,tà,"pile up, to heap up",pile-up,frd-nmn,
 濍,sōng,sound of water,sound-water,mhw-fnz,
 濖,shù,ditch; drain; narrow waterway,ditch,tnk,
 㵝,yì,"moving, as in ripples",move-progress,klw-mzh,
@@ -9726,9 +9462,8 @@ character,pinyin,english,expression,code,hsk
 濔,mǐ,many,many,nfw,
 濗,mì,shallow water,shallow-water,bkm-fnz,
 濢,cuì,juice stain,juice-stain,ztv-vht,
-濣,wò,water intake,water-not,fnz-cxk,
+濣,wò,water intake,not-water,cxk-fnz,
 濧,duì,soak; to macerate; to dip; to immerse,soak,whs,
-濩,huò,"pour down, cascade down",pour-down,wdk-nmk,
 濪,qìng,"cold, chilly",cold,nfb,
 濬,jùn,"dredge, dig",dig,xrx,
 濶,kuò,"broad, ample, wide",wide,nhb,
@@ -9746,9 +9481,7 @@ character,pinyin,english,expression,code,hsk
 㵹,huán,waves,wave,vzs,
 濺,jiàn,splash; to splatter,splash,vlf,
 瀁,yǎng,ripples,ripple,vlm,
-瀄,jié,squeeze out,squeeze-out,hbk-nmm,
 瀈,huī,shoulder,shoulder,fwc,
-瀊,pán,water swirling around,water-swirl-around,fnz-xxf-czw,
 瀋,shěn,liquid; juice,liquid,nnm,
 瀌,biāo,plenty,abundant,dkd,
 瀏,liú,clear; deep,clear,nnn,
@@ -9793,7 +9526,6 @@ character,pinyin,english,expression,code,hsk
 㶔,bèi,"swift and torrential, name of a stream",name-stream,mvm-zcz,
 㶕,jiǎn,wash rice,wash-rice,tmr-zsr,
 㶖,shù,rapid,fast,ndb,
-㶗,fàn,well up,well-up,nbl-nmn,
 㶘,diàn,full of water,full-water,mvc-fnz,
 灒,zan4,"spatter, to splash, to scatter",splash,vlf,
 灔,yàn,"waves, billows",wave,vzs,
@@ -9817,7 +9549,6 @@ character,pinyin,english,expression,code,hsk
 㶣,chán,burn,burn,sxb,
 㶤,chǎo,to fry,fry,sht,
 炁,qì,"breath, air, steam, gas. weather. used in Taoist charms",breath,hmm,
-炂,zhōng,heat up,heat-up,chh-nmn,
 炃,fén,burning brightly,burn-progress-manner,sxb-mzh-mnc,
 炋,pī,fire; flame,fire,vzb,
 炍,pàn,bright; shining,bright,nbr,
@@ -9832,7 +9563,6 @@ character,pinyin,english,expression,code,hsk
 炠,xiá,to cook in boiling water,cook-boil-water,sbw-scf-fnz,
 炢,zhú,produce smoke,produce-smoke,zkz-csl,
 炣,kě,fire; flame,fire,vzb,
-炤,zhào,"illumine, light up",light-up,nms-nmn,
 炥,fú,firey; flaming,flame-progress,whf-mzh,
 炦,bá,steam,steam,fsw,
 炧,xiè,ashes,ash,fbs,
@@ -9934,7 +9664,6 @@ character,pinyin,english,expression,code,hsk
 㷒,yú,cook meals,cook-meal,sbw-ztd,
 㷔,yàn,flame,flame,whf,
 㷕,qiú,hearing sound,hear-sound,wts-mhw,
-㷖,zhào,to shine upon,shine-up-on,vtl-nmn-ndt,
 㷘,tái,coal,coal,fdz,
 㷙,,"to fry in fat or oil, to cook",fry-fat-oil,sht-ntn-fdm,
 㷛,,"boil, cook",boil,scf,
@@ -9970,7 +9699,6 @@ character,pinyin,english,expression,code,hsk
 㷬,mò,fire,fire,vzb,
 㷮,zāo,"scorched or burned wood, to burn",burn,sxb,
 㷰,chī,flames,flame,whf,
-熸,jiān,put out,put-out,mxm-nmm,
 熺,xī,"dim light, glimmer",dim-light,dzh-nms,
 熻,xī,heat,heat,chh,
 熼,yì,flame; blaze,flame,whf,
@@ -9984,7 +9712,6 @@ character,pinyin,english,expression,code,hsk
 燉,dùn,heat with fire,heat-fire,chh-vzb,
 燋,jiāo,"scorch, burn, scald",burn,sxb,
 燏,yù,blaze,blaze,whz,
-燖,xún,warm up,warm-up,nsz-nmn,
 燘,měi,well cooked,well-cook,nbl-sbw,
 燚,yì,blaze,blaze,whz,
 燝,jing,personal name,person-oriented-name,wsk-mvf-mvm,
@@ -10003,13 +9730,11 @@ character,pinyin,english,expression,code,hsk
 燣,lán,disappointed,disappoint,wml,
 燨,xī,fire,fire,vzb,
 燩,què,baked dry,bake-dry,ctx-dmt,
-燬,huǐ,burn down,burn-down,sxb-nmk,
 燱,yì,personal name,person-oriented-name,wsk-mvf-mvm,
 燷,lán,disappointed,disappoint,wml,
 㷾,jué,blaze of fire,blaze-fire,whz-vzb,
 㷿,xiān,flame,flame,whf,
 㸁,hǎn,dry,dry,dmt,
-燸,rú,warm up; to burn,warm-up,nsz-nmn,
 燺,hè,dry at the fire to roast,dry-fire-roast,dmt-vzb-ddr,
 燻,xūn,"smoke, fog, vapor",smoke,csl,
 燿,yào,"shine, dazzle",shine,vtl,
@@ -10089,7 +9814,6 @@ character,pinyin,english,expression,code,hsk
 牿,gù,"shed, pen",shed,nxb,
 㸹,liè,"cattle with white stripe on the back, variegated",spot-color,xlv-nmx,
 㸻,sì,a kind of cattle,kind-cattle,nmf-znc,
-㸾,rèn,to filled up,fill-up,mmn-nmn,
 犂,lí,plow,plow,tct,
 犃,pǒu,male,male,mhz,
 犆,zhí,special,special,nlf,
@@ -10099,12 +9823,11 @@ character,pinyin,english,expression,code,hsk
 㹂,qiǎn,"untamed and indocility cattle, huge",big,ntl,
 㹃,fèi,"two brindled cows to plough face to each other, to",to,cfw,
 犌,jiā,powerful cattle,power-full-cattle,vts-mvc-znc,
-犐,kē,cattle without horns,cattle-with-horn,znc-cfl-bxv,
+犐,kē,cattle without horns,cattle-no-horn,znc-ddd-bxv,
 犑,jú,a kind of cattle,kind-cattle,nmf-znc,
 㹅,zǒng,all,all,nvr,
 㹇,hé,"a kind of cattle, castrated bull",kind-cattle,nmf-znc,
 犔,xì,illness of cattle,sick-state-cattle,nbw-mbk-znc,
-犕,bèi,master over; to dominate,master-over,nws-ndm,
 㹄,jì,a kind of cattle,kind-cattle,nmf-znc,
 㹊,yuè,a cattle of white color,cattle-white-color,znc-nll-nmx,
 犚,wèi,cattle with black ears,cattle-black-ear,znc-nxc-fvm,
@@ -10124,7 +9847,6 @@ character,pinyin,english,expression,code,hsk
 犨,chōu,panting of cow,pant-cow,vwc-zdm,
 㹛,ráo,"a tame, gentle and yielding cow",gentle-yield-cow,nfv-hkb-zdm,
 犭,quǎn,dog,dog,vrf,
-犮,bá,pull up,pull-up,hmz-nmn,
 犱,jǐ,a kind of animal,kind-animal,nmf-nnt,
 犲,chái,wolf,wolf,ztm,
 犺,kàng,animal,animal,nnt,
@@ -10384,7 +10106,6 @@ character,pinyin,english,expression,code,hsk
 㼄,,"pearls, jade, etc. which are not quite circular",pearl,fdw,
 瓌,guī,"extraordinary, fabulous",extra,dch,
 瓎,là,a kind of jade,kind-green-gem,nmf-dnm-tts,
-㼇,qióng,fine jade or agate,fine-green-not,nfs-dnm-cxk,
 瓖,xiāng,inlay,not,cxk,
 瓘,guàn,jade,green-gem,dnm-tts,
 瓙,dào,jade,green-gem,dnm-tts,
@@ -10415,14 +10136,13 @@ character,pinyin,english,expression,code,hsk
 㼩,chéng,"concave channels of tiling, a long-necked jar, utensil",long-neck-jar,nbb-fwt-blf,
 甀,zhuì,jar,jar,blf,
 甁,píng,jug,jug,ttl,
-㼭,diàn,"to steady by putting something underneath, to shore up",shore-up,zlh-nmn,
 㼱,ruǎn,"manage or regulate the leather material, soft, hunting",soft,nkf,
 甃,zhòu,brick wall of a well,brick-wall-well,tbb-bxh-nbl,
 㼲,liè,"sound of broken tiles, thin tiles",sound-break-tile,mhw-vzn-thx,
 㼴,ǒu,an earthen vessel,earth-material-vessel,zcs-mvz-fvk,
 㼵,dì,a small basin,small-basin,nbt-tsh,
 甇,yīng,jar,jar,blf,
-甋,dì,a jar without ears,jar-with-ear,blf-cfl-fvm,
+甋,dì,a jar without ears,jar-no-ear,blf-ddd-fvm,
 甎,zhuān,"brick, square tile, slab",brick,tbb,
 㼾,lù,bricks,brick,tbb,
 甑,zèng,"boiler for steaming rice, pot",pot,bzv,
@@ -10530,7 +10250,6 @@ character,pinyin,english,expression,code,hsk
 㾗,liàng,eye disease,eye-disease,fvf-mhs,
 㾙,xìn,"Erysipelas, sloughing of an ulcer, painful",pain-full,szc-mvc,
 㾛,qǐn,ugly,ugly,bsc,
-㾝,chè,to leak out,leak-out,zlb-nmm,
 㾞,yóu,illness,sick-state,nbw-mbk,
 㾟,bù,relapse,relapse,hss,
 㾡,què,ulcer,open-inside-wound,nnb-nbz-bfr,
@@ -10648,7 +10367,6 @@ character,pinyin,english,expression,code,hsk
 㿽,xī,a small bowl,small-bowl,nbt-bln,
 盉,hé,compound,compound,nkc,
 盌,wǎn,"bowl, basin, cup",bowl,bln,
-盍,hé,what? why not?,what-why-not,czs-wvl-cxk,
 㿾,zhù,vessel,vessel,fvk,
 㿿,yǎ,wine cups,wine-cup,zhd-blh,
 䀀,fàn,cups,cup,blh,
@@ -10672,19 +10390,17 @@ character,pinyin,english,expression,code,hsk
 眅,pān,inlay,not,cxk,
 眆,fǎng,indistinct,not,cxk,
 県,xiàn,"county, district, subdivision",region-part,xrt-mkm,
-䀖,tiān,look up to,look-up,vth-nmn,
 䀗,jué,"look askance at, to dislike, a kind of eye disease ,",not,cxk,
 䀙,qì,"look at, to examine",examine,hcc,
 䀜,gǔ,down,down,nmk,
 眎,shì,"look at, inspect, observe, see",inspect,wkd,
 眕,zhěn,restraint,restraint,hsx,
-眗,jū,look around,look-around,vth-czw,
 眚,shěng,disease of the eyes,disease-eye,mhs-fvf,
 眛,mèi,"dim, dark, obscure",dim,dzh,
-眝,zhù,gaze afar; to look off into the distance,gaze-not,hbm-cxk,
+眝,zhù,gaze afar; to look off into the distance,not-gaze,cxk-hbm,
 眞,zhēn,"real, actual, true, genuine",real,nbm,
 眡,shì,blurred sight,blur-see-ability,hrt-xlx-mkl,
-眢,yuān,eyes without brightness,eye-with-nature,fvf-cfl-mkz,
+眢,yuān,eyes without brightness,eye-no-nature,fvf-ddd-mkz,
 眣,dié,prominent eyes,prominent-eye,bbk-fvf,
 䀟,fán,sight blurred,see-ability-blur,xlx-mkl-hrt,
 䀠,jù,timid look of a bird,timid-look-bird,nvz-vth-vrt,
@@ -10709,7 +10425,6 @@ character,pinyin,english,expression,code,hsk
 䀰,gǔ,"open eyes, big eyes, to move one's eyes",open-eye,nnb-fvf,
 䀱,fēng,examine,examine,hcc,
 䀲,mù,diseases in the eyes,disease-eye,mhs-fvf,
-䀳,ài,"not to look straight forward, the pupil of the eyes not",pupil-eye-not,svw-fvf-cxk,
 䀴,yǐng,look straight,look-straight,vth-nhl,
 䀵,shùn,to blink,blink,hbz,
 䀷,jié,have quick glance,have-fast-glance,stt-ndb-hnl,
@@ -10719,7 +10434,6 @@ character,pinyin,english,expression,code,hsk
 䀾,dǔ,many,many,nfw,
 睔,gùn,"large, round eyes",large,nzc,
 睘,qióng,round,round,nkm,
-睤,bì,"look around, look askance",look-around,vth-czw,
 睧,hūn,dull vision,dull-vision,dzl-hcn,
 睩,lù,stare,stare,htw,
 䁂,xiàn,big eyes,big-eye,ntl-fvf,
@@ -10735,7 +10449,6 @@ character,pinyin,english,expression,code,hsk
 瞁,xù,looking in surprise,look-surprise,vth-xts,
 瞂,fá,small shield,small-shield,nbt-bxc,
 瞆,kuì,dim,dim,dzh,
-䁊,wò,"dark and deep eyed, to look down, to block, to stuff,",look-down,vth-nmk,
 䁋,xiè,"with one eye closed, to close the eyes",one-eye-close,mdn-fvf-nnc,
 䁍,qià,"blind, hollow-eyed, to look at",blind,nrh,
 䁎,chéng,"make a close inspection, secretion of the eye, to look",look,vth,
@@ -10751,7 +10464,6 @@ character,pinyin,english,expression,code,hsk
 䁜,huàng,"big eyes, a kind of eye disease",big-eye,ntl-fvf,
 䁞,shěng,"a province, to examine",examine,hcc,
 䁟,chá,wrong,wrong,nbn,
-䁠,lián,hang down,hang-down,smf-nmk,
 瞙,mò,blind,blind,nrh,
 瞜,lōu,glance,glance,hnl,
 䁣,chuán,wink,wink,xls,
@@ -10775,7 +10487,7 @@ character,pinyin,english,expression,code,hsk
 矁,chǒu,see,see,xlx,
 䁴,zhǎn,"keep on looking, change the facial expression",keep-look,zfv-vth,
 䁵,biǎn,"newborn baby with the eyelids closed, big eyes, to",big-eye,ntl-fvf,
-䁶,jī,"look at something without winking, bright",look-with-wink,vth-cfl-xls,
+䁶,jī,"look at something without winking, bright",look-no-wink,vth-ddd-xls,
 䁷,jué,"bright eyes, angry look",bright-eye,nbr-fvf,
 矈,mián,"dense, detailed, fine",dense,dvl,
 䁻,shuò,"pretty eyes, to have a casual and short glance",pretty-eye,nvk-fvf,
@@ -10845,7 +10557,6 @@ character,pinyin,english,expression,code,hsk
 硟,chàn,to slip,slip,hbb,
 硰,shā,shark,shark,znm,
 䂰,là,rocks,rock,zck,
-䂱,ruì,wear out,wear-out,scm-nmm,
 䂴,yán,to rub,rub,hwb,
 䂵,gōng,"sound of bumping or striking, arched bridge",sound-bump-progress,mhw-sxz-mzh,
 硸,nüè,thick-lipped,thick-lip,dts-fzx,
@@ -10868,14 +10579,12 @@ character,pinyin,english,expression,code,hsk
 䃉,mín,a stone resembling jade,stone-resembling-gem,ndk-mvt-tts,
 䃊,jǔ,rub,rub,hwb,
 䃌,zhēn,"rocky mountain, used in naming a place",name-place,mvm-mtt,
-䃍,zhào,to fall down,fall-down,xxr-nmk,
 䃏,xīng,a kind of rock,kind-rock,nmf-zck,
 碻,què,solid,solid,nhx,
 碽,gōng,sound of bumping or striking,sound-bump-progress,mhw-sxz-mzh,
 磈,wěi,an uneven rock,not-rock,cxk-zck,
 磌,tián,rumbling sound,rumble-sound,vld-mhw,
 磎,xī,"mountain stream, creek",mountain-stream,zwk-zcz,
-磒,yǔn,fall from or into,fall-in-to,xxr-nmh-cfw,
 磓,duī,throw,throw,hml,
 磔,zhé,"dismember, tear apart",not,cxk,
 磖,lá,a large stone,large-stone,nzc-ndk,
@@ -11097,8 +10806,6 @@ character,pinyin,english,expression,code,hsk
 穵,wā,deep hollow,deep-hollow,nts-nwb,
 䆒,jiù,to examine,examine,hcc,
 穽,jǐng,hole,hole,zcn,
-䆔,chōng,pierce through,pierce-through,clb-ndz,
-䆕,yuè,pierce through,pierce-through,clb-ndz,
 䆖,hóng,"a big house, great",big-house,ntl-bvs,
 窉,bǐng,"to hide things, to conceal",hide-thing,fbd-mhf,
 窊,wā,"pit, vault",pit,zwh,
@@ -11108,14 +10815,11 @@ character,pinyin,english,expression,code,hsk
 䆘,yā,"acupuncture, narrow and protrude, a torture device in",torture-device,xhm-bvf,
 窓,chuāng,window,window,thw,
 窔,yào,corner,corner,xlr,
-䆚,tóng,go through,go-through,ndh-ndz,
 䆜,yòu,empty,empty,dmf,
 䆞,yǎo,deep and dark,deep-dark,nts-nrl,
 䆟,kè,corresponding,correspond-progress,cdx-mzh,
 䆠,huàn,a government official,nation-rule-official,vmn-mfb-nwc,
 䆢,yuè,penetrate,penetrate,cln,
-䆤,,to pierce through,pierce-through,clb-ndz,
-䆥,,to pierce through,pierce-through,clb-ndz,
 窞,dàn,pit,pit,zwh,
 䆦,shèn,deep,deep,nts,
 䆩,míng,dark,dark,nrl,
@@ -11123,7 +10827,6 @@ character,pinyin,english,expression,code,hsk
 窭,jù,"poor, impoverished",poor,mzm,
 䆪,hōng,color of the light,color-light,nmx-nms,
 䆫,chuāng,window,window,thw,
-䆬,yǔn,to fall down,fall-down,xxr-nmk,
 䆭,xuān,cave,cave,zwl,
 䆮,jìn,to dip,dip,xvv,
 窶,lóu,poor; impoverished,poor,mzm,
@@ -11170,7 +10873,6 @@ character,pinyin,english,expression,code,hsk
 笓,bì,comb,comb,tbx,
 䇘,hù,tool to collect rope,tool-collect-rope,mtd-ncn-bll,
 䇚,pū,to tap,tap,vxb,
-䇝,,to break off,break-off,vzn-nnd,
 笡,qiè,slanted; sloping; inclined; askew; awry,slant,sdv,
 笯,nú,a bird-cage,bird-cage,vrt-tsl,
 笰,fú,curtain,curtain,tfl,
@@ -11295,7 +10997,6 @@ character,pinyin,english,expression,code,hsk
 糆,miàn,rice fragments,rice-fragment,zsr-zln,
 糇,hóu,"dry goods, dry provisions",dry-goods,dmt-cvz,
 糈,xǔ,sacrificial rice,sacrifice-oriented-rice,hsw-mvf-zsr,
-䊓,shì,paste up,paste-up,fhw-nmn,
 䊔,yíng,polished rice,polish-rice,vvm-zsr,
 䊕,,"well-boiled congee or gruel, thick, rich",thick,dts,
 䊗,huáng,a kind of grain,kind-grain,nmf-zcf,
@@ -11354,9 +11055,7 @@ character,pinyin,english,expression,code,hsk
 䋃,mào,stinging,sting-progress,slk-mzh,
 䋄,wǎng,web,web,zwn,
 纮,hóng,string,string,bxd,
-䌸,juàn,"fine silk fabric of bright white colour, to tie up, a",tie-up,bcr-nmn,
 紩,zhì,stitch,stitch,bcc,
-紬,chōu,draw out; to lead to,draw-out,zcb-nmm,
 紲,xiè,rope; cord,rope,bll,
 紾,zhěn,crooked,crooked,dfl,
 紿,dài,cheat; to deceive; to fool,cheat,xnz,
@@ -11474,8 +11173,6 @@ character,pinyin,english,expression,code,hsk
 缒,zhuì,climb down rope,climb-down-rope,zwb-nmk-bll,
 缗,mín,a fishing-line,fish-line,vrv-flf,
 䌾,nín,"spin and weave, equal",spin-weave,vck-mmx,
-縈,yíng,entangle; to wind around,wind-around,chs-czw,
-縋,zhuì,send down ; to lower,send-down,wnc-nmk,
 縑,jiān,fine silk,fine-silk,nfs-thk,
 縒,cī,twist,twist,vzc,
 縖,xiá,bind; to wrap around,bind,hzf,
@@ -11496,7 +11193,6 @@ character,pinyin,english,expression,code,hsk
 縬,cù,shrink,shrink,shc,
 縯,yǎn,long,long,nbb,
 縰,shǐ,band for the hair,band-hair,flw-ffh,
-縳,zhuàn,"tie up, to wrap",tie-up,bcr-nmn,
 縵,màn,plain silk,plain-silk,bdh-thk,
 縶,zhí,rein; to restrain; to tie up; to control,rein,tkl,
 縺,lián,"tangle, knot, kink, get twisted",mess-knot,scn-frh,
@@ -11533,7 +11229,6 @@ character,pinyin,english,expression,code,hsk
 䌜,niè,sew,sew,cwk,
 䌝,jīn,"silk, a general name of silk fabrics or goods,",silk,thk,
 䌠,jiān,"hold on to one's own views, to keep the mouth shut,",keep-mouth-close,zfv-ffl-nnc,
-䌡,tǐ,wind around,wind-around,chs-czw,
 䌢,líng,"raw, coarse, old, waste cotton or silk, wooly",raw,bbx,
 繾,qiǎn,"attached to, inseparable",not,cxk,
 纁,xūn,light red; pink,light-red,nms-nkh,
@@ -11557,7 +11252,6 @@ character,pinyin,english,expression,code,hsk
 纚,shǐ,bind,bind,hzf,
 䌴,luò,uneven,not,cxk,
 纞,liàn,not stop; to not end,not-stop,cxk-vzt,
-缷,xiè,lay down,lay-down,nmw-nmk,
 缹,fǒu,to cook,cook,sbw,
 䍈,píng,bottle,bottle,blm,
 缾,píng,"jar, bottle",jar,blf,
@@ -11579,7 +11273,6 @@ character,pinyin,english,expression,code,hsk
 罞,máo,net for catching deer,net-catch-deer,nvn-vkd-zmf,
 罠,mín,animal trap,animal-trap,nnt-tmc,
 䍕,dī,net,net,nvn,
-䍗,xuàn,to hang up,hang-up,smf-nmn,
 罣,guà,"hinder, disturb, obstruct",hinder,xht,
 䍘,mí,a general term for nets,general-term-net,dmc-kmx-nvn,
 罦,fú,net,net,nvn,
@@ -11599,7 +11292,6 @@ character,pinyin,english,expression,code,hsk
 䍣,léi,a kind of fish net,kind-fish-net,nmf-vrv-nvn,
 羃,mì,"cover-cloth, cover with cloth",cover-cloth,mkt-bvn,
 羆,pí,brown bear,brown-bear,nrz-vrs,
-䍤,jǐ,strain out; to filter wine; to squeeze juice out of,strain-out,csr-nmm,
 䍥,lì,"smoky, covering",cover-thing,mkt-mhf,
 羍,dá,little lamb,small-lamb,nbt-zdc,
 羏,yáng,kind; virtuous,kind,nmf,
@@ -11641,7 +11333,6 @@ character,pinyin,english,expression,code,hsk
 翏,liù,sound of the wind,sound-wind,mhw-chs,
 䎀,xuè,"flying, to run swiftly",fly-progress,ntf-mzh,
 䎂,bǎo,"colorful feather, a feather decorated arrow",color-full-feather,nmx-mvc-zmv,
-䎃,rǎn,fine down,fine-down,nfs-nmk,
 䎄,xiāo,hairy,hair-full,ffh-mvc,
 䎅,pò,flying,fly-progress,ntf-mzh,
 䎆,liào,flying,fly-progress,ntf-mzh,
@@ -11656,7 +11347,6 @@ character,pinyin,english,expression,code,hsk
 䎍,,"fine and soft hair, feather",fine-soft-hair,nfs-nkf-ffh,
 䎏,hán,young birds flying,young-bird-progress,mhv-vrt-mzh,
 䎐,chǎo,hairy,hair-full,ffh-mvc,
-䎑,lù,"flying over the water surface, flying up",fly-progress-up,ntf-mzh-nmn,
 䎓,tà,flying,fly-progress,ntf-mzh,
 翪,zōng,flutter,flutter,hhf,
 翫,wán,"careless, play",care-less,krb-mvw,
@@ -11697,7 +11387,7 @@ character,pinyin,english,expression,code,hsk
 耴,yì,ear lobe,ear-round-part,fvm-nkm-mkm,
 䎲,zhé,ear lobe,ear-round-part,fvm-nkm-mkm,
 耺,yún,"duty, profession",duty,mfn,
-耼,dān,ears without rim,ear-with-rim,fvm-cfl-xzt,
+耼,dān,ears without rim,ear-no-rim,fvm-ddd-xzt,
 耾,hóng,deafness,deaf-nature,dvv-mkz,
 䎳,wà,lose of the ear,lose-ear,zfc-fvm,
 䎴,gēng,a legendary spirit,legend-oriented-spirit,kct-mvf-sbh,
@@ -11898,7 +11588,6 @@ character,pinyin,english,expression,code,hsk
 䑏,quán,"ugly, a legendary animal",ugly,bsc,
 臤,qiān,hard,hard,nds,
 䑐,zhěn,bright,bright,nbr,
-臦,guàng,go against; to be contrary,go-against,ndh-cfr,
 臧,zāng,"good, right, generous",good,nnv,
 臯,gāo,praise,praise,kmf,
 臱,mián,not see,not-see,cxk-xlx,
@@ -11964,8 +11653,8 @@ character,pinyin,english,expression,code,hsk
 艭,shuāng,boat,boat,bxs,
 䒋,yǎng,air current,air-current,fnx-ncs,
 䒌,mìng,"dark blue color, without color, to close the eyes",dark-blue-color,nrl-nrs-nmx,
-䒍,pǎng,"without color, clear and lucid",with-out-color,cfl-nmm-nmx,
-䒎,mǎng,"without color, clear and lucid",with-out-color,cfl-nmm-nmx,
+䒍,pǎng,"without color, clear and lucid",no-color,ddd-nmx,
+䒎,mǎng,"without color, clear and lucid",no-color,ddd-nmx,
 艶,yàn,"beautiful, sexy, voluptuous",beauty-full,vkt-mvc,
 艷,yàn,"beautiful, sexy, voluptuous",beauty-full,vkt-mvc,
 艸,cǎo,grass,grass,xmh,
@@ -11990,7 +11679,6 @@ character,pinyin,english,expression,code,hsk
 苀,háng,a kind of grass,kind-grass,nmf-xmh,
 苂,yín,small,small,nbt,
 苃,yǒu,a kind of grass,kind-grass,nmf-xmh,
-苅,yì,"cut off, reap, mow",cut-off,nml-nnd,
 䒜,niú,"name of a variety of grass, a kind of herb",kind-herb,nmf-xnr,
 䒞,chén,"name of a variety of grass, hot",hot,dnb,
 䒢,áng,sweet flag,sweet-flag,nhr-tvx,
@@ -12133,7 +11821,6 @@ character,pinyin,english,expression,code,hsk
 蔂,léi,"basket, hod",basket,bww,
 蔃,qiáng,roots of plants,root-plant,xmk-bvh,
 蔆,líng,"water-chestnut, water caltrop",water-chest-nut,fnz-fzf-xmx,
-蔉,gǔn,earth up,earth-up,zcs-nmn,
 蔋,dí,dry,dry,dmt,
 蔖,cuó,a kind of grass,kind-grass,nmf-xmh,
 蔤,mì,lotus shoot,water-flower-shoot,fnz-xmm-xms,
@@ -12229,7 +11916,6 @@ character,pinyin,english,expression,code,hsk
 蘞,lián,"wild vine, vitis pentaphylla",wild-vine,nxf-xdr,
 蘥,yuè,oats,oat,xdt,
 蘫,lán,pickled vegetables,pick-vegetable,hxl-ztw,
-蘯,dàng,toss about,toss-about,htr-nht,
 䕷,mí,a kind of plant,kind-plant,nmf-bvh,
 蘳,huī,yellow flower,yellow-flower,dtw-xmm,
 蘷,kuí,one-legged monster,one-leg-monster,mdn-ffv-skf,
@@ -12398,7 +12084,6 @@ character,pinyin,english,expression,code,hsk
 袲,chǐ,place name,place-name,mtt-mvm,
 袴,kù,pants,pant,vwc,
 袸,jiàn,small belt,small-belt,nbt-tss,
-袺,jié,hold up,hold-up,klr-nmn,
 袽,rú,clothes,garment,tnf,
 裄,xing,sleeve length,sleeve-long-amount,twx-nbb-zfn,
 裈,kūn,"trousers, pants, shorts, drawers",pant,vwc,
@@ -12441,20 +12126,18 @@ character,pinyin,english,expression,code,hsk
 䙎,xié,"sleeves, a piece of string",sleeve,twx,
 䙏,bó,"short sleeves shirt, clothes that have no lining, thin",short-sleeve-shirt,nlk-twx-bwv,
 䙐,kè,"furs and linen garments, thin",fur-linen-garment,fth-txh-tnf,
-䙒,xù,store or save up,store-save-up,bzr-hdc-nmn,
 䙓,bǎi,lower part of a garment,low-more-garment,nzw-nbc-tnf,
 褺,diē,"dirty, ragged",dirt-full,nbf-mvc,
 褽,wèi,cushion,cushion,bwb,
 襃,bāo,"commend, honor, cite",honor,kmm,
 䙖,,"a cloth to carry an infant on the back, to tie",tie,bcr,
 䙙,chí,clothes,garment,tnf,
-䙚,niǎo,"curling up, as smoke, wavering gently",curl-up,xzv-nmn,
 䙜,féng,"legendary mountain deity, to meet",legend-oriented-god,kct-mvf-stn,
 䙝,xiè,"under garments, intimate with, dirty",under-garment,nvx-tnf,
 襇,jiǎn,folds,fold,xvt,
 襉,jiǎn,folds,fold,xvt,
 襋,jí,collar,collar,tbz,
-襌,dān,garment without a lining,garment-with-line,tnf-cfl-flf,
+襌,dān,garment without a lining,garment-no-line,tnf-ddd-flf,
 襍,zá,"mixed, blended",mix,ztb,
 襏,bó,raincoat,rain-coat,chc-bzw,
 襐,xiàng,head ornament for children,head-ornament-child,fff-tdn-sbs,
@@ -12463,7 +12146,6 @@ character,pinyin,english,expression,code,hsk
 䙞,dēng,woolen string,wool-material-string,thl-mvz-bxd,
 䙟,wéi,"heavy clothes , to hang down",heavy-garment,nwd-tnf,
 䙠,jué,"short clothes, to lift up clothes and across a river",short-garment,nlk-tnf,
-䙡,kuì,tie up; to fasten,tie-up,bcr-nmn,
 䙣,sà,ragged garments or clothing,rag-garment-cloth,tcx-tnf-bvn,
 襘,guì,a collar overlap; the collar intersection point; the,collar-over-lap,tbz-ndm-fwn,
 襚,suì,grave clothes,grave-garment,nzv-tnf,
@@ -12519,11 +12201,9 @@ character,pinyin,english,expression,code,hsk
 覭,míng,hide; to conceal oneself; to take cover; to shelter,hide,fbd,
 覯,gòu,see; to meet; to encounter,see,xlx,
 䚊,jiǎn,look from a distance,look-distance,vth-vkk,
-觏,gòu,meet or see unexpectedly,meet-see-not,ntb-xlx-cxk,
 覰,qu4,spy,spy,szt,
 観,guān,"see, observe, view",see,xlx,
 覵,jiàn,steal look,steal-look,zvv-vth,
-覶,luó,look about,look-about,vth-nht,
 覸,jiān,steal look,steal-look,zvv-vth,
 䚏,lìn,love,love,xbb,
 䚐,jí,"getting red in the eyes, to look from a distance",look-distance,vth-vkk,
@@ -12653,7 +12333,6 @@ character,pinyin,english,expression,code,hsk
 䛣,pīng,speech,speak-act,trs-mbm,
 䛤,cù,urgently,urgent-manner,bsr-mnc,
 䛥,xī,speech,speak-act,trs-mbm,
-䛦,sòng,"litigation, to argue over",argue-over,knc-ndm,
 䛧,mí,"riddle, puzzle, conundrum",riddle,kwt,
 诪,zhōu,"deceive, cheat",deceive,xfn,
 诰,gào,"inform, notify, admonish, order",inform,kcn,
@@ -12703,13 +12382,11 @@ character,pinyin,english,expression,code,hsk
 謏,xiǎo,"scold, censure",scold,shx,
 謐,mì,"calm, quiet, still",calm,nhh,
 謑,xi4,shame,shame,xbl,
-謖,sù,rise up,rise-up,vzz-nmn,
 謞,xuè,shout,shout,kmz,
 謟,tāo,flatter,flatter,kht,
 䛿,gé,cunning,cunning,dvd,
 䜀,nǎo,insult with words,insult-word,khl-trm,
 䜁,xì,"to abuse and insult, shame",shame,xbl,
-谡,sù,rise up,rise-up,vzz-nmn,
 䜧,nǎo,insult with words,insult-word,khl-trm,
 謨,mó,plan; strategy,plan,hvf,
 謭,jiǎn,shallow,shallow,bkm,
@@ -12792,7 +12469,6 @@ character,pinyin,english,expression,code,hsk
 豊,lǐ,"abundant, lush, bountiful, plenty",abundant,dkd,
 䜶,xiáng,a small kidney bean,small-kidney-bean,nbt-fwm-zhk,
 䜷,qīn,"fermented and seasoned soybeans, wild",wild,nxf,
-䜸,měi,"small pieces of bean-stalks, leaves under the",leave-under,xcx-nvx,
 豍,bī,pea,pea,zsw,
 䜼,gú,"a kind of bean, bean-stalks",kind-bean,nmf-zhk,
 䜽,yú,"a kind of bean, beans that changed the colors",kind-bean,nmf-zhk,
@@ -12819,7 +12495,7 @@ character,pinyin,english,expression,code,hsk
 豻,àn,prison,prison,tdt,
 豼,pí,"fox, leopard, panther",fox,zmx,
 豽,nà,a kind of monkey,kind-monkey,nmf-zbn,
-䝖,zhǎo,"reptiles without feet, a fabulous beast",reptile-with-foot,vrl-cfl-ffz,
+䝖,zhǎo,"reptiles without feet, a fabulous beast",reptile-no-foot,vrl-ddd-ffz,
 䝘,yì,firm,firm,nkd,
 貁,yòu,a kind of weasel,kind-weasel,nmf-szh,
 䝚,ní,a kind of animal,kind-animal,nmf-nnt,
@@ -12866,7 +12542,6 @@ character,pinyin,english,expression,code,hsk
 賫,jī,present,present,nxm,
 䝸,jì,a kind of tool,kind-tool,nmf-mtd,
 䝹,wǎn,"fairly prosperous, well-to-do",well-do,nbl-vzm,
-䝺,guàn,to pierce through,pierce-through,clb-ndz,
 䝻,jū,"sell, to store up",sell,hmk,
 䝼,qíng,receive,receive,zfw,
 䝿,guì,"honorable, expensive",honor-able,kmm-mzn,
@@ -12938,11 +12613,9 @@ character,pinyin,english,expression,code,hsk
 趖,suō,"walk, go",walk,krv,
 趙,zhào,run; to gallop; to move quickly,run,hmn,
 䞫,yǔn,walk,walk,krv,
-䞬,tòu,"to pass through, to let out",pass-through,nbh-ndz,
 䞭,cūn,"walking rapidly, to go ahead, to move quickly",go-front-direction,ndh-nff-xll,
 䞮,tū,crawl,crawl,hkl,
 䞯,fù,"walk, to move quickly",walk,krv,
-䞱,hú,fall over,fall-over,xxr-ndm,
 趝,jiàn,pursue,pursue,wdn,
 趠,chuò,go away,go-away,ndh-nmt,
 趡,cuǐ,place,place,mtt,
@@ -12980,12 +12653,10 @@ character,pinyin,english,expression,code,hsk
 趲,zǎn,"go in hurry, hasten",go-hurry,ndh-swb,
 䟓,chēng,"walk slowly, lame",walk-slow-manner,krv-nvf-mnc,
 趷,kē,jolt,jolt,vcm,
-䟕,chà,step upon,step-up-on,krs-nmn-ndt,
 趹,jué,kick with hoof,kick-hoof,hhl-zdz,
 跀,yuè,"cut off the feet, to stretch up",cut-off-foot,nml-nnd-ffz,
 䟗,shì,"stand for a long time, to accumulate",stand-long-time,bvz-nbb-mtk,
 䟜,nà,break,break,vzn,
-䟝,tòu,walk right into,walk-right-to,krv-mfm-cfw,
 跇,yì,pass; to go through; to surpass; to go over,pass,nbh,
 跍,kū,squat,squat,bhn,
 跐,cī,"trample, to step, to walk on the ball of the foot",trample,vrm,
@@ -12996,14 +12667,12 @@ character,pinyin,english,expression,code,hsk
 䟟,cù,urgent,urgent,bsr,
 䟠,yuè,swift,fast,ndb,
 䟡,zhī,trample,trample,vrm,
-䟢,chén,", to step upon",step-up-on,krs-nmn-ndt,
 䟣,chù,"an animal in legend, traces or footprints of an animal",animal-legend,nnt-kct,
 䟦,bá,to walk,walk,krv,
 䟨,mín,lame,lame,dlr,
 䟩,liě,hard of walk forward,hard-walk-direction,nds-krv-xll,
 䟬,qiù,walk,walk,krv,
 䟭,tiáo,to jump,jump,vzl,
-跢,duò,fall down,fall-down,xxr-nmk,
 跥,duò,stamp feet,stamp-foot,xxs-ffz,
 跦,zhū,hop,hop,htn,
 跧,quán,crouch,crouch,hkr,
@@ -13020,26 +12689,22 @@ character,pinyin,english,expression,code,hsk
 䟱,,"traces, footsteps, to follow up",trace,mkf,
 跼,jú,"bent, stooped, crouched",crouch,hkr,
 跽,jì,"kneel for a long time, to go down on hands and knees",knee-rest-time,fxk-wft-mtk,
-跿,tú,jump about,jump-about,vzl-nht,
 踆,cūn,squat,squat,bhn,
 踈,shū,neglect,neglect,snf,
 踎,móu,to squat,squat,bhn,
 䟴,zhèn,shake,shake,fnw,
 䟶,zuò,to squat,squat,bhn,
 䟷,chì,jump,jump,vzl,
-䟹,liè,hop about,hop-about,htn-nht,
 䟻,dù,bare feet,bare-foot,nxz-ffz,
 踘,jū,ball,ball,bzb,
 踜,lèng,stumble,stumble,hft,
 踠,wǎn,"writhe, struggle, squirm, wriggle",struggle,hdk,
 踡,quán,"curled, coiled",curl,xzv,
-踤,zú,butt against,back-against,nmd-cfr,
 踦,yǐ,shin,shin,fwx,
 踬,zhì,"stumble, totter",stumble,hft,
 踭,zhēng,"heel, elbow",heel,ttz,
 踮,diǎn,tiptoe,tip-toe,xrh-fzs,
 䟾,zhuó,jump,jump,vzl,
-䠁,,to go up,go-up,ndh-nmn,
 䠃,liǎng,squat,squat,bhn,
 䠄,tiǎn,"walk, tracks or whereabouts, disease of the feet",walk,krv,
 䠇,jué,strong,strong,nmz,
@@ -13053,7 +12718,6 @@ character,pinyin,english,expression,code,hsk
 踼,táng,fall flat,fall-flat,xxr-nkl,
 踽,jǔ,walk alone,walk-alone,krv-nsr,
 蹁,pián,walk with a limp,walk-limp,krv-drh,
-蹅,chǎ,"tread on, walk through",walk-through,krv-ndz,
 䠎,wò,narrow,narrow,dnr,
 䠏,jì,feet,foot,ffz,
 䠐,qù,squat,squat,bhn,
@@ -13072,14 +12736,11 @@ character,pinyin,english,expression,code,hsk
 䠚,wà,"step on the ground with a bang, hard to go forward",step-ground-bang,krs-zcd-vcs,
 䠛,yáo,jump,jump,vzl,
 䠜,róng,walk,walk,krv,
-䠝,xūn,"stand up, to establish",stand-up,bvz-nmn,
 蹘,liáo,to roost,roost,twn,
 蹣,mán,limping; staggering,limp,drh,
 蹧,zāo,spoil,spoil,zvf,
 蹮,xiān,"whirl, pirouette",whirl,vrn,
-躀,kuàng,"to stumble over, to fall",stumble-over,hft-ndm,
 䠞,cù,wrinkled,wrinkle,xvl,
-䠟,dié,trip up,trip-up,hnh-nmn,
 䠠,chì,"go, to walk in one leg",go,ndh,
 蹨,niǎn,to stand on tiptoe,stand-tip-toe,bvz-xrh-fzs,
 蹪,tuí,stumble,stumble,hft,
@@ -13102,7 +12763,6 @@ character,pinyin,english,expression,code,hsk
 躔,chán,"follow in, imitate",imitate,wbv,
 躕,chú,"hesitate, waver, falter",hesitate,cbd,
 䠬,dèng,"insomnia, to exhaust",exhaust,fkc,
-躙,lìn,"trample down, oppress, overrun",trample-down,vrm-nmk,
 躚,xiān,dancing; swirling,dance,kdz,
 躜,zuān,jump,jump,vzl,
 䠭,lái,lame,lame,dlr,
@@ -13139,7 +12799,6 @@ character,pinyin,english,expression,code,hsk
 軆,tǐ,body,body,ffk,
 䡀,zhǎn,nude,nude,bnt,
 䡁,lǒng,"not well-formed figure, incorrect",not,cxk,
-軈,yīng,"soon after, soon",soon-after,ccs-nkx,
 䡃,lì,"a tool for brushing the thread, ornamental",tool-brush-thread,mtd-vmk-bvr,
 軔,rèn,brake,brake,tsf,
 軚,dai4,steering wheel,steer-wheel,kfn-bxl,
@@ -13208,7 +12867,6 @@ character,pinyin,english,expression,code,hsk
 辶,chuò,walk,walk,krv,
 辷,yī,"smooth, slippery",smooth,nvv,
 辺,biān,"edge, margin, side, border",edge,mkd,
-込,yū,"crowd into, go into",crowd-in-to,flc-nmh-cfw,
 辿,chān,"follow, pursue",follow,wnl,
 迆,yí,wind,wind,chs,
 䢊,yóu,to travel,travel,krz,
@@ -13217,10 +12875,8 @@ character,pinyin,english,expression,code,hsk
 迍,zhūn,"falter, hesitate",hesitate,cbd,
 迓,yà,"go to meet, to receive, as a guest",go-meet,ndh-ntb,
 迚,dá,very,very,bfh,
-迬,zhù,"walk along, to go",walk-along,krv-cxm,
 䢌,bó,"walk, rapid marching or running",walk,krv,
 迢,tiáo,far,far,nsn,
-迣,zhì,leap over,leap-over,hsm-ndm,
 迨,dài,"until, when",until,czt,
 迯,táo,"escape, flee",escape,hbl,
 迶,yòu,walk,walk,krv,
@@ -13235,7 +12891,6 @@ character,pinyin,english,expression,code,hsk
 逌,yōu,please,please,czl,
 逎,qiú,"strong, unyielding, forceful",strong,nmz,
 逑,qiú,"collect, unite",collect,ncn,
-逓,dì,"hand over, deliver",hand-over,ffx-ndm,
 逕,jìng,small path,small-path,nbt-mtr,
 逖,tì,"far, distant",far,nsn,
 逥,huí,"return, turn around",return,kbb,
@@ -13243,7 +12898,7 @@ character,pinyin,english,expression,code,hsk
 䢚,gēng,"a narrow path , animal tracks, path",narrow-path,dnr-mtr,
 䢛,jiǒng,far,far,nsn,
 逬,bèng,scatter,scatter,vhd,
-逯,lù,leave without reason,leave-with-reason,xcx-cfl-wvz,
+逯,lù,leave without reason,leave-no-reason,xcx-ddd-wvz,
 逰,yóu,"wander, roam, travel",wander,wdt,
 逳,yù,"to move, touch, hit",move,klw,
 逴,chuō,"argue, quarrel, squabble",argue,knc,
@@ -13259,13 +12914,12 @@ character,pinyin,english,expression,code,hsk
 遃,yǎn,appearance,appear-state,wtk-mbk,
 遅,chí,"late, tardy",late,drm,
 遉,zhēn,"spy, reconnoiter",spy,szt,
-遌,è,meet unexpectedly; to encounter; to come across,meet-not,ntb-cxk,
+遌,è,meet unexpectedly; to encounter; to come across,not-meet,cxk-ntb,
 遒,qiú,"strong, unyielding, forceful",strong,nmz,
 䢡,yè,"stamp the foot forward, to walk, to stop",stamp-foot-direction,xxs-ffz-xll,
 遘,gòu,meet,meet,ntb,
 遝,tà,"mixed, abundant, assorted",mix,ztb,
 遟,chí,"late, tardy",late,drm,
-遡,sù,go upstream,go-up,ndh-nmn,
 䢢,càng,pass,pass,nbh,
 䢣,yáo,distant,far-oriented,nsn-mvf,
 遫,chì,speed,speed,xcn,
@@ -13403,7 +13057,6 @@ character,pinyin,english,expression,code,hsk
 釡,fǔ,"cauldron, pot, kettle",pot,bzv,
 钊,zhāo,"endeavor, strive",try,hdm,
 釦,kòu,button,button,tnn,
-釬,hàn,a kind of oversleeve,kind-over,nmf-ndm,
 釯,máng,point of sword,point-sword,hvb-brb,
 釺,qiān,tool for boring holes,tool-bore-hole,mtd-ssh-zcn,
 釼,jiàn,"sword, dagger, saber",sword,brb,
@@ -13546,7 +13199,6 @@ character,pinyin,english,expression,code,hsk
 䤽,guān,farm tools,farm-tool,bxf-mtd,
 䤾,tāo,contain,contain,cnb,
 䤿,qiè,to carve,carve,cws,
-䥀,chǎn,pull out,pull-out,hmz-nmm,
 䥁,hán,"armor, to contain",metal-body-coat,ndx-ffk-bzw,
 䥃,yuè,a big hammer,big-hammer,ntl-tnx,
 䥅,qiàn,a musical instrument,music-oriented-instrument,knz-mvf-bcs,
@@ -13645,7 +13297,7 @@ character,pinyin,english,expression,code,hsk
 閖,shui,flower name,flower-name,xmm-mvm,
 䦏,xiè,wing of a door,wing-door,vrz-ttm,
 䦐,tǐng,bolt of a door,bolt-door,csf-ttm,
-䦑,xuè,without a door,with-out-door,cfl-nmm-ttm,
+䦑,xuè,without a door,no-door,ddd-ttm,
 闳,hóng,"gate, barrier",gate,tnv,
 闶,kàng,door,door,ttm,
 閙,nào,quarrel,argue,knc,
@@ -13674,7 +13326,6 @@ character,pinyin,english,expression,code,hsk
 䦷,chuài,struggle,struggle,hdk,
 閵,lìn,name of a bird,name-bird,mvm-vrt,
 閶,chāng,gate of heaven,gate-heaven,tnv-cmh,
-閺,wén,look down,look-down,vth-nmk,
 閾,yù,threshold; doorsill; doorstep; doorway,threshold,xlt,
 䦠,dū,"name of a river, door",name-river,mvm-zws,
 䦢,kuò,broad,wide,nhb,
@@ -13696,7 +13347,6 @@ character,pinyin,english,expression,code,hsk
 䦯,zhì,very dense,very-dense,bfh-dvl,
 阓,huì,gate of a market,gate-market,tnv-htk,
 阕,què,"close, shut",close,nnc,
-闐,tián,fill up,fill-up,mmn-nmn,
 闓,kǎi,open,open,nnb,
 闔,hé,door; door leaf,door,ttm,
 闘,dòu,"struggle, fight, compete, contend",struggle,hdk,
@@ -13756,21 +13406,19 @@ character,pinyin,english,expression,code,hsk
 隓,huī,collapse,collapse,srt,
 隖,wù,"entrenchment, bank, low wall",bank,zwf,
 隗,wěi,high,high,nbk,
-䧛,bàng,beside,near-side,nfr-nmc,
+䧛,bàng,beside,near,nfr,
 䧝,chī,"name of a place, name of a mountain",name-place,mvm-mtt,
 䧞,mà,increase,increase,crm,
 䧟,xiàn,"to skin, to involve",skin,mhr,
 隝,dǎo,"dock, entrenchment, low wall",dock,tns,
 隠,yǐn,"hide, conceal, cover",hide,fbd,
 䧢,qū,"a rough road, a rugged",rough-road,dbm-bzz,
-䧣,,to stop up,stop-up,vzt-nmn,
 隣,lín,neighbor,neighbor,stw,
 隤,tuí,fall in ruins,fall-ruin,xxr-slt,
 䧥,huì,border,border,xrw,
 䧦,wéi,name of a hillside,name-hill-side,mvm-zcl-nmc,
 隩,ào,"profound, subtle",subtle,bhc,
 䧧,yǐ,high mountains,high-mountain,nbk-zwk,
-隮,jī,rise up,rise-up,vzz-nmn,
 隳,huī,destroy,destroy,wbb,
 隴,lǒng,"Mount Long, a mountain in Gansu, China",mount-long,zmw-nbb,
 䧮,xiàn,"name of a place, to manifest, to display, to be",name-place,mvm-mtt,
@@ -13976,7 +13624,6 @@ character,pinyin,english,expression,code,hsk
 䪧,chí,ancient music,ancient-music,dhm-knz,
 䪩,yín,to chant,chant,kkh,
 䪫,jīng,ancient music,ancient-music,dhm-knz,
-䪬,bó,sound of pressing something down,sound-press-down,mhw-scd-nmk,
 韹,huáng,music of bell and drum,music-bell-drum,knz-brv-ttn,
 韺,yīng,music,music,knz,
 䪭,ruǎn,a kind of musical instrument,kind-music-instrument,nmf-knz-bcs,
@@ -14117,7 +13764,6 @@ character,pinyin,english,expression,code,hsk
 飌,fēng,wind,wind,chs,
 飍,xiū,flee; to run like the wind,flee,wdc,
 䬠,fei1,"the falling of snow and rain, driving sleet",fall-snow-rain,xxr-csn-chc,
-飜,fān,"flip over, upset, capsize",flip-over,dcw-ndm,
 飠,shí,Combining form of 食.,combine-form,tnb-tll,
 饣,shí,"eat, food",eat,wfx,
 飡,cān,meal,meal,ztd,
@@ -14258,7 +13904,7 @@ character,pinyin,english,expression,code,hsk
 驽,nú,"tired, old horse",tire,brk,
 骀,tái,"an old, tired horse, a jade",tire-horse,brk-vrc,
 駡,mà,"accuse, blame, curse, scold",accuse,kbv,
-駤,zhì,rude and unreasonable,rude-not,nlb-cxk,
+駤,zhì,rude and unreasonable,not-rude,cxk-nlb,
 駦,téng,"mount, to ascend",mount,zmw,
 駪,shēn,crowd,crowd,flc,
 駯,zhū,black muzzle,black-muzzle,nxc-txr,
@@ -14266,7 +13912,6 @@ character,pinyin,english,expression,code,hsk
 䮊,yí,name of a horse,name-horse,mvm-vrc,
 䮋,lì,"name of a horse, horses in an ordered line",name-horse,mvm-vrc,
 䮌,zaau1,fine horse,fine-horse,nfs-vrc,
-䮍,niǎo,"curling up, as smoke",curl-up,xzv-nmn,
 骃,yīn,grey horse,gray-horse,dwv-vrc,
 骅,huá,an excellent horse,excellent-horse,dcm-vrc,
 骉,biāo,horses,horse,vrc,
@@ -14395,7 +14040,6 @@ character,pinyin,english,expression,code,hsk
 䯪,kǎo,big head,big-head,ntl-fff,
 䯫,hào,bright,bright,nbr,
 髞,sào,"high, imposing, eminent",high,nbk,
-䯬,duǒ,to hang down,hang-down,smf-nmk,
 髟,biāo,hair,hair,ffh,
 䯭,xiān,of nice and good hair,nice-good-hair,nvd-nnv-ffh,
 髢,dí,wig,wig,tlw,
@@ -14405,7 +14049,6 @@ character,pinyin,english,expression,code,hsk
 髩,bìn,hair on the temples,hair-temple,ffh-brt,
 髪,fà,hair,hair,ffh,
 䯯,suō,hang down of the hair,hang-down-hair,smf-nmk-ffh,
-䯱,pī,"the hair stands up, walk with one's hair hang down,",hair-stand-up,ffh-bvz-nmn,
 䯳,sōng,"loosely arranged, dishevelled hair",loose-manner-arrange,dnv-mnc-ccx,
 髱,bào,"a topknot, bun, coiled hair-knot",bun,zkd,
 髳,máo,state,state,mbk,
@@ -14419,7 +14062,7 @@ character,pinyin,english,expression,code,hsk
 䯾,tiáo,hairy,hair-full,ffh-mvc,
 䯿,zú,"a coiffure with a topknot, hairy, dishevelled hair",hair-full,ffh-mvc,
 䰁,fèi,meet,meet,ntb,
-䰃,péng,"dishevelled hair, to meet unexpectedly, to collide",meet-not,ntb-cxk,
+䰃,péng,"dishevelled hair, to meet unexpectedly, to collide",not-meet,cxk-ntb,
 鬋,jiǎn,"forelock, bangs",before,cxn,
 䰄,sāi,"short hair, bearded",short-hair,nlk-ffh,
 䰅,,beard,beard,fxl,
@@ -14926,7 +14569,6 @@ character,pinyin,english,expression,code,hsk
 䶲,nán,edge,edge,mkd,
 龞,biē,turtle,turtle,tlf,
 龡,chuī,"blow, exhale",blow,hdh,
-䶳,yuè,"lookup, to adore, to rely upon",rely-up-on,hlv-nmn-ndt,
 䶴,,to blow,blow,hdh,
 龤,xié,harmonize,harmony-make,vhl-mzz,
 龥,yu4,"beg, appeal for help",beg,kkd,
