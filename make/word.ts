@@ -216,12 +216,21 @@ const TUNE_TO_CODE: Record<string, string> = {
 function readTuneMap(): Map<string, string> {
   const file = process.env.TUNE
   if (!file || !existsSync(file)) return new Map()
-  const out = new Map<string, string>()
+  const rawMap = new Map<string, string>()
   for (const row of readCsv(file)) {
     const raw = (row.concept ?? row.english ?? row.name ?? '').trim().toLowerCase()
-    const target = TUNE_TO_CODE[raw] ?? raw
     // Preserve case in Tune forms (`C` is /ð/, distinct from `c` = /θ/).
     const form = (row.form ?? row.tune ?? '').trim()
+    if (raw && form && !rawMap.has(raw)) {
+      rawMap.set(raw, form)
+    }
+  }
+  const out = new Map<string, string>()
+  for (const [raw, form] of rawMap) {
+    // When Tune `form.csv` already holds the split Code key (e.g. both
+    // `light` and `light_weight`), map each key 1-to-1 without redirecting.
+    const mapped = TUNE_TO_CODE[raw]
+    const target = mapped && !rawMap.has(mapped) ? mapped : raw
     if (target && form && !out.has(target)) {
       out.set(target, form)
     }
