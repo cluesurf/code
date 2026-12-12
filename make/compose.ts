@@ -139,7 +139,6 @@ const ALIAS_SPECS: Array<[string, string, string, string]> = [
   ['instruct', 'teach', 'synonym', 'Latinate doublet of teach'],
   ['interior', 'in', 'synonym', 'Latinate doublet of in'],
   ['internal', 'in', 'synonym', 'Latinate doublet of in'],
-  ['kin', 'family', 'synonym', 'archaic doublet of family'],
   ['lady', 'woman', 'synonym', 'register doublet of woman'],
   ['little', 'small', 'synonym', 'register doublet of small'],
   ['masculine', 'male', 'synonym', 'register doublet of male'],
@@ -333,7 +332,6 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['inquisitive', 'curious-prone', 'derivation', 'given to asking questions'],
   ['invisible', 'not-see-able', 'derivation', 'unable to be seen'],
   ['junction', 'join-place', 'derivation', 'point where lines or paths meet'],
-  ['kneel', 'knee-rest', 'derivation', 'rest on the knees'],
   ['knowledge', 'know-result', 'derivation', 'what is known'],
   ['leader', 'lead-agent', 'derivation', 'person who leads'],
   ['legal', 'law-oriented', 'derivation', 'relating to or permitted by law'],
@@ -434,7 +432,6 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['crank', 'turn-handle', 'niche', 'bent lever handle for turning a shaft'],
   ['crotch', 'leg-fork', 'niche', 'angle where legs or branches part'],
   ['depot', 'store-place', 'niche', 'storage warehouse or transport station'],
-  ['diagnose', 'disease-name', 'niche', 'identify the cause of an illness'],
   ['elicit', 'draw-out', 'niche', 'evoke a response or fact'],
   ['ether', 'upper-air', 'niche', 'volatile solvent or archaic space medium'],
   ['feat', 'great-act', 'niche', 'notable achievement of skill or courage'],
@@ -572,7 +569,6 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['lily', 'bulb-flower', 'subclass', 'tall trumpet-shaped bulb flower'],
 
   // High-frequency ordinals, fractions, Chinese, English, and biological taxonomy primitives
-  ['half', 'inverse-two', 'compound', 'one of two equal parts'],
   ['quarter', 'inverse-four', 'compound', 'one of four equal parts'],
   ['double', 'two-fold', 'compound', 'consisting of two equal parts'],
   ['triple', 'three-fold', 'compound', 'consisting of three equal parts'],
@@ -827,6 +823,20 @@ const COMPOUND_SPECS: Array<[string, string, string, string]> = [
   ['timetable', 'time-table_grid', 'compound', 'grid schedule of departure or event times'],
   ['wiretap', 'wire-listen-tool', 'compound', 'concealed device monitoring a wire line'],
   ['wristwatch', 'wrist-watch_clock', 'compound', 'small timepiece strapped to the wrist'],
+  ['appease', 'calm-soothe', 'demoted_synonym', 'pacify or soothe anger'],
+  ['enhance', 'great-improve', 'demoted_synonym', 'improve quality or intensity'],
+  ['innovate', 'new-invent', 'demoted_synonym', 'introduce novel method or creation'],
+  ['stammer', 'pause-speak', 'demoted_synonym', 'speak with involuntary pauses or repeats'],
+  ['whimper', 'weak-cry', 'demoted_synonym', 'low feeble cry of pain or fear'],
+  ['candor', 'frank-honest', 'demoted_synonym', 'open frank honesty'],
+  ['sullen', 'dark-mood', 'demoted_synonym', 'brooding resentful gloom'],
+  ['apathy', 'emotion-lack', 'demoted_synonym', 'lack of interest or feeling'],
+  ['mellow', 'mild-soft', 'demoted_synonym', 'soft, smooth, and gentle'],
+  ['transgress', 'law-violate', 'demoted_synonym', 'violate a law or moral boundary'],
+  ['whet', 'blade-sharp', 'demoted_synonym', 'sharpen blade or stimulate appetite'],
+  ['regress', 'backward-move', 'demoted_synonym', 'move backward to earlier state'],
+  ['lumber', 'cut-timber', 'demoted_synonym', 'sawn timber boards for building'],
+  ['spec', 'exact-rule', 'demoted_synonym', 'detailed technical specification'],
 ]
 
 function splitCsv(line: string): string[] {

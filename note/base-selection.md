@@ -101,17 +101,13 @@ Keep words that cannot be reconstructed transparently from their historical root
 - Semantically drifted concepts: `information`, `attention`, `motivation`, `computer`, `formula`, `signal`, `creature`, `vaccine`, `crisis`
 - Compact experiential words and distinct life states: `cute`, `cozy`, `awkward`, `bloat`, `blob`, `teen`, `elder`, `drunk`, `disgust`, `weary`, `mellow`
 
-### 6. Nuanced Non-Synonyms
+### 6. Nuanced Non-Synonyms and Near-Synonym Axes
 
-Do not collapse two words that share a neighborhood when their physical or experiential meaning differs clearly:
+Near-synonyms almost never mean the exact same thing. Never flatten real differences:
 
-- `damp` and `humid` are not `wet`
-- `intestine` is not `gut`
-- `torment` is not `torture`
-- `vast` is not `big`
-- `silent` is not `quiet`
-- `precise` is not `exact`
-- `venom` is not `poison`
+- Keep distinct bases when cross-linguistic nuance is high (`damp` and `humid` != `wet`, `intestine` != `gut`, `torment` != `torture`, `vast` != `big`, `silent` != `quiet`, `precise` != `exact`, `venom` != `poison`).
+- Express manner, speed, force, and intensity differences as distinct 2-word Code compounds (`stroll -> calm-walk`, `stride -> long-walk`, `glance -> brief-look`, `stare -> fixed-look`) instead of collapsing them onto one bare verb.
+- When two words share one core concept but differ in register, intimacy, or technical domain (`dad` vs `father`, `cranium` vs `skull`, `obtain` vs `get`, `commence` vs `begin`), map the secondary word in `alias.csv` with an explicit nuance `note` recording its exact register, intimacy, or domain shift.
 
 ## What Gets Cut (and Where It Goes)
 

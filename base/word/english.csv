@@ -2409,7 +2409,6 @@ another,determiner,0,0,base,,
 antenna,noun,0,0,base,,
 anticipate,verb,0,0,base,,
 anyone,noun,0,0,base,,
-apathy,noun,0,0,base,,
 ape,noun,0,0,base,,
 apology,noun,0,0,base,,
 apparatus,noun,0,0,base,,
@@ -2489,7 +2488,6 @@ calculus,noun,0,0,base,,
 camouflage,noun,0,0,base,,
 cancer,noun,0,0,base,,
 candidate,noun,0,0,base,,
-candor,noun,0,0,base,,
 canon,noun,0,0,base,,
 canvas,noun,0,0,base,,
 canyon,noun,0,0,base,,
@@ -3127,7 +3125,6 @@ solemn,adjective,0,0,base,,
 soot,noun,0,0,base,,
 sorcery,noun,0,0,base,,
 sparrow,noun,0,0,base,,
-spec,noun,0,0,base,,
 species,noun,0,0,base,group,fundamental rank of interbreeding biological organisms
 sponge,noun,0,0,base,,
 sprout,verb,0,0,base,,
@@ -3327,7 +3324,6 @@ lane,noun,4,4,four-lang,artifact,
 despise,verb,4,4,four-lang,emotion,
 perfume,noun,4,4,four-lang,substance,
 timid,adjective,4,4,four-lang,quality,
-transgress,verb,4,4,four-lang,social,
 publish,verb,4,4,four-lang,communication,
 agile,adjective,4,4,four-lang,quality,
 rejoice,verb,4,4,four-lang,emotion,
@@ -3420,15 +3416,12 @@ propel,verb,10,5,tune,motion,drive or push forward with sustained force
 dissect,verb,10,5,tune,act,cut apart methodically to examine structure
 consolidate,verb,10,5,tune,act,combine separate parts into one firm whole
 discriminate,verb,10,5,tune,cognition,perceive fine distinctions or treat unequally
-enhance,verb,10,5,tune,act,"heighten quality, value, or intensity"
 equip,verb,10,5,tune,act,supply with needed tools or gear
 formulate,verb,10,5,tune,cognition,express systematically as a rule or formula
 implant,verb,10,5,tune,act,embed tissue or device firmly inside a body
 infiltrate,verb,10,5,tune,motion,enter gradually through pores or covertly
 infuse,verb,10,5,tune,act,steep or fill throughout with a substance or quality
-innovate,verb,10,5,tune,act,"introduce a novel method, idea, or device"
 ionize,verb,10,5,tune,process,convert atoms or molecules into charged ions
-regress,verb,10,5,tune,motion,return to an earlier or less developed state
 transcribe,verb,10,5,tune,communication,"copy speech, sequence, or music into written form"
 ventilate,verb,10,5,tune,act,circulate fresh air through an enclosed space
 genus,noun,10,5,tune,group,taxonomic rank above species grouping close kin
@@ -3535,7 +3528,6 @@ cash,noun,10,5,4lang,possession,ready physical currency in coins or notes
 bath,noun,10,5,4lang,act,immersion of the body in water for washing
 quilt,noun,10,5,4lang,artifact,warm padded blanket stitched through layers
 pants,noun,10,5,4lang,artifact,two-legged garment covering waist to ankles
-lumber,noun,10,5,4lang,substance,sawn timber boards prepared for building
 vowel,noun,10,5,4lang,communication,open unobstructed vocal speech sound
 decade,noun,10,5,4lang,time,period of ten years
 hub,noun,10,5,4lang,artifact,central rotating core or focal junction
@@ -3545,8 +3537,6 @@ sigh,verb,10,5,4lang,body,exhale a long audible breath of relief or sorrow
 blush,verb,10,5,4lang,body,redden in the face from shame or shyness
 gasp,verb,10,5,4lang,body,draw a sudden sharp breath of shock or exertion
 moan,verb,10,5,4lang,communication,utter a low prolonged sound of pain or grief
-whimper,verb,10,5,4lang,communication,make small broken sounds of fear or pain
-stammer,verb,10,5,4lang,communication,speak with involuntary halting repetitions
 vanish,verb,10,5,4lang,change,disappear completely from sight or existence
 perish,verb,10,5,4lang,event,die or decay away completely
 nourish,verb,10,5,4lang,act,supply food and substances needed for life and growth
@@ -3571,7 +3561,6 @@ haul,verb,10,5,4lang,motion,pull or drag a heavy load with effort
 soar,verb,10,5,4lang,motion,glide or rise effortlessly high in the air
 cherish,verb,10,5,4lang,feeling,hold dear and protect with tenderness
 counsel,verb,10,5,4lang,communication,give formal or wise advice
-appease,verb,10,5,4lang,act,pacify anger or demand by granting concessions
 plunge,verb,10,5,4lang,motion,dive or thrust suddenly downward
 pounce,verb,10,5,4lang,motion,spring suddenly forward to seize prey
 caress,verb,10,5,4lang,act,touch or stroke gently with affection
@@ -3592,7 +3581,6 @@ salute,verb,10,5,4lang,communication,make a formal gesture of respect or greetin
 bother,verb,10,5,4lang,feeling,trouble or disturb someone
 covet,verb,10,5,4lang,feeling,yearn strongly for what belongs to another
 omit,verb,10,5,4lang,act,leave out or fail to include
-whet,verb,10,5,4lang,act,sharpen a blade or stimulate appetite
 winnow,verb,10,5,4lang,act,blow chaff from grain or separate good from bad
 slump,verb,10,5,4lang,motion,sink or collapse heavily downward
 wane,verb,10,5,4lang,change,"decrease gradually in size, light, or strength"
@@ -3603,8 +3591,6 @@ solitary,adjective,10,5,4lang,state,living or existing alone
 stern,adjective,10,5,4lang,attribute,"strict, grave, and unyielding"
 bleak,adjective,10,5,4lang,attribute,"cold, bare, and offering little hope"
 frugal,adjective,10,5,4lang,attribute,sparing and careful in spending resources
-sullen,adjective,10,5,4lang,feeling,silently resentful and gloomy
-mellow,adjective,10,5,4lang,attribute,"soft, rich, and ripened without harshness"
 savage,adjective,10,5,4lang,attribute,"fierce, untamed, and violently cruel"
 recent,adjective,10,5,4lang,time,having happened only a short time ago
 covert,adjective,10,5,4lang,attribute,concealed and not openly acknowledged
@@ -3737,3 +3723,12 @@ shed_drop,verb,10,5,homonym,act,"cast off hair, skin, leaves, or tears"
 sole_only,adjective,10,5,homonym,quality,"single and exclusive, without others"
 tire_weary,verb,10,5,homonym,state,become exhausted or drained of energy
 wake_trail,noun,10,5,homonym,phenomenon,disturbed wave trail left behind in water
+shoot_fire,verb,5,5,gate2,act,"launch arrow, bullet, or projectile (split from plant shoot)"
+half,noun,5,5,gate2,quantity,one of two equal halves
+kneel,verb,5,5,gate2,act,bend and rest on knees
+shave,verb,5,5,gate2,act,cut hair close to skin with blade
+stride,verb,5,5,gate2,act,walk purposefully with long decisive steps
+kin,noun,5,5,gate2,group,blood or family relatives
+diagnose,verb,5,5,gate2,cognition,identify disease or fault by examination
+robe,noun,5,5,gate2,artifact,long loose outer garment or gown
+cabinet,noun,5,5,gate2,artifact,enclosed cupboard or storage case with doors

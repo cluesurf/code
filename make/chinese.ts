@@ -35,12 +35,12 @@ const CORE_HAN: Record<string, string> = {
   六: 'six', 七: 'seven', 八: 'eight', 九: 'nine', 十: 'ten', 百: 'hundred',
   千: 'thousand', 零: 'zero', 两: 'two', 半: 'half', 不: 'not', 无: 'no',
   中: 'middle', 国: 'nation', 人: 'person', 大: 'big', 小: 'small', 上: 'up',
-  下: 'down', 前: 'front', 后: 'after', 左: 'left', 右: 'right', 内: 'inside',
+  下: 'down', 前: 'front', 后: 'after', 左: 'left', 右: 'right_side', 内: 'inside',
   外: 'outside', 东: 'east', 西: 'west', 南: 'south', 北: 'north', 边: 'side',
   间: 'space', 先: 'before', 生: 'life', 子: 'child', 儿: 'son', 男: 'male',
   女: 'female', 父: 'father', 母: 'mother', 家: 'home', 友: 'friend', 师: 'teach',
   学: 'learn', 文: 'text', 语: 'language', 字: 'letter', 书: 'book', 话: 'word',
-  店: 'shop', 车: 'cart', 船: 'ship', 路: 'road', 桥: 'bridge', 门: 'door',
+  店: 'store_shop', 车: 'cart', 船: 'ship', 路: 'road', 桥: 'bridge', 门: 'door',
   房: 'room', 山: 'mountain', 水: 'water', 火: 'fire', 风: 'wind', 雨: 'rain',
   雪: 'snow', 云: 'cloud', 天: 'sky', 日: 'sun', 月: 'moon', 星: 'star',
   年: 'year', 时: 'time', 今: 'now', 明: 'bright', 昨: 'past', 早: 'early',
@@ -61,13 +61,13 @@ const CORE_HAN: Record<string, string> = {
   想: 'think', 知: 'know', 爱: 'love', 怕: 'fear', 笑: 'laugh', 哭: 'cry',
   买: 'buy', 卖: 'sell', 做: 'make', 用: 'use', 问: 'ask', 答: 'answer',
   帮: 'help', 给: 'give', 拿: 'take', 放: 'put', 动: 'move', 停: 'stop',
-  住: 'dwell', 等: 'wait', 吃: 'eat', 喝: 'drink', 睡: 'sleep', 死: 'die',
-  活: 'live', 病: 'sick', 痛: 'pain', 梦: 'dream', 战: 'war', 和: 'peace',
+  住: 'dwell', 等: 'wait', 吃: 'eat', 喝: 'drink', 睡: 'sleep', 死: 'death',
+  活: 'life', 病: 'sick', 痛: 'pain', 梦: 'dream', 战: 'war', 和: 'peace',
   法: 'law', 公: 'public', 司: 'manage', 工: 'work', 商: 'trade', 农: 'farm',
   医: 'heal', 药: 'medicine', 军: 'army', 王: 'king', 神: 'god', 龙: 'dragon',
   再: 'again', 最: 'most', 更: 'more', 很: 'very', 都: 'all', 只: 'only',
   起: 'rise', 落: 'fall', 进: 'enter', 出: 'exit', 回: 'return', 过: 'pass',
-  同: 'same', 异: 'different', 样: 'shape', 次: 'order', 班: 'class', 课: 'lesson',
+  同: 'same', 异: 'differ', 样: 'shape', 次: 'order', 班: 'class', 课: 'lesson',
   网: 'net', 包: 'pack', 机: 'machine', 器: 'tool', 品: 'product', 物: 'thing',
   事: 'matter', 理: 'reason', 道: 'way', 意: 'meaning', 情: 'emotion', 感: 'sense',
   性: 'nature', 度: 'degree', 量: 'amount', 数: 'number', 点: 'point', 线: 'line',
@@ -234,9 +234,25 @@ function main() {
     return null
   }
 
-  // 1. Compile Han morphemes (`chinese.base.csv`)
-  const zhBaseIn = join(LINK, 'chinese.base.csv')
+  // 1. Load curated Mandarin 1-character table (`chinese.char.csv`) first so
+  // all 2,377 HSK 1-9 characters anchor compounds with zero meaning blurring.
+  const zhCharIn = join(WORD, 'chinese.char.csv')
   const charMap = new Map<string, string[]>()
+  if (existsSync(zhCharIn)) {
+    for (const line of readFileSync(zhCharIn, 'utf8').trim().split('\n').slice(1)) {
+      const [ch, , , , expr] = splitCsv(line)
+      if (!ch || !expr) continue
+      const leaves = expr.split(/[-~·∘]+/).filter(Boolean)
+      if (!leaves.length || !leaves.every(l => seated.has(l))) continue
+      // Prefer shortest (1-word base) reading when a character has multiple readings
+      if (!charMap.has(ch) || leaves.length < charMap.get(ch)!.length) {
+        charMap.set(ch, leaves)
+      }
+    }
+  }
+
+  // 1b. Compile remaining Han morphemes (`chinese.base.csv`)
+  const zhBaseIn = join(LINK, 'chinese.base.csv')
   const baseOut: string[] = ['character,pinyin,english,expression,code,hsk']
   let baseTotal = 0
   let baseResolved = 0
@@ -248,12 +264,12 @@ function main() {
       if (!ch || seenChar.has(ch)) continue
       seenChar.add(ch)
       baseTotal++
-      const leaves = resolveGloss(english, 3)
+      const leaves = charMap.get(ch) ?? resolveGloss(english, 3)
       if (!leaves || !leaves.length || !isCleanChain(leaves)) continue
       const expr = serialize(parse(leaves.join('-'), checkName), 'unicode')
       const tr = catalog.translate(expr, { from: 'english', to: 'code' })
       if (tr.unknown.length) continue
-      charMap.set(ch, leaves)
+      if (!charMap.has(ch)) charMap.set(ch, leaves)
       baseResolved++
       baseOut.push(
         [ch, pinyin, english, expr, tr.output, hsk ?? ''].map(csvCell).join(','),
@@ -316,6 +332,13 @@ function main() {
           acc.push(...r.slice(0, 2))
         }
         if (ok) rawLeaves = acc
+      }
+      if (!rawLeaves && zhChars.length >= 2 && zhChars.length <= 4 && zhChars.every(c => charMap.has(c))) {
+        const acc: string[] = []
+        for (const c of zhChars) {
+          acc.push(...charMap.get(c)!.slice(0, 2))
+        }
+        rawLeaves = acc
       }
       if (!rawLeaves && english) {
         rawLeaves = resolveGloss(english, 4)
