@@ -19,7 +19,7 @@ tool,noun,121,110,base,,
 work,verb,145,109,base,,
 back,verb,151,104,base,location,
 shape,verb,122,103,base,,
-study,verb,101,95,base,,
+study,verb,101,95,base,act,apply the mind to learn or examine closely
 piece,noun,98,92,base,,
 write,verb,114,91,base,,
 change,verb,152,86,base,,
@@ -85,7 +85,7 @@ name,verb,56,39,base,,
 love,verb,54,39,base,,
 clear,adjective,87,38,base,,
 skin,noun,72,38,base,,
-story,noun,51,38,base,,
+story,noun,51,38,base,communication,spoken or written narrative account
 man,noun,48,37,base,,
 open,adjective,72,36,base,,
 off,preposition,53,36,base,relation,
@@ -188,7 +188,7 @@ nature,noun,39,20,base,,
 draw,verb,38,20,base,,
 walk,verb,36,20,base,,
 woman,noun,35,20,base,,
-cell,noun,31,20,base,,
+cell,noun,31,20,base,artifact,small enclosed room or modular battery unit
 bone,verb,26,20,base,body,
 note,verb,25,20,base,,short written remark or record
 figure,verb,24,20,base,,
@@ -227,7 +227,7 @@ happy,adjective,36,17,base,,
 heat,verb,35,17,base,,
 bird,noun,33,17,base,,
 wind,verb,32,17,base,,natural horizontal current of moving air
-check,verb,30,17,base,,
+check,verb,30,17,base,act,inspect or verify accuracy or condition
 day,noun,29,17,base,,
 art,noun,27,17,base,,
 machine,noun,26,17,base,,
@@ -298,7 +298,7 @@ carry,verb,30,13,base,,
 watch,verb,29,13,base,,observe closely over time
 copy,verb,28,13,base,,
 road,noun,27,13,base,,
-game,verb,22,13,base,,
+game,verb,22,13,base,event,structured contest or activity played for sport
 birth,noun,21,13,base,,
 dirt,noun,21,13,base,substance,
 fold,verb,21,13,base,,
@@ -312,7 +312,7 @@ tone,verb,15,13,base,,
 dish,verb,14,13,base,,
 pot,noun,14,13,base,,
 treat,verb,14,13,base,,
-board,verb,13,13,base,,
+board,verb,13,13,base,group,governing council or committee
 craft,verb,13,13,base,,
 effect,verb,13,13,base,,
 hand,verb,45,12,base,,
@@ -384,7 +384,7 @@ fix,verb,35,10,base,,
 hurt,verb,33,10,base,feeling,
 complete,adjective,32,10,base,,
 circle,verb,28,10,base,,
-fall,verb,26,10,base,,
+fall,verb,26,10,base,motion,drop downward under gravity
 drive,verb,25,10,base,,
 find,verb,25,10,base,,
 gather,verb,25,10,base,,
@@ -403,7 +403,7 @@ mouth,verb,18,10,base,,
 oil,verb,18,10,base,,
 promise,verb,17,10,base,,
 wall,noun,17,10,base,,
-mass,noun,16,10,base,,
+mass,noun,16,10,base,quantity,physical quantity of matter in a body
 pipe,verb,16,10,base,,
 ship,verb,15,10,base,,
 smell,verb,15,10,base,,
@@ -472,7 +472,7 @@ guess,verb,19,8,base,,
 question,verb,18,8,base,,
 release,verb,18,8,base,,
 boat,verb,16,8,base,,
-key,verb,16,8,base,artifact,
+key,verb,16,8,base,artifact,shaped metal instrument for turning a lock
 bubble,verb,15,8,base,,
 slide,verb,15,8,base,,
 wheel,verb,15,8,base,,
@@ -502,7 +502,7 @@ character,noun,9,8,base,,
 distance,noun,9,8,base,,
 race,verb,9,8,base,,competitive speed contest
 activity,noun,8,8,base,,
-horn,noun,8,8,base,,
+horn,noun,8,8,base,body,hard pointed bony growth on an animal head
 issue,verb,8,8,base,,
 pack,verb,8,8,base,,
 plate,noun,8,8,base,,
@@ -548,7 +548,7 @@ stress,verb,10,7,base,,
 laugh,verb,9,7,base,,
 soil,noun,9,7,base,,
 acid,noun,8,7,base,,
-beam,noun,8,7,base,,
+beam,noun,8,7,base,artifact,long sturdy timber or metal support bar
 cake,verb,8,7,base,,
 cycle,verb,8,7,base,,
 gap,noun,8,7,base,,
@@ -566,9 +566,9 @@ calm,adjective,33,6,base,,
 keep,verb,27,6,base,,
 star,verb,22,6,base,object,
 wrap,verb,22,6,base,,
-ear,noun,21,6,base,,
+ear,noun,21,6,base,body,organ of hearing on the head
 sweet,adjective,21,6,base,,
-wear,verb,20,6,base,,
+wear,verb,20,6,base,act,carry clothing or adornment on the body
 last,adjective,19,6,base,,
 night,noun,19,6,base,,
 confuse,verb,18,6,base,,
@@ -628,11 +628,11 @@ grasp,verb,7,6,base,,
 juice,verb,7,6,base,,
 luck,noun,7,6,base,,
 pile,verb,7,6,base,,
-pole,noun,7,6,base,,
+pole,noun,7,6,base,artifact,long slender cylindrical rod or post
 range,verb,7,6,base,,
 spouse,noun,7,6,base,,
 spray,verb,7,6,base,,
-stable,adjective,7,6,base,,
+stable,adjective,7,6,base,quality,firmly fixed and resistant to change
 alcohol,noun,6,6,base,,
 approve,verb,6,6,base,,
 arrive,verb,6,6,base,,
@@ -672,7 +672,7 @@ male,adjective,18,5,base,,
 weak,adjective,18,5,base,,
 medicine,noun,17,5,base,,
 pure,adjective,17,5,base,,
-school,noun,17,5,base,,
+school,noun,17,5,base,location,institution or place for teaching and learning
 shock,verb,16,5,base,,
 across,preposition,15,5,base,relation,
 dirty,adjective,15,5,base,,
@@ -742,7 +742,7 @@ smooth,adjective,25,4,base,,
 near,adjective,23,4,base,relation,
 cold,adjective,22,4,base,,
 increase,verb,22,4,base,,
-trade,verb,21,4,base,,
+trade,verb,21,4,base,act,"exchange goods, services, or currency"
 fine,adjective,20,4,base,,"thin, delicate, or of high quality"
 above,adjective,19,4,base,relation,
 begin,verb,19,4,base,,
@@ -860,7 +860,7 @@ two,value,61,3,base,,
 low,adjective,54,3,base,,
 false,adjective,46,3,base,,
 between,preposition,37,3,base,relation,
-hide,verb,37,3,base,,
+hide,verb,37,3,base,act,conceal from sight or keep secret
 middle,noun,29,3,base,location,
 return,verb,27,3,base,,
 egg,noun,26,3,base,,
@@ -872,7 +872,7 @@ all,adjective,18,3,base,grammar,
 by,preposition,18,3,base,grammar,
 crazy,adjective,17,3,base,,
 steal,verb,17,3,base,,
-wash,verb,17,3,base,,
+wash,verb,17,3,base,act,clean with water or liquid
 ice,noun,16,3,base,,
 offer,verb,16,3,base,,
 ten,value,15,3,base,,
@@ -1026,7 +1026,7 @@ three,value,66,2,base,,
 sharp,adjective,59,2,base,,
 lack,verb,46,2,base,,
 short,adjective,45,2,base,,
-leave,verb,33,2,base,,
+leave,verb,33,2,base,motion,depart or go away from a place
 main,adjective,32,2,base,,of primary importance
 sudden,adjective,30,2,base,,
 ocean,noun,28,2,base,,
@@ -1043,7 +1043,7 @@ rich,adjective,12,2,base,,
 evil,adjective,11,2,base,,
 fresh,adjective,11,2,base,,
 weather,verb,11,2,base,phenomenon,
-current,adjective,10,2,base,,
+current,adjective,10,2,base,time,belonging to the present time
 noble,adjective,10,2,base,,
 rude,adjective,10,2,base,,
 than,preposition,10,2,base,grammar,
@@ -1051,7 +1051,7 @@ cool,adjective,9,2,base,,
 expect,verb,9,2,base,,
 flesh,verb,9,2,base,,
 grab,verb,9,2,base,,
-lean,adjective,9,2,base,,
+lean,adjective,9,2,base,attribute,thin with little body fat
 mother,noun,9,2,base,,
 nose,noun,9,2,base,,
 provide,verb,9,2,base,,
@@ -1071,7 +1071,7 @@ extreme,adjective,7,2,base,,
 hurry,verb,7,2,base,,
 improve,verb,7,2,base,,
 inherit,noun,7,2,base,,
-refuse,verb,7,2,base,,
+refuse,verb,7,2,base,act,decline to accept or grant
 sail,verb,7,2,base,,
 spine,noun,7,2,base,,
 spring,verb,7,2,base,,temperate season between winter and summer
@@ -1106,7 +1106,7 @@ involve,verb,5,2,base,,
 mask,verb,5,2,base,,
 pan,verb,5,2,base,,
 pen,noun,5,2,base,artifact,ink writing instrument
-plane,noun,5,2,base,,
+plane,noun,5,2,base,shape,flat two-dimensional geometric surface
 slip,verb,5,2,base,,
 sweat,verb,5,2,base,,
 assign,verb,4,2,base,,
@@ -1153,7 +1153,7 @@ bloom,noun,3,2,base,,
 breed,verb,3,2,base,,
 brush,verb,3,2,base,,
 burden,verb,3,2,base,,
-chop,verb,3,2,base,,
+chop,verb,3,2,base,act,cut into pieces with repeated heavy blows
 cloud,verb,3,2,base,,
 clump,noun,3,2,base,,
 company,noun,3,2,base,,
@@ -1193,7 +1193,7 @@ street,noun,3,2,base,,
 suck,verb,3,2,base,,
 supervise,verb,3,2,base,,
 swear,verb,3,2,base,,
-sweep,verb,3,2,base,,
+sweep,verb,3,2,base,act,clean or clear a surface with a brushing stroke
 target,verb,3,2,base,,
 tease,verb,3,2,base,,
 theme,noun,3,2,base,,
@@ -1263,9 +1263,9 @@ south,adjective,2,2,base,location,
 spark,verb,2,2,base,,
 spoon,noun,2,2,base,,
 stake,verb,2,2,base,,
-stalk,verb,2,2,base,,
+stalk,verb,2,2,base,plant,main stem supporting a leaf or flower
 stance,noun,2,2,base,,
-strand,noun,2,2,base,,
+strand,noun,2,2,base,object,"single thin thread, fiber, or filament"
 sustain,verb,2,2,base,,
 texture,noun,2,2,base,,
 there,noun,2,2,base,,
@@ -1381,7 +1381,7 @@ rotate,verb,4,1,base,,
 seize,verb,4,1,base,,
 sorry,adjective,4,1,base,,
 soul,noun,4,1,base,,
-steer,verb,4,1,base,,
+steer,verb,4,1,base,act,guide the course or direction of a vessel or vehicle
 strain,verb,4,1,base,,stretch or exert near breaking limit
 advantage,noun,3,1,base,,
 announce,verb,3,1,base,,
@@ -1446,7 +1446,7 @@ anxious,adjective,2,1,base,,
 arch,verb,2,1,base,,
 artery,noun,2,1,base,,
 beg,verb,2,1,base,,
-bolt,noun,2,1,base,,
+bolt,noun,2,1,base,phenomenon,sudden flash of lightning or swift dash
 brand,verb,2,1,base,,
 breeze,noun,2,1,base,,
 brown,adjective,2,1,base,,
@@ -1478,7 +1478,7 @@ flatter,verb,2,1,base,,
 flock,verb,2,1,base,,
 folk,noun,2,1,base,,
 fragment,verb,2,1,base,,
-fry,verb,2,1,base,,
+fry,verb,2,1,base,act,cook food in hot oil or fat
 fur,noun,2,1,base,,
 fuss,verb,2,1,base,,
 gel,noun,2,1,base,,
@@ -1502,7 +1502,7 @@ mob,noun,2,1,base,,
 modest,adjective,2,1,base,,
 mouse,noun,2,1,base,,
 murmur,noun,2,1,base,,
-nap,noun,2,1,base,,
+nap,noun,2,1,base,state,short light sleep during the day
 nest,noun,2,1,base,,
 nucleus,noun,2,1,base,,
 owe,verb,2,1,base,,
@@ -1537,7 +1537,7 @@ sting,verb,2,1,base,,
 stock,noun,2,1,base,,supply of goods held in reserve
 straw,noun,2,1,base,substance,
 stroll,noun,2,1,base,,
-swallow,verb,2,1,base,,
+swallow,verb,2,1,base,act,pass food or liquid down the throat
 temporary,adjective,2,1,base,,
 thaw,noun,2,1,base,,
 tile,verb,2,1,base,,
@@ -1682,7 +1682,7 @@ jug,noun,1,1,base,,
 kiss,verb,1,1,base,,
 kit,noun,1,1,base,,
 lake,noun,1,1,base,,
-lash,verb,1,1,base,,
+lash,verb,1,1,base,body,short curved hair growing along the eyelid
 latch,verb,1,1,base,,
 leather,noun,1,1,base,,
 lend,verb,1,1,base,,
@@ -1697,8 +1697,8 @@ mode,noun,1,1,base,,
 molecule,noun,1,1,base,,
 monopoly,noun,1,1,base,,
 motive,noun,1,1,base,,
-mount,verb,1,1,base,,
-mug,noun,1,1,base,,
+mount,verb,1,1,base,motion,climb onto or fix upon a support
+mug,noun,1,1,base,artifact,cylindrical drinking cup with a handle
 negotiate,verb,1,1,base,,
 oar,noun,1,1,base,,
 oath,noun,1,1,base,,
@@ -1784,7 +1784,7 @@ temper,verb,1,1,base,,
 terror,noun,1,1,base,,
 thirst,noun,1,1,base,,
 thrust,verb,1,1,base,,
-till,preposition,1,1,base,,
+till,preposition,1,1,base,artifact,cash drawer or money tray
 token,adjective,1,1,base,,
 ton,noun,1,1,base,,
 trace,noun,1,1,base,,
@@ -1839,7 +1839,7 @@ restore,verb,8,0,base,,
 total,verb,8,0,base,,
 bury,verb,7,0,base,,
 flex,noun,7,0,base,,
-float,verb,7,0,base,,
+float,verb,7,0,base,motion,rest or drift on the surface of fluid or air
 forbid,verb,7,0,base,,
 heaven,noun,7,0,base,,
 late,adjective,7,0,base,,
@@ -1858,7 +1858,7 @@ intense,adjective,6,0,base,,
 let,verb,6,0,base,,
 sour,adjective,6,0,base,,
 sparkle,verb,6,0,base,,
-swing,verb,6,0,base,,
+swing,verb,6,0,base,motion,move back and forth around a fixed pivot
 tough,adjective,6,0,base,,
 wipe,verb,6,0,base,,
 ancient,adjective,5,0,base,,
@@ -1867,7 +1867,7 @@ become,verb,5,0,base,,
 declare,verb,5,0,base,,
 evening,noun,5,0,base,,
 gulp,verb,5,0,base,,
-gum,noun,5,0,base,,
+gum,noun,5,0,base,substance,sticky plant resin or chewable latex
 honey,noun,5,0,base,food,
 ideal,adjective,5,0,base,,
 morning,noun,5,0,base,,
@@ -1911,7 +1911,7 @@ and,conjunction,3,0,base,grammar,
 assume,verb,3,0,base,,
 automatic,adjective,3,0,base,,
 betray,verb,3,0,base,,
-bore,verb,3,0,base,,
+bore,verb,3,0,base,person,dull or tiresome person
 buzz,verb,3,0,base,,
 cautious,adjective,3,0,base,,
 constant,adjective,3,0,base,,
@@ -1948,12 +1948,12 @@ sink,verb,3,0,base,,descend downward below a surface
 smash,verb,3,0,base,,
 society,noun,3,0,base,,
 spike,noun,3,0,base,,
-staff,verb,3,0,base,,
+staff,verb,3,0,base,artifact,long sturdy pole or walking rod
 steep,adjective,3,0,base,,
 stiff,adjective,3,0,base,,
 survive,verb,3,0,base,,
 swamp,noun,3,0,base,,
-sway,verb,3,0,base,,
+sway,verb,3,0,base,motion,move slowly rhythmically from side to side
 that,determiner,3,0,base,grammar,
 theater,noun,3,0,base,,
 tremble,verb,3,0,base,,
@@ -2152,7 +2152,7 @@ divorce,verb,1,0,base,,
 dizzy,adjective,1,0,base,,
 donate,verb,1,0,base,,
 dose,noun,1,0,base,,
-drill,verb,1,0,base,,
+drill,verb,1,0,base,artifact,rotating tool for boring holes
 drool,noun,1,0,base,,
 duck,noun,1,0,base,animal,broad-billed swimming waterbird
 dusk,noun,1,0,base,,
@@ -2198,7 +2198,6 @@ harvest,verb,1,0,base,,
 heir,noun,1,0,base,,
 helm,noun,1,0,base,,
 herb,noun,1,0,base,,
-heritage,noun,1,0,base,,
 hesitate,verb,1,0,base,,
 hoof,noun,1,0,base,,
 hospital,noun,1,0,base,,
@@ -2248,7 +2247,6 @@ nuisance,noun,1,0,base,,
 nurse,verb,1,0,base,,
 oat,noun,1,0,base,,
 obsess,verb,1,0,base,,
-obstacle,noun,1,0,base,,
 offend,verb,1,0,base,,
 omen,noun,1,0,base,,
 or,conjunction,1,0,base,grammar,
@@ -2316,7 +2314,7 @@ sperm,noun,1,0,base,,
 spite,verb,1,0,base,,
 spleen,noun,1,0,base,,
 spontaneous,adjective,1,0,base,,
-squash,noun,1,0,base,,
+squash,noun,1,0,base,act,crush or press flat under force
 squat,adjective,1,0,base,,
 squeak,noun,1,0,base,,
 squirm,noun,1,0,base,,
@@ -2566,7 +2564,6 @@ contribute,verb,0,0,base,,
 convenient,adjective,0,0,base,,
 converge,verb,0,0,base,,
 conversation,noun,0,0,base,,
-conviction,noun,0,0,base,,
 cooperate,verb,0,0,base,,
 coordinate,verb,0,0,base,act,
 cope,verb,0,0,base,,
@@ -2659,7 +2656,7 @@ domain,noun,0,0,base,,
 domestic,adjective,0,0,base,,
 dormant,adjective,0,0,base,,
 dove,verb,0,0,base,,
-draft,verb,0,0,base,,
+draft,verb,0,0,base,communication,preliminary version of a written work
 dragon,noun,0,0,base,,
 drought,noun,0,0,base,,
 drown,verb,0,0,base,,
@@ -2764,7 +2761,7 @@ grit,noun,0,0,base,,
 gross,adjective,0,0,base,,
 grove,noun,0,0,base,,
 habitat,noun,0,0,base,,
-hail,noun,0,0,base,,
+hail,noun,0,0,base,phenomenon,pellets of frozen rain falling from storm clouds
 halo,noun,0,0,base,,
 hamper,verb,0,0,base,,
 harass,verb,0,0,base,,
@@ -2809,7 +2806,6 @@ inertia,noun,0,0,base,,
 inevitable,adjective,0,0,base,,
 infer,verb,0,0,base,,
 inflammation,noun,0,0,base,,
-ingredient,noun,0,0,base,,
 inject,verb,0,0,base,,
 innocent,adjective,0,0,base,,
 insensitive,adjective,0,0,base,,
@@ -2841,7 +2837,7 @@ jungle,noun,0,0,base,,
 kangaroo,noun,0,0,base,,
 known,adjective,0,0,base,,
 lag,verb,0,0,base,,
-lap,verb,0,0,base,,
+lap,verb,0,0,base,body,flat area formed by the thighs when seated
 larynx,noun,0,0,base,,
 lava,noun,0,0,base,,
 layer,noun,0,0,base,,
@@ -2851,7 +2847,7 @@ legitimate,adjective,0,0,base,,
 lenient,adjective,0,0,base,,
 liberty,noun,0,0,base,,
 lightning,noun,0,0,base,,
-lime,noun,0,0,base,,
+lime,noun,0,0,base,substance,white alkaline calcium oxide mineral
 linen,noun,0,0,base,,
 loaf,noun,0,0,base,,
 lobster,noun,0,0,base,,
@@ -2886,7 +2882,7 @@ merit,verb,0,0,base,,
 metabolism,noun,0,0,base,,
 metaphor,noun,0,0,base,,
 midnight,noun,0,0,base,,
-minute,noun,0,0,base,,
+minute,noun,0,0,base,quality,extremely small or fine in scale
 miracle,noun,0,0,base,,
 module,noun,0,0,base,,
 momentum,noun,0,0,base,,
@@ -2977,7 +2973,7 @@ pond,noun,0,0,base,,
 portal,noun,0,0,base,,
 posture,noun,0,0,base,,
 potato,noun,0,0,base,,
-pound,verb,0,0,base,,strike repeatedly with heavy blows
+pound,verb,0,0,base,quantity,strike repeatedly with heavy blows
 precise,adjective,0,0,base,,
 precision,noun,0,0,base,,
 predator,noun,0,0,base,,
@@ -3134,7 +3130,6 @@ stabilize,verb,0,0,base,,
 stair,noun,0,0,base,,
 stale,adjective,0,0,base,,
 stall,verb,0,0,base,,
-stamina,noun,0,0,base,,
 starch,noun,0,0,base,,
 stimulus,noun,0,0,base,,
 stink,verb,0,0,base,,
@@ -3168,7 +3163,7 @@ tattoo,noun,0,0,base,,
 tech,noun,0,0,said,,
 tempo,noun,0,0,base,,
 tend,verb,0,0,base,,
-tense,adjective,0,0,base,,
+tense,adjective,0,0,base,quality,stretched tight or mentally strained
 then,adverb,0,0,base,grammar,
 therapy,noun,0,0,base,,
 therefore,conjunction,0,0,base,grammar,
@@ -3178,7 +3173,7 @@ thorn,noun,0,0,base,,
 thrive,verb,0,0,base,,
 thumb,noun,0,0,base,,
 thunder,noun,0,0,base,,
-tick,verb,0,0,base,,
+tick,verb,0,0,base,event,short sharp recurring beat or check mark
 tickle,noun,0,0,base,,
 tide,verb,0,0,base,,
 tolerate,verb,0,0,base,,
@@ -3202,9 +3197,9 @@ truce,noun,0,0,base,,
 trumpet,noun,0,0,base,,
 trunk,noun,0,0,base,,main woody stem of a tree
 tug,noun,0,0,base,,
-tuna,noun,0,0,base,,
+tuna,noun,0,0,base,animal,large fast pelagic ocean fish
 turkey,noun,0,0,base,,
-turtle,noun,0,0,base,,
+turtle,noun,0,0,base,animal,shelled reptile of land or water
 ugly,adjective,0,0,base,,
 ultimate,adjective,0,0,base,,
 uncertain,adjective,0,0,base,,
@@ -3236,12 +3231,12 @@ wagon,noun,0,0,base,,
 ward,noun,0,0,base,,
 warp,verb,0,0,base,,
 we,pronoun,0,0,base,grammar,
-weasel,noun,0,0,base,,
+weasel,noun,0,0,base,animal,small slender carnivorous mammal
 wedge,noun,0,0,base,,
 weed,verb,0,0,base,,
 weep,verb,0,0,base,,
-weld,verb,0,0,base,,
-whale,noun,0,0,base,,
+weld,verb,0,0,base,act,join metal parts by fusing with heat
+whale,noun,0,0,base,animal,large marine mammal of the ocean
 wheat,noun,0,0,base,,
 when,adverb,0,0,base,grammar,
 where,adverb,0,0,base,grammar,
@@ -3251,7 +3246,7 @@ whip,verb,0,0,base,,
 whisper,verb,0,0,base,,
 whistle,verb,0,0,base,,
 willing,adjective,0,0,base,,
-wink,noun,0,0,base,,
+wink,noun,0,0,base,act,briefly close and open one eye
 wit,noun,0,0,base,,
 wolf,noun,0,0,base,,
 wound,verb,0,0,base,body,
@@ -3267,7 +3262,7 @@ logic,noun,4,4,four-lang,cognition,
 intelligence,noun,4,4,four-lang,cognition,
 motivation,noun,4,4,four-lang,motive,
 husband,noun,4,4,four-lang,person,
-play,verb,4,4,four-lang,act,
+play,verb,4,4,four-lang,act,engage in activity for enjoyment or recreation
 wife,noun,4,4,four-lang,person,
 belly,noun,4,4,four-lang,body,
 liver,noun,4,4,four-lang,body,
@@ -3316,13 +3311,11 @@ slap,verb,4,4,four-lang,contact,
 busy,adjective,4,4,four-lang,quality,
 incense,noun,4,4,four-lang,substance,
 poem,noun,4,4,four-lang,communication,
-sketch,verb,4,4,four-lang,creation,
 barn,noun,4,4,four-lang,artifact,
 oppress,verb,4,4,four-lang,social,
 hero,noun,4,4,four-lang,person,
 lane,noun,4,4,four-lang,artifact,
 despise,verb,4,4,four-lang,emotion,
-perfume,noun,4,4,four-lang,substance,
 timid,adjective,4,4,four-lang,quality,
 publish,verb,4,4,four-lang,communication,
 agile,adjective,4,4,four-lang,quality,
@@ -3336,7 +3329,6 @@ evaporate,verb,4,4,four-lang,change,
 palace,noun,4,4,four-lang,artifact,
 sprinkle,verb,4,4,four-lang,contact,
 tame,verb,4,4,four-lang,change,
-twinkle,verb,4,4,four-lang,perception,
 yarn,noun,4,4,four-lang,artifact,
 attain,verb,4,4,four-lang,possession,
 hundred,noun,4,4,four-lang,quantity,
@@ -3378,11 +3370,9 @@ slim,adjective,10,5,tune,attribute,gracefully thin or narrow
 shut,verb,10,5,tune,act,close firmly to block passage
 traverse,verb,10,5,tune,motion,travel across or through a region
 spout,noun,10,5,tune,artifact,projecting lip or tube for pouring liquid
-spool,noun,10,5,tune,artifact,"cylinder for winding thread, wire, or line"
 spasm,noun,10,5,tune,body,sudden involuntary muscle contraction
 knuckle,noun,10,5,tune,body,joint of a finger
 prick,verb,10,5,tune,act,make a tiny puncture with a sharp point
-shove,verb,10,5,tune,act,push roughly with sudden force
 sieve,noun,10,5,tune,artifact,mesh utensil for separating coarse from fine
 noose,noun,10,5,tune,artifact,sliding loop tied in a rope
 hose,noun,10,5,tune,artifact,flexible tube conveying fluid
@@ -3417,8 +3407,6 @@ dissect,verb,10,5,tune,act,cut apart methodically to examine structure
 consolidate,verb,10,5,tune,act,combine separate parts into one firm whole
 discriminate,verb,10,5,tune,cognition,perceive fine distinctions or treat unequally
 equip,verb,10,5,tune,act,supply with needed tools or gear
-formulate,verb,10,5,tune,cognition,express systematically as a rule or formula
-implant,verb,10,5,tune,act,embed tissue or device firmly inside a body
 infiltrate,verb,10,5,tune,motion,enter gradually through pores or covertly
 infuse,verb,10,5,tune,act,steep or fill throughout with a substance or quality
 ionize,verb,10,5,tune,process,convert atoms or molecules into charged ions
@@ -3508,7 +3496,6 @@ lagoon,noun,10,5,earth,location,shallow coastal water body sheltered by reef or 
 geyser,noun,10,5,earth,location,geothermal spring periodically jetting hot water and steam
 canal,noun,10,5,4lang,artifact,constructed waterway for irrigation or shipping
 territory,noun,10,5,4lang,location,bounded region defended or governed by a group
-enclosure,noun,10,5,4lang,artifact,fenced or walled bounded space
 weight,noun,10,5,everyday,attribute,gravitational heaviness or measured load
 disgust,noun,10,5,everyday,feeling,visceral revulsion toward something foul
 mistake,noun,10,5,everyday,event,unintended wrong action or misjudgment
@@ -3529,7 +3516,6 @@ bath,noun,10,5,4lang,act,immersion of the body in water for washing
 quilt,noun,10,5,4lang,artifact,warm padded blanket stitched through layers
 pants,noun,10,5,4lang,artifact,two-legged garment covering waist to ankles
 vowel,noun,10,5,4lang,communication,open unobstructed vocal speech sound
-decade,noun,10,5,4lang,time,period of ten years
 hub,noun,10,5,4lang,artifact,central rotating core or focal junction
 nook,noun,10,5,4lang,location,sheltered small corner or recess
 quarrel,verb,10,5,4lang,communication,have an angry verbal dispute
@@ -3545,15 +3531,12 @@ transport,verb,10,5,4lang,motion,carry people or goods from one place to another
 adorn,verb,10,5,4lang,act,decorate to heighten beauty or honor
 recite,verb,10,5,4lang,communication,repeat memorized text or verse aloud
 console,verb,10,5,4lang,communication,comfort someone in grief or disappointment
-dominate,verb,10,5,4lang,act,hold commanding power or prominence over
 proceed,verb,10,5,4lang,motion,begin or continue a forward course of action
-cite,verb,10,5,4lang,communication,quote a passage or authority as evidence
 execute,verb,10,5,4lang,act,"carry out a plan, command, or sentence"
 incite,verb,10,5,4lang,communication,stir up urgent or unlawful action
 engrave,verb,10,5,4lang,act,carve letters or design into a hard surface
 illuminate,verb,10,5,4lang,phenomenon,cast light upon or clarify
 arrest,verb,10,5,4lang,act,seize by legal authority or halt motion
-deduct,verb,10,5,4lang,cognition,subtract an amount from a total
 exert,verb,10,5,4lang,act,apply sustained physical or mental effort
 gush,verb,10,5,4lang,motion,flow out in a sudden copious stream
 trickle,verb,10,5,4lang,motion,flow slowly in a thin broken stream
@@ -3565,14 +3548,9 @@ plunge,verb,10,5,4lang,motion,dive or thrust suddenly downward
 pounce,verb,10,5,4lang,motion,spring suddenly forward to seize prey
 caress,verb,10,5,4lang,act,touch or stroke gently with affection
 restrain,verb,10,5,4lang,act,hold back from action or keep under control
-assess,verb,10,5,4lang,cognition,"estimate the worth, extent, or quality of"
-lament,verb,10,5,4lang,communication,express deep sorrow or mourning
 modify,verb,10,5,4lang,change,make partial or targeted changes to
-acknowledge,verb,10,5,4lang,communication,admit the truth or existence of
 ponder,verb,10,5,4lang,cognition,think over deeply and carefully
 organize,verb,10,5,4lang,act,arrange parts into a structured working order
-finance,verb,10,5,4lang,possession,provide or manage capital funding for
-stimulate,verb,10,5,4lang,act,arouse physiological or mental activity
 subdue,verb,10,5,4lang,act,overcome resistance and bring under control
 deposit,verb,10,5,4lang,act,lay down sediment or place money in safekeeping
 hurl,verb,10,5,4lang,motion,throw with great force
@@ -3591,7 +3569,6 @@ solitary,adjective,10,5,4lang,state,living or existing alone
 stern,adjective,10,5,4lang,attribute,"strict, grave, and unyielding"
 bleak,adjective,10,5,4lang,attribute,"cold, bare, and offering little hope"
 frugal,adjective,10,5,4lang,attribute,sparing and careful in spending resources
-savage,adjective,10,5,4lang,attribute,"fierce, untamed, and violently cruel"
 recent,adjective,10,5,4lang,time,having happened only a short time ago
 covert,adjective,10,5,4lang,attribute,concealed and not openly acknowledged
 superficial,adjective,10,5,4lang,attribute,on the surface only without depth
@@ -3602,10 +3579,7 @@ weary,adjective,10,5,4lang,state,deeply tired from prolonged effort
 miserable,adjective,10,5,4lang,feeling,wretchedly unhappy or uncomfortable
 stingy,adjective,10,5,4lang,attribute,unwilling to give or spend
 treaty,noun,10,5,everyday,communication,formal binding agreement between polities
-jury,noun,10,5,everyday,group,sworn body of citizens judging a legal case
 verdict,noun,10,5,everyday,communication,formal judgment reached in a trial
-patent,noun,10,5,everyday,communication,exclusive legal grant for an invention
-testimony,noun,10,5,4lang,communication,formal spoken or written witness evidence
 warrant,noun,10,5,4lang,communication,official authorization or justifying ground
 expedition,noun,10,5,4lang,event,organized journey for exploration or purpose
 chess,noun,10,5,4lang,artifact,two-player strategic board game on 64 squares
@@ -3732,3 +3706,73 @@ kin,noun,5,5,gate2,group,blood or family relatives
 diagnose,verb,5,5,gate2,cognition,identify disease or fault by examination
 robe,noun,5,5,gate2,artifact,long loose outer garment or gown
 cabinet,noun,5,5,gate2,artifact,enclosed cupboard or storage case with doors
+spec,noun,1,1,base,communication,detailed technical specification (protected productive stem)
+mellow,adjective,1,1,base,attribute,"soft, smooth, and gentle (protected experiential state)"
+tendon,noun,1,1,base,body,tough fibrous cord binding muscle to bone (WOLD simp=0.96)
+udder,noun,1,1,base,body,milk-secreting mammary organ of grazing mammals (WOLD simp=0.91)
+buttock,noun,1,1,base,body,rounded fleshy rear part of the hip (WOLD simp=0.88)
+vulva,noun,1,1,base,body,external female genital anatomy (WOLD simp=0.88)
+testicle,noun,1,1,base,body,male reproductive gland producing sperm (WOLD simp=0.87)
+hiccup,verb,1,1,base,body,involuntary diaphragm spasm producing a sharp catch of breath (WOLD simp=0.87)
+fart,verb,1,1,base,body,expel intestinal gas through the anus (WOLD simp=0.80)
+millet,noun,1,1,base,plant,small-seeded drought-hardy cereal grain staple across Africa and Asia (WOLD simp=0.95)
+rye,noun,1,1,base,plant,hardy temperate cereal grain related to wheat and barley (WOLD simp=0.87)
+hare,noun,1,1,base,animal,fast long-eared leaping mammal larger than a rabbit (WOLD simp=0.85)
+quail,noun,1,1,base,animal,small ground-dwelling speckled game bird (WOLD simp=0.93)
+centipede,noun,1,1,base,animal,fast venomous many-legged predatory arthropod (WOLD simp=0.83)
+nit,noun,1,1,base,animal,egg or young of a parasitic louse attached to hair (WOLD simp=0.81)
+ember,noun,1,1,base,phenomenon,glowing hot coal or wood fragment remaining in a dying fire (WOLD simp=0.83)
+hoe,noun,1,1,base,artifact,long-handled flat-bladed tool for tilling and weeding soil (WOLD simp=0.89)
+mortar,noun,1,1,base,artifact,heavy bowl in which grain or herbs are ground with a pestle (WOLD simp=0.91)
+trough,noun,1,1,base,artifact,long narrow open basin for water or animal feed (WOLD simp=0.92)
+spindle,noun,1,1,base,artifact,slender rotating rod for twisting and winding spun thread (WOLD simp=0.85)
+loom,noun,1,1,base,artifact,frame or machine for interlacing warp and weft threads into cloth (WOLD simp=0.81)
+rake,noun,1,1,base,artifact,long-handled toothed implement for gathering leaves or smoothing soil (WOLD simp=0.81)
+sling,noun,1,1,base,artifact,strap weapon or carrying loop for hurling stones or holding loads (WOLD simp=0.83)
+adze,noun,1,1,base,artifact,curved transverse-bladed woodworking tool for shaping timber (WOLD simp=0.87)
+mow,verb,1,1,base,act,cut down grass or standing grain with a blade (WOLD simp=0.85)
+thresh,verb,1,1,base,act,beat harvested grain stalks to separate seeds from chaff (WOLD simp=0.83)
+orphan,noun,1,1,base,person,child whose parents have died (WOLD simp=0.88)
+widow,noun,1,1,base,person,person whose spouse has died (cross-family kinship root)
+priest,noun,1,1,base,person,ordained minister performing sacred rites (cross-family social root)
+sandal,noun,1,1,base,artifact,open-toed sole strapped to the foot (cross-family footwear root)
+lantern,noun,1,1,base,artifact,portable enclosed lamp with a protective transparent case
+hide_skin,noun,1,1,base,substance,thick cured or raw skin of a large animal
+fast_abstain,verb,1,1,base,act,abstain willingly from food or drink
+beam_light,noun,1,1,base,phenomenon,directed ray or shaft of light or radiation
+board_plank,noun,1,1,base,artifact,flat sawed length of wood timber
+bolt_fastener,noun,1,1,base,artifact,threaded metal pin fastened with a nut or sliding bar
+bore_drill,verb,1,1,base,act,cut or drill a cylindrical hole into solid material
+calf_leg,noun,1,1,base,body,muscular back part of the human lower leg (WOLD simp=0.80)
+cell_biology,noun,1,1,base,body,basic membrane-bound structural unit of living organisms
+current_flow,noun,1,1,base,phenomenon,"directed stream of water, air, or electric charge"
+ear_grain,noun,1,1,base,plant,seed-bearing fruiting spike of a cereal plant
+gum_mouth,noun,1,1,base,body,firm pink flesh surrounding the roots of the teeth
+hail_greet,verb,1,1,base,communication,call out loudly to greet or signal someone
+lap_lick,verb,1,1,base,act,take up liquid with quick scoops of the tongue
+lash_whip,verb,1,1,base,act,strike sharply with a whip or flexible cord
+lean_tilt,verb,1,1,base,motion,incline or rest at an angle against a support
+lime_fruit,noun,1,1,base,plant,small tart green citrus fruit
+minute_time,noun,1,1,base,time,unit of time equal to sixty seconds
+pole_axis,noun,1,1,base,location,either opposite endpoint of a rotational or magnetic axis
+pound_strike,verb,1,1,base,act,beat or crush heavily with repeated blows
+rash_skin,noun,1,1,base,state,red irritated eruption of spots across the skin
+sage_herb,noun,1,1,base,plant,aromatic gray-green culinary herb of genus Salvia
+sow_pig,noun,1,1,base,animal,adult female pig
+squash_plant,noun,1,1,base,plant,fleshy trailing gourd vegetable of genus Cucurbita
+stable_barn,noun,1,1,base,artifact,roofed building divided into stalls for horses or livestock
+staff_workers,noun,1,1,base,group,body of workers employed in an organization
+stalk_hunt,verb,1,1,base,act,pursue prey stealthily under cover
+swallow_bird,noun,1,1,base,animal,swift forked-tail migratory songbird catching insects in flight
+tick_bug,noun,1,1,base,animal,small blood-feeding parasitic arachnid mite
+till_plow,verb,1,1,base,act,turn and prepare soil for planting crops
+tense_grammar,noun,1,1,base,communication,grammatical category marking the time of an action
+story_floor,noun,1,1,base,artifact,single horizontal level or floor of a building
+plane_aircraft,noun,1,1,base,artifact,powered fixed-wing flying vehicle
+mass_ritual,noun,1,1,base,event,formal religious liturgical gathering or eucharist
+horn_music,noun,1,1,base,artifact,curved brass wind instrument sounded by lip vibration
+key_music,noun,1,1,base,communication,tonal center and scale governing a musical passage
+draft_air,noun,1,1,base,phenomenon,cool current of air moving through an enclosed space
+drill_practice,noun,1,1,base,act,repeated disciplined physical or military training exercise
+refuse_trash,noun,1,1,base,substance,discarded waste material or rubbish
+stern_ship,noun,1,1,base,location,rear end of a boat or ship

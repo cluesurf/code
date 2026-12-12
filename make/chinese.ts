@@ -64,8 +64,15 @@ const CORE_HAN: Record<string, string> = {
   住: 'dwell', 等: 'wait', 吃: 'eat', 喝: 'drink', 睡: 'sleep', 死: 'death',
   活: 'life', 病: 'sick', 痛: 'pain', 梦: 'dream', 战: 'war', 和: 'peace',
   法: 'law', 公: 'public', 司: 'manage', 工: 'work', 商: 'trade', 农: 'farm',
-  医: 'heal', 药: 'medicine', 军: 'army', 王: 'king', 神: 'god', 龙: 'dragon',
+  医: 'heal', 药: 'medicine', 军: 'army', 王: 'chief', 神: 'god', 龙: 'dragon',
   再: 'again', 最: 'most', 更: 'more', 很: 'very', 都: 'all', 只: 'only',
+  午: 'noon', 们: 'many', 地: 'ground', 别: 'other', 可: 'can', 歌: 'sing',
+  休: 'rest', 息: 'rest', 妈: 'mother', 常: 'often', 坐: 'sit', 什: 'what',
+  怎: 'how', 么: 'what', 妹: 'sister', 哥: 'brother', 爸: 'father', 姐: 'sister',
+  他: 'he', 她: 'she', 它: 'it', 我: 'i', 你: 'you', 谁: 'who', 哪: 'which',
+  楼: 'story_floor', 经: 'manage', 能: 'can', 危: 'danger', 营: 'camp',
+  采: 'gather', 附: 'attach', 戚: 'kin', 斤: 'pound', 依: 'rely', 偶: 'chance',
+  订: 'arrange', 李: 'plum', 餐: 'meal', 济: 'help', 亚: 'near', 汉: 'nation',
   起: 'rise', 落: 'fall', 进: 'enter', 出: 'exit', 回: 'return', 过: 'pass',
   同: 'same', 异: 'differ', 样: 'shape', 次: 'order', 班: 'class', 课: 'lesson',
   网: 'net', 包: 'pack', 机: 'machine', 器: 'tool', 品: 'product', 物: 'thing',
@@ -223,12 +230,15 @@ function main() {
   }
 
   function resolveGloss(gloss: string, maxLen: number): string[] | null {
-    // Try comma/semicolon-separated senses in order, picking the shortest clean one.
-    const senses = gloss.split(/[;,/]/).map(s => s.trim()).filter(Boolean)
+    // Strip parenthetical qualifiers like `(sth)` or `(Pinus)` before trying
+    // comma/semicolon-separated senses in order, picking the shortest clean one.
+    const cleaned = gloss.replace(/\([^)]*\)/g, ' ')
+    const senses = cleaned.split(/[;,/]/).map(s => s.trim()).filter(Boolean)
     for (const sense of senses) {
       const leaves = resolveSingle(sense)
       if (leaves && leaves.length >= 1) {
-        return collapseLeaves(leaves, maxLen)
+        const collapsed = collapseLeaves(leaves, maxLen)
+        if (isCleanChain(collapsed)) return collapsed
       }
     }
     return null
@@ -278,12 +288,14 @@ function main() {
     writeFileSync(join(WORD, 'chinese.base.csv'), baseOut.join('\n') + '\n', 'utf8')
   }
 
-  // 2. Compile Chinese compounds (`chinese.csv`, strictly 2..4 base words)
+  // 2. Compile Chinese compounds (`chinese.csv`, 1..4 clean base words so
+  // 2-char Mandarin words mapping to one base like `休息 -> rest`, `妈妈 -> mother`,
+  // `上午 -> morning` are never dropped).
   const zhLinkIn = join(LINK, 'chinese.link.csv')
   const linkOut: string[] = ['chinese,pinyin,english,expression,code,hsk']
   let linkTotal = 0
   let linkResolved = 0
-  let byLen: Record<number, number> = { 2: 0, 3: 0, 4: 0 }
+  let byLen: Record<number, number> = { 1: 0, 2: 0, 3: 0, 4: 0 }
 
   if (existsSync(zhLinkIn)) {
     const seenZh = new Set<string>()
@@ -293,14 +305,19 @@ function main() {
       seenZh.add(zh)
       linkTotal++
 
-      // Priority 1: clean character-by-character composition when every char is
-      // in CORE_HAN (keeps `中国 -> middle-nation`, `先生 -> before-birth`,
-      // `最后 -> most-after`, `一半 -> inverse-two`).
-      let rawLeaves: string[] | null = null
+      // Evaluate candidate derivations in strict priority order and take the
+      // FIRST one that collapses into a clean 1..4-leaf chain (so a bad
+      // preposition-head candidate like `关上 -> close-up` falls through
+      // cleanly to the English gloss `close` instead of dropping the entry).
+      const candidates: Array<string[]> = []
       const zhChars = [...zh]
+
       if (zh === '一半') {
-        rawLeaves = ['inverse', 'two']
-      } else if (zhChars.length >= 2 && zhChars.length <= 4 && zhChars.every(c => CORE_HAN[c])) {
+        candidates.push(['inverse', 'two'])
+      }
+
+      // Candidate 1: CORE_HAN char-by-char composition
+      if (zhChars.length >= 2 && zhChars.length <= 4 && zhChars.every(c => CORE_HAN[c])) {
         const acc: string[] = []
         let ok = true
         for (const c of zhChars) {
@@ -309,9 +326,11 @@ function main() {
           else if (compMap.has(mapped)) acc.push(...compMap.get(mapped)!)
           else { ok = false; break }
         }
-        if (ok) rawLeaves = acc
+        if (ok) candidates.push(acc)
       }
-      if (!rawLeaves && literal) {
+
+      // Candidate 2: literal morpheme chain (`a + b`)
+      if (literal) {
         const toks = literal.split('+').map(s => s.trim()).filter(Boolean)
         const acc: string[] = []
         let ok = toks.length >= 1
@@ -320,9 +339,11 @@ function main() {
           if (!r) { ok = false; break }
           acc.push(...r.slice(0, 2))
         }
-        if (ok) rawLeaves = acc
+        if (ok) candidates.push(acc)
       }
-      if (!rawLeaves && parts) {
+
+      // Candidate 3: curated 1-char map via `parts` or raw characters
+      if (parts) {
         const chars = parts.split('+').map(s => s.trim()).filter(Boolean)
         const acc: string[] = []
         let ok = chars.length >= 2
@@ -331,35 +352,54 @@ function main() {
           if (!r) { ok = false; break }
           acc.push(...r.slice(0, 2))
         }
-        if (ok) rawLeaves = acc
+        if (ok) candidates.push(acc)
       }
-      if (!rawLeaves && zhChars.length >= 2 && zhChars.length <= 4 && zhChars.every(c => charMap.has(c))) {
+      if (zhChars.length >= 2 && zhChars.length <= 4 && zhChars.every(c => charMap.has(c))) {
         const acc: string[] = []
         for (const c of zhChars) {
           acc.push(...charMap.get(c)!.slice(0, 2))
         }
-        rawLeaves = acc
+        candidates.push(acc)
       }
-      if (!rawLeaves && english) {
-        rawLeaves = resolveGloss(english, 4)
-      }
-      if (!rawLeaves) continue
 
-      const leaves = collapseLeaves(rawLeaves, 4)
-      if (leaves.length < 2 || leaves.length > 4 || !isCleanChain(leaves)) continue
-      const expr = serialize(parse(leaves.join('-'), checkName), 'unicode')
+      // Candidate 4: English gloss fallback (catches directional complements like
+      // `坐下 -> sit`, `关上 -> close`, `最后 -> final`, `上午 -> morning`)
+      if (english) {
+        const fromGloss = resolveGloss(english, 4)
+        if (fromGloss) candidates.push(fromGloss)
+      }
+
+      // Candidate 5: flip directional verb-complement preposition (`sit-down` ->
+      // `down-sit`) if every direct candidate ended in a trailing preposition.
+      for (const raw of [...candidates]) {
+        const collapsed = collapseLeaves(raw, 4)
+        if (collapsed.length === 2 && BAD_HEAD.has(collapsed[1]) && !BAD_HEAD.has(collapsed[0])) {
+          candidates.push([collapsed[1], collapsed[0]])
+        }
+      }
+
+      let chosen: string[] | null = null
+      for (const raw of candidates) {
+        const leaves = collapseLeaves(raw, 4)
+        if (leaves.length < 1 || leaves.length > 4 || !isCleanChain(leaves)) continue
+        chosen = leaves
+        break
+      }
+      if (!chosen) continue
+
+      const expr = serialize(parse(chosen.join('-'), checkName), 'unicode')
       const tr = catalog.translate(expr, { from: 'english', to: 'code' })
       if (tr.unknown.length) continue
 
       linkResolved++
-      byLen[leaves.length] = (byLen[leaves.length] || 0) + 1
+      byLen[chosen.length] = (byLen[chosen.length] || 0) + 1
       linkOut.push([zh, '', english, expr, tr.output, hsk ?? ''].map(csvCell).join(','))
     }
     writeFileSync(join(WORD, 'chinese.csv'), linkOut.join('\n') + '\n', 'utf8')
   }
 
   console.log(`chinese.base.csv  ${baseResolved} / ${baseTotal} (${((baseResolved / Math.max(1, baseTotal)) * 100).toFixed(1)}%)`)
-  console.log(`chinese.csv       ${linkResolved} / ${linkTotal} (${((linkResolved / Math.max(1, linkTotal)) * 100).toFixed(1)}%) [2w=${byLen[2]}, 3w=${byLen[3]}, 4w=${byLen[4]}]`)
+  console.log(`chinese.csv       ${linkResolved} / ${linkTotal} (${((linkResolved / Math.max(1, linkTotal)) * 100).toFixed(1)}%) [1w=${byLen[1]}, 2w=${byLen[2]}, 3w=${byLen[3]}, 4w=${byLen[4]}]`)
 }
 
 main()

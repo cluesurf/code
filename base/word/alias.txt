@@ -1,176 +1,176 @@
 alias        target        code  category      note
 -----------  ------------  ----  ------------  ------------------------------------------
-acquire      get           hmh   synonym       Latinate doublet of get
+acquire      get           hnt   synonym       Latinate doublet of get
 adequate     enough        ndn   synonym       register doublet of enough
-adhere       stick_adhere  kwx   synonym       Latinate doublet of stick_adhere
-afraid       fear          ckt   pos_form      feature role of POS-neutral root fear
-aid          help          kfb   synonym       register doublet of help
-alive        life          fsv   pos_form      feature role of POS-neutral root life
-alter        change        vcw   synonym       Latinate doublet of change
-anti         opposite      dsf   prefix        bound opposition prefix
-appendage    limb          snx   synonym       anatomical doublet of limb
-ascend       rise          vwz   synonym       Latinate doublet of rise
-ashamed      shame         ckl   pos_form      feature role of POS-neutral root shame
+adhere       stick_adhere  kln   synonym       Latinate doublet of stick_adhere
+afraid       fear          cxf   pos_form      feature role of POS-neutral root fear
+aid          help          kfz   synonym       register doublet of help
+alive        life          fvx   pos_form      feature role of POS-neutral root life
+alter        change        vrn   synonym       Latinate doublet of change
+anti         opposite      dst   prefix        bound opposition prefix
+appendage    limb          sdr   synonym       anatomical doublet of limb
+ascend       rise          vrl   synonym       Latinate doublet of rise
+ashamed      shame         ccd   pos_form      feature role of POS-neutral root shame
 assert       claim         mfh   synonym       register doublet of claim
-await        wait          ccl   synonym       archaic doublet of wait
-awake        wake          flc   pos_form      feature role of POS-neutral root wake
+await        wait          crz   synonym       archaic doublet of wait
+awake        wake          vml   pos_form      feature role of POS-neutral root wake
 basis        base          nmr   synonym       Latinate doublet of base
-bathe        bath          kxk   pos_form      action role of POS-neutral root bath
+bathe        bath          kxl   pos_form      action role of POS-neutral root bath
 believe      belief        msz   pos_form      action role of POS-neutral kind belief
-beverage     drink         cnk   synonym       register doublet of drink
-bleed        blood         sdm   pos_form      action role of POS-neutral root blood
-bowel        intestine     shr   synonym       archaic doublet of intestine
-brag         boast         kdk   synonym       register doublet of boast
-breathe      breath        kvt   pos_form      action role of POS-neutral root breath
-broad        wide          nbs   synonym       register doublet of wide
-cease        stop          vwt   synonym       Latinate doublet of stop
-centre       center        zvx   spelling      British spelling of center
-certain      sure          ndr   synonym       register doublet of sure
-children     child         sfx   inflection    plural of child
-choice       choose        hzm   pos_form      thing role of POS-neutral root choose
-clothes      garment       bfr   inflection    plural clothing term
+beverage     drink         csx   synonym       register doublet of drink
+bleed        blood         sbt   pos_form      action role of POS-neutral root blood
+bowel        intestine     sfw   synonym       archaic doublet of intestine
+brag         boast         kdc   synonym       register doublet of boast
+breathe      breath        kvc   pos_form      action role of POS-neutral root breath
+broad        wide          nbh   synonym       register doublet of wide
+cease        stop          vrf   synonym       Latinate doublet of stop
+centre       center        zxr   spelling      British spelling of center
+certain      sure          ndl   synonym       register doublet of sure
+children     child         fdk   inflection    plural of child
+choice       choose        hxs   pos_form      thing role of POS-neutral root choose
+clothes      garment       bff   inflection    plural clothing term
 collect      collection    msk   pos_form      action role of POS-neutral kind collection
 colour       color         nmt   spelling      British spelling of color
-combat       fight         kff   synonym       Latinate doublet of fight
+combat       fight         kfr   synonym       Latinate doublet of fight
 compel       force         mhh   synonym       Latinate doublet of force
-confident    sure          ndr   synonym       register doublet of sure
-confound     confuse       hfd   synonym       archaic doublet of confuse
-continuous   continue      wzc   pos_form      feature role of POS-neutral root continue
-convey       carry         kvs   synonym       Latinate doublet of carry
-courage      brave         nsn   pos_form      thing role of POS-neutral root brave
-cranium      skull         skv   synonym       Latinate doublet of skull
-dad          father        sxv   colloquial    informal father
-dandy        fine          nkh   colloquial    archaic informal fine
-dead         death         vwh   pos_form      feature role of POS-neutral root death
-deity        god           svk   synonym       Latinate doublet of god
-delight      joy           ckb   synonym       register doublet of joy
-die          death         vwh   pos_form      action role of POS-neutral root death
-different    differ        hfr   pos_form      feature role of POS-neutral root differ
-diminish     reduce        wdk   synonym       Latinate doublet of reduce
-direction    direct        nzt   pos_form      thing role of POS-neutral root direct
-disc         disk          wks   spelling      variant spelling of disk
-disperse     scatter       vvb   synonym       Latinate doublet of scatter
-dispute      argue         tzr   synonym       register doublet of argue
+confident    sure          ndl   synonym       register doublet of sure
+confound     confuse       hvc   synonym       archaic doublet of confuse
+continuous   continue      wwz   pos_form      feature role of POS-neutral root continue
+convey       carry         kvr   synonym       Latinate doublet of carry
+courage      brave         nsm   pos_form      thing role of POS-neutral root brave
+cranium      skull         ssb   synonym       Latinate doublet of skull
+dad          father        fkb   colloquial    informal father
+dandy        fine          nkk   colloquial    archaic informal fine
+dead         death         vrz   pos_form      feature role of POS-neutral root death
+deity        god           fdr   synonym       Latinate doublet of god
+delight      joy           cxs   synonym       register doublet of joy
+die          death         vrz   pos_form      action role of POS-neutral root death
+different    differ        hzs   pos_form      feature role of POS-neutral root differ
+diminish     reduce        wsc   synonym       Latinate doublet of reduce
+direction    direct        nzm   pos_form      thing role of POS-neutral root direct
+disc         disk          wzl   spelling      variant spelling of disk
+disperse     scatter       vxv   synonym       Latinate doublet of scatter
+dispute      argue         txb   synonym       register doublet of argue
 dual         two           mdd   synonym       Latinate doublet of two
-duplicate    copy          thl   synonym       Latinate doublet of copy
-electricity  electric      lfm   pos_form      thing role of POS-neutral root electric
-enjoy        joy           ckb   pos_form      action role of POS-neutral root joy
-enormous     big           ndf   synonym       emphatic doublet of big
-entice       tempt         kns   synonym       register doublet of tempt
+duplicate    copy          tsf   synonym       Latinate doublet of copy
+electricity  electric      lzc   pos_form      thing role of POS-neutral root electric
+enjoy        joy           cxs   pos_form      action role of POS-neutral root joy
+enormous     big           nds   synonym       emphatic doublet of big
+entice       tempt         knw   synonym       register doublet of tempt
 entire       whole         mkn   synonym       register doublet of whole
-err          error         klf   synonym       verb form of error
-exterior     out           wcz   synonym       Latinate doublet of out
-external     out           wcz   synonym       Latinate doublet of out
-fabric       cloth         dwk   synonym       register doublet of cloth
-fad          trend         zwb   colloquial    brief informal trend
-favour       favor         kxm   spelling      British spelling of favor
-feeble       weak          ntw   synonym       register doublet of weak
-feet         foot          snb   inflection    plural of foot
-fiddle       violin        btc   synonym       colloquial bowed string violin
-final        last          nbz   synonym       register doublet of last
-flavour      flavor        ffx   spelling      British spelling of flavor
-flop         fail          crf   colloquial    informal failure
-frail        weak          ntw   synonym       register doublet of weak
-fright       fear          ckt   synonym       register doublet of fear
-geese        goose         vtv   inflection    plural of goose
-genesis      origin        zcv   synonym       archaic doublet of origin
+err          error         klw   synonym       verb form of error
+exterior     out           wrf   synonym       Latinate doublet of out
+external     out           wrf   synonym       Latinate doublet of out
+fabric       cloth         dwn   synonym       register doublet of cloth
+fad          trend         zrv   colloquial    brief informal trend
+favour       favor         kxf   spelling      British spelling of favor
+feeble       weak          ntc   synonym       register doublet of weak
+feet         foot          sdh   inflection    plural of foot
+fiddle       violin        bth   synonym       colloquial bowed string violin
+final        last          nbv   synonym       register doublet of last
+flavour      flavor        fzw   spelling      British spelling of flavor
+flop         fail          wtr   colloquial    informal failure
+frail        weak          ntc   synonym       register doublet of weak
+fright       fear          cxf   synonym       register doublet of fear
+geese        goose         fms   inflection    plural of goose
+genesis      origin        zlw   synonym       archaic doublet of origin
 glad         happy         nnk   synonym       register doublet of happy
-grey         gray          dtv   spelling      British spelling of gray
-guy          person        lfv   colloquial    informal person/man
-heed         listen        lkf   synonym       archaic doublet of listen
-hog          pig           vdr   synonym       register doublet of pig
-honour       honor         tsm   spelling      British spelling of honor
-hot          heat          wss   pos_form      feature role of POS-neutral root heat
-huge         big           ndf   synonym       emphatic doublet of big
-humour       humor         trl   spelling      British spelling of humor
-identify     identity      vzm   pos_form      action role of POS-neutral root identity
+grey         gray          dtk   spelling      British spelling of gray
+guy          person        lxk   colloquial    informal person/man
+heed         listen        lfk   synonym       archaic doublet of listen
+hog          pig           slv   synonym       register doublet of pig
+honour       honor         tsz   spelling      British spelling of honor
+hot          heat          wnw   pos_form      feature role of POS-neutral root heat
+huge         big           nds   synonym       emphatic doublet of big
+humour       humor         kmb   spelling      British spelling of humor
+identify     identity      vck   pos_form      action role of POS-neutral root identity
 ill          sick          nnl   synonym       register doublet of sick
-infant       baby          svh   synonym       register doublet of baby
-inhabit      dwell         hzx   synonym       live in a place
+infant       baby          fbm   synonym       register doublet of baby
+inhabit      dwell         hcd   synonym       live in a place
 initial      start         mbf   pos_form      feature role of start
-inquire      ask           tsd   synonym       Latinate doublet of ask
-instruct     teach         tsk   synonym       Latinate doublet of teach
-interior     in            wcw   synonym       Latinate doublet of in
-internal     in            wcw   synonym       Latinate doublet of in
-into         in            wcw   preposition   spatial doublet of in
-jumbo        big           ndf   colloquial    informal very large
+inquire      ask           tsc   synonym       Latinate doublet of ask
+instruct     teach         tsr   synonym       Latinate doublet of teach
+interior     in            wrx   synonym       Latinate doublet of in
+internal     in            wrx   synonym       Latinate doublet of in
+into         in            wrx   preposition   spatial doublet of in
+jumbo        big           nds   colloquial    informal very large
 junk         waste         mks   colloquial    informal discarded waste
-justice      just          nxk   pos_form      thing role of POS-neutral root just
-kid          child         sfx   colloquial    informal child
-labour       labor         zkz   spelling      British spelling of labor
-lady         woman         sfl   synonym       register doublet of woman
-lice         louse         vnc   inflection    plural of louse
-licence      license       kkf   spelling      British spelling of license
+justice      just          nxn   pos_form      thing role of POS-neutral root just
+kid          child         fdk   colloquial    informal child
+labour       labor         zsl   spelling      British spelling of labor
+lady         woman         fdf   synonym       register doublet of woman
+lice         louse         swt   inflection    plural of louse
+licence      license       kkr   spelling      British spelling of license
 little       small         nnz   synonym       register doublet of small
-live         life          fsv   pos_form      action role of POS-neutral root life
-lone         alone         nkm   synonym       solitary / alone
-manual       hand          snt   pos_form      feature role of POS-neutral root hand
+live         life          fvx   pos_form      action role of POS-neutral root life
+lone         alone         ntr   synonym       solitary / alone
+manual       hand          sds   pos_form      feature role of POS-neutral root hand
 masculine    male          mhz   synonym       register doublet of male
-me           i             xnl   inflection    object case of i
-men          man           sfv   inflection    plural of man
+me           i             xtt   inflection    object case of i
+men          man           fdb   inflection    plural of man
 merry        happy         nnk   synonym       archaic doublet of happy
-mice         mouse         vdw   inflection    plural of mouse
-mom          mother        szw   colloquial    informal mother
-mould        mold          xht   spelling      British spelling of mold
-mush         pulp          xcz   colloquial    informal soft pulp
-negate       not           xmb   pos_form      action role of POS-neutral root not
-neighbour    neighbor      szb   spelling      British spelling of neighbor
-non          not           xmb   prefix        bound negation prefix
+mice         mouse         slh   inflection    plural of mouse
+mom          mother        fts   colloquial    informal mother
+mould        mold          xfz   spelling      British spelling of mold
+mush         pulp          xrk   colloquial    informal soft pulp
+negate       not           xdv   pos_form      action role of POS-neutral root not
+neighbour    neighbor      fbw   spelling      British spelling of neighbor
+non          not           xdv   prefix        bound negation prefix
 normal       norm          mhd   pos_form      feature role of POS-neutral kind norm
 oblige       force         mhh   synonym       Latinate doublet of force
-obstruct     block         dlm   synonym       Latinate doublet of block
-obtain       get           hmh   synonym       Latinate doublet of get
-odor         smell         hsx   synonym       register doublet of smell
-okay         yes           twr   interjection  informal assent
-onto         on            wwd   preposition   spatial doublet of on
-orb          sphere        fzd   synonym       archaic doublet of sphere
-original     origin        zcv   pos_form      feature role of POS-neutral root origin
-pal          friend        sfc   colloquial    informal friend
-pee          urine         fbt   colloquial    informal urine
-permit       allow         crb   synonym       Latinate doublet of allow
-physical     body          smw   pos_form      feature role of POS-neutral root body
-plait        braid         shm   synonym       dialect doublet of braid
-plenty       abundant      nlb   synonym       register doublet of abundant
-plough       plow          tbh   spelling      British spelling of plow
-polarity     pole          bmr   pos_form      thing role of POS-neutral root pole
-poop         feces         fkx   colloquial    informal feces
-possess      own           zrn   synonym       Latinate doublet of own
+obstruct     block         dwc   synonym       Latinate doublet of block
+obtain       get           hnt   synonym       Latinate doublet of get
+odor         smell         hvk   synonym       register doublet of smell
+okay         yes           tlb   interjection  informal assent
+onto         on            lmm   preposition   spatial doublet of on
+orb          sphere        fcb   synonym       archaic doublet of sphere
+original     origin        zlw   pos_form      feature role of POS-neutral root origin
+pal          friend        fdh   colloquial    informal friend
+pee          urine         vtd   colloquial    informal urine
+permit       allow         wtz   synonym       Latinate doublet of allow
+physical     body          sdm   pos_form      feature role of POS-neutral root body
+plait        braid         ssl   synonym       dialect doublet of braid
+plenty       abundant      nwr   synonym       register doublet of abundant
+plough       plow          ttm   spelling      British spelling of plow
+polarity     pole          bmx   pos_form      thing role of POS-neutral root pole
+poop         feces         vhf   colloquial    informal feces
+possess      own           xns   synonym       Latinate doublet of own
 practise     practice      msm   spelling      British spelling of practice
-primary      main          nft   synonym       register doublet of main
-prohibit     forbid        ktv   synonym       Latinate doublet of forbid
-proud        pride         csd   pos_form      feature role of POS-neutral root pride
-purchase     buy           xws   synonym       Latinate doublet of buy
+primary      main          nfn   synonym       register doublet of main
+prohibit     forbid        kkm   synonym       Latinate doublet of forbid
+proud        pride         cwh   pos_form      feature role of POS-neutral root pride
+purchase     buy           cmn   synonym       Latinate doublet of buy
 rapid        fast          nnm   synonym       Latinate doublet of fast
-relation     relate        hzk   pos_form      thing role of POS-neutral root relate
-relieve      ease          vvw   synonym       doublet of ease
-remember     memory        hzw   pos_form      action role of POS-neutral root memory
+relation     relate        hxc   pos_form      thing role of POS-neutral root relate
+relieve      ease          vcd   synonym       doublet of ease
+remember     memory        hct   pos_form      action role of POS-neutral root memory
 require      need          mft   synonym       Latinate doublet of need
-reside       dwell         hzx   synonym       live permanently in a place
-revoke       cancel        tlv   synonym       formal doublet of cancel
-ridicule     mock          dhz   synonym       Latinate doublet of mock
-riverbank    bank_river    zzt   synonym       sloping edge of a river
-shit         feces         fkx   colloquial    vulgar feces
-slender      thin          ntx   synonym       register doublet of thin
-solo         single        dzz   synonym       musical loan for single
-song         sing          lth   pos_form      thing role of POS-neutral root sing
-specify      specific      nwn   pos_form      action role of POS-neutral root specific
-strive       try           klb   synonym       archaic doublet of try
-success      succeed       wmv   pos_form      thing role of POS-neutral root succeed
-sulphur      sulfur        fsb   spelling      British spelling of sulfur
+reside       dwell         hcd   synonym       live permanently in a place
+revoke       cancel        tlw   synonym       formal doublet of cancel
+ridicule     mock          dhh   synonym       Latinate doublet of mock
+riverbank    bank_river    zcf   synonym       sloping edge of a river
+shit         feces         vhf   colloquial    vulgar feces
+slender      thin          ntz   synonym       register doublet of thin
+solo         single        dzh   synonym       musical loan for single
+song         sing          lst   pos_form      thing role of POS-neutral root sing
+specify      specific      ncw   pos_form      action role of POS-neutral root specific
+strive       try           klf   synonym       archaic doublet of try
+success      succeed       whm   pos_form      thing role of POS-neutral root succeed
+sulphur      sulfur        vfn   spelling      British spelling of sulfur
 swift        fast          nnm   synonym       register doublet of fast
 tale         story         mvd   synonym       register doublet of story
-teeth        tooth         str   inflection    plural of tooth
-though       although      xnd   synonym       short doublet of although
-thus         therefore     xdr   synonym       archaic doublet of therefore
-toil         work          ksr   synonym       archaic doublet of work
+teeth        tooth         shb   inflection    plural of tooth
+though       although      xbf   synonym       short doublet of although
+thus         therefore     xkk   synonym       archaic doublet of therefore
+toil         work          kfh   synonym       archaic doublet of work
 trash        waste         mks   synonym       colloquial doublet of waste
-upon         on            wwd   preposition   spatial doublet of on
-uterus       womb          skx   synonym       Latinate doublet of womb
-variable     vary          wtx   pos_form      feature role of POS-neutral root vary
-victory      win           vww   pos_form      thing role of POS-neutral root win
-ware         goods         lxk   synonym       archaic doublet of goods
-wed          marry         crc   synonym       archaic doublet of marry
-weigh        weight        vfx   pos_form      action role of POS-neutral root weight
-wicked       evil          nsc   synonym       archaic doublet of evil
-within       inside        zvv   preposition   spatial doublet of inside
-women        woman         sfl   inflection    plural of woman
+upon         on            lmm   preposition   spatial doublet of on
+uterus       womb          ssv   synonym       Latinate doublet of womb
+variable     vary          wzd   pos_form      feature role of POS-neutral root vary
+victory      win           zmn   pos_form      thing role of POS-neutral root win
+ware         goods         lln   synonym       archaic doublet of goods
+wed          marry         wkb   synonym       archaic doublet of marry
+weigh        weight        vxm   pos_form      action role of POS-neutral root weight
+wicked       evil          nsz   synonym       archaic doublet of evil
+within       inside        zxw   preposition   spatial doublet of inside
+women        woman         fdf   inflection    plural of woman

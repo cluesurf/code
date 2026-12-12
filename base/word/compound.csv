@@ -1,973 +1,1087 @@
 name,expression,code,category,note
-abroad,foreign-land,dtd-xwn,compound,in or to a foreign country
-absence,not-exist-relate,xmb-wzw-hzk,ontology,nonexistence relation
-accompany,with-go,zlw-cfz,derivation,go somewhere with someone
-ace,top-expert,zvk-nmw,compound,top-ranked card or master expert
-acorn,oak-nut,xkh-xhn,compound,cup-capped nut fruit of an oak tree
+abroad,foreign-land,dbl-xrc,compound,in or to a foreign country
+absence,not-exist-relate,xdv-wwx-hxc,ontology,nonexistence relation
+accompany,with-go,xnb-cbl,derivation,go somewhere with someone
+ace,top-expert,zxv-nmw,compound,top-ranked card or master expert
+acknowledge,admit-know,kdd-hfb,demoted_compound,recognize or admit the truth or existence of
+acorn,oak-nut,xsc-xfs,compound,cup-capped nut fruit of an oak tree
 acoustic,sound-oriented,mhw-mvf,derivation,relating to sound or hearing
-acre,area-unit,zfl-mkk,unit,imperial unit of land area
+acre,area-unit,zxd-mkk,unit,imperial unit of land area
 activity,act-process,mbm-mbn,fold,state or process of acting
-afterward,after-time,wws-mtk,fold,at a later time
-agitated,disturb-state,lbs-mbk,inflection,stirred or restless state
-ah,know-sound,hhv-mhw,interjection,exclamation of understanding or relief
-aha,discover-sound,lkc-mhw,interjection,exclamation of sudden discovery
-ahead,front-direct,zxr-nzt,compound,further forward
-airspace,air-space,fmd-lfx,english,from air + space
-airtight,air-tight,fmd-nnb,english,from air + tight
-airway,air-way,fmd-vhn,english,from air + way
-alas,sorrow-sound,chm-mhw,interjection,exclamation of grief or pity
-alderman,male-member,mhz-svm,english,from male + member
-alike,same-like,zlr-mvb,compound,resembling one another
-alligator,marsh-crocodile,xck-vdh,animal,broad-snouted freshwater crocodilian reptile
-aloe,gel-plant,fth-dwz,plant,succulent plant with thick gel-filled leaves
-alto,low-female-voice,nhx-mhx-vhz,niche,lower female singing range
-ammonia,nitrogen-hydrogen-gas,fhk-fhm-fsl,science,pungent colorless compound gas NH3
-amp,electric-current-unit,lfm-nsf-mkk,unit,SI unit of electric current
-anecdote,small-account,nnz-tcc,english,from small + account
-anesthetic,numb-medicine,nff-hvt,niche,substance that blocks pain sensation
+actor,stage-person,mbz-lxk,compound,person who performs roles on stage or screen
+afterward,after-time,lmk-mtk,fold,at a later time
+agitated,disturb-state,lhk-mbk,inflection,stirred or restless state
+ah,know-sound,hfb-mhw,interjection,exclamation of understanding or relief
+aha,discover-sound,lff-mhw,interjection,exclamation of sudden discovery
+ahead,front-direct,zlb-nzm,compound,further forward
+airspace,air-space,vnd-lxs,english,from air + space
+airtight,air-tight,vnd-nnb,english,from air + tight
+airway,air-way,vnd-vfs,english,from air + way
+alas,sorrow-sound,cct-mhw,interjection,exclamation of grief or pity
+alderman,male-member,mhz-fdz,english,from male + member
+alike,same-like,xnk-mvb,compound,resembling one another
+alligator,marsh-crocodile,xrm-swr,animal,broad-snouted freshwater crocodilian reptile
+aloe,gel-plant,vkd-dwh,plant,succulent plant with thick gel-filled leaves
+alto,low-female-voice,nhz-mhx-vvm,niche,lower female singing range
+ammonia,nitrogen-hydrogen-gas,vsb-vhl-fzm,science,pungent colorless compound gas NH3
+amp,electric-current-unit,lzc-wmm-mkk,unit,SI unit of electric current
+anecdote,small-account,nnz-twm,english,from small + account
+anesthetic,numb-medicine,nfk-hzx,niche,substance that blocks pain sensation
 another,one-other,mdn-mmt,fold,one more or a different one
-anus,gut-exit,sbc-bxf,niche,terminal opening of the digestive tract
-anyone,any-one,xnt-mdn,fold,any person
-anything,any-thing,xnt-mhf,inflection,any indefinite thing
-aorta,main-heart-vessel,nft-mkb-snl,body,main artery carrying blood from the heart
-apathy,emotion-lack,ckz-mhm,demoted_synonym,lack of interest or feeling
-appearance,appear-state,lks-mbk,compound,way someone or something looks
-appease,calm-soothe,nbv-ltn,demoted_synonym,pacify or soothe anger
-appendix,book-end-part,thb-zvt-mkm,niche,supplementary end section or small gut pouch
-applicability,possible-member,nkl-svm,ontology,possible membership
-apricot,velvet-orange-fruit,fdb-dsv-xtt,plant,velvety orange stone fruit
-armadillo,shield-mammal,bmn-vtr,animal,burrowing mammal armored in bony plates
-armor,metal-coat,fmk-drn,compound,protective metal covering in battle
-armpit,arm-pit,snf-xzs,english,from arm + pit
-article,write-piece,ltb-dwt,compound,short written composition or item
-arum,hood-flower,slh-xtm,subclass,hooded spadix flowering plant
-ashtray,ash-flat-plate,fbk-nbb-drr,english,from ash + tray
-asleep,sleep-state,fff-mbk,compound,in the state of sleep
-assignment,type-relate,hhn-hzk,ontology,type association
-associate,relate-join,hzk-wtr,ontology,connect or link in relation
-association,thing-relate,mhf-hzk,ontology,related things
-assurance,sure-state,ndr-mbk,derivation,confident certainty or promise
-atoll,ring-reef,vsn-zxb,earth,ring-shaped coral reef enclosing a lagoon
-aunt,parent-sister,svw-srz,kinship,sister of one parent
-awful,very-bad,xbk-nnd,compound,extremely bad or dreadful
-awl,pierce-tool,ldh-mtd,artifact,pointed tool for piercing leather or wood
-axon,large-nerve,nhz-std,english,from large + nerve
-babysit,baby-sit,svh-lns,english,from baby + sit
-backbone,back-bone,zfr-snm,compound,series of vertebrae forming the spine
-backfire,back-fire,zfr-vwb,english,from back + fire
-background,back-ground,zfr-xfc,english,from back + ground
-backhand,back-hand,zfr-snt,english,from back + hand
-backpedal,back-pedal,zfr-lfh,english,from back + pedal
-backside,back-side,zfr-zvb,english,from back + side
-backstage,back-stage_theater,zfr-bth,compound,area behind a theater stage
-bale,large-bundle,nhz-ztx,english,from large + bundle
-ballgame,ball-game,dls-msr,english,from ball + game
-ballpark,ball-park,dls-zlh,english,from ball + park
-ballroom,ball-room,dls-dwf,english,from ball + room
-bandstand,band-stand,zbb-dwl,english,from band + stand
-bankroll,bank-roll,xzv-vlw,english,from bank + roll
-banyan,air-root-fig,fmd-xtk-xtr,plant,fig tree sending down aerial prop roots
-barkeep,bar-keep,bms-xwf,english,from bar + keep
-barnyard,barn-yard,btr-lml,english,from barn + yard
-barroom,bar-room,bms-dwf,english,from bar + room
-baseball,base-ball,nmr-dls,english,from base + ball
-bask,warm-rest,ntc-wwf,niche,lie exposed to warmth and light
-basketball,basket-ball,bkn-dls,english,from basket + ball
-bathhouse,bath-house,kxk-dwx,english,from bath + house
-bathrobe,bath-robe,kxk-bbw,english,from bath + robe
-bathroom,bath-room,kxk-dwf,english,from bath + room
-battlefield,battle-field,kxh-zvz,english,from battle + field
-beanbag,bean-bag,cbs-dwr,english,from bean + bag
-beautiful,beauty-full,vsd-mvc,compound,pleasing the senses or mind
-bedroom,bed-room,dlf-dwf,english,from bed + room
-bedtime,bed-time,dlf-mtk,english,from bed + time
-beehive,bee-hive,vdt-zsl,english,from bee + hive
-beep,short-tone,nfr-mmd,sound,short electronic tone
-beige,pale-brown,dsc-nvl,color,very pale sandy brown shade
-being,exist-thing,wzw-mhf,ontology,existent thing
-bellboy,bell-boy,bhw-svl,english,from bell + boy
-belle,young-woman,mhv-sfl,english,from young + woman
-bellows,blow-bag,klc-dwr,artifact,hinged air bag blowing air into fire or pipes
-berg,large-mass,nhz-nds,english,from large + mass
-beside,side-near,zvb-wln,relation,at the side of
-bile,liver-fluid,sbw-ndb,niche,digestive fluid secreted by the liver
-bimbo,young-woman,mhv-sfl,english,from young + woman
-birch,white-bark-tree,nvk-xkl-xtb,subclass,slender pale-barked hardwood tree
-blackberry,black-berry,nsm-cdd,english,from black + berry
-blackbird,black-bird,nsm-frm,english,from black + bird
-blacksmith,black-metal-agent,nsm-fmk-mbr,english,from black + smith
-blockbuster,large-bomb,nhz-bhl,english,from large + bomb
-blog,web-journal,xzd-kmb,niche,regularly updated web log
-bloodshed,blood-shed,sdm-bsr,english,from blood + shed
-bloodstream,blood-stream,sdm-xvk,english,from blood + stream
-blowfish,blow-fish,klc-frk,english,from blow + fish
-blueberry,blue-berry,nvc-cdd,english,from blue + berry
-bluebird,blue-bird,nvc-frm,english,from blue + bird
-bluegrass,blue-grass,nvc-xkm,english,from blue + grass
-blueprint,blue-print,nvc-tsv,english,from blue + print
-boar,male-pig,mhz-vdr,animal,adult male or wild pig
-boardroom,board-room,zbn-dwf,english,from board + room
-boardwalk,board-walk,zbn-kfw,english,from board + walk
-boathouse,boat-house,drx-dwx,english,from boat + house
-bob,hang-mass,hld-nds,unit,plumb weight or archaic shilling
-bombshell,bomb-shell,bhl-drd,english,from bomb + shell
-bongo,small-drum,nnz-bxs,english,from small + drum
-bookcase,book-case,thb-vwd,english,from book + case
-bookshelf,book-shelf,thb-bwh,english,from book + shelf
-bookshop,book-shop,thb-bnn,english,from book + shop
-bookstore,book-store_shop,thb-btf,compound,retail shop selling books
-bookworm,book-worm,thb-vbk,english,from book + worm
-borderline,border-line,zwt-zdl,english,from border + line
-born,birth-complete,ccn-mzs,inflection,brought into life
-bottleneck,bottle-neck,bkt-sst,english,from bottle + neck
-boxcar,box-car,dwh-drm,english,from box + car
-bracken,large-fern,nhz-xst,subclass,tall coarse fern
-bran,grain-shell,xvd-drd,niche,outer layer of cereal grain
-bravo,praise-sound,tsf-mhw,interjection,exclamation of approval
-bride,marry-woman,crc-sfl,kinship,woman on her wedding day
-briefcase,brief-case,ntm-vwd,english,from brief + case
-brilliant,very-bright,xbk-ndm,compound,exceptionally bright or clever
-bristle,stiff-hair,dxh-sml,compound,short stiff hair or spine
-brochure,small-book,nnz-thb,english,from small + book
-broken,break-state,vwn-mbk,state,in a broken or fractured state
-broomstick,broom-stick,bkh-dwv,english,from broom + stick
-buckshot,small-lead_metal,nnz-fnx,compound,coarse lead pellets fired from a shotgun
-buff,pale-brown,dsc-nvl,compound,pale yellow-brown leather color
-bulldog,bull-dog,vbz-frt,english,from bull + dog
-bullfrog,bull-frog,vbz-vts,english,from bull + frog
-bungalow,small-house,nnz-dwx,english,from small + house
-burro,small-long-ear-horse,nnz-nnv-snv-vnx,english,from small + donkey
-busboy,male-eat-house,mhz-lzm-dwx,english,from male + restaurant
-business,trade-work,msc-ksr,compound,commercial enterprise or activity
-butt,hip-back,shc-zfr,body,back lower hip or buttocks
-buttermilk,butter-milk,cbz-cnr,english,from butter + milk
-cabana,small-tent,nnz-bfd,english,from small + tent
-cabin,small-room,nnz-dwf,english,from small + room
-cafe,small-eat-house,nnz-lzm-dwx,english,from small + restaurant
-calcium,bone-metal,snm-fmk,science,alkaline earth metal Ca forming bone and lime
-campfire,camp-fire,zck-vwb,english,from camp + fire
-candor,frank-honest,dth-nxd,demoted_synonym,open frank honesty
-candy,sugar-sweet,cnv-nbr,compound,crystallized sugar confection
-cannot,not-can,xmb-xmk,inflection,unable to
-cardinal,main-count,nft-wll,niche,primary number or senior church official
-carrier,carry-agent,kvs-mbr,compound,one that carries
-catfish,cat-fish,vnz-frk,english,from cat + fish
-cautious,caution-full,vzl-mvc,fold,careful to avoid danger
-cedar,scent-pine,hfm-xsl,subclass,fragrant coniferous timber tree
-cellblock,cell-block,dln-dlm,english,from cell + block
-celsius,water-heat-scale_measure,fmn-wss-bbr,unit,centigrade temperature scale
-centerfold,center-fold,zvx-wkm,english,from center + fold
-centerpiece,center-piece,zvx-dwt,english,from center + piece
-central,center-oriented,zvx-mvf,derivation,at or near the center
-century,hundred-year,wrx-cch,compound,period of one hundred years
-chad,small-piece,nnz-dwt,english,from small + piece
-chaotic,chaos-oriented,fzx-mvf,fold,in complete disorder
-char,burn-black,ffb-nsm,niche,partially burn to black carbon
-characteristic,distinguish-property,hwz-xls,ontology,distinguishing property
-checkbook,check-book,xwb-thb,english,from check + book
-checklist,check-list,xwb-thv,english,from check + list
-cheesecake,cheese-cake,cbw-bmt,english,from cheese + cake
-chestnut,brown-tree-nut,nvl-xtb-xhn,plant,glossy brown edible nut of Castanea trees
-chlorine,green-gas,nxm-fsl,science,reactive yellow-green halogen gas Cl
-chopstick,chop-stick,wfx-dwv,english,from chop + stick
-chuck,neck-meat-cut,sst-mhl-kfk,niche,shoulder beef cut or casual toss
-chute,slide-channel,bmd-txc,niche,sloping trough for sliding goods
-cigarette,smoke-tube,wvk-dlv,compound,thin paper cylinder of shredded tobacco for smoking
+anus,gut-exit,skm-bxt,niche,terminal opening of the digestive tract
+anyone,any-one,xbz-mdn,fold,any person
+anything,any-thing,xbz-mhf,inflection,any indefinite thing
+aorta,main-heart-vessel,nfn-mkb-sbd,body,main artery carrying blood from the heart
+apathy,emotion-lack,cxl-mhm,demoted_synonym,lack of interest or feeling
+appearance,appear-state,lft-mbk,compound,way someone or something looks
+appease,calm-soothe,nbf-lhr,demoted_synonym,pacify or soothe anger
+appendix,book-end-part,thw-zxf-mkm,niche,supplementary end section or small gut pouch
+applicability,possible-member,nkw-fdz,ontology,possible membership
+apricot,velvet-orange-fruit,vbb-dsk-xhz,plant,velvety orange stone fruit
+armadillo,shield-mammal,drc-fmw,animal,burrowing mammal armored in bony plates
+armor,metal-coat,vnk-dlw,compound,protective metal covering in battle
+armpit,arm-pit,sdx-xwn,english,from arm + pit
+article,write-piece,lsn-dwm,compound,short written composition or item
+arum,hood-flower,ffd-xhh,subclass,hooded spadix flowering plant
+ashtray,ash-flat-plate,vtb-nbd-drz,english,from ash + tray
+asleep,sleep-state,fzz-mbk,compound,in the state of sleep
+assess,value-judge,hft-fdw,demoted_compound,evaluate or estimate the worth or nature of
+assignment,type-relate,hsx-hxc,ontology,type association
+associate,relate-join,hxc-wzh,ontology,connect or link in relation
+association,thing-relate,mhf-hxc,ontology,related things
+assurance,sure-state,ndl-mbk,derivation,confident certainty or promise
+atoll,ring-reef,vvs-zws,earth,ring-shaped coral reef enclosing a lagoon
+aunt,parent-sister,fbs-fvh,kinship,sister of one parent
+awful,very-bad,xkx-nnd,compound,extremely bad or dreadful
+awl,pierce-tool,lkt-mtd,artifact,pointed tool for piercing leather or wood
+axon,large-nerve,nhv-skh,english,from large + nerve
+babysit,baby-sit,fbm-ltk,english,from baby + sit
+backbone,back-bone,zxb-sdb,compound,series of vertebrae forming the spine
+backfire,back-fire,zxb-vrs,english,from back + fire
+background,back-ground,zxb-xxh,english,from back + ground
+backhand,back-hand,zxb-sds,english,from back + hand
+backpack,back-bag,zxb-dwx,compound,carrying bag worn on the back
+backpedal,back-pedal,zxb-lxd,english,from back + pedal
+backside,back-side,zxb-zxs,english,from back + side
+backstage,back-stage_theater,zxb-btm,compound,area behind a theater stage
+bakery,oven-shop,bcl-bmw,compound,shop where bread and pastry are baked and sold
+bale,large-bundle,nhv-zhr,english,from large + bundle
+ballgame,ball-game,dlb-msr,english,from ball + game
+ballpark,ball-park,dlb-xmc,english,from ball + park
+ballroom,ball-room,dlb-dwt,english,from ball + room
+bandstand,band-stand,zkf-dwz,english,from band + stand
+banknote,pay-paper,xrl-vnt,compound,printed paper currency
+bankroll,bank-roll,xwb-znn,english,from bank + roll
+banyan,air-root-fig,vnd-xhx-xsk,plant,fig tree sending down aerial prop roots
+barkeep,bar-keep,bmb-cmd,english,from bar + keep
+barnyard,barn-yard,btv-lbc,english,from barn + yard
+barroom,bar-room,bmb-dwt,english,from bar + room
+baseball,base-ball,nmr-dlb,english,from base + ball
+bask,warm-rest,ntx-lmh,niche,lie exposed to warmth and light
+basketball,basket-ball,btx-dlb,english,from basket + ball
+bathhouse,bath-house,kxl-dws,english,from bath + house
+bathrobe,bath-robe,kxl-bbf,english,from bath + robe
+bathroom,bath-room,kxl-dwt,english,from bath + room
+battlefield,battle-field,kxr-zxl,english,from battle + field
+beanbag,bean-bag,cvc-dwx,english,from bean + bag
+beautiful,beauty-full,vvf-mvc,compound,pleasing the senses or mind
+bedroom,bed-room,dlt-dwt,english,from bed + room
+bedsheet,bed-cloth,dlt-dwn,compound,wide woven cloth laid over a bed
+bedtime,bed-time,dlt-mtk,english,from bed + time
+beehive,bee-hive,swc-zzb,english,from bee + hive
+beep,short-tone,nfx-mmd,sound,short electronic tone
+beige,pale-brown,dsf-nvz,color,very pale sandy brown shade
+being,exist-thing,wwx-mhf,ontology,existent thing
+bellboy,bell-boy,bhs-fbf,english,from bell + boy
+belle,young-woman,mhv-fdf,english,from young + woman
+bellows,blow-bag,krn-dwx,artifact,hinged air bag blowing air into fire or pipes
+berg,large-mass,nhv-lnr,english,from large + mass
+beside,side-near,zxs-lmr,relation,at the side of
+bile,liver-fluid,skn-ndb,niche,digestive fluid secreted by the liver
+bimbo,young-woman,mhv-fdf,english,from young + woman
+birch,white-bark-tree,nvn-xft-xhv,subclass,slender pale-barked hardwood tree
+birdhouse,bird-house,szf-dws,compound,small sheltered box built for nesting birds
+blackberry,black-berry,nhr-cff,english,from black + berry
+blackbird,black-bird,nhr-szf,english,from black + bird
+blacksmith,black-metal-agent,nhr-vnk-mbr,english,from black + smith
+blockbuster,large-bomb,nhv-bhf,english,from large + bomb
+blog,web-journal,xcc-kmf,niche,regularly updated web log
+bloodshed,blood-shed,sbt-bsv,english,from blood + shed
+bloodstream,blood-stream,sbt-xxr,english,from blood + stream
+blowfish,blow-fish,krn-szw,english,from blow + fish
+blueberry,blue-berry,nvf-cff,english,from blue + berry
+bluebird,blue-bird,nvf-szf,english,from blue + bird
+bluegrass,blue-grass,nvf-xsh,english,from blue + grass
+blueprint,blue-print,nvf-tfb,english,from blue + print
+boar,male-pig,mhz-slv,animal,adult male or wild pig
+boardroom,board-room,zkh-dwt,english,from board + room
+boardwalk,board-walk,zkh-kvt,english,from board + walk
+boathouse,boat-house,drs-dws,english,from boat + house
+bob,hang-mass,hrs-lnr,unit,plumb weight or archaic shilling
+bombshell,bomb-shell,bhf-dll,english,from bomb + shell
+bongo,small-drum,nnz-bxb,english,from small + drum
+bookcase,book-case,thw-vrh,english,from book + case
+bookshelf,book-shelf,thw-bwx,english,from book + shelf
+bookshop,book-shop,thw-bmw,english,from book + shop
+bookstore,book-store_shop,thw-btd,compound,retail shop selling books
+bookworm,book-worm,thw-srb,english,from book + worm
+borderline,border-line,zrz-zkb,english,from border + line
+born,birth-complete,clr-mzs,inflection,brought into life
+bottleneck,bottle-neck,btl-svd,english,from bottle + neck
+boxcar,box-car,dwd-dlc,english,from box + car
+bracken,large-fern,nhv-xzn,subclass,tall coarse fern
+bramble,scratch-bush,fcz-xff,plant,tangled prickly wild shrub
+bran,grain-shell,xxc-dll,niche,outer layer of cereal grain
+bravo,praise-sound,tfd-mhw,interjection,exclamation of approval
+bride,marry-woman,wkb-fdf,kinship,woman on her wedding day
+briefcase,brief-case,nbr-vrh,english,from brief + case
+brilliant,very-bright,xkx-ndm,compound,exceptionally bright or clever
+bristle,stiff-hair,dxd-sdn,compound,short stiff hair or spine
+broccoli,branch-flower,zhl-xhh,plant,edible branching green flower head
+brochure,small-book,nnz-thw,english,from small + book
+broken,break-state,vrk-mbk,state,in a broken or fractured state
+broomstick,broom-stick,bkm-dwk,english,from broom + stick
+buckshot,small-lead_metal,nnz-vdx,compound,coarse lead pellets fired from a shotgun
+buff,pale-brown,dsf-nvz,compound,pale yellow-brown leather color
+bulldog,bull-dog,srf-szc,english,from bull + dog
+bullfrog,bull-frog,srf-fmk,english,from bull + frog
+bungalow,small-house,nnz-dws,english,from small + house
+bunk,large-trough,nhv-blz,english,from large + trough
+burro,small-long-ear-horse,nnz-nnv-sdw-swb,english,from small + donkey
+busboy,male-eat-house,mhz-lcc-dws,english,from male + restaurant
+business,trade-work,msc-kfh,compound,commercial enterprise or activity
+butt,hip-back,sfz-zxb,body,back lower hip or buttocks
+buttermilk,butter-milk,cvr-cfk,english,from butter + milk
+cabana,small-tent,nnz-bsc,english,from small + tent
+cabin,small-room,nnz-dwt,english,from small + room
+cafe,small-eat-house,nnz-lcc-dws,english,from small + restaurant
+calcium,bone-metal,sdb-vnk,science,alkaline earth metal Ca forming bone and lime
+campfire,camp-fire,zlv-vrs,english,from camp + fire
+candor,frank-honest,dtd-nzl,demoted_synonym,open frank honesty
+candy,sugar-sweet,csr-nbl,compound,crystallized sugar confection
+cannot,not-can,xdv-xdx,inflection,unable to
+caramel,toast-sugar,cvf-csr,food,sugar heated until golden brown and rich
+cardinal,main-count,nfn-lnc,niche,primary number or senior church official
+carriage,horse-wagon,swb-tht,compound,wheeled passenger coach pulled by horses
+carrier,carry-agent,kvr-mbr,compound,one that carries
+carrot,rabbit-root,fnh-xhx,plant,sweet crisp orange taproot
+cashew,kidney-nut,sfl-xfs,plant,curved kidney-shaped edible nut
+cassava,flour-root,czv-xhx,plant,starchy tropical root ground into flour
+catfish,cat-fish,swd-szw,english,from cat + fish
+cattail,pond-reed,xrt-xzw,plant,tall marsh reed topped with a velvety brown seed spike
+cautious,caution-full,vwt-mvc,fold,careful to avoid danger
+cedar,scent-pine,hvz-xzx,subclass,fragrant coniferous timber tree
+celery,string-stem,drd-txr,plant,crisp fibrous ribbed edible leaf stalk
+cellblock,cell-block,dww-dwc,english,from cell + block
+celsius,water-heat-scale_measure,vnn-wnw-bbz,unit,centigrade temperature scale
+centerfold,center-fold,zxr-wzs,english,from center + fold
+centerpiece,center-piece,zxr-dwm,english,from center + piece
+central,center-oriented,zxr-mvf,derivation,at or near the center
+century,hundred-year,ldz-crb,compound,period of one hundred years
+chad,small-piece,nnz-dwm,english,from small + piece
+chaotic,chaos-oriented,fcc-mvf,fold,in complete disorder
+char,burn-black,fzk-nhr,niche,partially burn to black carbon
+characteristic,distinguish-property,hlr-cnm,ontology,distinguishing property
+chariot,war-cart,klx-bnc,compound,two-wheeled horse cart used in battle or races
+checkbook,check-book,kvh-thw,english,from check + book
+checklist,check-list,kvh-tsb,english,from check + list
+cheesecake,cheese-cake,czd-bmm,english,from cheese + cake
+chestnut,brown-tree-nut,nvz-xhv-xfs,plant,glossy brown edible nut of Castanea trees
+chickpea,beak-bean,srs-cvc,plant,round beaked legume seed
+chlorine,green-gas,nzc-fzm,science,reactive yellow-green halogen gas Cl
+chopstick,chop-stick,krw-dwk,english,from chop + stick
+chuck,neck-meat-cut,svd-mhl-kfc,niche,shoulder beef cut or casual toss
+chute,slide-channel,drw-tcm,niche,sloping trough for sliding goods
+cigarette,smoke-tube,wbl-dlk,compound,thin paper cylinder of shredded tobacco for smoking
+cite,quote-source,knh-mth,demoted_compound,refer to a source or authority as evidence
+clapper,bell-tongue,bhs-skt,compound,hanging striker inside a bell
 clarify,clear-make,nmh-mzz,derivation,make clear and free of ambiguity
-classification,type-assign,hhn-crz,ontology,type assignment
-classroom,class-room,zbm-dwf,english,from class + room
+classification,type-assign,hsx-wkn,ontology,type assignment
+classroom,class-room,zkk-dwt,english,from class + room
 cleanse,clean-make,nnt-mzz,derivation,make thoroughly clean
-clipboard,clip-board,bzr-zbn,english,from clip + board
-clitoris,female-sex-organ,mhx-kzf-snh,niche,sensitive female genital organ
-cloakroom,cloak-room,bkf-dwf,english,from cloak + room
-closet,small-room,nnz-dwf,english,from small + room
+clipboard,clip-board,bzx-zkh,english,from clip + board
+clitoris,female-sex-organ,mhx-kxm-sdv,niche,sensitive female genital organ
+cloakroom,cloak-room,bkd-dwt,english,from cloak + room
+closet,small-room,nnz-dwt,english,from small + room
 closure,close-act,nmx-mbm,derivation,act of closing or bringing to an end
-clot,blood-lump,sdm-ztw,niche,coagulated mass of blood
-clover,three-leaf-herb,mdb-xtn-xsh,subclass,trefoil meadow legume
-clubhouse,club_group-house,zbz-dwx,compound,building used by a club or team
-coagulate,liquid-gel,nmk-fth,process,turn a liquid or colloid into a thick gel or solid mass
-cob,corn-core,xhs-zhm,niche,central core of an ear of corn
-cobalt,blue-metal,nvc-fmk,science,hard magnetic transition metal Co
-cock,male-chicken,mhz-frz,colloquial,male domestic chicken
-cockpit,male-chicken-pit,mhz-frz-xzs,english,from cock + pit
-coffeehouse,small-eat-house,nnz-lzm-dwx,english,from small + restaurant
-collarbone,collar-bone,bxn-snm,english,from collar + bone
-colon,large-intestine,nhz-shr,niche,main part of the large intestine
-colt,young-horse,mhv-vnx,english,from young + horse
-combo,small-band,nnz-zbb,english,from small + band
-commandant,command-ant,txd-vbh,english,from command + ant
-compact,dense-small,ddm-nnz,niche,closely and neatly packed
-comparison,property-evaluate,xls-hxx,ontology,property evaluation
-compatible,fit-together-able,nmc-wcc-mzn,niche,able to work together without conflict
-complaint,complain-content,tll-mtf,fold,statement of dissatisfaction
-composition,element-arrange,hft-lmr,ontology,element configuration
-compulsion,force-urge,mhh-lxm,derivation,irresistible inner urge
-computation,compute-act,hwd-mbm,fold,action of mathematical calculation
-confidence,sure-nature,ndr-mkz,fold,feeling of self-assurance
-configuration,element-relate-arrange,hft-hzk-lmr,ontology,element-relation arrangement
-configure,element-arrange,hft-lmr,ontology,arrange elements and their relations
-congestion,crowd-block,zbd-dlm,derivation,overcrowded blockage
-conjure,magic-summon,nth-ksk,niche,call upon or produce as by magic
-constituent,collection-element,msk-hft,ontology,collection element
-container,contain-holder,wzn-mtl,fold,object that holds things
-cookbook,cook-book,svn-thb,english,from cook + book
-cooter,large-river,nhz-xzf,english,from large + river
-copyright,copy-right,thl-mfm,english,from copy + right
-corkscrew,cork-screw,fbs-szr,english,from cork + screw
-cornbread,corn-bread,xhs-cnx,english,from corn + bread
-cornerstone,corner-stone,zvw-fmb,english,from corner + stone
-cornfield,corn-field,xhs-zvz,english,from corn + field
-correspondence,refer-relate,knn-hzk,ontology,reference relation
-cottage,small-house,nnz-dwx,english,from small + house
-county,region-part,zcn-mkm,compound,territorial division of a state
-courthouse,court-house,zhn-dwx,english,from court + house
-courtroom,court-room,zhn-dwf,english,from court + room
-courtyard,wall-garden,drz-zcw,compound,open area enclosed by walls
-cousin,parent-sibling-child,svw-scb-sfx,kinship,child of a parent sibling
+clot,blood-lump,sbt-zsn,niche,coagulated mass of blood
+clover,three-leaf-herb,mdb-xhs-xzb,subclass,trefoil meadow legume
+clubhouse,club_group-house,zkr-dws,compound,building used by a club or team
+coagulate,liquid-gel,nmk-vkd,process,turn a liquid or colloid into a thick gel or solid mass
+cob,corn-core,xfl-zft,niche,central core of an ear of corn
+cobalt,blue-metal,nvf-vnk,science,hard magnetic transition metal Co
+cock,male-chicken,mhz-sxd,colloquial,male domestic chicken
+cockpit,male-chicken-pit,mhz-sxd-xwn,english,from cock + pit
+coffeehouse,small-eat-house,nnz-lcc-dws,english,from small + restaurant
+collarbone,collar-bone,bzw-sdb,english,from collar + bone
+colon,large-intestine,nhv-sfw,niche,main part of the large intestine
+colt,young-horse,mhv-swb,english,from young + horse
+combo,small-band,nnz-zkf,english,from small + band
+commandant,command-ant,txh-srt,english,from command + ant
+compact,dense-small,dnc-nnz,niche,closely and neatly packed
+comparison,property-evaluate,cnm-hwn,ontology,property evaluation
+compatible,fit-together-able,nmc-wrz-mzn,niche,able to work together without conflict
+complaint,complain-content,trd-mtf,fold,statement of dissatisfaction
+composition,element-arrange,hvl-lbw,ontology,element configuration
+compulsion,force-urge,mhh-lwc,derivation,irresistible inner urge
+computation,compute-act,hlf-mbm,fold,action of mathematical calculation
+conch,horn-shell,sdc-dll,animal,large spiral sea shell blown like a horn
+confidence,sure-nature,ndl-mkz,fold,feeling of self-assurance
+configuration,element-relate-arrange,hvl-hxc-lbw,ontology,element-relation arrangement
+configure,element-arrange,hvl-lbw,ontology,arrange elements and their relations
+congestion,crowd-block,zks-dwc,derivation,overcrowded blockage
+conjure,magic-summon,ntk-ksc,niche,call upon or produce as by magic
+constituent,collection-element,msk-hvl,ontology,collection element
+container,contain-holder,wcr-mtl,fold,object that holds things
+conviction,firm-belief,ndv-msz,demoted_compound,deeply held firm belief or verdict of guilt
+cookbook,cook-book,fdx-thw,english,from cook + book
+cooter,large-river,nhv-xwd,english,from large + river
+copyright,copy-right,tsf-mfm,english,from copy + right
+corkscrew,cork-screw,vtk-ftv,english,from cork + screw
+cornbread,corn-bread,xfl-cfn,english,from corn + bread
+cornerstone,corner-stone,zcn-vnb,english,from corner + stone
+cornfield,corn-field,xfl-zxl,english,from corn + field
+correspondence,refer-relate,kns-hxc,ontology,reference relation
+corsage,wrist-flower,szh-xhh,compound,small bouquet worn at the wrist or chest
+cottage,small-house,nnz-dws,english,from small + house
+county,region-part,zlk-mkm,compound,territorial division of a state
+courthouse,court-house,zfk-dws,english,from court + house
+courtroom,court-room,zfk-dwt,english,from court + room
+courtyard,wall-garden,drh-zrn,compound,open area enclosed by walls
+cousin,parent-sibling-child,fbs-fkl-fdk,kinship,child of a parent sibling
 covering,cover-thing,mkt-mhf,fold,layer placed over something
-coyote,small-wolf,nnz-vhm,english,from small + wolf
-cramp,muscle-spasm,snk-sbd,niche,painful involuntary muscle contraction
-crank,turn-handle,wtw-dlc,niche,bent lever handle for turning a shaft
-crib,young-bed,mhv-dlf,english,from young + bed
-crimson,dark-red,nzn-ndc,color,deep rich red shade
-croft,small-farm,nnz-drc,english,from small + farm
-crotch,leg-fork,snd-tnd,niche,angle where legs or branches part
-cubicle,small-room,nnz-dwf,english,from small + room
-cupboard,small-room,nnz-dwf,english,from small + room
-cupcake,cup-cake,bkz-bmt,english,from cup + cake
-curiosity,curious-nature,dnh-mkz,fold,strong desire to know
-cutthroat,cut-throat,kfk-snc,english,from cut + throat
-cyan,bright-blue-green,ndm-nvc-nxm,color,bright greenish-blue shade
-cypress,tall-cone-tree,nwf-brl-xtb,subclass,tall evergreen conifer
-dagger,small-knife,nnz-bmh,english,from small + knife
-daisy,white-ray-flower,nvk-wfz-xtm,subclass,composite white-petaled flower
-darkroom,dark-room,nzn-dwf,english,from dark + room
-daybreak,day-break,ccm-vwn,english,from day + break
-daycare,day-care,ccm-kfh,english,from day + care
-daylight,day-light,ccm-nmm,compound,natural light of day
-daytime,day-time,ccm-mtk,english,from day + time
-deadwood,death-wood,vwh-fnm,english,from dead + wood
-deathbed,death-bed,vwh-dlf,english,from death + bed
-deb,young-woman,mhv-sfl,english,from young + woman
-deceit,deceive-act,wnn-mbm,derivation,act of deceiving
-decode,undo-code,mzx-thz,fold,convert coded signal back to plain form
-defense,defend-act,kbf-mbm,derivation,action of defending
-density,dense-nature,ddm-mkz,fold,mass per unit volume or compactness
-depot,store-place,drb-mtt,niche,storage warehouse or transport station
-detach,undo-attach,mzx-lnl,derivation,disconnect or separate
-determination,value-specific,hhz-nwn,ontology,value specification
-deviation,refer-differ,knn-hfr,ontology,reference difference
-dice,small-cube,nnz-wkz,english,from small + cube
-dinghy,small-boat,nnz-drx,english,from small + boat
-dirty,dirt-full,fmf-mvc,fold,covered or marked with dirt
-disconnect,undo-connect,mzx-lnm,fold,break a connection
-disparity,not-equal-magnitude,xmb-nkt-vxx,ontology,inequality magnitude
-distant,far-oriented,ntd-mvf,derivation,far away in space or time
-distinct,differ-identity,hfr-vzm,ontology,having different identities
-distinctness,identity-differ,vzm-hfr,ontology,identity difference
-diversity,diverse-nature,dds-mkz,fold,state of having varied forms
-dixie,large-metal,nhz-fmk,english,from large + metal
-doghouse,dog-house,frt-dwx,english,from dog + house
-dollar,money-unit,xwd-mkk,unit,national currency unit
-donkey,long-ear-horse,nnv-snv-vnx,subclass,domesticated long-eared equid
-doorbell,door-bell,bxh-bhw,english,from door + bell
-doorknob,door-knob,bxh-bvk,english,from door + knob
-doormat,door-mat,bxh-bsz,english,from door + mat
-doornail,door-nail_pin,bxh-bbt,compound,heavy headed stud driven into a door
-doorpost,door-post,bxh-zxd,english,from door + post
-doorstep,door-step,bxh-kfx,english,from door + step
-doorway,door-way,bxh-vhn,english,from door + way
-dory,small-boat,nnz-drx,english,from small + boat
-double,two-fold,mdd-wkm,compound,consisting of two equal parts
-doughboy,dough-boy,cdv-svl,english,from dough + boy
-drainpipe,drain-pipe,hmb-drf,english,from drain + pipe
-drawbridge,draw-bridge,xfw-bll,english,from draw + bridge
-driftwood,drift-wood,wvb-fnm,english,from drift + wood
-dummy,fake-figure,mfr-thk,compound,imitation human figure or stand-in
-dumpling,wrap-dough,bnh-cdv,compound,small savory or sweet parcel of cooked dough
-duration,time-span,mtk-cln,derivation,length of time something lasts
-earlobe,ear-organ-part,snv-snh-mkm,english,from ear + lobe
-earpiece,ear-piece,snv-dwt,english,from ear + piece
-earring,ear-ring,snv-vsn,english,from ear + ring
-earthquake,earth-shake,xvn-fmh,compound,sudden shaking of the ground
-earwax,ear-wax,snv-fss,english,from ear + wax
-eastern,east-oriented,zwd-mvf,compound,situated in or facing east
-eater,eat-agent,lzm-mbr,compound,one that eats
-eggplant,egg-plant,vnr-dwz,english,from egg + plant
-elicit,draw-out,xfw-wcz,niche,evoke a response or fact
-elm,wide-leaf-tree,nbs-xtn-xtb,subclass,tall deciduous shade tree
+coyote,small-wolf,nnz-fdd,english,from small + wolf
+cramp,muscle-spasm,sdf-sth,niche,painful involuntary muscle contraction
+crank,turn-handle,wzt-dlf,niche,bent lever handle for turning a shaft
+crib,young-bed,mhv-dlt,english,from young + bed
+crimson,dark-red,nvw-ndx,color,deep rich red shade
+croft,small-farm,nnz-drf,english,from small + farm
+crotch,leg-fork,sdk-tnw,niche,angle where legs or branches part
+cubicle,small-room,nnz-dwt,english,from small + room
+cuff,sleeve-band,tkt-zkf,compound,finished band around the end of a sleeve
+cupboard,small-room,nnz-dwt,english,from small + room
+cupcake,cup-cake,bkt-bmm,english,from cup + cake
+curiosity,curious-nature,dnd-mkz,fold,strong desire to know
+cursor,screen-mark,bkl-mkv,compound,moving pointer mark on a display screen
+cutthroat,cut-throat,kfc-sbm,english,from cut + throat
+cyan,bright-blue-green,ndm-nvf-nzc,color,bright greenish-blue shade
+cypress,tall-cone-tree,nwt-tmv-xhv,subclass,tall evergreen conifer
+dagger,small-knife,nnz-bmd,english,from small + knife
+daisy,white-ray-flower,nvn-wbm-xhh,subclass,composite white-petaled flower
+dandelion,lion-tooth,slk-shb,plant,yellow jagged-leaved meadow flower with wind-borne puffball seeds
+darkroom,dark-room,nvw-dwt,english,from dark + room
+daybreak,day-break,cll-vrk,english,from day + break
+daycare,day-care,cll-kfw,english,from day + care
+daylight,day-light,cll-nmm,compound,natural light of day
+daytime,day-time,cll-mtk,english,from day + time
+deadwood,death-wood,vrz-vdm,english,from dead + wood
+deathbed,death-bed,vrz-dlt,english,from death + bed
+deb,young-woman,mhv-fdf,english,from young + woman
+decade,ten-year,mdz-crb,demoted_compound,period of ten years
+deceit,deceive-act,whf-mbm,derivation,act of deceiving
+decode,undo-code,mzx-tst,fold,convert coded signal back to plain form
+deduct,part-remove,mkm-vvn,demoted_compound,subtract an amount from a total
+defense,defend-act,kbr-mbm,derivation,action of defending
+density,dense-nature,dnc-mkz,fold,mass per unit volume or compactness
+dentist,tooth-person,shb-lxk,compound,doctor who cares for teeth
+depot,store-place,dlr-mtt,niche,storage warehouse or transport station
+detach,undo-attach,mzx-ltc,derivation,disconnect or separate
+determination,value-specific,hft-ncw,ontology,value specification
+deviation,refer-differ,kns-hzs,ontology,reference difference
+dice,small-cube,nnz-wxd,english,from small + cube
+dictionary,word-book,thv-thw,compound,reference book listing words and their meanings
+dinghy,small-boat,nnz-drs,english,from small + boat
+dipstick,oil-rod,vnz-bbv,compound,marked rod dipped to measure fluid level
+dirty,dirt-full,vnf-mvc,fold,covered or marked with dirt
+disconnect,undo-connect,mzx-lbl,fold,break a connection
+disparity,not-equal-magnitude,xdv-nkb-vln,ontology,inequality magnitude
+distant,far-oriented,ntn-mvf,derivation,far away in space or time
+distinct,differ-identity,hzs-vck,ontology,having different identities
+distinctness,identity-differ,vck-hzs,ontology,identity difference
+diversity,diverse-nature,ddb-mkz,fold,state of having varied forms
+dixie,large-metal,nhv-vnk,english,from large + metal
+doghouse,dog-house,szc-dws,english,from dog + house
+dollar,money-unit,xrw-mkk,unit,national currency unit
+dominate,strong-rule,nmb-mfb,demoted_compound,exercise commanding power or control over
+donkey,long-ear-horse,nnv-sdw-swb,subclass,domesticated long-eared equid
+donor,give-person,mzl-lxk,compound,person who gives freely to another
+doorbell,door-bell,bxd-bhs,english,from door + bell
+doorknob,door-knob,bxd-bfl,english,from door + knob
+doormat,door-mat,bxd-bst,english,from door + mat
+doornail,door-nail_pin,bxd-bdr,compound,heavy headed stud driven into a door
+doorpost,door-post,bxd-zwh,english,from door + post
+doorstep,door-step,bxd-kvd,english,from door + step
+doorway,door-way,bxd-vfs,english,from door + way
+dory,small-boat,nnz-drs,english,from small + boat
+double,two-fold,mdd-wzs,compound,consisting of two equal parts
+doughboy,dough-boy,cfr-fbf,english,from dough + boy
+drainpipe,drain-pipe,hml-drt,english,from drain + pipe
+drawbridge,draw-bridge,xxs-brv,english,from draw + bridge
+driftwood,drift-wood,wbx-vdm,english,from drift + wood
+drumhead,drum-skin,bxb-mhr,compound,stretched membrane struck on a drum
+drumstick,drum-stick,bxb-dwk,compound,slender stick used to strike a drum
+dummy,fake-figure,mfr-thr,compound,imitation human figure or stand-in
+dumpling,wrap-dough,bnd-cfr,compound,small savory or sweet parcel of cooked dough
+duration,time-span,mtk-wmw,derivation,length of time something lasts
+earlobe,ear-organ-part,sdw-sdv-mkm,english,from ear + lobe
+earpiece,ear-piece,sdw-dwm,english,from ear + piece
+earring,ear-ring,sdw-vvs,english,from ear + ring
+earthquake,earth-shake,xxx-vnh,compound,sudden shaking of the ground
+earwax,ear-wax,sdw-vfk,english,from ear + wax
+eastern,east-oriented,zrh-mvf,compound,situated in or facing east
+eater,eat-agent,lcc-mbr,compound,one that eats
+eggplant,egg-plant,sws-dwh,english,from egg + plant
+elicit,draw-out,xxs-wrf,niche,evoke a response or fact
+elm,wide-leaf-tree,nbh-xhs-xhv,subclass,tall deciduous shade tree
 enable,able-make,mzn-mzz,derivation,make able
-encourage,brave-make,nsn-mzz,derivation,give courage or support
-endgame,end-game,zvt-msr,english,from end + game
-enhance,great-improve,nnc-wdr,demoted_synonym,improve quality or intensity
+enclosure,fence-area,bhl-zxd,demoted_compound,area enclosed by a wall or fence
+encourage,brave-make,nsm-mzz,derivation,give courage or support
+endgame,end-game,zxf-msr,english,from end + game
+enhance,great-improve,nnc-wfh,demoted_synonym,improve quality or intensity
 enlighten,light-give,nmm-mzl,derivation,give insight or knowledge
-ensure,sure-make,ndr-mzz,derivation,make certain
-epic,hero-story,szm-mvd,compound,grand narrative poem or sweeping feat
-equivalence,compare-equal,vvc-nkt,ontology,comparison equality
-equivalent,compare-equal,vvc-nkt,ontology,equal in value or effect
-errand,short-trip_journey,nfr-vlv,compound,short journey to complete a task
-esophagus,food-tube,lfc-dlv,body,muscular tube carrying food from throat to stomach
-ether,upper-air,zxc-fmd,niche,volatile solvent or archaic space medium
-evaluation,value-compare,hhz-vvc,ontology,value comparison
-evolution,evolve-process,lkm-mbn,derivation,gradual development over generations
-ewe,female-sheep,mhx-vbn,animal,adult female sheep
-excellent,very-good,xbk-nmv,compound,of outstanding high quality
-expansion,expand-process,cxs-mbn,derivation,process of becoming larger
-exposure,expose-state,kth-mbk,fold,state of being uncovered
-expression,express-result,dbv-mbb,derivation,act or form of expressing
-extent,extend-amount,wbx-xwm,derivation,area or degree covered
-extravagant,excess-luxury,mhn-vxz,compound,spending or displaying far beyond need
-eyeball,eye-ball,sdk-dls,english,from eye + ball
-eyebrow,eye-brow,sdk-shd,compound,strip of hair above the eye
-eyelash,eye-hair,sdk-sml,compound,hair growing on the eyelid edge
-eyelet,eye-hole,sdk-xfx,compound,small round hole for cord or lace
-eyelid,eye-cover,sdk-mkt,compound,movable fold of skin covering the eye
-fahrenheit,heat-scale_measure,wss-bbr,unit,imperial temperature scale
-falsehood,false-claim,nhv-mfh,compound,untrue statement or lie
-famous,fame-full,fzl-mvc,fold,known about by many people
-fancy,fine-adorn,nkh-kxb,compound,elaborately decorated or imagined
-farmhouse,farm-house,drc-dwx,english,from farm + house
+ensure,sure-make,ndl-mzz,derivation,make certain
+epic,hero-story,fbz-mvd,compound,grand narrative poem or sweeping feat
+equivalence,compare-equal,vcn-nkb,ontology,comparison equality
+equivalent,compare-equal,vcn-nkb,ontology,equal in value or effect
+errand,short-trip_journey,nfx-zmw,compound,short journey to complete a task
+esophagus,food-tube,lxf-dlk,body,muscular tube carrying food from throat to stomach
+ether,upper-air,zlm-vnd,niche,volatile solvent or archaic space medium
+evaluation,value-compare,hft-vcn,ontology,value comparison
+evolution,evolve-process,lsw-mbn,derivation,gradual development over generations
+ewe,female-sheep,mhx-slc,animal,adult female sheep
+excellent,very-good,xkx-nmv,compound,of outstanding high quality
+expansion,expand-process,chr-mbn,derivation,process of becoming larger
+exposure,expose-state,ktw-mbk,fold,state of being uncovered
+expression,express-result,dbk-mbb,derivation,act or form of expressing
+extent,extend-amount,wvd-xrx,derivation,area or degree covered
+extravagant,excess-luxury,mhn-vlm,compound,spending or displaying far beyond need
+eyeball,eye-ball,sbv-dlb,english,from eye + ball
+eyebrow,eye-brow,sbv-sfm,compound,strip of hair above the eye
+eyelash,eye-hair,sbv-sdn,compound,hair growing on the eyelid edge
+eyelet,eye-hole,sbv-xxk,compound,small round hole for cord or lace
+eyelid,eye-cover,sbv-mkt,compound,movable fold of skin covering the eye
+fahrenheit,heat-scale_measure,wnw-bbz,unit,imperial temperature scale
+falsehood,false-claim,nhf-mfh,compound,untrue statement or lie
+famous,fame-full,fcr-mvc,fold,known about by many people
+fancy,fine-adorn,nkk-kxc,compound,elaborately decorated or imagined
+farmhouse,farm-house,drf-dws,english,from farm + house
 feat,great-act,nnc-mbm,niche,notable achievement of skill or courage
-feed,give-food,mzl-lfc,derivation,supply food to eat
-femur,thigh-bone,sfm-snm,body,long heavy bone of the upper leg
-fetter,ankle-chain,skc-zbt,niche,chain or shackle binding the feet
-feud,family-fight,ztk-kff,niche,prolonged bitter quarrel
-fifth,order-five,thn-mdk,compound,at position five
-filly,young-horse,mhv-vnx,english,from young + horse
-fingernail,finger-nail,shz-stz,compound,horny plate at the tip of a finger
-fingerprint,finger-print,shz-tsv,english,from finger + print
-fir,needle-pine,xsz-xsl,subclass,upright-coned evergreen conifer
-fireball,fire-ball,vwb-dls,english,from fire + ball
-firehouse,fire-house,vwb-dwx,english,from fire + house
-fireplace,fire-place,vwb-mtt,english,from fire + place
-firepower,fire-power,vwb-vht,english,from fire + power
-firewall,fire-wall,vwb-drz,english,from fire + wall
-firewood,fire-wood,vwb-fnm,english,from fire + wood
-first,order-one,thn-mdn,ordinal,ordinal number one
-firstborn,order-one-birth-complete,thn-mdn-ccn-mzs,english,from first + born
-fishhook,fish-hook,frk-bvt,english,from fish + hook
-fishnet,fish-net,frk-bkl,english,from fish + net
-flagpole,flag-pole,tml-bmr,english,from flag + pole
-flagship,flag-ship,tml-drv,english,from flag + ship
-flagstaff,flag-staff,tml-zfs,english,from flag + staff
-flatfoot,flat-foot,nbb-snb,english,from flat + foot
-flinch,fear-pull,ckt-kzm,niche,quick nervous recoil from pain or fear
-flowery,flower-full,xtm-mvc,compound,full of flowers or ornate
-fluoresce,glow-emit,fft-kcd,phenomenon,emit visible light after absorbing radiation
-foal,young-horse,mhv-vnx,english,from young + horse
-folklore,folk-lore,zht-hlc,english,from folk + lore
-follower,follow-agent,cfr-mbr,fold,one who follows a person or teaching
-folly,fool-nature,svr-mkz,derivation,lack of good sense
-foolish,fool-like,svr-mvb,compound,lacking good sense
-football,foot-ball,snb-dls,english,from foot + ball
-foothold,foot-hold,snb-kfm,english,from foot + hold
-footprint,foot-print,snb-tsv,compound,impression left by a foot
-forehead,front-head,zxr-snn,compound,part of face above the eyebrows
-foresee,before-see,wwx-zvs,compound,see or know beforehand
-forklift,fork-lift,tnd-kzh,english,from fork + lift
-fortunate,fortune-full,wfv-mvc,fold,favored by good luck
-foundation,base-support,nmr-kfv,compound,lowest load-bearing base
-fourth,order-four,thn-mdt,compound,at position four
-fragrance,fragrant-nature,dtk-mkz,fold,pleasant sweet smell
+feed,give-food,mzl-lxf,derivation,supply food to eat
+femur,thigh-bone,svl-sdb,body,long heavy bone of the upper leg
+fetter,ankle-chain,ssz-zkv,niche,chain or shackle binding the feet
+feud,family-fight,zhv-kfr,niche,prolonged bitter quarrel
+fifth,order-five,thx-mdk,compound,at position five
+filly,young-horse,mhv-swb,english,from young + horse
+finance,money-manage,xrw-wtx,demoted_compound,"management of funds, credit, and investments"
+fingernail,finger-nail,sff-skl,compound,horny plate at the tip of a finger
+fingerprint,finger-print,sff-tfb,english,from finger + print
+fir,needle-pine,xzs-xzx,subclass,upright-coned evergreen conifer
+fireball,fire-ball,vrs-dlb,english,from fire + ball
+firehouse,fire-house,vrs-dws,english,from fire + house
+fireplace,fire-place,vrs-mtt,english,from fire + place
+firepower,fire-power,vrs-vfz,english,from fire + power
+firewall,fire-wall,vrs-drh,english,from fire + wall
+firewood,fire-wood,vrs-vdm,english,from fire + wood
+first,order-one,thx-mdn,ordinal,ordinal number one
+firstborn,order-one-birth-complete,thx-mdn-clr-mzs,english,from first + born
+fisherman,river-person,xwd-lxk,compound,person who catches fish
+fishhook,fish-hook,szw-bfw,english,from fish + hook
+fishnet,fish-net,szw-bkf,english,from fish + net
+flagpole,flag-pole,tnv-bmx,english,from flag + pole
+flagship,flag-ship,tnv-drk,english,from flag + ship
+flagstaff,flag-staff,tnv-tks,english,from flag + staff
+flashlight,hand-lamp,sds-tdl,compound,portable lamp held in the hand
+flatfoot,flat-foot,nbd-sdh,english,from flat + foot
+flatworm,flat-worm,nbd-srb,animal,ribbon-flat soft-bodied worm
+flinch,fear-pull,cxf-kzf,niche,quick nervous recoil from pain or fear
+flowery,flower-full,xhh-mvc,compound,full of flowers or ornate
+fluoresce,glow-emit,fzh-kcz,phenomenon,emit visible light after absorbing radiation
+foal,young-horse,mhv-swb,english,from young + horse
+folklore,folk-lore,zff-smm,english,from folk + lore
+follower,follow-agent,ctt-mbr,fold,one who follows a person or teaching
+folly,fool-nature,fbv-mkz,derivation,lack of good sense
+foolish,fool-like,fbv-mvb,compound,lacking good sense
+football,foot-ball,sdh-dlb,english,from foot + ball
+foothold,foot-hold,sdh-kfs,english,from foot + hold
+footnote,bottom-note,zld-tsm,compound,note printed at the bottom of a page
+footprint,foot-print,sdh-tfb,compound,impression left by a foot
+forehead,front-head,zlb-sdt,compound,part of face above the eyebrows
+foresee,before-see,lmv-zxx,compound,see or know beforehand
+forklift,fork-lift,tnw-kzl,english,from fork + lift
+formulate,plan-shape,hfn-vff,demoted_compound,create or express a method or plan systematically
+fortunate,fortune-full,wdr-mvc,fold,favored by good luck
+foundation,base-support,nmr-kvm,compound,lowest load-bearing base
+fourth,order-four,thx-mdt,compound,at position four
+fragrance,fragrant-nature,dtn-mkz,fold,pleasant sweet smell
 freestyle,free-style,mzk-mvk,english,from free + style
-freshwater,fresh-water,nsr-fmn,english,from fresh + water
-friar,male-member,mhz-svm,english,from male + member
-fruitcake,fruit-cake,xtt-bmt,english,from fruit + cake
-gall,bitter-liver-fluid,nvz-sbw-ndb,niche,bitter bile or bold impudence
-gallon,volume-unit,wrl-mkk,unit,imperial volume unit
-garage,vehicle-house,dww-dwx,compound,enclosed shelter or workshop for vehicles
-gasoline,engine-fuel,bsd-fnn,compound,refined petroleum liquid fuel for engines
-gateway,gate-way,bvm-vhn,compound,opening closed by a gate
-generation,birth-group,ccn-lfz,compound,all people born around one time
+freshwater,fresh-water,nsw-vnn,english,from fresh + water
+friar,male-member,mhz-fdz,english,from male + member
+fruitcake,fruit-cake,xhz-bmm,english,from fruit + cake
+gall,bitter-liver-fluid,nvh-skn-ndb,niche,bitter bile or bold impudence
+gallon,volume-unit,ldw-mkk,unit,imperial volume unit
+garage,vehicle-house,dwv-dws,compound,enclosed shelter or workshop for vehicles
+garlic,breath-root,kvc-xhx,plant,pungent clove bulb that lingers on the breath
+gasoline,engine-fuel,bhc-vdn,compound,refined petroleum liquid fuel for engines
+gateway,gate-way,bfv-vfs,compound,opening closed by a gate
+generation,birth-group,clr-lxh,compound,all people born around one time
 gift,give-thing,mzl-mhf,derivation,thing given freely
-gill,water-lung,fmn-skk,niche,respiratory organ of aquatic animals
-girlfriend,girl-friend,svc-sfc,english,from girl + friend
-gloss,smooth-shine,nhd-vhc,niche,surface luster or brief margin note
-goldfish,gold-fish,fdl-frk,english,from gold + fish
-government,nation-rule,ztl-mfb,compound,governing body of a state
-gram,mass-unit,nds-mkk,unit,metric unit of mass
-grand,great-scale_measure,nnc-bbr,compound,impressive in scale or dignity
-grandfather,old-father,dsh-sxv,fold,father of a parent
-grandmother,old-mother,dsh-szw,fold,mother of a parent
-grapefruit,grape-fruit,cdx-xtt,english,from grape + fruit
-grapevine,grape-vine,cdx-xfs,english,from grape + vine
-gratitude,thank-feel,twx-hsb,derivation,feeling of thankfulness
-grieve,grief-feel,csn-hsb,derivation,feel deep sorrow
-groin,belly-thigh-join,sbf-sfm-wtr,niche,crease where abdomen meets thigh
-groom,marry-man,crc-sfv,kinship,man on his wedding day
-grotto,small-cave,nnz-xzr,english,from small + cave
-grouping,collection-arrange,msk-lmr,ontology,collection arrangement
-grumpy,bad-mood,nnd-ckk,compound,bad-tempered and irritable
-guesthouse,guest-house,szs-dwx,english,from guest + house
-gunboat,gun-boat,bmk-drx,english,from gun + boat
-gunfight,gun-fight,bmk-kff,english,from gun + fight
-gunfire,gun-fire,bmk-vwb,english,from gun + fire
-gunpoint,gun-point,bmk-hhd,english,from gun + point
-hairball,hair-ball,sml-dls,english,from hair + ball
-hairbrush,hair-brush,sml-zkd,english,from hair + brush
-haircut,hair-cut,sml-kfk,english,from hair + cut
-hairline,hair-line,sml-zdl,english,from hair + line
-hairstyle,hair-style,sml-mvk,english,from hair + style
-hairy,hair-full,sml-mvc,compound,covered with hair
-halftime,half-time,wrh-mtk,english,from half + time
-handball,hand-ball,snt-dls,english,from hand + ball
-handbook,hand-book,snt-thb,english,from hand + book
-handgun,hand-gun,snt-bmk,english,from hand + gun
-handshake,hand-shake,snt-fmh,english,from hand + shake
-hardwood,hard-wood,nnn-fnm,english,from hard + wood
-hart,male-deer,mhz-vds,english,from male + deer
-hash,chop-food-mix,wfx-lfc-cns,niche,chopped meat dish or fixed digest value
-haystack,hay-stack,cth-zkc,english,from hay + stack
-haywire,hay-wire,cth-bhx,english,from hay + wire
-headache,head-ache,snn-fvz,english,from head + ache
-headband,head-band,snn-zbb,english,from head + band
-headstone,head-stone,snn-fmb,english,from head + stone
+gill,water-lung,vnn-shr,niche,respiratory organ of aquatic animals
+ginger,branch-root,zhl-xhx,plant,knobby branched spicy culinary rhizome
+gingerbread,branch-root-bread,zhl-xhx-cfn,english,from ginger + bread
+girlfriend,girl-friend,fbh-fdh,english,from girl + friend
+gloss,smooth-shine,nhn-vvd,niche,surface luster or brief margin note
+goldfish,gold-fish,vbw-szw,english,from gold + fish
+government,nation-rule,zsd-mfb,compound,governing body of a state
+gram,mass-unit,lnr-mkk,unit,metric unit of mass
+grand,great-scale_measure,nnc-bbz,compound,impressive in scale or dignity
+grandfather,old-father,dsd-fkb,fold,father of a parent
+grandmother,old-mother,dsd-fts,fold,mother of a parent
+grapefruit,grape-fruit,cvn-xhz,english,from grape + fruit
+grapevine,grape-vine,cvn-xxd,english,from grape + vine
+gratitude,thank-feel,twr-hfw,derivation,feeling of thankfulness
+grieve,grief-feel,cwk-hfw,derivation,feel deep sorrow
+groin,belly-thigh-join,stc-svl-wzh,niche,crease where abdomen meets thigh
+groom,marry-man,wkb-fdb,kinship,man on his wedding day
+grotto,small-cave,nnz-xwz,english,from small + cave
+grouping,collection-arrange,msk-lbw,ontology,collection arrangement
+grumpy,bad-mood,nnd-cxv,compound,bad-tempered and irritable
+guesthouse,guest-house,ftn-dws,english,from guest + house
+gunboat,gun-boat,bmn-drs,english,from gun + boat
+gunfight,gun-fight,bmn-kfr,english,from gun + fight
+gunfire,gun-fire,bmn-vrs,english,from gun + fire
+gunpoint,gun-point,bmn-hsc,english,from gun + point
+gurney,wheel-bed,drl-dlt,compound,wheeled stretcher bed used in hospitals
+hairball,hair-ball,sdn-dlb,english,from hair + ball
+hairbrush,hair-brush,sdn-zsh,english,from hair + brush
+haircut,hair-cut,sdn-kfc,english,from hair + cut
+hairline,hair-line,sdn-zkb,english,from hair + line
+hairstyle,hair-style,sdn-mvk,english,from hair + style
+hairy,hair-full,sdn-mvc,compound,covered with hair
+halftime,half-time,ldk-mtk,english,from half + time
+handball,hand-ball,sds-dlb,english,from hand + ball
+handbook,hand-book,sds-thw,english,from hand + book
+handgun,hand-gun,sds-bmn,english,from hand + gun
+handshake,hand-shake,sds-vnh,english,from hand + shake
+hardwood,hard-wood,nnn-vdm,english,from hard + wood
+hart,male-deer,mhz-slm,english,from male + deer
+hash,chop-food-mix,krw-lxf-csw,niche,chopped meat dish or fixed digest value
+haystack,hay-stack,czz-zfm,english,from hay + stack
+haywire,hay-wire,czz-bhk,english,from hay + wire
+headache,head-ache,sdt-fxx,english,from head + ache
+headband,head-band,sdt-zkf,english,from head + band
+headstone,head-stone,sdt-vnb,english,from head + stone
+hearse,black-wagon,nhr-tht,compound,vehicle carrying a coffin to burial
 heartbeat,heart-beat,mkb-mmk,english,from heart + beat
-hedgehog,spine-mammal,stw-vtr,subclass,small spiny nocturnal mammal
-heifer,young-cow,mhv-vtn,english,from young + cow
-height,high-amount,nnx-xwm,derivation,vertical measure from base to top
-hellfire,hell-fire,zwl-vwb,english,from hell + fire
-hemlock,poison-herb,fmv-xsh,subclass,poisonous umbel herb
-hemp,fiber-plant,fbv-dwz,subclass,tall fiber-producing herb
-hen,female-chicken,mhx-frz,animal,adult female chicken
-henry,magnet-flow-unit,bsv-vcl-mkk,unit,SI unit of inductance
+hedgehog,spine-mammal,shn-fmw,subclass,small spiny nocturnal mammal
+heifer,young-cow,mhv-srr,english,from young + cow
+height,high-amount,nnx-xrx,derivation,vertical measure from base to top
+hellfire,hell-fire,xmt-vrs,english,from hell + fire
+hemlock,poison-herb,vnv-xzb,subclass,poisonous umbel herb
+hemp,fiber-plant,vts-dwh,subclass,tall fiber-producing herb
+hen,female-chicken,mhx-sxd,animal,adult female chicken
+henry,magnet-flow-unit,bsb-vrd-mkk,unit,SI unit of inductance
+heritage,ancestor-custom,fhs-dnb,demoted_compound,traditions and property inherited from ancestors
 hertz,cycle-unit,mbx-mkk,unit,SI unit of frequency
-hey,call-sound,thc-mhw,interjection,informal call for attention
-hidden,hide-state,fdr-mbk,state,kept out of sight
-highland,high-land,nnx-xwn,english,from high + land
-hilltop,hill-top,xvr-zvk,english,from hill + top
-hmm,think-sound,hhb-mhw,interjection,murmur of thought or hesitation
-hoagie,large-fill-bread,nhz-mmn-cnx,english,from large + sandwich
-holiday,sacred-day,ncf-ccm,compound,day of festival or rest
-holly,thorn-berry-bush,smv-cdd-xhd,subclass,prickly evergreen berry shrub
+hey,call-sound,tsh-mhw,interjection,informal call for attention
+hidden,hide-state,krt-mbk,state,kept out of sight
+highland,high-land,nnx-xrc,english,from high + land
+hilltop,hill-top,xcv-zxv,english,from hill + top
+hippopotamus,river-horse,xwd-swb,animal,large semiaquatic river mammal
+hmm,think-sound,hsw-mhw,interjection,murmur of thought or hesitation
+hoagie,large-fill-bread,nhv-mmn-cfn,english,from large + sandwich
+holiday,sacred-day,nct-cll,compound,day of festival or rest
+holly,thorn-berry-bush,snc-cff-xff,subclass,prickly evergreen berry shrub
 homesick,home-sick,mhc-nnl,english,from home + sick
-hometown,home-town,mhc-zct,english,from home + town
-honeycomb,honey-comb,ctf-bxd,english,from honey + comb
-hooray,joy-shout,ckb-tsz,interjection,cheer of celebration
-horizontal,horizon-oriented,zwr-mvf,derivation,parallel to the horizon
-horseback,horse-back,vnx-zfr,english,from horse + back
-horsepower,horse-power,vnx-vht,english,from horse + power
-horseshoe,horse-shoe,vnx-bws,english,from horse + shoe
-hotel,guest-house,szs-dwx,compound,commercial lodging house for travelers
-hotline,heat-line,wss-zdl,english,from hot + line
-housewife,house-wife,dwx-szk,english,from house + wife
-huh,confuse-sound,hfd-mhw,interjection,exclamation of confusion
-humility,humble-nature,dtw-mkz,fold,modest view of one own importance
-identical,same-exact,zlr-nzz,derivation,exactly the same
+hometown,home-town,mhc-zlf,english,from home + town
+honeycomb,honey-comb,czc-bzl,english,from honey + comb
+hooray,joy-shout,cxs-tft,interjection,cheer of celebration
+horizontal,horizon-oriented,xmk-mvf,derivation,parallel to the horizon
+horseback,horse-back,swb-zxb,english,from horse + back
+horsepower,horse-power,swb-vfz,english,from horse + power
+horseshoe,horse-shoe,swb-bwc,english,from horse + shoe
+hotel,guest-house,ftn-dws,compound,commercial lodging house for travelers
+hotline,heat-line,wnw-zkb,english,from hot + line
+housewife,house-wife,dws-fbr,english,from house + wife
+huh,confuse-sound,hvc-mhw,interjection,exclamation of confusion
+humility,humble-nature,dtv-mkz,fold,modest view of one own importance
+hummingbird,needle-bird,xzs-szf,animal,tiny hovering bird with a needle-thin bill
+hyena,laugh-animal,tfx-szs,animal,spotted predator known for its laughing call
+identical,same-exact,xnk-nzh,derivation,exactly the same
 illness,sick-state,nnl-mbk,compound,period or state of sickness
-impermanent,not-permanent,xmb-dfn,fold,not lasting forever
-inch,short-long-unit,nfr-nnv-mkk,unit,imperial unit of length
-income,in-come,wcw-sdb,fold,money received regularly
-independent,not-depend,xmb-wzk,derivation,free from outside control
-inequality,equal-absent,nkt-nwr,ontology,equality absence
-inn,road-house,dll-dwx,compound,small wayside lodging house for travelers
-innovate,new-invent,nnf-lkt,demoted_synonym,introduce novel method or creation
-input,in-put,wcw-mxm,compound,what is put into a system
-inquisitive,curious-prone,dnh-mzd,derivation,given to asking questions
-insensitive,not-sense-prone,xmb-hhx-mzd,fold,showing no feeling or awareness
-insure,lose-cover-contract,xwl-mkt-tcr,niche,arrange financial protection against loss
-intensity,intense-nature,dkh-mkz,fold,measurable degree of strength
-intermittent,stop-start-cycle,vwt-mbf-mbx,niche,occurring at irregular intervals
-interpretation,mean-assign,nmf-crz,ontology,meaning assignment
-intrude,not-invite-enter,xmb-txt-cvm,niche,enter where one is unwelcome
-invisible,not-see-able,xmb-zvs-mzn,derivation,unable to be seen
-invoke,ritual-call,lff-thc,niche,call upon authority or spirit
-iodine,purple-element,dvd-hft,science,dark violet halogen element I
-isle,small-island,nnz-xzk,english,from small + island
-ivy,climb-vine,xzt-xfs,subclass,woody evergreen climbing vine
-jade,green-gem,nxm-bxw,subclass,hard green ornamental stone
-jailbreak,jail-break,bcn-vwn,english,from jail + break
-jenny,female-long-ear-horse,mhx-nnv-snv-vnx,english,from female + donkey
-jerk,sudden-pull,nvd-kzm,colloquial,sharp tug or rude person
-jewelry,jewel-collection,tdn-msk,fold,personal ornaments worn as a set
-joyride,joy-ride,ckb-kzs,english,from joy + ride
-junction,join-place,wtr-mtt,derivation,point where lines or paths meet
-junkyard,waste-yard,mks-lml,english,from junk + yard
-kaleidoscope,mirror-pattern-tube,tdw-hfs-dlv,niche,optical tube showing symmetrical patterns
-keel,ship-beam,drv-tfm,niche,lengthwise timber along a ship base
-kelvin,heat-unit,wss-mkk,unit,SI thermodynamic temperature unit
-keyboard,key-board,drl-zbn,compound,panel of keys for typing or music
-keyhole,key-hole,drl-xfx,english,from key + hole
-keynote,key-note,drl-thh,english,from key + note
-keypad,key-pad,drl-fmx,english,from key + pad
+impermanent,not-permanent,xdv-dsw,fold,not lasting forever
+implant,inner-plant,zcr-dwh,demoted_compound,fix or insert firmly inside tissue or mind
+inch,short-long-unit,nfx-nnv-mkk,unit,imperial unit of length
+income,in-come,wrx-sbs,fold,money received regularly
+independent,not-depend,xdv-wwb,derivation,free from outside control
+inequality,equal-absent,nkb-nwx,ontology,equality absence
+ingredient,mix-part,csw-mkm,demoted_compound,component substance combined in a mixture or dish
+inn,road-house,dlz-dws,compound,small wayside lodging house for travelers
+innovate,new-invent,nnf-lfn,demoted_synonym,introduce novel method or creation
+input,in-put,wrx-mxm,compound,what is put into a system
+inquisitive,curious-prone,dnd-mzd,derivation,given to asking questions
+insensitive,not-sense-prone,xdv-hfk-mzd,fold,showing no feeling or awareness
+insure,lose-cover-contract,cms-mkt-twb,niche,arrange financial protection against loss
+intensity,intense-nature,dkd-mkz,fold,measurable degree of strength
+intermittent,stop-start-cycle,vrf-mbf-mbx,niche,occurring at irregular intervals
+interpretation,mean-assign,nmf-wkn,ontology,meaning assignment
+intrude,not-invite-enter,xdv-txf-ctk,niche,enter where one is unwelcome
+invisible,not-see-able,xdv-zxx-mzn,derivation,unable to be seen
+invoke,ritual-call,lxt-tsh,niche,call upon authority or spirit
+iodine,purple-element,dfl-hvl,science,dark violet halogen element I
+isle,small-island,nnz-xcr,english,from small + island
+ivy,climb-vine,xcl-xxd,subclass,woody evergreen climbing vine
+jackrabbit,large-hare,nhv-slt,english,from large + hare
+jade,green-gem,nzc-bxv,subclass,hard green ornamental stone
+jailbreak,jail-break,bxr-vrk,english,from jail + break
+jenny,female-long-ear-horse,mhx-nnv-sdw-swb,english,from female + donkey
+jerk,sudden-pull,nfl-kzf,colloquial,sharp tug or rude person
+jewelry,jewel-collection,tdx-msk,fold,personal ornaments worn as a set
+joyride,joy-ride,cxs-kzr,english,from joy + ride
+junction,join-place,wzh-mtt,derivation,point where lines or paths meet
+junkyard,waste-yard,mks-lbc,english,from junk + yard
+jury,law-panel,msl-bbb,demoted_compound,sworn group judging facts in a legal trial
+kaleidoscope,mirror-pattern-tube,tbs-hzn-dlk,niche,optical tube showing symmetrical patterns
+keel,ship-beam,drk-drr,niche,lengthwise timber along a ship base
+kelvin,heat-unit,wnw-mkk,unit,SI thermodynamic temperature unit
+keyboard,key-board,drv-zkh,compound,panel of keys for typing or music
+keyhole,key-hole,drv-xxk,english,from key + hole
+keynote,key-note,drv-tsm,english,from key + note
+keypad,key-pad,drv-vnx,english,from key + pad
 king,male-rule-agent,mhz-mfb-mbr,title,male sovereign monarch
-kitten,young-cat,mhv-vnz,english,from young + cat
-kneecap,knee-cap,skb-bmv,english,from knee + cap
-knight,horse-soldier,vnx-szt,title,mounted armored warrior
-knowledge,know-result,hhv-mbb,derivation,what is known
-known,know-complete,hhv-mzs,fold,recognized or familiar
-lame,weak-walk,ntw-kfw,compound,impaired in walking or unconvincing
-lamppost,lamp-post,tdt-zxd,english,from lamp + post
-landslide,land-slide,xwn-bmd,english,from land + slide
-laptop,lap-top,ssn-zvk,english,from lap + top
-laurel,spice-leaf-tree,fhr-xtn-xtb,subclass,aromatic evergreen tree
+kingfisher,stream-bird,xxr-szf,animal,bright diving bird that hunts fish in streams
+kitten,young-cat,mhv-swd,english,from young + cat
+kneecap,knee-cap,shw-bmk,english,from knee + cap
+knight,horse-soldier,swb-fbl,title,mounted armored warrior
+knowledge,know-result,hfb-mbb,derivation,what is known
+known,know-complete,hfb-mzs,fold,recognized or familiar
+koala,tree-bear,xhv-szx,animal,arboreal gray marsupial clinging to eucalyptus trees
+lactose,milk-sugar,cfk-csr,food,natural sugar found in milk
+lame,weak-walk,ntc-kvt,compound,impaired in walking or unconvincing
+lament,grief-cry,cwk-tfn,demoted_compound,express passionate sorrow or mourning
+lamppost,lamp-post,tdl-zwh,english,from lamp + post
+landslide,land-slide,xrc-drw,english,from land + slide
+laptop,lap-top,sfr-zxv,english,from lap + top
+lasso,catch-rope,vvh-bkw,compound,looped rope thrown to catch livestock
+latex,milk-sap,cfk-vsz,matter,milky plant sap tapped to make rubber
+laurel,spice-leaf-tree,vsw-xhs-xhv,subclass,aromatic evergreen tree
 lawsuit,law-claim,msl-mfh,compound,dispute brought before a court
-leader,lead-agent,vhk-mbr,derivation,person who leads
-least,small-most,nnz-xmc,inflection,smallest degree
+leader,lead-agent,vfx-mbr,derivation,person who leads
+least,small-most,nnz-xbd,inflection,smallest degree
 legal,law-oriented,msl-mvf,derivation,relating to or permitted by law
-length,long-amount,nnv-xwm,derivation,linear measure from end to end
-lesion,tissue-wound,snw-sfs,niche,region of damaged organ or tissue
-lewd,rude-sex-manner,nfw-kzf-mnc,niche,crude or indecent sexual behavior
-lifeboat,life-boat,fsv-drx,english,from life + boat
+length,long-amount,nnv-xrx,derivation,linear measure from end to end
+lesion,tissue-wound,sbn-szk,niche,region of damaged organ or tissue
+lettuce,raw-leaf,dvd-xhs,plant,crisp tender garden leaf eaten raw
+lewd,rude-sex-manner,nfv-kxm-mnc,niche,crude or indecent sexual behavior
+lifeboat,life-boat,fvx-drs,english,from life + boat
 likely,chance-high,mbw-nnx,derivation,probable
-lily,bulb-flower,xhr-xtm,subclass,tall trumpet-shaped bulb flower
-lipstick,lip-stick,stv-dwv,english,from lip + stick
-literature,write-art,ltb-msv,compound,written works of artistic value
-lobe,organ-part,snh-mkm,niche,rounded projecting division of an organ
-location,locate-place,cmx-mtt,fold,particular place or position
-locksmith,lock-metal-agent,bsf-fmk-mbr,english,from lock + smith
-lodge,forest-house,zks-dwx,compound,rustic seasonal house in woods or mountains
+lily,bulb-flower,xvc-xhh,subclass,tall trumpet-shaped bulb flower
+lipstick,lip-stick,skw-dwk,english,from lip + stick
+literature,write-art,lsn-msv,compound,written works of artistic value
+lobe,organ-part,sdv-mkm,niche,rounded projecting division of an organ
+location,locate-place,cbt-mtt,fold,particular place or position
+locksmith,lock-metal-agent,bsd-vnk-mbr,english,from lock + smith
+lodge,forest-house,zsx-dws,compound,rustic seasonal house in woods or mountains
 longtime,long-time,nnv-mtk,english,from long + time
-loophole,loop-hole,bvh-xfx,english,from loop + hole
-loosen,loose-make,nxf-mzz,compound,make less tight or firm
-lord,noble-rule-agent,nfs-mfb-mbr,title,noble ruler holding authority
-lost,lose-complete,xwl-mzs,fold,unable to be found
-lovesick,love-sick,ckd-nnl,english,from love + sick
-loyalty,loyal-nature,nkv-mkz,fold,strong feeling of faithful support
-lucky,luck-full,ffw-mvc,fold,having good fortune
-lumber,cut-timber,kfk-fsk,demoted_synonym,sawn timber boards for building
-magenta,red-purple,ndc-dvd,color,vivid purplish-red shade
-magnesium,flash-metal,wff-fmk,science,lightweight silvery alkaline earth metal Mg
-magnificent,great-beauty,nnc-vsd,compound,splendid and impressive in beauty
-magnum,large-wine,nhz-cbt,english,from large + wine
-mailbox,mail-box,kmt-dwh,english,from mail + box
-manhole,man-hole,sfv-xfx,english,from man + hole
-maple,wing-seed-tree,frh-xbr-xtb,subclass,tree with winged seeds and sweet sap
+loophole,loop-hole,bfr-xxk,english,from loop + hole
+loosen,loose-make,nxt-mzz,compound,make less tight or firm
+lord,noble-rule-agent,nft-mfb-mbr,title,noble ruler holding authority
+lost,lose-complete,cms-mzs,fold,unable to be found
+lovesick,love-sick,cxh-nnl,english,from love + sick
+loyalty,loyal-nature,nkf-mkz,fold,strong feeling of faithful support
+lucky,luck-full,fzr-mvc,fold,having good fortune
+lumber,cut-timber,kfc-vfb,demoted_synonym,sawn timber boards for building
+machete,jungle-knife,xmh-bmd,compound,broad heavy blade for clearing brush
+magenta,red-purple,ndx-dfl,color,vivid purplish-red shade
+magnesium,flash-metal,wdl-vnk,science,lightweight silvery alkaline earth metal Mg
+magnificent,great-beauty,nnc-vvf,compound,splendid and impressive in beauty
+magnum,large-wine,nhv-cvv,english,from large + wine
+mailbox,mail-box,kmz-dwd,english,from mail + box
+manhole,man-hole,fdb-xxk,english,from man + hole
+maple,wing-seed-tree,szl-xhk-xhv,subclass,tree with winged seeds and sweet sap
+mare,mother-horse,fts-swb,animal,adult female horse
 marker,mark-tool,mkv-mtd,fold,object used to make a mark
-marl,clay-lime-soil,fbr-fhb-ffv,subclass,calcium-rich mudstone soil
-marriage,marry-state,crc-mbk,derivation,union of spouses
-matchbook,match_flame-book,bbm-thb,compound,small paper folder holding safety matches
-meantime,middle-time,zcf-mtk,compound,intervening period of time
-meatball,meat-ball,mhl-dls,english,from meat + ball
-meatloaf,meat-loaf,mhl-ctx,english,from meat + loaf
-mechanic,repair-agent,htk-mbr,derivation,person who repairs machines
-mellow,mild-soft,dhk-ndl,demoted_synonym,"soft, smooth, and gentle"
-melon,sweet-gourd,nbr-tns,subclass,large sweet thick-rind fruit
-merlin,small-falcon,nnz-frw,english,from small + falcon
-midnight,middle-night,zcf-ccf,fold,twelve o clock at night
-mile,distance-unit,vsb-mkk,unit,imperial distance unit
-milestone,distance-unit-stone,vsb-mkk-fmb,english,from mile + stone
-milkshake,milk-shake,cnr-fmh,english,from milk + shake
-mill,grind-machine,slt-dlk,compound,building or machine for grinding grain
-minefield,mine_bomb-field,bbn-zvz,compound,area planted with concealed explosive mines
-mixture,mix-result,cns-mbb,derivation,substance made by mixing
-mmm,pleasure-hum,ckc-fxn,interjection,murmur of pleasure or agreement
-moisture,moist-nature,nxx-mkz,fold,water diffused in small quantity
-moonlight,moon-light,xxk-nmm,compound,light reflected from the moon
-moonshine,moon-shine,xxk-vhc,english,from moon + shine
-moonwalk,moon-walk,xxk-kfw,english,from moon + walk
-mope,sad-idle,ndw-dkm,colloquial,be dejected and listless
-morsel,small-quantity,nnz-lvt,english,from small + quantity
-motion,move-process,ksl-mbn,derivation,process of moving
-motorboat,motor-boat,tbm-drx,english,from motor + boat
-motorcar,motor-car,tbm-drm,english,from motor + car
-motorcycle,motor-cycle,tbm-mbx,english,from motor + cycle
-mousetrap,mouse-trap,vdw-bft,english,from mouse + trap
-mouthpiece,mouth-piece,sns-dwt,english,from mouth + piece
-mouthwash,mouth-wash,sns-bfs,english,from mouth + wash
-mucus,wet-coat,nhk-drn,niche,slippery protective bodily secretion
-naked,no-garment,xmw-bfr,state,without clothing
-nape,back-neck,zfr-sst,compound,back of the neck
+marl,clay-lime-soil,vtx-vsn-fzx,subclass,calcium-rich mudstone soil
+marriage,marry-state,wkb-mbk,derivation,union of spouses
+matchbook,match_flame-book,bdx-thw,compound,small paper folder holding safety matches
+maul,axe-hammer,btf-bfx,compound,heavy splitting head combining axe and sledge
+meantime,middle-time,zlc-mtk,compound,intervening period of time
+meatball,meat-ball,mhl-dlb,english,from meat + ball
+meatloaf,meat-loaf,mhl-czr,english,from meat + loaf
+mechanic,repair-agent,hkc-mbr,derivation,person who repairs machines
+melon,sweet-gourd,nbl-tdd,subclass,large sweet thick-rind fruit
+merlin,small-falcon,nnz-sxk,english,from small + falcon
+midnight,middle-night,zlc-crk,fold,twelve o clock at night
+mile,distance-unit,vvv-mkk,unit,imperial distance unit
+milestone,distance-unit-stone,vvv-mkk-vnb,english,from mile + stone
+milkshake,milk-shake,cfk-vnh,english,from milk + shake
+mill,grind-machine,ffm-dln,compound,building or machine for grinding grain
+minefield,mine_bomb-field,bdc-zxl,compound,area planted with concealed explosive mines
+mixture,mix-result,csw-mbb,derivation,substance made by mixing
+mmm,pleasure-hum,ccm-fwd,interjection,murmur of pleasure or agreement
+moisture,moist-nature,nxs-mkz,fold,water diffused in small quantity
+moonlight,moon-light,xlm-nmm,compound,light reflected from the moon
+moonshine,moon-shine,xlm-vvd,english,from moon + shine
+moonwalk,moon-walk,xlm-kvt,english,from moon + walk
+mope,sad-idle,ndc-dtc,colloquial,be dejected and listless
+morsel,small-quantity,nnz-lcm,english,from small + quantity
+motion,move-process,kfk-mbn,derivation,process of moving
+motorboat,motor-boat,tbz-drs,english,from motor + boat
+motorcar,motor-car,tbz-dlc,english,from motor + car
+motorcycle,motor-cycle,tbz-mbx,english,from motor + cycle
+mousetrap,mouse-trap,slh-bsl,english,from mouse + trap
+mouthpiece,mouth-piece,sdz-dwm,english,from mouth + piece
+mouthwash,mouth-wash,sdz-krz,english,from mouth + wash
+mucus,wet-coat,nht-dlw,niche,slippery protective bodily secretion
+naked,no-garment,xbb-bff,state,without clothing
+nape,back-neck,zxb-svd,compound,back of the neck
 natural,nature-oriented,mkz-mvf,derivation,existing in or derived from nature
-naughty,mild-bad-act,dhk-nnd-mbm,compound,disobedient or playfully mischievous
-nausea,vomit-urge,fkm-lxm,niche,stomach sickness with urge to vomit
-needlepoint,needle-point,xsz-hhd,english,from needle + point
-negation,true-reverse,ndk-cvl,ontology,truth reversal
-neither,not-either,xmb-xnf,inflection,not one nor the other
-nephew,sibling-son,scb-szf,kinship,son of a sibling
-newborn,new-birth-complete,nnf-ccn-mzs,english,from new + born
+naughty,mild-bad-act,dhn-nnd-mbm,compound,disobedient or playfully mischievous
+nausea,vomit-urge,vkw-lwc,niche,stomach sickness with urge to vomit
+needlepoint,needle-point,xzs-hsc,english,from needle + point
+negation,true-reverse,ndk-ckb,ontology,truth reversal
+neither,not-either,xdv-xbl,inflection,not one nor the other
+nephew,sibling-son,fkl-ftd,kinship,son of a sibling
+nettle,sting-weed,fwc-xxb,plant,wild plant whose hairs sting bare skin
+newborn,new-birth-complete,nnf-clr-mzs,english,from new + born
 newton,force-unit,mhh-mkk,unit,SI unit of force
-niche,wall-hollow,drz-nfn,niche,shallow recess or specialized ecological role
-nickel,hard-metal,nnn-fmk,science,silvery corrosion-resistant transition metal Ni
-niece,sibling-daughter,scb-swf,kinship,daughter of a sibling
-nightcap,night-cap,ccf-bmv,english,from night + cap
-nightclub,night-club_group,ccf-zbz,compound,late-night music and entertainment venue
-nighthawk,night-hawk,ccf-vmm,english,from night + hawk
-nighttime,night-time,ccf-mtk,english,from night + time
-nobody,no-person,xmw-lfv,inflection,no person
-nonbeing,not-exist-thing,xmb-wzw-mhf,ontology,nonexisting thing
-nonexistence,exist-absent,wzw-nwr,ontology,existence absence
-noon,middle-day,zcf-ccm,compound,midday twelve o clock
-nor,not-or,xmb-xdt,inflection,and not
-northeast,north-east,zlb-zwd,english,from north + east
-northern,north-oriented,zlb-mvf,compound,situated in or facing north
-northwest,north-west,zlb-zcz,english,from north + west
-nosebleed,nose-blood,stx-sdm,english,from nose + bleed
-notebook,note-book,thh-thb,english,from note + book
-nothing,no-thing,xmw-mhf,inflection,no thing at all
-nub,small-lump,nnz-ztw,english,from small + lump
-nude,bare-body,nhr-smw,state,unclothed human body
-nutshell,nut-shell,xhn-drd,english,from nut + shell
-nylon,synthetic-fiber,vff-fbv,compound,strong synthetic polyamide textile fiber
-oatmeal,oat-meal,xsx-cnh,english,from oat + meal
+niche,wall-hollow,drh-nsr,niche,shallow recess or specialized ecological role
+nickel,hard-metal,nnn-vnk,science,silvery corrosion-resistant transition metal Ni
+niece,sibling-daughter,fkl-fst,kinship,daughter of a sibling
+nightcap,night-cap,crk-bmk,english,from night + cap
+nightclub,night-club_group,crk-zkr,compound,late-night music and entertainment venue
+nighthawk,night-hawk,crk-sxf,english,from night + hawk
+nightlight,bed-lamp,dlt-tdl,compound,soft lamp kept lit through the night
+nighttime,night-time,crk-mtk,english,from night + time
+nobody,no-person,xbb-lxk,inflection,no person
+nonbeing,not-exist-thing,xdv-wwx-mhf,ontology,nonexisting thing
+nonexistence,exist-absent,wwx-nwx,ontology,existence absence
+noon,middle-day,zlc-cll,compound,midday twelve o clock
+nor,not-or,xdv-xtz,inflection,and not
+northeast,north-east,xmv-zrh,english,from north + east
+northern,north-oriented,xmv-mvf,compound,situated in or facing north
+northwest,north-west,xmv-zll,english,from north + west
+nosebleed,nose-blood,skr-sbt,english,from nose + bleed
+notebook,note-book,tsm-thw,english,from note + book
+nothing,no-thing,xbb-mhf,inflection,no thing at all
+nub,small-lump,nnz-zsn,english,from small + lump
+nude,bare-body,nhl-sdm,state,unclothed human body
+nutshell,nut-shell,xfs-dll,english,from nut + shell
+nylon,synthetic-fiber,vzw-vts,compound,strong synthetic polyamide textile fiber
+oatmeal,oat-meal,xzf-csc,english,from oat + meal
 obligation,duty-state,mfn-mbk,fold,moral or legal duty
-oblique,slant-angle,smm-wtc,compound,neither parallel nor perpendicular
-occurrence,actual-instance,nlk-mkw,ontology,actual instance
-oddball,odd-ball,ncn-dls,english,from odd + ball
-offense,offend-act,lbw-mbm,derivation,breach of rule or attack
-offset,off-set,wcl-kfs,compound,displacement or counterbalance
-offspring,parent-child,svw-sfx,compound,young produced by a parent
-oh,surprise-sound,chr-mhw,interjection,exclamation of surprise
+oblique,slant-angle,snb-wzb,compound,neither parallel nor perpendicular
+obstacle,block-thing,dwc-mhf,demoted_compound,thing that blocks or impedes progress
+occurrence,actual-instance,nln-mkw,ontology,actual instance
+oddball,odd-ball,nxw-dlb,english,from odd + ball
+offense,offend-act,lhx-mbm,derivation,breach of rule or attack
+offset,off-set,wrc-kfl,compound,displacement or counterbalance
+offspring,parent-child,fbs-fdk,compound,young produced by a parent
+oh,surprise-sound,cwb-mhw,interjection,exclamation of surprise
 once,one-time,mdn-mtk,derivation,on one occasion
 oneness,one-nature,mdn-mkz,vibe,undivided unity
 oneself,one-self,mdn-mms,fold,reflexive form of one
-oops,error-sound,klf-mhw,interjection,exclamation on a small mistake
+oops,error-sound,klw-mhw,interjection,exclamation on a small mistake
 opening,open-start,nms-mbf,fold,gap or beginning
-orchid,lip-flower,stv-xtm,subclass,diverse flowering plant with lipped petal
-orientation,orient-result,cxx-mbb,fold,relative physical or mental direction
-ouch,pain-cry,fsc-tss,interjection,exclamation of sudden pain
-outcome,out-come,wcz-sdb,fold,final result of an event
-output,out-put,wcz-mxm,compound,what is produced out of a system
-overlap,over-lap,wwn-ssn,compound,extend over and partly cover
-ow,pain-cry,fsc-tss,interjection,short exclamation of pain
-packet,small-pack,nnz-wrd,derivation,small bundle or data unit
-padlock,pad-lock,fmx-bsf,english,from pad + lock
-paintball,paint-ball,bkr-dls,english,from paint + ball
-paintbrush,paint-brush,bkr-zkd,english,from paint + brush
-palsy,tremor-disease,hnx-mhs,niche,paralysis accompanied by involuntary tremor
-pamper,excess-comfort-treat,mhn-fvw-cnf,niche,indulge with excessive care
-pamphlet,small-book,nnz-thb,english,from small + book
-pancake,pan-cake,bvv-bmt,english,from pan + cake
-paperclip,paper-clip,fmt-bzr,english,from paper + clip
-par,equal-standard,nkt-ntv,unit,nominal parity or golf standard
-paramount,top-main,zvk-nft,niche,supreme above all others
+orchid,lip-flower,skw-xhh,subclass,diverse flowering plant with lipped petal
+orientation,orient-result,cst-mbb,fold,relative physical or mental direction
+ouch,pain-cry,fvl-tfn,interjection,exclamation of sudden pain
+outcome,out-come,wrf-sbs,fold,final result of an event
+output,out-put,wrf-mxm,compound,what is produced out of a system
+overlap,over-lap,wrr-sfr,compound,extend over and partly cover
+ow,pain-cry,fvl-tfn,interjection,short exclamation of pain
+packet,small-pack,nnz-ldn,derivation,small bundle or data unit
+padlock,pad-lock,vnx-bsd,english,from pad + lock
+pagoda,temple-tower,bhd-tkw,place,tiered tower built at a temple
+paintball,paint-ball,bkv-dlb,english,from paint + ball
+paintbrush,paint-brush,bkv-zsh,english,from paint + brush
+palsy,tremor-disease,hbd-mhs,niche,paralysis accompanied by involuntary tremor
+pamper,excess-comfort-treat,mhn-fxl-csl,niche,indulge with excessive care
+pamphlet,small-book,nnz-thw,english,from small + book
+pancake,pan-cake,bvd-bmm,english,from pan + cake
+panda,bamboo-bear,xhr-szx,animal,black-and-white bear that feeds on bamboo
+paperclip,paper-clip,vnt-bzx,english,from paper + clip
+par,equal-standard,nkb-ntf,unit,nominal parity or golf standard
+paramount,top-main,zxv-nfn,niche,supreme above all others
+parsley,curl-herb,wxc-xzb,plant,bright green curled culinary leaf herb
 partial,part-oriented,mkm-mvf,fold,existing only in part
-participant,relate-member,hzk-svm,ontology,relation member
-pascal,press-force-unit,fvb-mhh-mkk,unit,SI unit of pressure
-passageway,pass-way,cfx-vhn,compound,narrow corridor connecting spaces
-pastry,sweet-dough,nbr-cdv,compound,flaky baked dough confection
-pat,gentle-tap,nks-vll,compound,light affectionate tap with open hand
+participant,relate-member,hxc-fdz,ontology,relation member
+pascal,press-force-unit,fxt-mhh-mkk,unit,SI unit of pressure
+passageway,pass-way,cbr-vfs,compound,narrow corridor connecting spaces
+pastry,sweet-dough,nbl-cfr,compound,flaky baked dough confection
+pat,gentle-tap,nkh-znd,compound,light affectionate tap with open hand
+patent,invent-right,lfn-mfm,demoted_compound,exclusive legal right granted for an invention
 pathology,path-study,mtr-msn,english,from path + study
-pathway,path-way,mtr-vhn,english,from path + way
-patter,soft-tap,ndl-vll,niche,rapid light tapping or glib speech
-pavilion,open-hall,nms-bsk,compound,open-sided roofed garden or event structure
-paycheck,pay-check,xwt-xwb,english,from pay + check
-payday,pay-day,xwt-ccm,english,from pay + day
-peaceful,peace-full,ffs-mvc,compound,free from disturbance or war
-peanut,pea-nut,ctl-xhn,english,from pea + nut
-peat,bog-moss,xxc-xsv,subclass,decayed wetland moss fuel
-peck,dry-volume-unit,nzh-wrl-mkk,unit,imperial dry measure or beak strike
-percent,hundred-ratio,wrx-wlc,compound,parts per hundred
-perforate,hole-pierce,xfx-ldh,act,pierce with a row or pattern of holes
-personal,person-oriented,lfv-mvf,derivation,belonging to a specific person
-pew,large-bench,nhz-bkd,english,from large + bench
-phew,ease-breath,vvw-kvt,interjection,exhalation of relief
-phosphorus,glow-element,fft-hft,science,reactive nonmetal element P vital to DNA and bone
-piccolo,small-flute,nnz-tmr,english,from small + flute
-pickpocket,pick-pocket,hvk-bcr,english,from pick + pocket
-pillowcase,pillow-case,tbk-vwd,english,from pillow + case
-pimple,skin-bump,mhr-ffz,niche,small inflamed spot on the skin
-pinball,pin-ball,bsx-dls,english,from pin + ball
-pinecone,pine-cone,xsl-brl,english,from pine + cone
-ping,sharp-ring_sound,nfl-wfn,sound,brief high metallic ring
-pinpoint,pin-point,bsx-hhd,english,from pin + point
-pistachio,small-tree,nnz-xtb,english,from small + tree
-platinum,noble-metal,nfs-fmk,science,dense precious silvery-white noble metal Pt
-playbook,play-book,klv-thb,english,from play + book
-playground,play-ground,klv-xfc,english,from play + ground
-playhouse,play-house,klv-dwx,english,from play + house
-playpen,play-pen,klv-bvz,english,from play + pen
-playroom,play-room,klv-dwf,english,from play + room
-playtime,play-time,klv-mtk,english,from play + time
-plump,round-fat,ndv-ndd,compound,pleasantly full and rounded in shape
-pocketbook,pocket-book,bcr-thb,english,from pocket + book
-poetry,poem-body,txh-smw,derivation,art or collection of poems
-poise,thick-flow-unit,nwz-vcl-mkk,unit,CGS unit of dynamic viscosity
-pop,burst-sound,kzv-mhw,compound,short sharp explosive sound
-popcorn,burst-sound-corn,kzv-mhw-xhs,english,from pop + corn
-poplar,tall-soft-tree,nwf-ndl-xtb,subclass,fast-growing softwood tree
-poppy,red-sleep-flower,ndc-fff-xtm,subclass,scarlet herbaceous flowering plant
-population,people-amount,zdr-xwm,derivation,inhabitants of a place
-potassium,ash-metal,fbk-fmk,science,soft reactive alkali metal K
-potential,possible-state,nkl-mbk,ontology,latent capacity not yet realized
-precision,precise-nature,dfv-mkz,fold,quality of being repeatable and exact
-predictable,predict-able,kkr-mzn,fold,able to be foretold
-pressure,press-force,fvb-mhh,derivation,continuous physical force per unit area
-prince,male-member,mhz-svm,english,from male + member
-profession,work-role,ksr-kxd,compound,paid occupation needing training
-projection,project-result,hmr-mbb,fold,estimate or cast image
-proliferate,fast-multiply,nnm-lvc,process,multiply and spread rapidly in number
-property_instance,realize-property,hvf-xls,ontology,realized property
-property_type,property-specific,xls-nwn,ontology,property specification
-puck,ice-disk,fbm-wks,niche,hard rubber disk used in hockey
-puff,short-blow,nfr-klc,compound,brief light burst of air or smoke
-pus,wound-fluid,sfs-ndb,niche,thick fluid produced at an infection site
-quarter,inverse-four,dks-mdt,compound,one of four equal parts
+pathway,path-way,mtr-vfs,english,from path + way
+patter,soft-tap,ndw-znd,niche,rapid light tapping or glib speech
+pavilion,open-hall,nms-bhr,compound,open-sided roofed garden or event structure
+pawnshop,lend-shop,cdn-bmw,compound,shop that lends money against pledged goods
+paycheck,pay-check,xrl-kvh,english,from pay + check
+payday,pay-day,xrl-cll,english,from pay + day
+peaceful,peace-full,fzv-mvc,compound,free from disturbance or war
+peanut,pea-nut,cxd-xfs,english,from pea + nut
+peat,bog-moss,xls-xzh,subclass,decayed wetland moss fuel
+peck,dry-volume-unit,nzd-ldw-mkk,unit,imperial dry measure or beak strike
+pectin,jam-powder,cvd-vtm,food,fruit fiber used to thicken jam
+percent,hundred-ratio,ldz-lnz,compound,parts per hundred
+perforate,hole-pierce,xxk-lkt,act,pierce with a row or pattern of holes
+perfume,scent-liquid,hvz-nmk,demoted_compound,fragrant liquid applied for pleasant scent
+personal,person-oriented,lxk-mvf,derivation,belonging to a specific person
+pew,large-bench,nhv-btc,english,from large + bench
+pharmacist,pill-person,bwm-lxk,compound,person who prepares and dispenses medicine
+phew,ease-breath,vcd-kvc,interjection,exhalation of relief
+phosphorus,glow-element,fzh-hvl,science,reactive nonmetal element P vital to DNA and bone
+piccolo,small-flute,nnz-tnz,english,from small + flute
+pickpocket,pick-pocket,hzc-bwd,english,from pick + pocket
+pillowcase,pillow-case,tbr-vrh,english,from pillow + case
+pimple,skin-bump,mhr-fzc,niche,small inflamed spot on the skin
+pinball,pin-ball,bsk-dlb,english,from pin + ball
+pinecone,pine-cone,xzx-tmv,english,from pine + cone
+ping,sharp-ring_sound,nfz-wds,sound,brief high metallic ring
+pinpoint,pin-point,bsk-hsc,english,from pin + point
+pistachio,small-tree,nnz-xhv,english,from small + tree
+platinum,noble-metal,nft-vnk,science,dense precious silvery-white noble metal Pt
+playbook,play-book,kll-thw,english,from play + book
+playground,play-ground,kll-xxh,english,from play + ground
+playhouse,play-house,kll-dws,english,from play + house
+playpen,play-pen,kll-bvb,english,from play + pen
+playroom,play-room,kll-dwt,english,from play + room
+playtime,play-time,kll-mtk,english,from play + time
+plump,round-fat,ndf-ndd,compound,pleasantly full and rounded in shape
+pocketbook,pocket-book,bwd-thw,english,from pocket + book
+poetry,poem-body,txz-sdm,derivation,art or collection of poems
+poise,thick-flow-unit,nwh-vrd-mkk,unit,CGS unit of dynamic viscosity
+pop,burst-sound,kxn-mhw,compound,short sharp explosive sound
+popcorn,burst-sound-corn,kxn-mhw-xfl,english,from pop + corn
+poplar,tall-soft-tree,nwt-ndw-xhv,subclass,fast-growing softwood tree
+poppy,red-sleep-flower,ndx-fzz-xhh,subclass,scarlet herbaceous flowering plant
+population,people-amount,zkt-xrx,derivation,inhabitants of a place
+porcupine,needle-animal,xzs-szs,animal,rodent covered in sharp defensive quills
+postscript,end-note,zxf-tsm,compound,note added after the end of a letter
+potassium,ash-metal,vtb-vnk,science,soft reactive alkali metal K
+potential,possible-state,nkw-mbk,ontology,latent capacity not yet realized
+precision,precise-nature,dfk-mkz,fold,quality of being repeatable and exact
+predictable,predict-able,khh-mzn,fold,able to be foretold
+pressure,press-force,fxt-mhh,derivation,continuous physical force per unit area
+prince,male-member,mhz-fdz,english,from male + member
+profession,work-role,kfh-kxz,compound,paid occupation needing training
+projection,project-result,hdn-mbb,fold,estimate or cast image
+proliferate,fast-multiply,nnm-lcf,process,multiply and spread rapidly in number
+property_instance,realize-property,hzr-cnm,ontology,realized property
+property_type,property-specific,cnm-ncw,ontology,property specification
+puck,ice-disk,vbl-wzl,niche,hard rubber disk used in hockey
+puff,short-blow,nfx-krn,compound,brief light burst of air or smoke
+pumice,ash-stone,vtb-vnb,matter,light porous volcanic stone formed from froth
+pumpkin,carve-fruit,ltf-xhz,plant,large round ribbed orange gourd carved and baked
+pus,wound-fluid,szk-ndb,niche,thick fluid produced at an infection site
+quarter,inverse-four,dkb-mdt,compound,one of four equal parts
 queen,female-rule-agent,mhx-mfb-mbr,title,female sovereign monarch
-quicksand,quick-sand,vfn-fhx,english,from quick + sand
-racetrack,race-track,vwx-xvw,english,from race + track
-rainbow,rain-arc,wsc-wfs,compound,arch of colors in sunlit rain
-raincoat,rain-coat,wsc-drn,english,from rain + coat
-rainstorm,rain-storm,wsc-wfd,english,from rain + storm
-ram,male-sheep,mhz-vbn,animal,adult male sheep
-ratchet,one-way-gear,mdn-vhn-bdz,niche,toothed wheel allowing one-way motion
-rattlesnake,rattle-snake,znv-vnl,english,from rattle + snake
-rawhide,raw-hide,dvh-fdr,english,from raw + hide
-rear,back-side,zfr-zvb,location,hind or back side
-recess,wall-nook,drz-zzl,niche,indented space or brief break
-reciprocate,mutual-return,dhl-tch,niche,respond to an action with a matching one
-redwood,red-wood,ndc-fnm,english,from red + wood
-refrain,repeat-line,mbc-zdl,niche,repeated verse line or hold back
-regress,backward-move,zzb-ksl,demoted_synonym,move backward to earlier state
-reindeer,rein-deer,bwd-vds,english,from rein + deer
-reinstate,restore-state,wnw-mbk,compound,restore to a former position or state
-relief,ease-state,vvw-mbk,derivation,removal of pain or distress
-remainder,remain-part,wdl-mkm,derivation,part left over
+quicksand,quick-sand,vzs-vsv,english,from quick + sand
+racetrack,race-track,vrr-xcs,english,from race + track
+rainbow,rain-arc,wdd-wdw,compound,arch of colors in sunlit rain
+raincoat,rain-coat,wdd-dlw,english,from rain + coat
+rainstorm,rain-storm,wdd-wdf,english,from rain + storm
+ram,male-sheep,mhz-slc,animal,adult male sheep
+ratchet,one-way-gear,mdn-vfs-bdk,niche,toothed wheel allowing one-way motion
+rattlesnake,rattle-snake,zbl-swh,english,from rattle + snake
+rawhide,raw-hide,dvd-krt,english,from raw + hide
+rear,back-side,zxb-zxs,location,hind or back side
+recess,wall-nook,drh-zwd,niche,indented space or brief break
+reciprocate,mutual-return,dhz-tcz,niche,respond to an action with a matching one
+redwood,red-wood,ndx-vdm,english,from red + wood
+refrain,repeat-line,mbc-zkb,niche,repeated verse line or hold back
+regress,backward-move,zcs-kfk,demoted_synonym,move backward to earlier state
+reindeer,rein-deer,bwh-slm,english,from rein + deer
+reinstate,restore-state,wst-mbk,compound,restore to a former position or state
+relief,ease-state,vcd-mbk,derivation,removal of pain or distress
+remainder,remain-part,wfk-mkm,derivation,part left over
 repetition,repeat-act,mbc-mbm,derivation,act of repeating
-representation,information-correspond,tcm-wxv,ontology,information correspondence
-reproduce,again-produce,mzc-cdl,derivation,produce offspring or copies
-response,respond-result,khh-mbb,derivation,answer or reaction
-restaurant,eat-house,lzm-dwx,compound,establishment serving prepared meals to diners
-resume,pause-continue,mbl-wzc,niche,begin again after interruption
-reversal,opposite-relate,dsf-hzk,ontology,opposite relation
-review,again-view,mzc-hht,derivation,examine again
-revive,again-life,mzc-fsv,derivation,restore to life or vigor
-roadblock,road-block,dll-dlm,english,from road + block
-roadhouse,road-house,dll-dwx,english,from road + house
-rooftop,roof-top,bhd-zvk,english,from roof + top
-rooster,male-chicken,mhz-frz,animal,adult male chicken
-rowboat,row_oar-boat,czm-drx,compound,small boat propelled by oars
-rowdy,loud-wild,ntk-nhl,compound,noisy and disorderly
-royal,chief-oriented,nhs-mvf,derivation,belonging to a monarch
-rump,back-hip,zfr-shc,compound,hind part of an animal body
-safeguard,safe-guard,nml-svs,english,from safe + guard
-samba,large-west,nhz-zcz,english,from large + west
-sameness,share-identity,mkh-vzm,ontology,shared identity
-sandbox,sand-box,fhx-dwh,english,from sand + box
-sandstorm,sand-storm,fhx-wfd,english,from sand + storm
-sandwich,fill-bread,mmn-cnx,compound,filling layered between slices of bread
-sanitary,health-clean,fsr-nnt,niche,hygienic and clean
-sarcastic,sarcasm-oriented,khv-mvf,fold,marked by ironic mockery
-satisfaction,satisfy-state,wzb-mbk,fold,fulfillment of a wish or need
-sausage,tube-meat,dlv-mhl,compound,seasoned minced meat encased in a tube
-scalp,head-skin,snn-mhr,niche,skin covering the top of the head
-schoolboy,school-boy,msx-svl,english,from school + boy
-schoolgirl,school-girl,msx-svc,english,from school + girl
-schoolmaster,school-master,msx-szx,english,from school + master
-schoolyard,school-yard,msx-lml,english,from school + yard
-scoreboard,score-board,hrr-zbn,english,from score + board
-seaboard,sea-board,xvb-zbn,english,from sea + board
-seahorse,sea-horse,xvb-vnx,english,from sea + horse
-seashell,sea-shell,xvb-drd,english,from sea + shell
-seat,sit-place,lns-mtt,derivation,place or furniture for sitting
-seatbelt,sit-place-belt,lns-mtt-blc,english,from seat + belt
-second_ordinal,order-two,thn-mdd,compound,at position two
-semen,seed-fluid,xbr-ndb,niche,male reproductive fluid
-seminar,study-group,msn-lfz,niche,small focused discussion class
-sensation,sense-event,hhx-mbd,fold,physical feeling from a sense
-sensitive,sense-prone,hhx-mzd,derivation,quick to detect or react to stimuli
-sequester,apart-isolate,wwm-wtm,act,isolate and hold apart from surroundings
-serial,series-oriented,zkm-mvf,fold,consisting of a sequence
-serum,blood-fluid,sdm-ndb,niche,amber liquid separated from clotted blood
-service,serve-act,kwk-mbm,derivation,action of helping or serving
-sewage,waste-water,mks-fmn,niche,wastewater carried in drains
-sexual,sex-oriented,kzf-mvf,fold,relating to biological sex
-shack,rough-house,nch-dwx,compound,roughly built small hut or cabin
-shaggy,rough-hair,nch-sml,compound,covered with long rough hair
-sheepdog,sheep-dog,vbn-frt,english,from sheep + dog
-shellfish,shell-fish,drd-frk,english,from shell + fish
-shh,quiet-signal,nbt-tcs,interjection,hush sound asking for silence
-shiny,shine-full,vhc-mvc,fold,reflecting bright light
-shipwreck,ship-wreck,drv-fll,english,from ship + wreck
-shipyard,ship-yard,drv-lml,english,from ship + yard
-shoeshine,shoe-shine,bws-vhc,english,from shoe + shine
-shortcake,short-cake,nfr-bmt,english,from short + cake
-showtime,show-time,kft-mtk,english,from show + time
-sidecar,side-car,zvb-drm,english,from side + car
-sideshow,side-show,zvb-kft,english,from side + show
-sidewalk,side-walk,zvb-kfw,english,from side + walk
-sight,see-ability,zvs-mkl,derivation,faculty or act of seeing
-signboard,sign-board,thd-zbn,compound,board displaying a public sign
-silence,silent-state,dzs-mbk,derivation,complete absence of sound
-sixpence,small-coin,nnz-xrs,english,from small + coin
-sizzle,heat-fry-hiss,wss-sxz-znd,niche,hissing sound of hot frying
-slough,skin-shed,mhr-bsr,niche,shed dead tissue or deep mud bog
-slug,no-shell-snail,xmw-drd-vkc,niche,shell-less gastropod or heavy bullet
-smith,metal-agent,fmk-mbr,compound,worker who shapes hot metal
-smut,soot-fungus,fhl-xhb,niche,soot smudge or plant fungus
-snip,small-piece,nnz-dwt,english,from small + piece
-snob,pride-status-person,csd-fvv-lfv,colloquial,person looking down on lower status
-snoop,secret-pry,ndt-tbf,colloquial,pry quietly into private affairs
-snort,nose-blow,stx-klc,niche,explosive sound through the nose
-snot,nose-fluid,stx-ndb,colloquial,nasal mucus
-snowball,snow-ball,wfh-dls,english,from snow + ball
-snowbell,small-tree,nnz-xtb,english,from small + tree
-snowboard,snow-board,wfh-zbn,english,from snow + board
-snowflake,snow-flake,wfh-wvv,english,from snow + flake
-snowstorm,snow-storm,wfh-wfd,english,from snow + storm
-snug,tight-cozy,nnb-dmr,compound,close-fitting and warmly comfortable
+representation,information-correspond,tct-wls,ontology,information correspondence
+reproduce,again-produce,mzc-cvt,derivation,produce offspring or copies
+response,respond-result,khw-mbb,derivation,answer or reaction
+restaurant,eat-house,lcc-dws,compound,establishment serving prepared meals to diners
+resume,pause-continue,mbl-wwz,niche,begin again after interruption
+reversal,opposite-relate,dst-hxc,ontology,opposite relation
+review,again-view,mzc-hsl,derivation,examine again
+revive,again-life,mzc-fvx,derivation,restore to life or vigor
+ringtone,call-sound,tsh-mhw,compound,alert sound played when a call arrives
+roadblock,road-block,dlz-dwc,english,from road + block
+roadhouse,road-house,dlz-dws,english,from road + house
+rooftop,roof-top,bkc-zxv,english,from roof + top
+rooster,male-chicken,mhz-sxd,animal,adult male chicken
+rosemary,needle-herb,xzs-xzb,plant,woody aromatic kitchen herb with fine needle leaves
+rowboat,row_oar-boat,ckk-drs,compound,small boat propelled by oars
+rowdy,loud-wild,ntt-nhw,compound,noisy and disorderly
+royal,chief-oriented,nhh-mvf,derivation,belonging to a monarch
+rump,back-hip,zxb-sfz,compound,hind part of an animal body
+runway,jet-road,bsn-dlz,compound,long paved strip where aircraft take off and land
+safeguard,safe-guard,nml-fbn,english,from safe + guard
+samba,large-west,nhv-zll,english,from large + west
+sameness,share-identity,mkh-vck,ontology,shared identity
+sandbox,sand-box,vsv-dwd,english,from sand + box
+sandstorm,sand-storm,vsv-wdf,english,from sand + storm
+sandwich,fill-bread,mmn-cfn,compound,filling layered between slices of bread
+sanitary,health-clean,fzn-nnt,niche,hygienic and clean
+sapling,child-tree,fdk-xhv,plant,young slender tree
+sarcastic,sarcasm-oriented,ksm-mvf,fold,marked by ironic mockery
+satisfaction,satisfy-state,wwn-mbk,fold,fulfillment of a wish or need
+sausage,tube-meat,dlk-mhl,compound,seasoned minced meat encased in a tube
+savage,wild-fierce,nhw-dbv,demoted_compound,"fierce, untamed, and violent"
+scalp,head-skin,sdt-mhr,niche,skin covering the top of the head
+schoolboy,school-boy,msx-fbf,english,from school + boy
+schoolgirl,school-girl,msx-fbh,english,from school + girl
+schoolmaster,school-master,msx-ftk,english,from school + master
+schoolyard,school-yard,msx-lbc,english,from school + yard
+scoreboard,score-board,snd-zkh,english,from score + board
+seaboard,sea-board,xxw-zkh,english,from sea + board
+seahorse,sea-horse,xxw-swb,english,from sea + horse
+seashell,sea-shell,xxw-dll,english,from sea + shell
+seat,sit-place,ltk-mtt,derivation,place or furniture for sitting
+seatbelt,sit-place-belt,ltk-mtt-brs,english,from seat + belt
+seawater,ocean-water,xwk-vnn,compound,salty water of the sea
+second_ordinal,order-two,thx-mdd,compound,at position two
+semen,seed-fluid,xhk-ndb,niche,male reproductive fluid
+seminar,study-group,msn-lxh,niche,small focused discussion class
+sensation,sense-event,hfk-mbd,fold,physical feeling from a sense
+sensitive,sense-prone,hfk-mzd,derivation,quick to detect or react to stimuli
+sequester,apart-isolate,wrl-wvs,act,isolate and hold apart from surroundings
+serial,series-oriented,zst-mvf,fold,consisting of a sequence
+serum,blood-fluid,sbt-ndb,niche,amber liquid separated from clotted blood
+service,serve-act,kwc-mbm,derivation,action of helping or serving
+sewage,waste-water,mks-vnn,niche,wastewater carried in drains
+sexual,sex-oriented,kxm-mvf,fold,relating to biological sex
+shack,rough-house,ncd-dws,compound,roughly built small hut or cabin
+shaggy,rough-hair,ncd-sdn,compound,covered with long rough hair
+shampoo,hair-soap,sdn-tkh,compound,liquid soap for washing hair
+sheepdog,sheep-dog,slc-szc,english,from sheep + dog
+shellfish,shell-fish,dll-szw,english,from shell + fish
+shh,quiet-signal,nbb-tcx,interjection,hush sound asking for silence
+shiny,shine-full,vvd-mvc,fold,reflecting bright light
+shipwreck,ship-wreck,drk-vnm,english,from ship + wreck
+shipyard,ship-yard,drk-lbc,english,from ship + yard
+shoeshine,shoe-shine,bwc-vvd,english,from shoe + shine
+shortcake,short-cake,nfx-bmm,english,from short + cake
+shove,hard-push,nnn-kzz,demoted_compound,push roughly or forcefully
+showtime,show-time,kfx-mtk,english,from show + time
+sideburns,ear-hair,sdw-sdn,compound,facial hair grown down in front of the ears
+sidecar,side-car,zxs-dlc,english,from side + car
+sideshow,side-show,zxs-kfx,english,from side + show
+sidewalk,side-walk,zxs-kvt,english,from side + walk
+sight,see-ability,zxx-mkl,derivation,faculty or act of seeing
+signboard,sign-board,thc-zkh,compound,board displaying a public sign
+silence,silent-state,dzb-mbk,derivation,complete absence of sound
+sixpence,small-coin,nnz-cdm,english,from small + coin
+sizzle,heat-fry-hiss,wnw-hnb-zbs,niche,hissing sound of hot frying
+sketch,rough-draw,ncd-xxs,demoted_compound,quick rough drawing or outline
+slough,skin-shed,mhr-bsv,niche,shed dead tissue or deep mud bog
+slug,no-shell-snail,xbb-dll-fnz,niche,shell-less gastropod or heavy bullet
+smith,metal-agent,vnk-mbr,compound,worker who shapes hot metal
+smut,soot-fungus,vsc-xfv,niche,soot smudge or plant fungus
+snip,small-piece,nnz-dwm,english,from small + piece
+snob,pride-status-person,cwh-fxz-lxk,colloquial,person looking down on lower status
+snoop,secret-pry,ndt-ttd,colloquial,pry quietly into private affairs
+snort,nose-blow,skr-krn,niche,explosive sound through the nose
+snot,nose-fluid,skr-ndb,colloquial,nasal mucus
+snowball,snow-ball,wdc-dlb,english,from snow + ball
+snowbell,small-tree,nnz-xhv,english,from small + tree
+snowboard,snow-board,wdc-zkh,english,from snow + board
+snowflake,snow-flake,wdc-wtd,english,from snow + flake
+snowstorm,snow-storm,wdc-wdf,english,from snow + storm
+snuff,nose-powder,skr-vtm,compound,finely ground tobacco inhaled through the nose
+snug,tight-cozy,nnb-dmx,compound,close-fitting and warmly comfortable
 social,society-oriented,msd-mvf,derivation,relating to society or companionship
-soda,bubble-drink,xvm-cnk,compound,carbonated sweetened beverage
-sodium,salt-metal,fmw-fmk,science,soft reactive alkali metal Na in common salt
-softball,soft-ball,ndl-dls,english,from soft + ball
-soundtrack,sound-track,mhw-xvw,english,from sound + track
-southeast,south-east,zcr-zwd,english,from south + east
-southern,south-oriented,zcr-mvf,compound,situated in or facing south
-southwest,south-west,zcr-zcz,english,from south + west
-spar,ship-pole,drv-bmr,niche,stout ship pole or practice boxing
-spec,exact-rule,nzz-mfb,demoted_synonym,detailed technical specification
-specification,type-determine,hhn-kbc,ontology,type determination
-speech,speak-act,ths-mbm,derivation,faculty or act of speaking
-speedway,speed-way,cck-vhn,english,from speed + way
-sphincter,ring-muscle,vsn-snk,niche,ring-shaped muscle closing a passage
-splendid,bright-fine,ndm-nkh,derivation,magnificent and impressive
-splendor,bright-beauty,ndm-vsd,derivation,great brightness or glory
-springtime,spring-time,cwf-mtk,english,from spring + time
-spruce,needle-cone-tree,xsz-brl-xtb,subclass,conical needle-leafed conifer
-squish,wet-crush,nhk-fbf,sound,soft wet squelching crush
-stability,stable-nature,nbw-mkz,fold,state of being steady
-stabilize,stable-make,nbw-mzz,fold,make steady
-stag,male-deer,mhz-vds,english,from male + deer
-stairway,stair-way,ttw-vhn,english,from stair + way
-stairwell,stair-well,ttw-nnr,english,from stair + well
-stammer,pause-speak,mbl-ths,demoted_synonym,speak with involuntary pauses or repeats
-steamboat,steam-boat,fsd-drx,english,from steam + boat
-sticky,stick_adhere-prone,kwx-mzd,compound,tending to adhere to surfaces
-stingray,sting-ray,fxv-wfz,english,from sting + ray
-stomachache,stomach-ache,stb-fvz,english,from stomach + ache
-storage,store-place,drb-mtt,fold,action or space for keeping items
-storeroom,store-room,drb-dwf,english,from store + room
-storybook,story-book,mvd-thb,english,from story + book
-stout,thick-strong,nwz-nmb,compound,sturdy and solidly built
-stranger,strange-person,dxs-lfv,derivation,person one does not know
-strawberry,straw-berry,ftw-cdd,english,from straw + berry
-strength,strong-amount,nmb-xwm,derivation,measure of physical or inner power
-stud,metal-knob,fmk-bvk,niche,small projecting pin or wall beam
-sub,large-fill-bread,nhz-mmn-cnx,english,from large + sandwich
-sublime,noble-beauty,nfs-vsd,compound,awe-inspiring excellence or beauty
-subscribe,cycle-pay-join,mbx-xwt-wtr,niche,arrange recurring delivery or access
-succubus,female-demon,mhx-swz,english,from female + demon
-sullen,dark-mood,nzn-ckk,demoted_synonym,brooding resentful gloom
-summertime,summer-time,cld-mtk,english,from summer + time
-sunburn,sun-burn,xzm-ffb,english,from sun + burn
-sunflower,sun-flower,xzm-xtm,english,from sun + flower
-sunlight,sun-light,xzm-nmm,compound,light coming from the sun
-sunrise,sun-rise,xzm-vwz,compound,rising of the sun at dawn
-sunset,sun-set,xzm-kfs,compound,setting of the sun at dusk
-sunshine,sun-shine,xzm-vhc,english,from sun + shine
-suntan,sun-light-brown,xzm-nmm-nvl,english,from sun + tan
-sup,small-amount,nnz-xwm,english,from small + amount
-supportive,support-prone,kfv-mzd,compound,providing help or encouragement
-surfboard,surf-board,zdt-zbn,english,from surf + board
-suspicion,suspect-state,sms-mbk,fold,cautious distrust
-swordfish,sword-fish,bhs-frk,english,from sword + fish
-tablecloth,table-cloth,ztf-dwk,english,from table + cloth
-tack,short-nail_pin,nfr-bbt,niche,small sharp nail or sailing course change
-tan,light-brown,nmm-nvl,color,warm light brown shade
-tang,sharp-taste,nfl-hsr,niche,strong sharp flavor or blade shank
-tangle,mess-knot,fvd-ztm,niche,twisted confused mass
-teacup,tea-cup,cbd-bkz,english,from tea + cup
-teahouse,tea-house,cbd-dwx,english,from tea + house
-teal,dark-blue-green,nzn-nvc-nxm,color,deep medium blue-green shade
-teapot,tea-pot,cbd-dlw,english,from tea + pot
-teenage,teen-age,sxn-vhl,english,from teen + age
-television,far-vision,ntd-hvc,compound,broadcast moving-image receiver
-tesla,magnet-field-unit,bsv-zvz-mkk,unit,SI unit of magnetic flux density
-textbook,text-book,tsh-thb,english,from text + book
-these,this-many,xbn-xmm,inflection,plural proximal demonstrative
-thief,steal-agent,xlw-mbr,derivation,person who steals
-third,order-three,thn-mdb,compound,at position three
-thistle,thorn-flower,smv-xtm,subclass,prickly purple-headed herb
-thorny,thorn-full,smv-mvc,compound,having many thorns or difficulties
-those,that-many,xdc-xmm,inflection,plural distal demonstrative
-thought,think-result,hhb-mbb,compound,idea produced by thinking
-thumbprint,thumb-print,sfn-tsv,english,from thumb + print
-thunderbolt,thunder-bolt,zdh-wfr,english,from thunder + bolt
-thunderclap,thunder-clap,zdh-zmh,english,from thunder + clap
-thunderstorm,thunder-storm,zdh-wfd,english,from thunder + storm
-timestamp,time-stamp,mtk-wsd,compound,recorded moment mark
-timetable,time-table_grid,mtk-tzk,compound,grid schedule of departure or event times
-tiptoe,tip-toe,zcb-stk,english,from tip + toe
-today,this-day,xbn-ccm,compound,the present day
-toddler,young-child,mhv-sfx,english,from young + child
-toenail,toe-nail,stk-stz,english,from toe + nail
-togetherness,share-group,mkh-lfz,ontology,shared grouping
-tombstone,tomb-stone,bzs-fmb,english,from tomb + stone
-tomcat,male-cat,mhz-vnz,english,from male + cat
-tomorrow,next-day,nxr-ccm,compound,the day after today
-toolbox,tool-box,mtd-dwh,english,from tool + box
-toothache,tooth-ache,str-fvz,english,from tooth + ache
-toothbrush,tooth-brush,str-zkd,english,from tooth + brush
-toothpaste,tooth-paste,str-fhh,english,from tooth + paste
-toothpick,tooth-pick,str-hvk,english,from tooth + pick
-topology,top-study,zvk-msn,english,from top + study
-tot,small-amount,nnz-xwm,english,from small + amount
-touching,touch-progress,vwk-mzh,fold,in physical contact or emotionally moving
-toxicology,toxic-study,dcd-msn,english,from toxic + study
-tract,land-area,xwn-zfl,niche,expanse of land or bodily passage
-transgress,law-violate,msl-wzr,demoted_synonym,violate a law or moral boundary
-tray,flat-plate,nbb-drr,compound,flat shallow vessel for carrying
-treadmill,tread-grind-machine,hnz-slt-dlk,english,from tread + mill
-trespass,not-allow-enter,xmb-crb-cvm,niche,enter land without permission
-trinket,small-ornament,nnz-bvf,niche,small ornament of little value
-triple,three-fold,mdb-wkm,compound,consisting of three equal parts
-trowel,small-hand,nnz-snt,english,from small + hand
-tuck,edge-fold-in,mkd-wkm-wcw,niche,push or fold an edge neatly in
-tulip,cup-flower,bkz-xtm,subclass,cup-shaped spring bulb flower
-tuning,tune-process,tft-mbn,vibe,act of tuning into harmony
-typical,type-oriented,hhn-mvf,fold,distinctive of a type
-ugh,gross-sound,dtz-mhw,interjection,grunt of disgust
+soda,bubble-drink,xxz-csx,compound,carbonated sweetened beverage
+sodium,salt-metal,vnw-vnk,science,soft reactive alkali metal Na in common salt
+softball,soft-ball,ndw-dlb,english,from soft + ball
+sorghum,tall-grain,nwt-xxc,plant,tall drought-hardy cereal grass
+soundtrack,sound-track,mhw-xcs,english,from sound + track
+southeast,south-east,zrb-zrh,english,from south + east
+southern,south-oriented,zrb-mvf,compound,situated in or facing south
+southwest,south-west,zrb-zll,english,from south + west
+spar,ship-pole,drk-bmx,niche,stout ship pole or practice boxing
+spatula,flip-tool,csn-mtd,compound,flat kitchen blade used to lift and flip food
+specification,type-determine,hsx-ktb,ontology,type determination
+speech,speak-act,tsn-mbm,derivation,faculty or act of speaking
+speedway,speed-way,crd-vfs,english,from speed + way
+sphincter,ring-muscle,vvs-sdf,niche,ring-shaped muscle closing a passage
+splendid,bright-fine,ndm-nkk,derivation,magnificent and impressive
+splendor,bright-beauty,ndm-vvf,derivation,great brightness or glory
+spool,thread-reel,dwr-ttf,demoted_compound,cylindrical reel wound with thread or wire
+springtime,spring-time,wmt-mtk,english,from spring + time
+spruce,needle-cone-tree,xzs-tmv-xhv,subclass,conical needle-leafed conifer
+squish,wet-crush,nht-vth,sound,soft wet squelching crush
+stability,stable-nature,nbc-mkz,fold,state of being steady
+stabilize,stable-make,nbc-mzz,fold,make steady
+stag,male-deer,mhz-slm,english,from male + deer
+stairway,stair-way,tkf-vfs,english,from stair + way
+stairwell,stair-well,tkf-nnr,english,from stair + well
+stamina,long-endure,nnv-hcr,demoted_compound,sustained physical or mental endurance
+stammer,pause-speak,mbl-tsn,demoted_synonym,speak with involuntary pauses or repeats
+steamboat,steam-boat,vfm-drs,english,from steam + boat
+sticky,stick_adhere-prone,kln-mzd,compound,tending to adhere to surfaces
+stimulate,spark-act,znx-mbm,demoted_compound,arouse or heighten physiological or mental activity
+stingray,sting-ray,fwc-wbm,english,from sting + ray
+stomachache,stomach-ache,sks-fxx,english,from stomach + ache
+storage,store-place,dlr-mtt,fold,action or space for keeping items
+storeroom,store-room,dlr-dwt,english,from store + room
+storybook,story-book,mvd-thw,english,from story + book
+stout,thick-strong,nwh-nmb,compound,sturdy and solidly built
+stranger,strange-person,dxb-lxk,derivation,person one does not know
+strawberry,straw-berry,vkx-cff,english,from straw + berry
+strength,strong-amount,nmb-xrx,derivation,measure of physical or inner power
+stud,metal-knob,vnk-bfl,niche,small projecting pin or wall beam
+sub,large-fill-bread,nhv-mmn-cfn,english,from large + sandwich
+sublime,noble-beauty,nft-vvf,compound,awe-inspiring excellence or beauty
+subscribe,cycle-pay-join,mbx-xrl-wzh,niche,arrange recurring delivery or access
+subway,ground-train,xxh-bht,compound,underground city rail system
+succubus,female-demon,mhx-fsh,english,from female + demon
+sugarcane,sugar-grass,csr-xsh,plant,tall sweet jointed grass pressed for sugar
+sullen,dark-mood,nvw-cxv,demoted_synonym,brooding resentful gloom
+summertime,summer-time,wml-mtk,english,from summer + time
+sunburn,sun-burn,xcz-fzk,english,from sun + burn
+sunflower,sun-flower,xcz-xhh,plant,tall yellow flower head that tracks the sun
+sunglasses,sun-glass,xcz-vnl,compound,darkened lenses worn against bright sun
+sunlight,sun-light,xcz-nmm,compound,light coming from the sun
+sunrise,sun-rise,xcz-vrl,compound,rising of the sun at dawn
+sunset,sun-set,xcz-kfl,compound,setting of the sun at dusk
+sunshine,sun-shine,xcz-vvd,english,from sun + shine
+suntan,sun-light-brown,xcz-nmm-nvz,english,from sun + tan
+sup,small-amount,nnz-xrx,english,from small + amount
+supportive,support-prone,kvm-mzd,compound,providing help or encouragement
+surfboard,surf-board,ztv-zkh,english,from surf + board
+suspicion,suspect-state,snz-mbk,fold,cautious distrust
+swordfish,sword-fish,bhn-szw,english,from sword + fish
+tablecloth,table-cloth,zhc-dwn,english,from table + cloth
+tack,short-nail_pin,nfx-bdr,niche,small sharp nail or sailing course change
+taillight,end-lamp,zxf-tdl,compound,red lamp at the rear of a vehicle
+tan,light-brown,nmm-nvz,color,warm light brown shade
+tang,sharp-taste,nfz-hvv,niche,strong sharp flavor or blade shank
+tangle,mess-knot,fxb-zht,niche,twisted confused mass
+teacup,tea-cup,cvs-bkt,english,from tea + cup
+teahouse,tea-house,cvs-dws,english,from tea + house
+teal,dark-blue-green,nvw-nvf-nzc,color,deep medium blue-green shade
+teapot,tea-pot,cvs-dlv,english,from tea + pot
+teenage,teen-age,ftx-vvt,english,from teen + age
+telephone,talk-tool,thf-mtd,compound,device for speaking across distance
+television,far-vision,ntn-hxb,compound,broadcast moving-image receiver
+tesla,magnet-field-unit,bsb-zxl-mkk,unit,SI unit of magnetic flux density
+testimony,witness-say,fhk-fvw,demoted_compound,formal spoken statement given by a witness
+textbook,text-book,tfm-thw,english,from text + book
+these,this-many,xks-xdh,inflection,plural proximal demonstrative
+thief,steal-agent,cnh-mbr,derivation,person who steals
+third,order-three,thx-mdb,compound,at position three
+thistle,thorn-flower,snc-xhh,subclass,prickly purple-headed herb
+thorny,thorn-full,snc-mvc,compound,having many thorns or difficulties
+those,that-many,xkd-xdh,inflection,plural distal demonstrative
+thought,think-result,hsw-mbb,compound,idea produced by thinking
+thumbprint,thumb-print,svr-tfb,english,from thumb + print
+thunderbolt,thunder-bolt,ztx-wbk,english,from thunder + bolt
+thunderclap,thunder-clap,ztx-zdx,english,from thunder + clap
+thunderstorm,thunder-storm,ztx-wdf,english,from thunder + storm
+timestamp,time-stamp,mtk-wcz,compound,recorded moment mark
+timetable,time-table_grid,mtk-tzz,compound,grid schedule of departure or event times
+tiptoe,tip-toe,zls-skv,english,from tip + toe
+today,this-day,xks-cll,compound,the present day
+toddler,young-child,mhv-fdk,english,from young + child
+toenail,toe-nail,skv-skl,english,from toe + nail
+togetherness,share-group,mkh-lxh,ontology,shared grouping
+tombstone,tomb-stone,bzm-vnb,english,from tomb + stone
+tomcat,male-cat,mhz-swd,english,from male + cat
+tomorrow,next-day,nxx-cll,compound,the day after today
+toolbox,tool-box,mtd-dwd,english,from tool + box
+toothache,tooth-ache,shb-fxx,english,from tooth + ache
+toothbrush,tooth-brush,shb-zsh,english,from tooth + brush
+toothpaste,tooth-paste,shb-vst,english,from tooth + paste
+toothpick,tooth-pick,shb-hzc,english,from tooth + pick
+topology,top-study,zxv-msn,english,from top + study
+tot,small-amount,nnz-xrx,english,from small + amount
+touching,touch-progress,vrv-mzh,fold,in physical contact or emotionally moving
+toxicology,toxic-study,dxl-msn,english,from toxic + study
+tract,land-area,xrc-zxd,niche,expanse of land or bodily passage
+trampoline,jump-mat,zmd-bst,compound,sprung fabric mat for bouncing high
+transgress,law-violate,msl-www,demoted_synonym,violate a law or moral boundary
+translator,tongue-person,skt-lxk,compound,person who carries speech from one language to another
+tray,flat-plate,nbd-drz,compound,flat shallow vessel for carrying
+treadmill,tread-grind-machine,hbn-ffm-dln,english,from tread + mill
+trespass,not-allow-enter,xdv-wtz-ctk,niche,enter land without permission
+trinket,small-ornament,nnz-bvn,niche,small ornament of little value
+tripe,stomach-meat,sks-mhl,food,edible lining of ruminant stomach
+triple,three-fold,mdb-wzs,compound,consisting of three equal parts
+trombone,slide-horn,drw-sdc,compound,brass horn tuned with a long sliding tube
+trowel,small-hand,nnz-sds,english,from small + hand
+tuck,edge-fold-in,mkd-wzs-wrx,niche,push or fold an edge neatly in
+tulip,cup-flower,bkt-xhh,subclass,cup-shaped spring bulb flower
+tumbleweed,roll-weed,znn-xxb,plant,dry desert bush that detaches and rolls in the wind
+tuning,tune-process,tfw-mbn,vibe,act of tuning into harmony
+twinkle,star-blink,xxl-hmz,demoted_compound,shine with a small unsteady flickering light
+typical,type-oriented,hsx-mvf,fold,distinctive of a type
+ugh,gross-sound,dth-mhw,interjection,grunt of disgust
 uh,pause-sound,mbl-mhw,interjection,spoken hesitation filler
-ulcer,inner-wound,zzx-sfs,niche,open sore on skin or internal membrane
+ulcer,inner-wound,zcr-szk,niche,open sore on skin or internal membrane
 um,pause-sound,mbl-mhw,interjection,spoken hesitation murmur
-uncle,parent-brother,svw-sxk,kinship,brother of one parent
-uniformity,uniform-nature,vfv-mkz,fold,quality of being uniform
-universal,universe-oriented,xxv-mvf,derivation,applicable everywhere
-unpredictable,not-predict-able,xmb-kkr-mzn,fold,not able to be foretold
-unusual,not-usual,xmb-nht,fold,not habitually occurring
-upright,up-straight,wcx-nbl,compound,strictly vertical or honorable
-urban,city-oriented,zvl-mvf,derivation,relating to a city
-utter,total-complete,dcm-mzs,compound,complete and unqualified
-variegated,spot-color,zvd-nmt,compound,marked with varied color patches
-ventricle,heart-chamber,mkb-bmz,body,pumping chamber of heart or brain cavity
-vermilion,bright-red,ndm-ndc,compound,brilliant scarlet-red pigment
-vial,small-bottle,nnz-bkt,english,from small + bottle
-vintage,wine-year,cbt-cch,niche,year or place of wine harvest
-violet,blue-purple,nvc-dvd,color,bluish-purple shade
-viscera,inner-organ,zzx-snh,body,internal soft organs of chest and abdomen
-visible,see-able,zvs-mzn,compound,able to be seen
-visual,vision-oriented,hvc-mvf,fold,relating to sight
-volt,electric-force-unit,lfm-mhh-mkk,unit,SI unit of electric potential
-voltage,electric-force-measure,lfm-mhh-mtv,fold,electromotive force measured in volts
-wad,small-mass,nnz-nds,english,from small + mass
-wallpaper,wall-paper,drz-fmt,english,from wall + paper
-warlock,male-witch,mhz-fmm,english,from male + witch
-wart,skin-lump,mhr-ztw,niche,small rough growth on the skin
-wartime,war-time,klh-mtk,english,from war + time
-watchdog,watch-dog,dlr-frt,english,from watch + dog
-waterfall,water-fall,fmn-ccb,compound,cascade of water falling over a drop
-watermelon,sweet-water-gourd,nbr-fmn-tns,subclass,large juicy red-fleshed melon
-watt,power-unit,vht-mkk,unit,SI unit of power
-welfare,well_good-state,vfc-mbk,compound,health and prosperity
-western,west-oriented,zcz-mvf,compound,situated in or facing west
-wheelchair,wheel-chair,bmb-bzw,english,from wheel + chair
-whet,blade-sharp,xtd-nfl,demoted_synonym,sharpen blade or stimulate appetite
-whiff,slight-smell,nvm-hsx,niche,brief faint puff of air or odor
-whimper,weak-cry,ntw-tss,demoted_synonym,low feeble cry of pain or fear
-whimsical,whim-full,cfv-mvc,derivation,playfully quaint or fanciful
-whiplash,whip-lash,tkx-skt,english,from whip + lash
-whiten,white-make,nvk-mzz,compound,make or become white
-whitewood,white-wood,nvk-fnm,english,from white + wood
-whoa,awe-stop-sound,csw-vwt-mhw,interjection,exclamation of surprise or halt
-wick,lamp-thread,tdt-dlb,niche,cord drawing fuel up to a flame
-width,wide-amount,nbs-xwm,derivation,measure from side to side
+uncle,parent-brother,fbs-ftr,kinship,brother of one parent
+uniformity,uniform-nature,vzl-mkz,fold,quality of being uniform
+universal,universe-oriented,xlt-mvf,derivation,applicable everywhere
+unpredictable,not-predict-able,xdv-khh-mzn,fold,not able to be foretold
+unusual,not-usual,xdv-nhb,fold,not habitually occurring
+upright,up-straight,wrv-nbw,compound,strictly vertical or honorable
+urban,city-oriented,zcd-mvf,derivation,relating to a city
+utter,total-complete,dxc-mzs,compound,complete and unqualified
+variegated,spot-color,zxh-nmt,compound,marked with varied color patches
+venison,wild-meat,nhw-mhl,food,meat from deer and wild game
+ventricle,heart-chamber,mkb-bmh,body,pumping chamber of heart or brain cavity
+vermilion,bright-red,ndm-ndx,compound,brilliant scarlet-red pigment
+veterinarian,animal-doctor,szs-fdv,compound,doctor who treats animals
+vial,small-bottle,nnz-btl,english,from small + bottle
+vintage,wine-year,cvv-crb,niche,year or place of wine harvest
+violet,blue-purple,nvf-dfl,color,bluish-purple shade
+viscera,inner-organ,zcr-sdv,body,internal soft organs of chest and abdomen
+visible,see-able,zxx-mzn,compound,able to be seen
+visual,vision-oriented,hxb-mvf,fold,relating to sight
+volt,electric-force-unit,lzc-mhh-mkk,unit,SI unit of electric potential
+voltage,electric-force-measure,lzc-mhh-mtv,fold,electromotive force measured in volts
+wad,small-mass,nnz-lnr,english,from small + mass
+wallpaper,wall-paper,drh-vnt,english,from wall + paper
+warlock,male-witch,mhz-fvz,english,from male + witch
+warship,gun-boat,bmn-drs,compound,armed naval vessel
+wart,skin-lump,mhr-zsn,niche,small rough growth on the skin
+wartime,war-time,klx-mtk,english,from war + time
+wastewater,drain-water,hml-vnn,compound,used water carried away through drains
+watchdog,watch-dog,dlx-szc,english,from watch + dog
+waterfall,water-fall,vnn-ctn,compound,cascade of water falling over a drop
+watermelon,sweet-water-gourd,nbl-vnn-tdd,subclass,large juicy red-fleshed melon
+watt,power-unit,vfz-mkk,unit,SI unit of power
+welfare,well_good-state,vxn-mbk,compound,health and prosperity
+western,west-oriented,zll-mvf,compound,situated in or facing west
+wheelchair,wheel-chair,drl-bzv,english,from wheel + chair
+whet,blade-sharp,xhf-nfz,demoted_synonym,sharpen blade or stimulate appetite
+whiff,slight-smell,nfc-hvk,niche,brief faint puff of air or odor
+whimper,weak-cry,ntc-tfn,demoted_synonym,low feeble cry of pain or fear
+whimsical,whim-full,clw-mvc,derivation,playfully quaint or fanciful
+whiplash,whip-lash,thk-shl,english,from whip + lash
+whiten,white-make,nvn-mzz,compound,make or become white
+whitewood,white-wood,nvn-vdm,english,from white + wood
+whoa,awe-stop-sound,cln-vrf-mhw,interjection,exclamation of surprise or halt
+wick,lamp-thread,tdl-dwr,niche,cord drawing fuel up to a flame
+width,wide-amount,nbh-xrx,derivation,measure from side to side
+wildfire,wind-fire,wnl-vrs,compound,uncontrolled fire racing across open land
 willing,will-prone,mmf-mzd,fold,ready and eager to act
-windmill,wind-grind-machine,wsf-slt-dlk,english,from wind + mill
-wiretap,wire-listen-tool,bhx-lkf-mtd,compound,concealed device monitoring a wire line
-wisdom,wise-nature,ntl-mkz,derivation,quality of having sound judgment
-woodland,wood-land,fnm-xwn,english,from wood + land
-woodworm,wood-worm,fnm-vbk,subclass,wood-boring beetle larva
-workload,work-load,ksr-dlt,english,from work + load
-workplace,work-place,ksr-mtt,english,from work + place
-wormhole,worm-hole,vbk-xfx,english,from worm + hole
-wow,wonder-sound,ckr-mhw,interjection,exclamation of amazement
-wristwatch,wrist-watch_clock,sff-btw,compound,small timepiece strapped to the wrist
-yay,joy-sound,ckb-mhw,interjection,informal cheer of joy
-yearbook,year-book,cch-thb,english,from year + book
-yesterday,past-day,mzf-ccm,compound,the day before today
-yew,red-berry-pine,ndc-cdd-xsl,subclass,toxic red-aril evergreen conifer
-yoke,ox-beam,vmf-tfm,artifact,wooden crosspiece joining draft animals
-yuck,disgust-sound,cht-mhw,interjection,exclamation of strong distaste
-yum,taste-joy,hsr-ckb,interjection,exclamation of delicious taste
-zap,electric-strike,lfm-kzn,sound,sudden burst of electric energy
-zinc,pale-metal,dsc-fmk,science,bluish-white corrosion-shielding metal Zn
+windmill,wind-grind-machine,wnl-ffm-dln,english,from wind + mill
+wiretap,wire-listen-tool,bhk-lfk-mtd,compound,concealed device monitoring a wire line
+wisdom,wise-nature,ntw-mkz,derivation,quality of having sound judgment
+wombat,cube-animal,wxd-szs,animal,burrowing marsupial known for cube-shaped droppings
+woodland,wood-land,vdm-xrc,english,from wood + land
+woodworm,wood-worm,vdm-srb,subclass,wood-boring beetle larva
+workload,work-load,kfh-dlm,english,from work + load
+workplace,work-place,kfh-mtt,english,from work + place
+wormhole,worm-hole,srb-xxk,english,from worm + hole
+wow,wonder-sound,ccb-mhw,interjection,exclamation of amazement
+wristwatch,wrist-watch_clock,szh-bts,compound,small timepiece strapped to the wrist
+yay,joy-sound,cxs-mhw,interjection,informal cheer of joy
+yearbook,year-book,crb-thw,english,from year + book
+yesterday,past-day,mzf-cll,compound,the day before today
+yew,red-berry-pine,ndx-cff-xzx,subclass,toxic red-aril evergreen conifer
+yoke,ox-beam,scm-drr,artifact,wooden crosspiece joining draft animals
+yuck,disgust-sound,ccf-mhw,interjection,exclamation of strong distaste
+yum,taste-joy,hvv-cxs,interjection,exclamation of delicious taste
+zap,electric-strike,lzc-kzv,sound,sudden burst of electric energy
+zinc,pale-metal,dsf-vnk,science,bluish-white corrosion-shielding metal Zn
