@@ -1,0 +1,654 @@
+name,chinese,russian,arabic,expression,code,source
+box,盒子,коробка,صندوق,box,dwt,curated
+bag,袋子,сумка,حقيبة,bag,dww,curated
+cup,杯子,чашка,كوب,cup,bkz,curated
+mug,马克杯,кружка,قدح,mug,bwn,curated
+bowl,碗,миска,وعاء,bowl,bkk,curated
+pot,锅,горшок,قدر,pot,dlx,curated
+pan,平底锅,сковорода,مقلاة,pan,bvf,curated
+jar,罐子,банка,جرة,jar,bkc,curated
+bottle,瓶子,бутылка,زجاجة,bottle,bkt,curated
+jug,大壶,кувшин,إبريق,jug,bch,curated
+bucket,水桶,ведро,دلو,bucket,bks,curated
+basket,篮子,корзина,سلة,basket,bkn,curated
+barrel,木桶,бочка,برميل,barrel,bnh,curated
+plate,盘子,тарелка,طبق,plate,drc,curated
+dish,浅碟,блюдо,صحن,dish,dlv,curated
+trough,长槽,корыто,معلف,trough,brm,curated
+basin,面盆,таз,طشت,basin,brc,curated
+tub,大盆,кадка,حوض,tub,bfh,curated
+envelope,信封,конверт,مظروف,envelope,tnx,curated
+sheath,刀鞘,ножны,غمد,sheath,blm,curated
+quiver,箭袋,колчан,جعبة سهام,quiver,csn,curated
+pack,背包,ранец,حزمة حمل,pack,lbb,curated
+vessel,器皿,сосуд,إناء,vessel,sbf,curated
+can,罐头,жестяная банка,علبة معدنية,can_container,bnc,curated
+chest,大箱子,сундук,صندوق كبير,chest_box,bdn,curated
+amphora,双耳陶罐,амфора,أمفورة,two-handle-clay-jar,mdd-dlz-srd-bkc,curated
+chalice,圣杯,чаша потир,كأس طقسي,stem-ritual-metal-cup,tck-lch-sxm-bkz,curated
+goblet,高脚杯,кубок,كأس بساق,tall-stem-drink-cup,nwh-tck-cfc-bkz,curated
+tumbler,平底玻璃杯,стакан,كوب زجاجي,flat-base-glass-cup,nbd-nmr-sxv-bkz,curated
+wineglass,红酒杯,бокал,كأس نبيذ,thin-stem-wine-cup,ntc-tck-czz-bkz,curated
+tankard,带盖啤酒杯,пивная кружка,قدح بغطاء,tall-lid-beer-mug,nwh-bdl-czl-bwn,curated
+pitcher,冷水壶,кувшин с носиком,إبريق صب,spout-handle-pour-jug,btb-dlz-csh-bch,curated
+carafe,玻璃水瓶,графин,دورق زجاجي,wide-base-glass-jug,nbh-nmr-sxv-bch,curated
+decanter,醒酒器,декантер,دورق نبيذ,stop-neck-wine-bottle,zmv-svs-czz-bkt,curated
+flagon,大酒壶,фляга столовая,إبريق كبير,large-lid-wine-jug,nhx-bdl-czz-bch,curated
+flask,细颈瓶,фляжка,قارورة,narrow-bottle,nxx-bkt,curated
+canteen,水壶,фляга походная,زمزمية,flat-strap-water-bottle,nbd-bnn-szc-bkt,curated
+thermos,保温瓶,термос,ترمس,heat-seal-drink-bottle,wdl-bhk-cfc-bkt,curated
+kettle,烧水壶,чайник,غلاية,spout-boil-water-pot,btb-vtt-szc-dlx,curated
+teapot,茶壶,заварочный чайник,إبريق شاي,tea-pot,czf-dlx,curated
+coffeepot,咖啡壶,кофейник,إبريق قهوة,tall-brew-coffee-pot,nwh-kcs-cvl-dlx,curated
+samovar,俄式茶炊,самовар,سماور,fire-tube-tea-pot,zmf-dls-czf-dlx,curated
+cauldron,大铁锅,котёл,مرجل,large-iron-fire-pot,nhx-slh-zmf-dlx,curated
+wok,炒锅,вок,مقلاة ووك,round-deep-fry-pan,ndf-ndh-hnv-bvf,curated
+skillet,铸铁煎锅,чугунная сковорода,مقلاة ثقيلة,heavy-handle-fry-pan,nfm-dlz-hnv-bvf,curated
+saucepan,长柄煮锅,сотейник,قدر بيد طويلة,deep-long-handle-pot,ndh-nnv-dlz-dlx,curated
+stockpot,高汤锅,кастрюля для бульона,قدر حساء عميق,tall-two-handle-pot,nwh-mdd-dlz-dlx,curated
+colander,滤盆,дуршлаг,مصفاة عميقة,hole-drain-wash-bowl,xch-hnt-hmm-bkk,curated
+strainer,滤网,сито с ручкой,مصفاة شبكية,fine-mesh-drain-bowl,nks-ltm-hnt-bkk,curated
+tray,托盘,поднос,صينية,flat-plate,nbd-drc,curated
+platter,大菜盘,большое блюдо,طبق تقديم كبير,large-oval-serve-plate,nhx-dsv-kld-drc,curated
+saucer,茶托,блюдце,صحن فنجان,small-cup-base-plate,nnz-bkz-nmr-drc,curated
+tureen,汤盆,супница,وعاء حساء بغطاء,deep-lid-soup-bowl,ndh-bdl-cch-bkk,curated
+ramekin,烤盅,рамекин,وعاء خبز صغير,small-bake-ceramic-bowl,nnz-wch-lxc-bkk,curated
+cruet,调味瓶,графинчик для масла,قارورة زيت صغيرة,small-spout-oil-bottle,nnz-btb-sxk-bkt,curated
+lunchbox,饭盒,ланч-бокс,صندوق غداء,carry-lid-meal-box,kzk-bdl-cfw-dwt,curated
+breadbox,面包箱,хлебница,صندوق خبز,lid-table-bread-box,bdl-zsw-cvd-dwt,curated
+sack,麻袋,мешок,كيس خيش,large-coarse-cloth-bag,nhx-dmt-dwb-dww,curated
+pouch,小袋,кисет,جراب صغير,small-soft-draw-bag,nnz-ndw-xcf-dww,curated
+crate,板条箱,решётчатый ящик,صندوق خشبي مفرغ,wood-strip-ship-box,sxx-xwn-drs-dwt,curated
+bin,储物箱,контейнер для хранения,صندوق تخزين,store-box,drn-dwt,curated
+vat,大桶,чан,حوض تخمير كبير,giant-open-liquid-tub,nzc-nms-nmk-bfh,curated
+cask,酒桶,бочонок,برميل نبيذ,tight-plank-wine-barrel,nnb-fnc-czz-bnh,curated
+keg,小木桶,кег,برميل صغير,wood-barrel,sxx-bnh,curated
+cistern,蓄水池,цистерна,صهريج مياه,water-store-wall-basin,szc-drn-drf-brc,curated
+tank,储罐,резервуар,خزان,large-seal-fluid-vessel,nhx-bhk-ndb-sbf,curated
+silo,筒仓,силос,صومعة حبوب,tall-cylinder-grain-tower,nwh-wsh-xcw-thb,curated
+hamper,大藤篮,бельевая корзина,سلة بغطاء,large-lid-weave-basket,nhx-bdl-mmx-bkn,curated
+hopper,料斗,бункер,قادوس,funnel-pour-grain-box,wsv-csh-xcw-dwt,curated
+pallet,托盘架,поддон,منصة نقالة,flat-wood-lift-frame,nbd-sxx-kxt-drb,curated
+shipping container,集装箱,грузовой контейнер,حاوية شحن,large-iron-goods-box,nhx-slh-lrd-dwt,curated
+carton,纸箱,картонная коробка,علبة كرتون,fold-paper-ship-box,wkr-szr-drs-dwt,curated
+canister,密封罐,жестяная банка с крышкой,علبة محكمة,tight-lid-metal-jar,nnb-bdl-sxm-bkc,curated
+jerrycan,油桶,канистра,جالون وقود,flat-handle-fuel-can_container,nbd-dlz-sxc-bnc,curated
+watering can,浇水壶,лейка,إبريق سقي,long-spout-plant-jug,nnv-btb-dwf-bch,curated
+travel trunk,旅行大箱,дорожный сундук,صندوق سفر,large-lock-travel-chest_box,nhx-bsf-kvx-bdn,curated
+satchel,斜挎书包,сумка через плечо,حقيبة كتف,shoulder-strap-flap-bag,svr-bnn-bxx-dww,curated
+knapsack,帆布背包,вещевой мешок,حقيبة ظهر قماشية,canvas-strap-back-bag,tmk-bnn-zct-dww,curated
+backpack,双肩包,рюкзак,حقيبة ظهر,back-bag,zct-dww,curated
+duffel bag,旅行筒包,спортивная сумка,حقيبة أسطوانية,long-cylinder-cloth-bag,nnv-wsh-dwb-dww,curated
+tote bag,托特包,сумка-тоут,حقيبة يد مفتوحة,open-two-handle-bag,nms-mdd-dlz-dww,curated
+handbag,手提包,дамская сумочка,حقيبة يد,carry-handle-hand-bag,kzk-dlz-sdw-dww,curated
+saddlebag,马鞍袋,перемётная сума,خرج السرج,horse-side-pair-bag,fkz-zcf-zsx-dww,curated
+suitcase,手提箱,чемодан,حقيبة سفر,flat-hinge-travel-box,nbd-tdc-kvx-dwt,curated
+briefcase,公文包,портфель,حقيبة مستندات,brief-case,nbr-zms,curated
+wallet,钱包,кошелёк,محفظة,flat-fold-money-case,nbd-wkr-cml-zms,curated
+purse,零钱包,кошелёчек,كيس نقود,small-clasp-coin-bag,nnz-bxm-cbn-dww,curated
+scabbard,剑鞘,ножны для меча,غمد سيف,rigid-long-sword-sheath,dvz-nnv-bhs-blm,curated
+holster,枪套,кобура,جراب مسدس,belt-leather-gun-sheath,brw-srx-bmb-blm,curated
+creel,鱼篓,рыболовная корзина,سلة صيد سمك,weave-fish-carry-basket,mmx-fbt-kzk-bkn,curated
+vase,花瓶,ваза,مزهرية,flower-jar,xss-bkc,curated
+urn,骨灰瓮,урна,جرة رماد,tall-foot-ash-jar,nwh-sdc-slz-bkc,curated
+casket,首饰盒,шкатулка,صندوق مجوهرات,small-jewel-lid-box,nnz-tbn-bdl-dwt,curated
+coffin,棺材,гроб,تابوت,long-wood-death-box,nnv-sxx-zmx-dwt,curated
+sarcophagus,石棺,саркофаг,تابوت حجري,carve-stone-death-box,lkz-szl-zmx-dwt,curated
+reliquary,圣骨盒,реликварий,صندوق ذخائر مقدسة,sacred-bone-shrine-box,nch-sdv-blb-dwt,curated
+capsule,胶囊,капсула,كبسولة,small-seal-medicine-shell,nnz-bhk-hxn-drm,curated
+vial,小药瓶,флакон,قنينة صغيرة,small-bottle,nnz-bkt,curated
+ampoule,安瓿瓶,ампула,أمبولة,heat-seal-glass-bottle,wdl-bhk-sxv-bkt,curated
+beaker,烧杯,лабораторный стакан,كأس مختبر,spout-cylinder-glass-cup,btb-wsh-sxv-bkz,curated
+test tube,试管,пробирка,أنبوب اختبار,narrow-round-glass-tube,nxx-ndf-sxv-dls,curated
+petri dish,培养皿,чашка Петри,طبق بتري,shallow-lid-glass-dish,dzb-bdl-sxv-dlv,curated
+crucible,坩埚,тигель,بوتقة,heat-melt-metal-pot,wdl-lxn-sxm-dlx,curated
+mortar bowl,研钵,ступка,هاون طحن,thick-stone-grind-bowl,nwf-szl-vms-bkk,curated
+alembic,蒸馏器,перегонный куб,إنبيق,boil-dome-tube-vessel,vtt-whc-dls-sbf,curated
+folder,文件夹,папка,ملف أوراق,fold-card-paper-cover,wkr-bzl-szr-mkt,curated
+binder,活页夹,скоросшиватель,مجلد حلقات,ring-clip-paper-cover,vzf-bxn-szr-mkt,curated
+flowerpot,花盆,цветочный горшок,أصيص زهور,drain-hole-plant-pot,hnt-xch-dwf-dlx,curated
+birdcage,鸟笼,птичья клетка,قفص طيور,wire-bar-bird-cage,bhx-bmk-fdr-tmt,curated
+inkwell,墨水瓶,чернильница,محبرة,small-desk-ink-jar,nnz-tnk-fnh-bkc,curated
+toolbox,工具箱,ящик для инструментов,صندوق أدوات,handle-metal-tool-box,dlz-sxm-mtd-dwt,curated
+strongbox,保险箱,сейф-шкатулка,صندوق حديدي مقفل,heavy-iron-lock-box,nfm-slh-bsf-dwt,curated
+mailbox,信箱,почтовый ящик,صندوق بريد,post-slot-mail-box,zls-ksl-knm-dwt,curated
+ballot box,投票箱,урна для голосования,صندوق اقتراع,slot-seal-vote-box,ksl-bhk-krm-dwt,curated
+wineskin,皮酒袋,бурдюк,قربة نبيذ,sew-leather-wine-bag,lkf-srx-czz-dww,curated
+gourd bottle,葫芦瓶,тыква-горлянка,قارورة قرع,dry-fruit-shell-bottle,nzt-xsx-drm-bkt,curated
+food storage box,保鲜盒,пищевой контейнер,علبة حفظ طعام,seal-lid-food-box,bhk-bdl-lcz-dwt,curated
+eye-cup,洗眼杯,глазная ванночка,كأس غسل العين,eye-wash-cup,sbr-hmm-bkz,curated
+hot tub,热水浴池,Гидромассажный бассейн,جاكوزي,heat-tub,wdl-bfh,wikidata-synth
+oil can,油壺,маслёнка,مزيتة,oil-can_container,sxk-bnc,wikidata-synth
+tea bag,袋茶,чайный пакетик,كيس شاي,tea-bag,czf-dww,wikidata-synth
+mail bag,邮包,почтовый мешок,حقيبة البريد,mail-bag,knm-dww,wikidata-synth
+post box,郵箱,почтовый ящик,صندوق بريد,post-box,zls-dwt,wikidata-synth
+fuel tank,燃料箱,топливный бак,خزان وقود,fuel-fluid-vessel,sxc-ndb-sbf,wikidata-synth
+paper bag,纸袋,бумажный пакет,كيس ورق,paper-bag,szr-dww,wikidata-synth
+paper cup,免洗杯,бумажный стаканчик,كوب ورقي,paper-cup,szr-bkz,wikidata-synth
+skull cup,骷髅杯,Чаша из черепа,قحف,skull-cup,ssv-bkz,wikidata-synth
+beer glass,啤酒杯,пивной бокал,كأس جعة,beer-drink-cup,czl-cfc-bkz,wikidata-synth
+carpet bag,氈製手提包,Саквояж,حقيبة سجادية,carpet-bag,bnl-dww,wikidata-synth
+egg carton,雞蛋盒,Коробка для яиц,كرتونة البيض,egg-paper-box,fkl-szr-dwt,wikidata-synth
+flour sack,麵粉袋,Мешок для муки,كيس طحين,flour-cloth-bag,cxz-dwb-dww,wikidata-synth
+gas holder,煤氣鼓,газгольдер,حامل غاز,gas-holder,vds-mtl,wikidata-synth
+pillar box,郵筒,Стоячий почтовый ящик,صندوق بريد عمودي,pillar-box,sml-dwt,wikidata-synth
+puzzle box,秘密盒,Шкатулка с секретом,صندوق ألغاز,puzzle-box,tcl-dwt,wikidata-synth
+water tank,水缸,ёмкость для воды,خزان مياه,water-fluid-vessel,szc-ndb-sbf,wikidata-synth
+baby bottle,哺乳瓶,Детская бутылочка,رضّاعة,baby-bottle,fxs-bkt,wikidata-synth
+chamber pot,马桶,ночной горшок,قعادة,chamber-pot,bmf-dlx,wikidata-synth
+file folder,文件夹 (文具),скоросшиватель,مجلد ملفات,file-paper-cover,kkt-szr-mkt,wikidata-synth
+medical bag,醫療包,медицинская сумка,حقيبة طبية,medicine-bag,hxn-dww,wikidata-synth
+oxygen tank,氧氣罐,кислородный баллон,خزان أكسجين,oxygen-fluid-vessel,scr-ndb-sbf,wikidata-synth
+rice cooker,电饭锅,рисоварка,مطباخ أرز,rice-cook-pot,cck-fxd-dlx,wikidata-synth
+salt shaker,撒盐瓶,солонка,مذرة ملح,salt-shake-jar,sxf-sxn-bkc,wikidata-synth
+thermal bag,保溫袋,термосумка,حقيبة حرارية,heat-bag,wdl-dww,wikidata-synth
+battery cage,层架式鸡笼,Клеточная батарея,قفص البطارية,battery-cage,zzs-tmt,wikidata-synth
+beverage can,易拉罐,пивная банка,عبوة المشروبات,drink-can_container,cfc-bnc,wikidata-synth
+chip carrier,芯片载体,Типы корпусов процессоров,حامل رقاقة,chip-carry-holder,xwl-kzk-mtl,wikidata-synth
+display case,展示橱窗,витрина,خزانة عرض,display-case,tvm-zms,wikidata-synth
+glass bottle,玻璃瓶,стеклянная бутылка,زجاجة,glass-bottle,sxv-bkt,wikidata-synth
+squeeze tube,管子 (容器),туба,أنبوب,squeeze-tube,hmz-dls,wikidata-synth
+time capsule,時間囊,капсула времени,كبسولات الزمن,time-seal-shell,mtk-bhk-drm,wikidata-synth
+vacuum flask,真空瓶,термос,كظيمة,empty-narrow-bottle,nzs-nxx-bkt,wikidata-synth
+cardboard box,瓦楞紙盒,картонная коробка,صندوق كرتون,paper-box,szr-dwt,wikidata-synth
+computer case,机箱,компьютерный корпус,صندوق الحاسوب,computer-case,bhr-zms,wikidata-synth
+pepper shaker,胡椒瓶,перечница,مذرة فلفل,pepper-shake-jar,xxz-sxn-bkc,wikidata-synth
+fuel container,德國桶,Канистра,جريكان,fuel-vessel,sxc-sbf,wikidata-synth
+plastic bottle,塑料瓶,пластиковая бутылка,قنينة لدنة,plastic-bottle,slr-bkt,wikidata-synth
+post office box,邮政信箱,абонентский ящик,صندوق البريد,post-office-box,zls-msf-dwt,wikidata-synth
+pressure cooker,压力锅,кастрюля-скороварка,حلة ضغط,press-cook-pot,vbx-fxd-dlx,wikidata-synth
+waste container,垃圾桶,контейнер для мусора,حاوية نفايات,waste-vessel,mks-sbf,wikidata-synth
+water reservoir,水庫,водный резервуар,خزان مائي,water-basin,szc-brc,wikidata-synth
+fire sand bucket,防火沙,Пожарное ведро,دلو الحريق,fire-sand-bucket,zmf-fdm-bks,wikidata-synth
+hot water bottle,汤婆,грелка,قربة ساخنة,heat-water-bottle,wdl-szc-bkt,wikidata-synth
+safe deposit box,保险箱,Депозитарная ячейка,صندوق الأمانات,safe-deposit-box,nml-kcw-dwt,wikidata-synth
+nuclear briefcase,核按鈕手提箱,Ядерный чемоданчик,حقيبة نووية,atom-brief-case,scd-nbr-zms,wikidata-synth
+product packaging,包装,упаковка,تغليف,product-wrap-cover,mbt-bnt-mkt,wikidata-synth
+toilet roll holder,衛生紙架,Держатель рулонов туалетной бумаги,لفة مناديل المرحاض,toilet-roll-holder,bfb-zdd-mtl,wikidata-synth
+salt and pepper shaker,椒盐瓶,посуда для специй,مذرة ملح وفلفل,salt-pepper-shake-jar,sxf-xxz-sxn-bkc,wikidata-synth
+plain tobacco packaging,烟草简单包装,Единая упаковка табака,التغليف العادي لمنتجات التبغ,plain-tobacco-wrap-cover,dfn-thd-bnt-mkt,wikidata-synth
+insulated shipping container,保温运输容器,изолированный транспортный контейнер,حاوية شحن معزولة,warm-ship-vessel,ntw-drs-sbf,wikidata-synth
+cage cup,籠子杯,Диатрета,,cage-cup,tmt-bkz,wikidata-synth
+clay pot,甕,джара,,clay-pot,srd-dlx,wikidata-synth
+poor box,济贫箱,ящик для пожертвований,,poor-box,mzm-dwt,wikidata-synth
+sheet pan,焙烤盘,противень,,sheet-pan,xcv-bvf,wikidata-synth
+soap dish,肥皂盒,мыльница,,soap-dish,tkc-dlv,wikidata-synth
+bucket bag,水桶包,сумка ведро,,bucket-bag,bks-dww,wikidata-synth
+jewel case,光碟珠宝盒,Джевельная упаковка,,jewel-case,tbn-zms,wikidata-synth
+letter box,信箱,ящик для писем,,letter_mail-box,tvr-dwt,wikidata-synth
+musical jug,吹壺,Джаг,,music-jug,tzb-bch,wikidata-synth
+wine bottle,香槟酒瓶,винная бутылка,,wine-bottle,czz-bkt,wikidata-synth
+measuring cup,量杯,мерный кувшин,,measure-cup,mtv-bkz,wikidata-synth
+battery holder,電池座,держатель батареи,,battery-holder,zzs-mtl,wikidata-synth
+bicycle basket,自行車籃,велосипедная корзина,,wheel-basket,bmm-bkn,wikidata-synth
+aluminium bottle,铝瓶,алюминиевая бутылка,,metal-bottle,sxm-bkt,wikidata-synth
+white wine glass,白酒杯,бокал для белого вина,,white-wine-drink-cup,nvb-czz-cfc-bkz,wikidata-synth
+red-white-blue bag,紅白藍膠袋,клетчатая сумка,,red-white-blue-bag,ndx-nvb-nvz-dww,wikidata-synth
+library book drop box,还书箱,пункт возврата книг,,library-book-drop-box,tbs-tsb-wkw-dwt,wikidata-synth
+electric ceramic cooker,电陶炉,керамическая электроплита,,electric-ceramic-cook-pot,lxl-lxc-fxd-dlx,wikidata-synth
+single-serve coffee container,一人份咖啡容器,Чалды,,single-serve-coffee-vessel,dzf-kld-cvl-sbf,wikidata-synth
+red box,紅盒子 (政府),,الحقيبة الحمراء,red-box,ndx-dwt,wikidata-synth
+tin box,錫盒,,صندوق القصدير,tin-box,fmb-dwt,wikidata-synth
+bean bag,沙包,,كيس فول,bean-bag,czw-dww,wikidata-synth
+bell jar,玻璃鐘罩,,ناقوس زجاجي,bell-jar,bhw-bkc,wikidata-synth
+body bag,尸体袋,,كيس الجسد,body-bag,sdh-dww,wikidata-synth
+money bag,零錢包,,كيس نقود,money-bag,cml-dww,wikidata-synth
+banana bag,香蕉袋,,كيس الموز,banana-bag,xzx-dww,wikidata-synth
+coffee bag,咖啡袋,,كيس القهوة,coffee-bag,cvl-dww,wikidata-synth
+coffee cup,咖啡杯,,كوب قهوة,coffee-cup,cvl-bkz,wikidata-synth
+coin purse,零錢包,,صرة نقود,coin-bag,cbn-dww,wikidata-synth
+flight bag,飞行包,,حقيبة الطيران,fly-bag,ckb-dww,wikidata-synth
+wash bottle,洗瓶,,قنينة غسل,wash-bottle,hmm-bkt,wikidata-synth
+clothing bin,衣物收集箱,,حاوية الملابس المهملة,garment-store-box,bfl-drn-dwt,wikidata-synth
+water bottle,水壶,,مطرة,water-bottle,szc-bkt,wikidata-synth
+soap dispenser,給皂機,,موزع الصابون,soap-give-holder,tkc-mzl-mtl,wikidata-synth
+squeeze bottle,擠壓式水瓶,,قنينة منضغطة,squeeze-bottle,hmz-bkt,wikidata-synth
+padded envelope,帶襯墊的信封,,البريد المبطن,cushion-envelope,bdt-tnx,wikidata-synth
+round-bottom flask,圆底烧瓶,,دورق كروي,round-bottom-narrow-bottle,ndf-zrb-nxx-bkt,wikidata-synth
+low plastic water bottle,低塑料成分水瓶,,قنينة ماء قليلة اللدائن,low-plastic-water-bottle,nhc-slr-szc-bkt,wikidata-synth
+bear-resistant food storage container,耐熊的容器,,حاوية تخزين الطعام المقاومه للدببة,bear-resistant-food-vessel,fbd-mzt-lcz-sbf,wikidata-synth
+blue bag,藍色垃圾袋,,,blue-bag,nvz-dww,wikidata-synth
+burn bag,焚烧袋,,,burn-bag,vdc-dww,wikidata-synth
+chip pan,薯片盤,,,chip-pan,xwl-bvf,wikidata-synth
+coal bin,煤倉,,,coal-store-box,sww-drn-dwt,wikidata-synth
+dye pack,染料包,,,dye-pack,srt-lbb,wikidata-synth
+fire pot,炉,,,fire-pot,zmf-dlx,wikidata-synth
+tea bowl,茶碗,,,tea-bowl,czf-bkk,wikidata-synth
+wall box,墙体邮箱,,,wall-box,drf-dwt,wikidata-synth
+brush pot,筆筒,,,brush-pot,zfs-dlx,wikidata-synth
+dog crate,狗笼子,,,dog-wood-box,fbb-sxx-dwt,wikidata-synth
+steel can,鋼罐,,,iron-can_container,slh-bnc,wikidata-synth
+copper mug,銅馬克杯,,,copper-mug,fmv-bwn,wikidata-synth
+cup holder,杯架,,,cup-holder,bkz-mtl,wikidata-synth
+fruit bowl,水果盤,,,fruit-bowl,xsx-bkk,wikidata-synth
+home plate,本垒,,,home-plate,mhc-drc,wikidata-synth
+powder keg,火藥桶,,,powder-wood-barrel,sls-sxx-bnh,wikidata-synth
+punch bowl,潘趣碗,,,punch-bowl,hdf-bkk,wikidata-synth
+wooden box,木箱,,,wood-box,sxx-dwt,wikidata-synth
+beer bottle,啤酒瓶,,,beer-bottle,czl-bkt,wikidata-synth
+insect cage,昆蟲學校,,,insect-cage,fbn-tmt,wikidata-synth
+brush holder,筆刷筒,,,brush-holder,zfs-mtl,wikidata-synth
+cosmetic bag,化妆包,,,beauty-bag,vzv-dww,wikidata-synth
+shoulder bag,肩包,,,shoulder-bag,svr-dww,wikidata-synth
+stone coffin,石棺,,,stone-death-box,szl-zmx-dwt,wikidata-synth
+hydrogen tank,氫氣箱,,,hydrogen-fluid-vessel,fnk-ndb-sbf,wikidata-synth
+fantasy coffin,加纳棺材,,,fantasy-death-box,hwf-zmx-dwt,wikidata-synth
+pump dispenser,壓頭,,,pump-give-holder,ttv-mzl-mtl,wikidata-synth
+tape dispenser,膠紙座,,,tape-give-holder,bfn-mzl-mtl,wikidata-synth
+fish dragon pot,鱼化龙壶,,,fish-dragon-pot,fbt-frr-dlx,wikidata-synth
+biodegradable bag,可生物降解購物袋,,,rot-bag,vhn-dww,wikidata-synth
+coastal reservoir,沿海水库,,,coast-water-basin,xlc-szc-brc,wikidata-synth
+plastic container,塑料容器,,,plastic-vessel,slr-sbf,wikidata-synth
+plastic packaging,塑料包装,,,plastic-wrap-cover,slr-bnt-mkt,wikidata-synth
+underground storage tank,地下储油槽,,,earth-store-fluid-vessel,xcc-drn-ndb-sbf,wikidata-synth
+house-shaped stone coffin,屋形石棺,,,house-stone-death-box,dwv-szl-zmx-dwt,wikidata-synth
+string bag,,авоська,حقيبة شبكية,string-bag,drt-dww,wikidata-synth
+sugar bowl,,сахарница,سكرية,sugar-bowl,cvm-bkk,wikidata-synth
+wash basin,,таз,حوض غسل,wash-basin,hmm-brc,wikidata-synth
+window box,,жардиньерка,أصيص النافذة,window-box,brb-dwt,wikidata-synth
+coin folder,,папка для монет,مجلد العملة,coin-paper-cover,cbn-szr-mkt,wikidata-synth
+cooking pot,,горшок,قدر طبخ,cook-pot,fxd-dlx,wikidata-synth
+garment bag,,портплед,حقيبة ملابس,garment-bag,bfl-dww,wikidata-synth
+bread trough,,Дежа,آلة العجن,bread-trough,cvd-brm,wikidata-synth
+powder flask,,пороховница,قارورة بارود,powder-narrow-bottle,sls-nxx-bkt,wikidata-synth
+water trough,,поильник,حوض التروية,water-trough,szc-brm,wikidata-synth
+tobacco pouch,,Кисет,حقيبة التبغ,tobacco-small-bag,thd-nnz-dww,wikidata-synth
+electric kettle,,электрочайник,غلاية كهربائية,electric-boil-pot,lxl-vtt-dlx,wikidata-synth
+evidence packaging,,упаковка вещественных доказательств,تغليف أدلة,evidence-wrap-cover,hrs-bnt-mkt,wikidata-synth
+food storage container,,контейнер для хранения продуктов,وعاء تخزين أغذية,food-store-vessel,lcz-drn-sbf,wikidata-synth
+egg cup,,рюмка для яиц,,egg-cup,fkl-bkz,wikidata-synth
+man-bag,,борсетка,,man-bag,fzz-dww,wikidata-synth
+book bag,,портфель,,book-bag,tsb-dww,wikidata-synth
+egg case,,Русалочий кошелёк,,egg-case,fkl-zms,wikidata-synth
+shoe box,,коробка для обуви,,shoe-box,bld-dwt,wikidata-synth
+wash tub,,корыто для стирки,,wash-tub,hmm-bfh,wikidata-synth
+bread pan,,Форма для выпечки хлеба,,bread-pan,cvd-bvf,wikidata-synth
+chalk bag,,мешок для мела,,chalk-bag,fms-dww,wikidata-synth
+green bin,,зелёный мусорный бак,,green-store-box,nzl-drn-dwt,wikidata-synth
+grill pan,,сковорода-гриль,,grill-pan,tdv-bvf,wikidata-synth
+hip flask,,фляга,,hip-narrow-bottle,sfr-nxx-bkt,wikidata-synth
+name vase,,Именная ваза,,name-flower-jar,mvm-xss-bkc,wikidata-synth
+paint can,,Банка с краской,,paint-can_container,bkr-bnc,wikidata-synth
+spout cup,,чашка с носиком,,spout-cup,btb-bkz,wikidata-synth
+clutch bag,,клатч,,clutch-bag,htn-dww,wikidata-synth
+puzzle jug,,сосуд с секретом,,puzzle-jug,tcl-bch,wikidata-synth
+salad bowl,,cалатница,,salad-bowl,czs-bkk,wikidata-synth
+school bag,,школьная сумка,,school-bag,msx-dww,wikidata-synth
+wooden tub,,кадка,,wood-tub,sxx-bfh,wikidata-synth
+coin holder,,холдер для монет,,coin-holder,cbn-mtl,wikidata-synth
+cooking bag,,Пакет для варки,,cook-bag,fxd-dww,wikidata-synth
+finger bowl,,фингербол,,finger-bowl,sfw-bkk,wikidata-synth
+guitar case,,чехол для гитары,,guitar-case,bdv-zms,wikidata-synth
+kidney dish,,медицинская чаша для инструментов,,kidney-dish,svb-dlv,wikidata-synth
+lead coffin,,свинцовый гроб,,lead_metal-death-box,scx-zmx-dwt,wikidata-synth
+milk bottle,,Молочная бутылка,,milk-bottle,cvh-bkt,wikidata-synth
+pet carrier,,Переноска для домашних животных,,pet-carry-holder,fhr-kzk-mtl,wikidata-synth
+sand shaker,,песочница,,sand-shake-jar,fdm-sxn-bkc,wikidata-synth
+toilet bowl,,унитаз,,toilet-bowl,bfb-bkk,wikidata-synth
+welcome cup,,Вильком (кубок),,welcome-cup,twk-bkz,wikidata-synth
+bottle crate,,Ящик для бутылок,,bottle-wood-box,bkt-sxx-dwt,wikidata-synth
+coin capsule,,капсула для монет,,coin-seal-shell,cbn-bhk-drm,wikidata-synth
+fruit basket,,корзина с фруктами,,fruit-basket,xsx-bkn,wikidata-synth
+standing cup,,высокий кубок,,stand-cup,dwc-bkz,wikidata-synth
+sugar shaker,,сахарная солонка,,sugar-shake-jar,cvm-sxn-bkc,wikidata-synth
+waste basket,,мусорная корзина,,waste-basket,mks-bkn,wikidata-synth
+army backpack,,Армейский ранец,,army-back-bag,zsf-zct-dww,wikidata-synth
+safety coffin,,Безопасный гроб,,safe-death-box,nml-zmx-dwt,wikidata-synth
+traveling bag,,дорожная сумка,,travel-bag,kvx-dww,wikidata-synth
+coffee capsule,,Кофейная капсула,,coffee-seal-shell,cvl-bhk-drm,wikidata-synth
+fishing basket,,корзина рыбака,,fish-basket,fbt-bkn,wikidata-synth
+perfume bottle,,флакон для парфюма,,scent-bottle,hzm-bkt,wikidata-synth
+pill dispenser,,Диспенсер для таблеток,,medicine-give-holder,hxn-mzl-mtl,wikidata-synth
+red wine glass,,бокал для красного вина,,red-wine-drink-cup,ndx-czz-cfc-bkz,wikidata-synth
+key holder case,,Ключница (аксессуар),,key-holder-case,drx-mtl-zms,wikidata-synth
+water dispenser,,диспенсер воды,,water-give-holder,szc-mzl-mtl,wikidata-synth
+product container,,контейнер для продукта,,product-vessel,mbt-sbf,wikidata-synth
+dog feces container,,контейнер для собачих фекалий,,dog-feces-vessel,fbb-fmr-sbf,wikidata-synth
+escape crew capsule,,Спасательная капсула,,escape-crew-seal-shell,hnh-zvs-bhk-drm,wikidata-synth
+ceremonial container,,церемониальный контейнер,,ritual-vessel,lch-sbf,wikidata-synth
+plastic food packaging,,пластиковая упаковка для пищевых продуктов,,plastic-food-wrap-cover,slr-lcz-bnt-mkt,wikidata-synth
+musical instrument case,,чехол для музыкального инструмента,,music-instrument-case,tzb-bmx-zms,wikidata-synth
+instant hot water dispenser,,диспенсер горячей воды,,instant-heat-give-holder,dkb-wdl-mzl-mtl,wikidata-synth
+intermediate bulk container,,еврокуб,,intermediate-mass-vessel,lnc-lbn-sbf,wikidata-synth
+flexible intermediate bulk container,,Мягкий контейнер,,bend-intermediate-mass-vessel,whm-lnc-lbn-sbf,wikidata-synth
+hat box,,,علبة القبعة,hat-box,bvd-dwt,wikidata-synth
+milk bag,,,كيس حليب,milk-bag,cvh-dww,wikidata-synth
+pipe bowl,,,وعاء التدخين,pipe-bowl,drh-bkk,wikidata-synth
+tea chest,,,صندوق الشاي,tea-chest_box,czf-bdn,wikidata-synth
+banana box,,,صناديق الموز,banana-box,xzx-dwt,wikidata-synth
+flower box,,,صندوق الازهار,flower-box,xss-dwt,wikidata-synth
+paper sack,,,كيس ورقي,paper-cloth-bag,szr-dwb-dww,wikidata-synth
+game feeder,,,نثر الحب,game-eat-trough,msr-llk-brm,wikidata-synth
+plastic cup,,,كأس بلاستيكية,plastic-cup,slr-bkz,wikidata-synth
+wine barrel,,,دُنّ,wine-barrel,czz-bnh,wikidata-synth
+glass goblet,,,قدح زجاجي,glass-stem-cup,sxv-tck-bkz,wikidata-synth
+milk container,,,وعاء حليب,milk-vessel,cvh-sbf,wikidata-synth
+plant container,,,حاوية نبات,plant-vessel,dwf-sbf,wikidata-synth
+self-storage box,,,صندوق تخزين ذاتي,self-store-box,mms-drn-dwt,wikidata-synth
+cosmetic container,,,وعاء مواد التجميل,beauty-vessel,vzv-sbf,wikidata-synth
+portable water tank,,,صهريج مياه محمول,carry-water-fluid-vessel,kzk-szc-ndb-sbf,wikidata-synth
+hot water storage tank,,,خزان المياه الساخنة,heat-water-fluid-vessel,wdl-szc-ndb-sbf,wikidata-synth
+go-box,,,,go-box,ctr-dwt,wikidata-synth
+dry bag,,,,dry-bag,nzt-dww,wikidata-synth
+tea box,,,,tea-box,czf-dwt,wikidata-synth
+tea cup,,,,tea-cup,czf-bkz,wikidata-synth
+tea urn,,,,tea-tall-jar,czf-nwh-bkc,wikidata-synth
+tin can,,,,tin-can_container,fmb-bnc,wikidata-synth
+band cup,,,,band-cup,zhv-bkz,wikidata-synth
+bear jug,,,,bear-jug,fbd-bch,wikidata-synth
+bed tray,,,,bed-flat-plate,dlh-nbd-drc,wikidata-synth
+beer can,,,,beer-can_container,czl-bnc,wikidata-synth
+beer mug,,,,beer-mug,czl-bwn,wikidata-synth
+bulk box,,,,mass-box,lbn-dwt,wikidata-synth
+cake pan,,,,cake-pan,bmd-bvf,wikidata-synth
+cake tin,,,,cake-tin-box,bmd-fmb-dwt,wikidata-synth
+clay jug,,,,clay-jug,srd-bch,wikidata-synth
+clay mug,,,,clay-mug,srd-bwn,wikidata-synth
+corn bin,,,,corn-store-box,xvr-drn-dwt,wikidata-synth
+deck box,,,,deck-box,tnt-dwt,wikidata-synth
+drug jar,,,,drug-jar,drd-bkc,wikidata-synth
+face jug,,,,face-jug,sdf-bch,wikidata-synth
+face-urn,,,,face-tall-jar,sdf-nwh-bkc,wikidata-synth
+fan case,,,,fan-case,bsb-zms,wikidata-synth
+file box,,,,file-box,kkt-dwt,wikidata-synth
+foam cup,,,,foam-cup,xwv-bkz,wikidata-synth
+food tin,,,,food-tin-box,lcz-fmb-dwt,wikidata-synth
+free box,,,,free-box,mzk-dwt,wikidata-synth
+game box,,,,game-box,msr-dwt,wikidata-synth
+gang box,,,,gang-box,zvz-dwt,wikidata-synth
+golf bag,,,,ball-bag,dlk-dww,wikidata-synth
+gun case,,,,gun-case,bmb-zms,wikidata-synth
+hide box,,,,hide_skin-box,srz-dwt,wikidata-synth
+junk box,,,,waste-box,mks-dwt,wikidata-synth
+lace box,,,,net-box,bkl-dwt,wikidata-synth
+lamp box,,,,lamp-box,tbt-dwt,wikidata-synth
+milk pan,,,,milk-pan,cvh-bvf,wikidata-synth
+milk pot,,,,milk-pot,cvh-dlx,wikidata-synth
+oven bag,,,,oven-bag,bwt-dww,wikidata-synth
+palm cup,,,,palm_tree-cup,xfr-bkz,wikidata-synth
+rice bin,,,,rice-store-box,cck-drn-dwt,wikidata-synth
+room box,,,,room-box,dwh-dwt,wikidata-synth
+rope bag,,,,rope-bag,bhb-dww,wikidata-synth
+sail bag,,,,sail-bag,bzm-dww,wikidata-synth
+seal box,,,,seal-box,bhk-dwt,wikidata-synth
+shoe bag,,,,shoe-bag,bld-dww,wikidata-synth
+soap box,,,,soap-box,tkc-dwt,wikidata-synth
+soup cup,,,,soup-cup,cch-bkz,wikidata-synth
+soup pot,,,,soup-pot,cch-dlx,wikidata-synth
+wall bag,,,,wall-bag,drf-dww,wikidata-synth
+wash bag,,,,wash-bag,hmm-dww,wikidata-synth
+wine cup,,,,wine-cup,czz-bkz,wikidata-synth
+arm purse,,,,arm-coin-bag,sbn-cbn-dww,wikidata-synth
+beer bowl,,,,beer-bowl,czl-bkk,wikidata-synth
+blood bag,,,,blood-bag,sbz-dww,wikidata-synth
+bulk tank,,,,mass-fluid-vessel,lbn-ndb-sbf,wikidata-synth
+chess box,,,,chess-box,bdm-dwt,wikidata-synth
+coin tray,,,,coin-flat-plate,cbn-nbd-drc,wikidata-synth
+coin tube,,,,coin-tube,cbn-dls,wikidata-synth
+comb case,,,,comb-case,bxt-zms,wikidata-synth
+cream pan,,,,cream-pan,cvx-bvf,wikidata-synth
+drop tank,,,,drop-fluid-vessel,wkw-ndb-sbf,wikidata-synth
+gear case,,,,gear-case,bdf-zms,wikidata-synth
+grain bin,,,,grain-store-box,xcw-drn-dwt,wikidata-synth
+honey jar,,,,honey-jar,cxw-bkc,wikidata-synth
+keep case,,,,keep-case,cnb-zms,wikidata-synth
+knife bin,,,,knife-store-box,bmt-drn-dwt,wikidata-synth
+knife box,,,,knife-box,bmt-dwt,wikidata-synth
+lens case,,,,lens-case,tbh-zms,wikidata-synth
+mail sack,,,,mail-cloth-bag,knm-dwb-dww,wikidata-synth
+money box,,,,money-box,cml-dwt,wikidata-synth
+paint keg,,,,paint-wood-barrel,bkr-sxx-bnh,wikidata-synth
+patch box,,,,patch-box,vwz-dwt,wikidata-synth
+pedal bin,,,,pedal-store-box,lct-drn-dwt,wikidata-synth
+pipe case,,,,pipe-case,drh-zms,wikidata-synth
+pot glass,,,,pot-drink-cup,dlx-cfc-bkz,wikidata-synth
+prize cup,,,,prize-cup,cdm-bkz,wikidata-synth
+rack case,,,,rack-case,czh-zms,wikidata-synth
+scale pan,,,,scale-pan,lnh-bvf,wikidata-synth
+stool pan,,,,stool-pan,blx-bvf,wikidata-synth
+tea glass,,,,tea-drink-cup,czf-cfc-bkz,wikidata-synth
+trash can,,,,waste-can_container,mks-bnc,wikidata-synth
+water jar,,,,water-jar,szc-bkc,wikidata-synth
+water jug,,,,water-jug,szc-bch,wikidata-synth
+altar vase,,,,altar-flower-jar,brh-xss-bkc,wikidata-synth
+ash holder,,,,ash-holder,slz-mtl,wikidata-synth
+baking pan,,,,bake-pan,wch-bvf,wikidata-synth
+battle bag,,,,battle-bag,kck-dww,wikidata-synth
+camera bag,,,,camera-bag,bmh-dww,wikidata-synth
+coffee mug,,,,coffee-mug,cvl-bwn,wikidata-synth
+coffee tin,,,,coffee-tin-box,cvl-fmb-dwt,wikidata-synth
+coin glass,,,,coin-drink-cup,cbn-cfc-bkz,wikidata-synth
+double cup,,,,two-cup,mdd-bkz,wikidata-synth
+ferry tank,,,,ferry-fluid-vessel,tnw-ndb-sbf,wikidata-synth
+gas bottle,,,,gas-bottle,vds-bkt,wikidata-synth
+grease pot,,,,grease-pot,fnd-dlx,wikidata-synth
+ice bucket,,,,ice-bucket,slk-bks,wikidata-synth
+ice holder,,,,ice-holder,slk-mtl,wikidata-synth
+lidded jar,,,,lid-jar,bdl-bkc,wikidata-synth
+memory box,,,,memory-box,hcz-dwt,wikidata-synth
+memory jug,,,,memory-jug,hcz-bch,wikidata-synth
+milk crate,,,,milk-wood-box,cvh-sxx-dwt,wikidata-synth
+multi-pack,,,,many-pack,xbs-lbb,wikidata-synth
+paint tray,,,,paint-flat-plate,bkr-nbd-drc,wikidata-synth
+paint tube,,,,paint-tube,bkr-dls,wikidata-synth
+pocket box,,,,pocket-box,bwf-dwt,wikidata-synth
+port glass,,,,port-drink-cup,xmb-cfc-bkz,wikidata-synth
+pounce box,,,,pounce-box,chn-dwt,wikidata-synth
+pounce pot,,,,pounce-pot,chn-dlx,wikidata-synth
+powder box,,,,powder-box,sls-dwt,wikidata-synth
+puzzle cup,,,,puzzle-cup,tcl-bkz,wikidata-synth
+ring flask,,,,ring-narrow-bottle,vzf-nxx-bkt,wikidata-synth
+shadow box,,,,shadow-box,vfx-dwt,wikidata-synth
+shark tank,,,,shark-fluid-vessel,fsd-ndb-sbf,wikidata-synth
+snake tube,,,,snake-tube,fkw-dls,wikidata-synth
+spill vase,,,,spill-flower-jar,srn-xss-bkc,wikidata-synth
+sugar case,,,,sugar-case,cvm-zms,wikidata-synth
+travel cup,,,,travel-cup,kvx-bkz,wikidata-synth
+union case,,,,union-case,zsl-zms,wikidata-synth
+watch case,,,,watch_clock-case,btw-zms,wikidata-synth
+baking dish,,,,bake-dish,wch-dlv,wikidata-synth
+bar lip jar,,,,bar-lip-jar,bmk-shb-bkc,wikidata-synth
+beauty case,,,,beauty-case,vzv-zms,wikidata-synth
+bell beaker,,,,bell-science-cup,bhw-hfh-bkz,wikidata-synth
+bottle vase,,,,bottle-flower-jar,bkt-xss-bkc,wikidata-synth
+brew kettle,,,,brew-boil-pot,kcs-vtt-dlx,wikidata-synth
+cake basket,,,,cake-basket,bmd-bkn,wikidata-synth
+ceramic jar,,,,ceramic-jar,lxc-bkc,wikidata-synth
+claw beaker,,,,claw-science-cup,fft-hfh-bkz,wikidata-synth
+coffee sack,,,,coffee-cloth-bag,cvl-dwb-dww,wikidata-synth
+comb holder,,,,comb-holder,bxt-mtl,wikidata-synth
+comfort bag,,,,comfort-bag,vtk-dww,wikidata-synth
+conical jug,,,,cone-jug,tmr-bch,wikidata-synth
+conical mug,,,,cone-mug,tmr-bwn,wikidata-synth
+dessert cup,,,,dessert-cup,cvr-bkz,wikidata-synth
+fire basket,,,,fire-basket,zmf-bkn,wikidata-synth
+flute glass,,,,flute-drink-cup,tdm-cfc-bkz,wikidata-synth
+funeral urn,,,,death-tall-jar,zmx-nwh-bkc,wikidata-synth
+handled jar,,,,handle-jar,dlz-bkc,wikidata-synth
+incense box,,,,scent-box,hzm-dwt,wikidata-synth
+jewelry box,,,,jewel-box,tbn-dwt,wikidata-synth
+leather bag,,,,leather-bag,srx-dww,wikidata-synth
+letter tray,,,,letter_mail-flat-plate,tvr-nbd-drc,wikidata-synth
+mercury jar,,,,mercury-jar,scw-bkc,wikidata-synth
+milk carton,,,,milk-paper-box,cvh-szr-dwt,wikidata-synth
+mirror case,,,,mirror-case,tbw-zms,wikidata-synth
+pill bottle,,,,medicine-bottle,hxn-bkt,wikidata-synth
+pipe holder,,,,pipe-holder,drh-mtl,wikidata-synth
+rain barrel,,,,rain-barrel,wbb-bnh,wikidata-synth
+rounded cup,,,,round-cup,ndf-bkz,wikidata-synth
+rounded jar,,,,round-jar,ndf-bkc,wikidata-synth
+rounded jug,,,,round-jug,ndf-bch,wikidata-synth
+rounded mug,,,,round-mug,ndf-bwn,wikidata-synth
+smoking pot,,,,smoke-pot,wtr-dlx,wikidata-synth
+storage bag,,,,store-bag,drn-dww,wikidata-synth
+storage jar,,,,store-jar,drn-bkc,wikidata-synth
+temple tank,,,,temple-fluid-vessel,bhf-ndb-sbf,wikidata-synth
+tobacco jar,,,,tobacco-jar,thd-bkc,wikidata-synth
+tobacco pot,,,,tobacco-pot,thd-dlx,wikidata-synth
+toilet tank,,,,toilet-fluid-vessel,bfb-ndb-sbf,wikidata-synth
+triple vase,,,,three-flower-jar,mdb-xss-bkc,wikidata-synth
+violin case,,,,violin-case,btc-zms,wikidata-synth
+votive tank,,,,pray-fluid-vessel,knk-ndb-sbf,wikidata-synth
+water glass,,,,water-drink-cup,szc-cfc-bkz,wikidata-synth
+zinc coffin,,,,zinc-death-box,swx-zmx-dwt,wikidata-synth
+aluminum can,,,,metal-can_container,sxm-bnc,wikidata-synth
+archival box,,,,record-box,mtc-dwt,wikidata-synth
+ball amphora,,,,ball-clay-jar,dlk-srd-bkc,wikidata-synth
+beverage urn,,,,drink-tall-jar,cfc-nwh-bkc,wikidata-synth
+bread basket,,,,bread-basket,cvd-bkn,wikidata-synth
+burial chest,,,,grave-chest_box,zrc-bdn,wikidata-synth
+car roof box,,,,car-roof-box,dll-bhd-dwt,wikidata-synth
+ceramic bowl,,,,ceramic-bowl,lxc-bkk,wikidata-synth
+ceramic vase,,,,ceramic-flower-jar,lxc-xss-bkc,wikidata-synth
+clips holder,,,,clip-holder,bxn-mtl,wikidata-synth
+coffee glass,,,,coffee-drink-cup,cvl-cfc-bkz,wikidata-synth
+cosmetic box,,,,beauty-box,vzv-dwt,wikidata-synth
+cosmetic jar,,,,beauty-jar,vzv-bkc,wikidata-synth
+document box,,,,document-box,tvk-dwt,wikidata-synth
+dough basket,,,,dough-basket,czm-bkn,wikidata-synth
+drink bottle,,,,drink-bottle,cfc-bkt,wikidata-synth
+envelope bag,,,,envelope-bag,tnx-dww,wikidata-synth
+fire cistern,,,,fire-water-vessel,zmf-szc-sbf,wikidata-synth
+handled bowl,,,,handle-bowl,dlz-bkk,wikidata-synth
+hanging bowl,,,,hang-bowl,hrw-bkk,wikidata-synth
+incense bowl,,,,scent-bowl,hzm-bkk,wikidata-synth
+incense vase,,,,scent-flower-jar,hzm-xss-bkc,wikidata-synth
+load carrier,,,,load-carry-holder,dld-kzk-mtl,wikidata-synth
+match holder,,,,match-holder,dlf-mtl,wikidata-synth
+memorial urn,,,,memory-tall-jar,hcz-nwh-bkc,wikidata-synth
+neck amphora,,,,neck-clay-jar,svs-srd-bkc,wikidata-synth
+oak-leaf jar,,,,oak-leaf-jar,xfw-xsf-bkc,wikidata-synth
+ointment jar,,,,ointment-jar,bwb-bkc,wikidata-synth
+oval carrier,,,,oval-carry-holder,dsv-kzk-mtl,wikidata-synth
+packing case,,,,pack-case,lbb-zms,wikidata-synth
+paper wallet,,,,paper-money-bag,szr-cml-dww,wikidata-synth
+pinch bottle,,,,pinch-bottle,vkw-bkt,wikidata-synth
+plastic vase,,,,plastic-flower-jar,slr-xss-bkc,wikidata-synth
+rounded bowl,,,,round-bowl,ndf-bkk,wikidata-synth
+serving tray,,,,serve-flat-plate,kld-nbd-drc,wikidata-synth
+spill holder,,,,spill-holder,srn-mtl,wikidata-synth
+spray bottle,,,,spray-bottle,sxw-bkt,wikidata-synth
+storage tank,,,,store-fluid-vessel,drn-ndb-sbf,wikidata-synth
+tobacco case,,,,tobacco-case,thd-zms,wikidata-synth
+transit case,,,,transit-case,tht-zms,wikidata-synth
+volcano bowl,,,,volcano-bowl,xwc-bkk,wikidata-synth
+wash pitcher,,,,wash-pour-jug,hmm-csh-bch,wikidata-synth
+water barrel,,,,water-barrel,szc-bnh,wikidata-synth
+witch bottle,,,,witch-bottle,vdn-bkt,wikidata-synth
+writing case,,,,write-case,lfb-zms,wikidata-synth
+arm reliquary,,,,arm-sacred-box,sbn-nch-dwt,wikidata-synth
+belly amphora,,,,belly-clay-jar,skd-srd-bkc,wikidata-synth
+carrying case,,,,carry-case,kzk-zms,wikidata-synth
+cheese basket,,,,cheese-basket,cxb-bkn,wikidata-synth
+chocolate box,,,,chocolate-box,cxt-dwt,wikidata-synth
+chocolate cup,,,,chocolate-cup,cxt-bkz,wikidata-synth
+communal bowl,,,,group-bowl,lcf-bkk,wikidata-synth
+cosmetic bowl,,,,beauty-bowl,vzv-bkk,wikidata-synth
+cosmetic dish,,,,beauty-dish,vzv-dlv,wikidata-synth
+document tube,,,,document-tube,tvk-dls,wikidata-synth
+dog waste bag,,,,dog-waste-bag,fbb-mks-dww,wikidata-synth
+drinking bowl,,,,drink-bowl,cfc-bkk,wikidata-synth
+flower basket,,,,flower-basket,xss-bkn,wikidata-synth
+multiple bowl,,,,multiple-bowl,dhz-bkk,wikidata-synth
+pressure tube,,,,press-tube,vbx-dls,wikidata-synth
+rescue basket,,,,save-basket,krl-bkn,wikidata-synth
+rice wine cup,,,,rice-wine-cup,cck-czz-bkz,wikidata-synth
+sewing basket,,,,sew-basket,lkf-bkn,wikidata-synth
+tobacco flask,,,,tobacco-narrow-bottle,thd-nxx-bkt,wikidata-synth
+wooden coffin,,,,wood-death-box,sxx-zmx-dwt,wikidata-synth
+alpine cistern,,,,mountain-water-vessel,xln-szc-sbf,wikidata-synth
+archive carton,,,,archive-paper-box,brz-szr-dwt,wikidata-synth
+baptismal bowl,,,,ritual-bowl,lch-bkk,wikidata-synth
+bottle capsule,,,,bottle-seal-shell,bkt-bhk-drm,wikidata-synth
+ceramic bottle,,,,ceramic-bottle,lxc-bkt,wikidata-synth
+ceramic coffin,,,,ceramic-death-box,lxc-zmx-dwt,wikidata-synth
+clothes basket,,,,garment-basket,bfl-bkn,wikidata-synth
+cosmetic flask,,,,beauty-narrow-bottle,vzv-nxx-bkt,wikidata-synth
+cup and saucer,,,,cup-small-plate,bkz-nnz-drc,wikidata-synth
+drinking glass,,,,drink-cup,cfc-bkz,wikidata-synth
+hanging basket,,,,hang-basket,hrw-bkn,wikidata-synth
+head reliquary,,,,head-sacred-box,sdz-nch-dwt,wikidata-synth
+herring barrel,,,,herring-barrel,cxc-bnh,wikidata-synth
+holy water pot,,,,holy-water-pot,ntb-szc-dlx,wikidata-synth
+incense holder,,,,scent-holder,hzm-mtl,wikidata-synth
+rounded beaker,,,,round-science-cup,ndf-hfh-bkz,wikidata-synth
+tobacco basket,,,,tobacco-basket,thd-bkn,wikidata-synth
+tobacco holder,,,,tobacco-holder,thd-mtl,wikidata-synth
+wine dispenser,,,,wine-give-holder,czz-mzl-mtl,wikidata-synth
+concrete bucket,,,,concrete-bucket,dms-bks,wikidata-synth
+cosmetic holder,,,,beauty-holder,vzv-mtl,wikidata-synth
+cylindrical jar,,,,cylinder-jar,wsh-bkc,wikidata-synth
+cylindrical jug,,,,cylinder-jug,wsh-bch,wikidata-synth
+cylindrical mug,,,,cylinder-mug,wsh-bwn,wikidata-synth
+fixed roof tank,,,,firm-roof-fluid-vessel,ndv-bhd-ndb-sbf,wikidata-synth
+flare dispenser,,,,flare-give-holder,whw-mzl-mtl,wikidata-synth
+flip-top bottle,,,,flip-top-bottle,cfd-zcz-bkt,wikidata-synth
+heart-reliquary,,,,heart-sacred-box,mkb-nch-dwt,wikidata-synth
+holy water vase,,,,holy-water-flower-jar,ntb-szc-xss-bkc,wikidata-synth
+media dispenser,,,,media-give-holder,lrb-mzl-mtl,wikidata-synth
+music stand bag,,,,music-stand-bag,tzb-dwc-dww,wikidata-synth
+paper packaging,,,,paper-wrap-cover,szr-bnt-mkt,wikidata-synth
+pear shaped jug,,,,pear-jug,xvm-bch,wikidata-synth
+red wine bottle,,,,red-wine-bottle,ndx-czz-bkt,wikidata-synth
+spice container,,,,spice-vessel,fdt-sbf,wikidata-synth
+square milk jug,,,,square-milk-jug,nwn-cvh-bch,wikidata-synth
+tea storage bag,,,,tea-store-bag,czf-drn-dww,wikidata-synth
+travel suitcase,,,,travel-box,kvx-dwt,wikidata-synth
+udder dispenser,,,,udder-give-holder,ssw-mzl-mtl,wikidata-synth
+documents holder,,,,document-holder,tvk-mtl,wikidata-synth
+drinks packaging,,,,drink-wrap-cover,cfc-bnt-mkt,wikidata-synth
+flat cooking pot,,,,flat-cook-pot,nbd-fxd-dlx,wikidata-synth
+ice storage tank,,,,ice-store-fluid-vessel,slk-drn-ndb-sbf,wikidata-synth
+leather suitcase,,,,leather-travel-box,srx-kvx-dwt,wikidata-synth
+self-heating can,,,,self-heat-can_container,mms-wdl-bnc,wikidata-synth
+sharps container,,,,sharp-vessel,nfc-sbf,wikidata-synth
+tablet reliquary,,,,tablet-sacred-box,blw-nch-dwt,wikidata-synth
+wooden container,,,,wood-vessel,sxx-sbf,wikidata-synth
+barrel shaped jug,,,,barrel-jug,bnh-bch,wikidata-synth
+barrel-shaped mug,,,,barrel-mug,bnh-bwn,wikidata-synth
+biodegradable urn,,,,rot-tall-jar,vhn-nwh-bkc,wikidata-synth
+cast-iron skillet,,,,cast-iron-fry-pan,zhr-slh-hnv-bvf,wikidata-synth
+cereals container,,,,cereal-vessel,lxw-sbf,wikidata-synth
+hollow log coffin,,,,hollow-log-death-box,nfn-swr-zmx-dwt,wikidata-synth
+holy water bottle,,,,holy-water-bottle,ntb-szc-bkt,wikidata-synth
+measuring pitcher,,,,measure-pour-jug,mtv-csh-bch,wikidata-synth
+multi-handled jar,,,,many-handle-jar,xbs-dlz-bkc,wikidata-synth
+rock crystal vase,,,,rock-crystal-flower-jar,xcz-sln-xss-bkc,wikidata-synth
+spirit level vial,,,,spirit-level-small-bottle,fzx-nmz-nnz-bkt,wikidata-synth
+storage container,,,,store-vessel,drn-sbf,wikidata-synth
+table salt shaker,,,,table-salt-shake-jar,zsw-sxf-sxn-bkc,wikidata-synth
+water board glass,,,,water-board_plank-drink-cup,szc-bzz-cfc-bkz,wikidata-synth
+basket-handled jar,,,,basket-handle-jar,bkn-dlz-bkc,wikidata-synth
+bike transport bag,,,,wheel-carry-bag,bmm-kzk-dww,wikidata-synth
+cosmetic packaging,,,,beauty-wrap-cover,vzv-bnt-mkt,wikidata-synth
+document container,,,,document-vessel,tvk-sbf,wikidata-synth
+double-handled jar,,,,two-handle-jar,mdd-dlz-bkc,wikidata-synth
+ice cube container,,,,ice-cube-vessel,slk-whx-sbf,wikidata-synth
+medicine container,,,,medicine-vessel,hxn-sbf,wikidata-synth
+multi-handled bowl,,,,many-handle-bowl,xbs-dlz-bkk,wikidata-synth
+records center box,,,,record-center-box,mtc-zwm-dwt,wikidata-synth
+single-handled jar,,,,single-handle-jar,dzf-dlz-bkc,wikidata-synth
+toilet bottle case,,,,toilet-bottle-case,bfb-bkt-zms,wikidata-synth
+basket-handled bowl,,,,basket-handle-bowl,bkn-dlz-bkk,wikidata-synth
+body-part reliquary,,,,body-part-sacred-box,sdh-mkm-nch-dwt,wikidata-synth
+double-handled bowl,,,,two-handle-bowl,mdd-dlz-bkk,wikidata-synth
+hiking baby carrier,,,,walk-baby-carry-holder,kvz-fxs-kzk-mtl,wikidata-synth
+museum display case,,,,museum-display-case,ttn-tvm-zms,wikidata-synth
+retail display case,,,,shop-display-case,bmr-tvm-zms,wikidata-synth
+single-handled bowl,,,,single-handle-bowl,dzf-dlz-bkk,wikidata-synth
+transport container,,,,carry-vessel,kzk-sbf,wikidata-synth
+cylindrical cauldron,,,,cylinder-iron-pot,wsh-slh-dlx,wikidata-synth
+plastic milk container,,,,plastic-milk-vessel,slr-cvh-sbf,wikidata-synth
+underground water tank,,,,earth-water-fluid-vessel,xcc-szc-ndb-sbf,wikidata-synth
+dog waste bag dispenser,,,,dog-waste-give-holder,fbb-mks-mzl-mtl,wikidata-synth
+metal storage container,,,,metal-store-vessel,sxm-drn-sbf,wikidata-synth
+miniature liquor bottle,,,,tiny-liquor-bottle,nwv-cxr-bkt,wikidata-synth
+automatic pet water dish,,,,machine-pet-water-dish,dlb-fhr-szc-dlv,wikidata-synth
+secure storage container,,,,secure-store-vessel,dvl-drn-sbf,wikidata-synth
+automatic waste container,,,,machine-waste-vessel,dlb-mks-sbf,wikidata-synth
+ceremonial fire container,,,,ritual-fire-vessel,lch-zmf-sbf,wikidata-synth
+chest-shaped stone coffin,,,,chest_box-stone-death-box,bdn-szl-zmx-dwt,wikidata-synth
+underground waste container,,,,earth-waste-vessel,xcc-mks-sbf,wikidata-synth
+spent nuclear fuel shipping cask,,,,spend-atom-wine-barrel,wlt-scd-czz-bnh,wikidata-synth
+split-bamboo-shaped stone coffin,,,,split-bamboo-death-box,kxz-xfm-zmx-dwt,wikidata-synth
+scientific and industrial container,,,,science-industry-vessel,hfh-zvc-sbf,wikidata-synth

@@ -1,0 +1,1007 @@
+name,chinese,russian,arabic,expression,code,source
+doctor,医生,,,doctor,fxm,curated
+nurse,护理人员,медсестра,ممرض,nurse,vmw,curated
+judge,法官,,,judge,fxt,curated
+priest,祭司,,,priest,fln,curated
+soldier,士兵,,,soldier,fck,curated
+guard,卫兵,,,guard,fxf,curated
+pilot,飞行员,,,pilot,flm,curated
+captain,船长,,,captain,fws,curated
+cook,厨师,,,cook,fxd,curated
+author,作者,автор,مؤلف,author,fcs,curated
+spy,间谍,,,spy,vnl,curated
+slave,奴隶,,,slave,flh,curated
+clerk,文員,делопроизводитель,موظف كتابي,clerk,frt,curated
+boss,老板,,,boss,fcx,curated
+chief,首领,,,chief,nhf,curated
+guide,向导,поводырь,,guide,fzl,curated
+expert,专家,эксперт,خبير,expert,nmw,curated
+scholar,学者,эрудит,باحث علمي,scholar,fcr,curated
+student,学生,ученик,طالب,student,fcz,curated
+butcher,屠夫,,,butcher,frn,curated
+tutor,导师,,,tutor,flz,curated
+elder,长老,,,elder,vmn,curated
+minister,部长,,,minister,fwl,curated
+steward,膳务总管,трухзесс,,steward,flv,curated
+delegate,代表,,,delegate,frc,curated
+teacher,教师,учитель,مدرس,teach-agent,tfk-mbr,curated
+lawyer,律师,,,law-defend-agent,msl-ktk-mbr,curated
+king,国王,,,male-rule-agent,mhz-mfb-mbr,curated
+queen,女王,,,female-rule-agent,mhx-mfb-mbr,curated
+prince,王子,,,young-crown-heir,mhv-bdb-vmf,curated
+monk,僧侣,,,vow-temple-person,twt-bhf-lcs,curated
+sailor,運動水手,яхтсмен,بحار,ship-sail-agent,drs-bzm-mbr,curated
+farmer,农民,фермер,فلاح,farm-crop-agent,drz-xvh-mbr,curated
+hunter,猎人,охотник,صياد,wild-hunt-agent,nhr-zhx-mbr,curated
+fisher,渔夫,рыбак,صياد سمك,fish-catch-agent,fbt-vzs-mbr,curated
+chef,主厨,,,chief-cook,nhf-fxd,curated
+baker,面包师,,,bread-bake-agent,cvd-wch-mbr,curated
+tailor,裁缝,,,cloth-sew-agent,dwb-lkf-mbr,curated
+barber,理发师,цирюльник,حلاق,hair-cut-agent,sds-kvd-mbr,curated
+artist,艺术家,деятель искусств,فنان,art-create-agent,msv-lft-mbr,curated
+poet,诗人,поэт,شاعر,verse-write-agent,tls-lfb-mbr,curated
+singer,歌手,,,voice-sing-agent,vzn-lfh-mbr,curated
+dancer,舞者,танцор,راقص,dance-perform-agent,tcs-lfs-mbr,curated
+actor,演员,актёр,ممثل,stage_theater-person,btk-lcs,curated
+clown,小丑,,,amuse-fool-person,wzn-fcm-lcs,curated
+thief,小偷,вор,سارق,steal-agent,cds-mbr,curated
+servant,傭人,слуга,,house-serve-agent,dwv-kld-mbr,curated
+merchant,商人,,,goods-trade-agent,lrd-msc-mbr,curated
+leader,领袖,лидер,قائد,lead-agent,vvc-mbr,curated
+coach,教练,тренер,مدرب رياضي,sport-train_teach-agent,hmv-klw-mbr,curated
+worker,工人,,,labor-work-agent,zfr-kfc-mbr,curated
+maker,制造者,,,craft-make-agent,kzh-mzz-mbr,curated
+builder,建筑工人,,,house-build-agent,dwv-vvw-mbr,curated
+driver,司机,водитель,سائق,vehicle-drive-agent,dwx-kzc-mbr,curated
+rider,骑手,,,horse-ride-agent,fkz-kxk-mbr,curated
+blacksmith,铁匠,,,iron-forge-agent,slh-tdd-mbr,curated
+goldsmith,金匠,,,gold-forge-agent,slt-tdd-mbr,curated
+silversmith,银匠,,,silver-forge-agent,fmn-tdd-mbr,curated
+carpenter,木匠,,,wood-build-agent,sxx-vvw-mbr,curated
+mason,石匠,,,stone-brick-build-agent,szl-bzc-vvw-mbr,curated
+potter,陶工,,,clay-pot-agent,srd-dlx-mbr,curated
+weaver,织布工,,,loom-cloth-agent,bcw-dwb-mbr,curated
+spinner,纺纱工,,,thread-spin-agent,dln-zbh-mbr,curated
+dyer,染工,красильщик,صباغ,cloth-dye-agent,dwb-srt-mbr,curated
+tanner,制革工,,,hide_skin-leather-agent,srz-srx-mbr,curated
+cobbler,鞋匠,сапожник,إسكافي,shoe-repair-agent,bld-hhd-mbr,curated
+brewer,酿酒师,пивовар,,beer-ferment-agent,czl-lzz-mbr,curated
+miller,磨坊主,мельник,طحّان,grain-grind-agent,xcw-vms-mbr,curated
+miner,矿工,,,mine-ore-agent,bcr-srl-mbr,curated
+logger,伐木工,,,forest-timber-cut-agent,zfc-fdz-kvd-mbr,curated
+shepherd,牧羊人,,,sheep-herd-agent,fsb-zvx-mbr,curated
+herder,牧人,пастух,راع,animal-herd-agent,fdl-zvx-mbr,curated
+beekeeper,养蜂人,,,bee-hive-agent,fhb-zxt-mbr,curated
+gardener,园丁,садовник,بستاني,garden-plant-agent,xmd-dwf-mbr,curated
+forester,林务员,,,forest-care-agent,zfc-kvb-mbr,curated
+architect,建筑师,архитектор,معمار,structure-design-agent,dlt-kzs-mbr,curated
+engineer,工程师,,,machine-design-agent,dlb-kzs-mbr,curated
+mechanic,机械师,,,machine-repair-agent,dlb-hhd-mbr,curated
+plumber,水管工,сантехник,سباك,water-pipe-repair-agent,szc-drh-hhd-mbr,curated
+electrician,电工,электромонтёр,عامل كهربائي,electric-wire-agent,lxl-bhx-mbr,curated
+welder,焊工,сварщик,لحام,metal-weld-agent,sxm-hsc-mbr,curated
+machinist,机械加工工,,,metal-cut-machine-agent,sxm-kvd-dlb-mbr,curated
+printer,印刷工,,,type-print-agent,hfn-tfv-mbr,curated
+bookbinder,装订工,,,book-bind-agent,tsb-hvh-mbr,curated
+watchmaker,制表师,,,watch_clock-make-agent,btw-mzz-mbr,curated
+jeweler,珠宝商,,,gem-jewel-agent,bxr-tbn-mbr,curated
+glassblower,玻璃吹制工,,,melt-glass-blow-agent,lxn-sxv-krs-mbr,curated
+sculptor,雕塑家,,,stone-carve-agent,szl-lkz-mbr,curated
+painter,画家,художник,رسام,color-paint-agent,nmt-bkr-mbr,curated
+composer,作曲家,композитор,ملحن,music-compose-agent,tzb-wrt-mbr,curated
+conductor,指挥家,,,music-band-lead-agent,tzb-zhv-vvc-mbr,curated
+musician,音乐家,музыкант,موسيقي,music-perform-agent,tzb-lfs-mbr,curated
+photographer,摄影师,фотограф,مصور,camera-image-agent,bmh-mvn-mbr,curated
+journalist,新闻工作者,журналист,صحفي,press_news-report-agent,tzf-tln-mbr,curated
+editor,编辑,редактор текста,محرر,text-edit-agent,tfh-wcw-mbr,curated
+librarian,图书馆员,библиотекарь,أمين مكتبة,book-collection-agent,tsb-msk-mbr,curated
+historian,历史学家,,,history-study-scholar,wmc-msn-fcr,curated
+philosopher,哲学家,философ,فيلسوف,wise-think-scholar,ntr-hfb-fcr,curated
+mathematician,数学家,математик,رياضياتي,math-study-scholar,sms-msn-fcr,curated
+physicist,物理学家,,,force-matter-scholar,mhh-hfw-fcr,curated
+chemist,化学家,,,molecule-substance-scholar,src-lcx-fcr,curated
+biologist,生物学家,,,life-organism-scholar,vdd-lcw-fcr,curated
+botanist,植物学家,,,plant-study-scholar,dwf-msn-fcr,curated
+zoologist,动物学家,,,animal-study-scholar,fdl-msn-fcr,curated
+geologist,地质学家,,,earth-rock-scholar,xcc-xcz-fcr,curated
+astronomer,天文学家,,,star-sky-scholar,xcr-xrt-fcr,curated
+surgeon,外科医生,,,surgery-cut-doctor,hzz-kvd-fxm,curated
+dentist,牙医,,,tooth-doctor,shv-fxm,curated
+pharmacist,药剂师,,,medicine-drug-agent,hxn-drd-mbr,curated
+midwife,接生员,акушер,قابلة,birth-help-nurse,wmm-kvm-vmw,curated
+veterinarian,兽医,,,animal-heal-doctor,fdl-wxh-fxm,curated
+psychologist,心理学家,,,mind-study-scholar,mmz-msn-fcr,curated
+diplomat,外交官,,,diplomatic-treaty-agent,lcn-txb-mbr,curated
+ambassador,大使,,,foreign-nation-delegate,dtm-zfb-frc,curated
+senator,参议员,сенатор,عضو مجلس الشيوخ,law-council-member,msl-zxn-fxn,curated
+mayor,市长,,,city-govern-chief,zwb-wvx-nhf,curated
+governor,州长,,,region-govern-chief,zrh-wvx-nhf,curated
+sheriff,警长,,,local-law-guard,nxk-msl-fxf,curated
+detective,侦探,,,crime-search-agent,kzx-kxn-mbr,curated
+bailiff,法警,,,court-order-guard,zvh-tsn-fxf,curated
+notary,公证员,,,formal-deed-witness,mfc-tvc-flc,curated
+accountant,会计师,,,money-record-agent,cml-mtc-mbr,curated
+auditor,审计师,аудитор,مدقق,money-audit-agent,cml-cbx-mbr,curated
+banker,银行家,банкир,مصرفي,bank-money-agent,xlt-cml-mbr,curated
+broker,经纪人,,,trade-deal-agent,msc-kvr-mbr,curated
+insurer,保险商,,,risk-cover-agent,mfk-mkt-mbr,curated
+auctioneer,拍卖师,,,bid-sell-agent,kbm-kzf-mbr,curated
+courier,速递,курьер,خدمات البريد السريع,fast-message-carry-agent,nnm-tst-kzk-mbr,curated
+porter,搬运工,носильщик,عتال,load-carry-agent,dld-kzk-mbr,curated
+waiter,服务员,,,meal-table-serve-agent,cfw-zsw-kld-mbr,curated
+bartender,调酒师,,,drink-mix-serve-agent,cfc-cfl-kld-mbr,curated
+housekeeper,家政员,,,house-clean-care-agent,dwv-nnt-kvb-mbr,curated
+janitor,物業管理員,управдом,,hall-clean-agent,bsk-nnt-mbr,curated
+firefighter,消防员,пожарный,رجل إطفاء,fire-extinguish-agent,zmf-lhb-mbr,curated
+lifeguard,救生员,,,water-swim-guard,szc-hsd-fxf,curated
+paramedic,急救员,,,crisis-health-agent,znt-vdf-mbr,curated
+astronaut,宇航员,космонавт,رائد فضاء,space-ship-pilot,lcv-drs-flm,curated
+referee,裁判,,,match_game-rule-judge,znf-mfb-fxt,curated
+umpire,主审裁判,,,play-score-judge,krt-snf-fxt,curated
+acrobat,杂技演员,,,agile-flip-perform-agent,nkm-cfd-lfs-mbr,curated
+magician,魔法师,колдун,ساحر,magic-trick-perform-agent,nth-kxb-lfs-mbr,curated
+advertising person,廣告商,специалист по рекламе,صانع إعلانات,promote-person,wvw-lcs,wikidata-synth
+agricultural engineer,农业工程师,сельскохозяйственный инженер,مهندس زراعي,farm-machine-design-agent,drz-dlb-kzs-mbr,wikidata-synth
+agricultural worker,农业工人,работник сельского хозяйства,عامل زراعي,farm-work-agent,drz-kfc-mbr,wikidata-synth
+air pirate,空贼,воздушный пират,قرصان جوي,air-rob-agent,szw-cbk-mbr,wikidata-synth
+air traffic controller,航空管制員,авиадиспетчер,مراقب حركة جوية,air-traffic-control-agent,szw-zcm-vzm-mbr,wikidata-synth
+amateur radio operator,业余无线电操作员,радиолюбитель,مشغل راديو الهواة,free-radio-operate-agent,mzk-lck-wzw-mbr,wikidata-synth
+amateur wrestler,业余摔跤手,борец,مصارع رياضي,free-grip-fight-athlete,mzk-kxf-kvk-fwk,wikidata-synth
+analytical chemist,分析化学家,химик-аналитик,كيميائي تحليلي,analyze-molecule-scholar,hlk-src-fcr,wikidata-synth
+angel investor,天使投资者,бизнес-ангел,مستثمر ملاك,angel-invest-agent,flr-ctt-mbr,wikidata-synth
+animal breeder,饲养员,селекционер,مربي حيوانات,animal-breed-agent,fdl-zfh-mbr,wikidata-synth
+applied mathematician,应用数学家,прикладной математик,عالم رياضيات تطبيقية,use-math-scholar,kfl-sms-fcr,wikidata-synth
+art collector,艺术收藏家,коллекционер произведений искусства,جامع تحف,art-collection-agent,msv-msk-mbr,wikidata-synth
+art director,藝術監督,арт-директор,مخرج فني,art-direct-chief,msv-nzd-nhf,wikidata-synth
+art educator,艺术教育家,преподаватель искусств,مدرس فن,art-educate-agent,msv-wvm-mbr,wikidata-synth
+art historian,美术史学家,историк искусства,مؤرخ الفن,art-history-scholar,msv-wmc-fcr,wikidata-synth
+art model,艺术模型,натурщик,عارض فني,art-pose-person,msv-vwx-lcs,wikidata-synth
+artistic gymnast,竞技体操运动员,спортивный гимнаст,لاعب جمباز فني,art-flip-bar-athlete,msv-cfd-bmk-fwk,wikidata-synth
+bank manager,银行经理,управляющий банком,مدير بنك,bank-manage-agent,xlt-wfv-mbr,wikidata-synth
+belly dancer,肚皮舞者,танцовщица живота,راقصة شرقية,belly-dance-agent,skd-tcs-mbr,wikidata-synth
+business analyst,业务分析师,бизнес-аналитик,محلل الأعمال,trade-analyze-agent,msc-hlk-mbr,wikidata-synth
+business executive,商业主管,исполнительный директор,مسير أعمال,trade-manage-chief,msc-wfv-nhf,wikidata-synth
+chess composer,國際象棋排局家,шахматный композитор,مؤلف مسائل شطرنج,chess-compose-agent,bdm-wrt-mbr,wikidata-synth
+chief engineer,总工程师,главный инженер,رئيس مهندسين,chief-machine-design-agent,nhf-dlb-kzs-mbr,wikidata-synth
+chief marketing officer,行銷長,директор по маркетингу,مدير تسويق,chief-market-office-agent,nhf-hdn-msf-mbr,wikidata-synth
+chief of police,警察局局長,шеф полиции,رئيس الشرطة,police-chief,zxz-nhf,wikidata-synth
+child actor,童星,ребёнок-актёр,ممثل طفل,child-stage_theater-agent,fzc-btk-mbr,wikidata-synth
+child soldier,童兵,ребёнок-солдат,طفل جندي,child-soldier,fzc-fck,wikidata-synth
+classical composer,古典音乐作曲家,композитор классической музыки,ملحن كلاسيكي,formal-compose-agent,mfc-wrt-mbr,wikidata-synth
+classical scholar,古典学学者,классицист,باحث في تاريخ العصور الكلاسيكية,formal-scholar,mfc-fcr,wikidata-synth
+climate activist,气候行动家,климатический активист,ناشط مناخي,climate-cause-act-agent,vkt-mtw-mbm-mbr,wikidata-synth
+competitive player,竞技选手,игрок,لاعب منافسة,compete-play-agent,lln-krt-mbr,wikidata-synth
+computer engineer,计算机工程师,компьютерный инженер,مهندس حاسوب,compute-machine-design-agent,hll-dlb-kzs-mbr,wikidata-synth
+costume designer,剧装设计,художник по костюмам,مصمم أزياء,garment-design-agent,bfl-kzs-mbr,wikidata-synth
+costume historian,服装历史学家,историк костюма,مؤرخ أزياء,garment-history-scholar,bfl-wmc-fcr,wikidata-synth
+court clerk,法庭书记员,судебный писарь,سكرتير المحكمة,court-clerk,zvh-frt,wikidata-synth
+court reporter,法庭記錄員,секретарь судебного заседания,مدون محاضر المحكمة,court-report-agent,zvh-tln-mbr,wikidata-synth
+crime boss,犯罪头目,криминальный авторитет,رئيس عصابة إجرامية,crime-boss,kzx-fcx,wikidata-synth
+crime fiction writer,推理作家,писатель-криминалист,كاتب جريمة,crime-fiction-write-agent,kzx-kmn-lfb-mbr,wikidata-synth
+cultural critic,文化批评,культурный критик,ناقد ثقافي,culture-critic,zsn-frv,wikidata-synth
+cultural historian,文化史学家,историк культуры,مؤرخ ثقافي,culture-history-scholar,zsn-wmc-fcr,wikidata-synth
+dance teacher,舞蹈老师,мастер танца,مدرس الرقص,dance-teach-agent,tcs-tfk-mbr,wikidata-synth
+data analyst,数据分析师,аналитик данных,محلل بيانات,data-analyze-agent,zsd-hlk-mbr,wikidata-synth
+design engineer,設計工程師,инженер-конструктор,مهندس تصميم,design-machine-agent,kzs-dlb-mbr,wikidata-synth
+digital artist,數位藝術家,цифровой художник,فنان رقمي,digit-art-agent,lth-msv-mbr,wikidata-synth
+diplomatic courier,外交信使,дипломатический курьер,ساعي دبلوماسي,diplomatic-message-carry-agent,lcn-tst-kzk-mbr,wikidata-synth
+dog trainer,訓犬師,дрессировщик собак,مدرب كلاب,dog-train_teach-agent,fbb-klw-mbr,wikidata-synth
+education manager,教育管理岗,менеджер образования,مدير التعليم,educate-manage-agent,wvm-wfv-mbr,wikidata-synth
+emergency medical technician,緊急醫療技術員,Техник скорой помощи,فني الطوارئ الطبية,crisis-medicine-tech-agent,znt-hxn-zxr-mbr,wikidata-synth
+environmental health scientist,環境健康科學家,ученый в области гигиены окружающей среды,عالم صحة البيئة,nature-health-science-scholar,mkz-vdf-hfh-fcr,wikidata-synth
+event producer,活动制作人,организатор,منظم,event-produce-agent,mbd-czk-mbr,wikidata-synth
+factory worker,工厂员工,фабричный рабочий,عامل مصانع,factory-work-agent,bdk-kfc-mbr,wikidata-synth
+field officer,校官,старший офицер,ضابط,field-office-agent,zcr-msf-mbr,wikidata-synth
+film historian,电影史学家,историк кино,مؤرخ سينمائي,image-history-scholar,mvn-wmc-fcr,wikidata-synth
+financial adviser,金融咨询师,финансовый советник,مستشار مالي,money-advise-agent,cml-kdv-mbr,wikidata-synth
+flight engineer,飛航工程師,бортинженер,مهندس طيران,fly-machine-design-agent,ckb-dlb-kzs-mbr,wikidata-synth
+food critic,美食評論家,ресторанный критик,ناقد الطعام,food-critic,lcz-frv,wikidata-synth
+foreign agent,外国代理人,иностранный агент,وكيل أجنبي,foreign-agent,dtm-mbr,wikidata-synth
+founder of religion,教主,основатель религии,مؤسسة أديان,religion-cast-metal-agent,hxh-zhr-sxm-mbr,wikidata-synth
+furniture designer,家具设计师,дизайнер мебели,مصمم أثاث,furniture-design-agent,bxw-kzs-mbr,wikidata-synth
+general manager,总经理,генеральный менеджер,مدير عام,general-manage-agent,nzz-wfv-mbr,wikidata-synth
+government official,政府官员,правительственный чиновник,مسؤول حكومي,govern-official-agent,wvx-nff-mbr,wikidata-synth
+head teacher,校长,директор школы,مدير المدرسة,head-teach-agent,sdz-tfk-mbr,wikidata-synth
+high school student,高中生,учащийся старших классов,طالب المدرسة الثانوية,high-school-student,nnx-msx-fcz,wikidata-synth
+historian of ideas,思想史家,историк идей,مؤرخ أفكار,idea-history-scholar,hfk-wmc-fcr,wikidata-synth
+historian of religion,宗教史学家,историк религии,مؤرخ أديان,religion-history-scholar,hxh-wmc-fcr,wikidata-synth
+ice skater,溜冰者,катающийся на коньках,متزلج على الجليد,ice-glide-athlete,slk-twl-fwk,wikidata-synth
+in-home tutor,家庭教師,репетитор на дому,مدرس منزلي,home-tutor,mhc-flz,wikidata-synth
+industrial designer,工业设计师,промышленный дизайнер,مصمم صناعي,industry-design-agent,zvc-kzs-mbr,wikidata-synth
+information broker,信息代理人,информационный брокер,خدمات المعلومات,information-trade-proxy,tcz-msc-vnh,wikidata-synth
+insurance broker,保险中介,страховой брокер,سمسار تأمين,risk-trade-proxy,mfk-msc-vnh,wikidata-synth
+intelligence agent,情报人员,агент,عميل مخابرات,intelligence-agent,hxr-mbr,wikidata-synth
+jazz musician,爵士音乐家,джазмен,عازف جاز,rhythm-music-agent,tcd-tzb-mbr,wikidata-synth
+land owner,土地使用权,землевладелец,صاحب أرض,land-own-agent,cmw-xdf-mbr,wikidata-synth
+landscape painter,风景画家,пейзажист,رسام طبيعة,land-paint-agent,cmw-bkr-mbr,wikidata-synth
+large estate owner,大地主,помещик,صاحب أرض,large-property-own-agent,nhx-cdn-xdf-mbr,wikidata-synth
+lay judge,參審制,судебный заседатель,قاض غير مؤهل,lay-judge,kfr-fxt,wikidata-synth
+legal historian,法律史学家,историк права,مؤرخ قانوني,law-history-scholar,msl-wmc-fcr,wikidata-synth
+legal scholar,法律学者,учёный-правовед,عالم قانوني,law-scholar,msl-fcr,wikidata-synth
+marine biologist,海洋生物学家,морской биолог,عالم أحياء بحرية,sea-life-scholar,xcl-vdd-fcr,wikidata-synth
+martial artist,武术家,мастер боевых искусств,معلم فنون قتالية,battle-art-agent,kck-msv-mbr,wikidata-synth
+master builder,營造師,строитель,باني,master-build-agent,fcc-vvw-mbr,wikidata-synth
+medical specialist,医疗专家,физиолог-специалист,مختص طبي,medicine-special-expert,hxn-nfr-nmw,wikidata-synth
+middle school student,初中学生,ученик средней школы,طلاب المتوسطة,middle-school-student,zrw-msx-fcz,wikidata-synth
+military historian,军事史学家,военный историк,مؤرخ عسكري,military-history-scholar,lxr-wmc-fcr,wikidata-synth
+music executive,音樂執行人,музыкальный руководитель,مدير تنفيذي موسيقي,music-manage-chief,tzb-wfv-nhf,wikidata-synth
+music supervisor,音乐总监,музыкальный супервайзер,مشرف موسيقى,music-supervise-agent,tzb-wvt-mbr,wikidata-synth
+music teacher,音乐教师,учитель музыки,مدرس موسيقى,music-teach-agent,tzb-tfk-mbr,wikidata-synth
+network administrator,網絡管理員,администратор вычислительной сети,مسؤول الشبكة,network-administer-agent,bbt-wzm-mbr,wikidata-synth
+old master,古典繪畫大師,Старые мастера,السيد الكبير,old-master,dst-fcc,wikidata-synth
+opera singer,歌剧演唱家,оперный певец,مغني أوبرا,sing-agent,lfh-mbr,wikidata-synth
+opera vocal coach,声乐指导,вокальный педагог,مدرب صوتي,sing-voice-train_teach-guide,lfh-vzn-klw-fzl,wikidata-synth
+opinion leader,意见领袖,лидер мнения,قائد رأي,opinion-lead-agent,hvz-vvc-mbr,wikidata-synth
+party leader,政党领袖,лидер партии,زعيم حزب,party-lead-agent,zsc-vvc-mbr,wikidata-synth
+peace activist,反戰人士,антивоенный активист,ناشط سلام,peace-cause-act-agent,vbm-mtw-mbm-mbr,wikidata-synth
+personal care assistant,個人助理,помощник по личному уходу,مساعد الرعاية الشخصية,person-care-help-agent,lcs-kvb-kvm-mbr,wikidata-synth
+personal trainer,私人教练,личный тренер,مدرب شخصي,person-train_teach-agent,lcs-klw-mbr,wikidata-synth
+physical chemist,物理化学家,физико-химик,عالم الكيمياء الفيزيائية,body-molecule-scholar,sdh-src-fcr,wikidata-synth
+piano teacher,钢琴老师,учитель фортепиано,مدرس بيانو,key_music-teach-agent,kmr-tfk-mbr,wikidata-synth
+poker player,扑克玩家,игрок в покер,لاعب بوكر,bluff-play-agent,nrz-krt-mbr,wikidata-synth
+political activist,政治活动者,политический активист,ناشط سياسي,state_polity-cause-act-agent,zss-mtw-mbm-mbr,wikidata-synth
+political adviser,政治顾问,политический советник,مستشار سياسي,state_polity-advise-agent,zss-kdv-mbr,wikidata-synth
+political writer,政治作家,политический публицист,كاتب سياسي,state_polity-write-agent,zss-lfb-mbr,wikidata-synth
+portrait painter,人像画家,портретист,رسام بورتريه,face-paint-agent,sdf-bkr-mbr,wikidata-synth
+primary school teacher,小学教师,учитель начальной школы,معلم مدرسة ابتدائية,main-school-teach-agent,nfb-msx-tfk-mbr,wikidata-synth
+private investigator,私家侦探,частный детектив,محقق خاص,private-search-fact-agent,dfx-kxn-hfc-mbr,wikidata-synth
+project manager,项目经理,менеджер проектов,مدير مشاريع,project-manage-agent,hds-wfv-mbr,wikidata-synth
+radio journalist,电台记者,радиожурналист,صحفي إذاعي,radio-press_news-agent,lck-tzf-mbr,wikidata-synth
+real estate agent,地产代理,риелтор,سمسار عقارات,real-property-agent,nnh-cdn-mbr,wikidata-synth
+real estate developer,地产发展商,застройщик,مطور عقاري,real-property-develop-agent,nnh-cdn-lff-mbr,wikidata-synth
+research assistant,研究助理,младший научный сотрудник,مساعد باحث,research-help-agent,hht-kvm-mbr,wikidata-synth
+rock climber,攀岩者,скалолаз,متسلق صخور,rock-climb-athlete,xcz-xwr-fwk,wikidata-synth
+rock musician,摇滚音乐家,рок-музыкант,موسيقي روك,rock-music-agent,xcz-tzb-mbr,wikidata-synth
+school teacher,学校教师,школьный учитель,معلم مدرسي,school-teach-agent,msx-tfk-mbr,wikidata-synth
+service industry worker,服務業員工,работник сферы услуг,عامل في صناعة الخدمات,serve-industry-work-agent,kld-zvc-kfc-mbr,wikidata-synth
+sex worker,性工作者,секс-работник,عامل جنسي,sex-work-agent,kxh-kfc-mbr,wikidata-synth
+ship-owner,船东,судовладелец,مالك سفن,ship-own-agent,drs-xdf-mbr,wikidata-synth
+shop assistant,零售店员,продавец в магазине,مساعد متجر,shop-help-agent,bmr-kvm-mbr,wikidata-synth
+short story writer,短篇故事作家,новеллист,كاتب قصص قصيرة,short-story-write-agent,nfw-mvd-lfb-mbr,wikidata-synth
+social activist,社会活动人士,общественный активист,ناشط اجتماعي,society-cause-act-agent,msd-mtw-mbm-mbr,wikidata-synth
+social critic,時事評論員,социокритик,ناقد اجتماعي,society-critic,msd-frv,wikidata-synth
+social worker,社会工作者,социальный работник,عامل اجتماعي,society-work-agent,msd-kfc-mbr,wikidata-synth
+software developer,软件开发者,разработчик программного обеспечения,مطور برمجيات,program-develop-agent,hzf-lff-mbr,wikidata-synth
+software engineer,软件工程师,инженер по программному обеспечению,مهندس برمجيات,program-machine-design-agent,hzf-dlb-kzs-mbr,wikidata-synth
+space pirate,宇宙海盗,космический пират,قرصان الفضاء,space-rob-agent,lcv-cbk-mbr,wikidata-synth
+speed skater,速度滑冰运动员,конькобежец,متزلج سريع,speed-ice-glide-athlete,wmb-slk-twl-fwk,wikidata-synth
+sports executive,体育经营者,спортивный функционер,مسير رياضي,sport-manage-chief,hmv-wfv-nhf,wikidata-synth
+sports journalist,体育记者,спортивный журналист,كاتب رياضي,sport-press_news-agent,hmv-tzf-mbr,wikidata-synth
+sports official,体育官员,спортивный чиновник,مسؤول رياضي,sport-official-agent,hmv-nff-mbr,wikidata-synth
+squash player,壁球运动员,игрок в сквош,لاعب إسكواش,squash-play-agent,hhc-krt-mbr,wikidata-synth
+system administrator,系统管理员,системный администратор,مدير أنظمة,system-administer-agent,msh-wzm-mbr,wikidata-synth
+television journalist,电视台记者,тележурналист,صحفي تلفزيوني,screen-press_news-agent,bht-tzf-mbr,wikidata-synth
+textile worker,纺织工,работник лёгкой промышленности,عامل النسيج,cloth-work-agent,dwb-kfc-mbr,wikidata-synth
+theatre designer,劇場設計師,театральный дизайнер,مصمم مسرحي,stage_theater-design-agent,btk-kzs-mbr,wikidata-synth
+university student,大學生,студент,طالب جامعي,college-student,zzw-fcz,wikidata-synth
+university teacher,大学教师,преподаватель университета,مُدرِّس جامعي,college-teach-agent,zzw-tfk-mbr,wikidata-synth
+vehicle operator,载具营运者,водитель транспортного средства,مشغل مركبة,vehicle-operate-agent,dwx-wzw-mbr,wikidata-synth
+video game designer,电子游戏设计师,дизайнер компьютерных игр,مصمم ألعاب فيديو,image-game-design-agent,mvn-msr-kzs-mbr,wikidata-synth
+video game developer,電子遊戲開發者,разработчик компьютерных игр,مطور ألعاب فيديو,image-game-develop-agent,mvn-msr-lff-mbr,wikidata-synth
+video game writer,电子游戏编剧,сценарист компьютерных игр,كاتب ألعاب فيديو,image-game-write-agent,mvn-msr-lfb-mbr,wikidata-synth
+water carrier,運水工,водонос,سقاء,water-carry-agent,szc-kzk-mbr,wikidata-synth
+abstract game player,棋士,игрок в абстрактную игру,,abstract-game-play-agent,nwr-msr-krt-mbr,wikidata-synth
+account executive,业务企划,менеджер по работе с клиентами,,money-manage-chief,cml-wfv-nhf,wikidata-synth
+acting instructor,表演指导员,,مدرب تمثيل,perform-teach-agent,lfs-tfk-mbr,wikidata-synth
+administrative assistant,行政助理,,مساعد إداري,administer-help-agent,wzm-kvm-mbr,wikidata-synth
+amateur astronomer,业余天文学家,астроном-любитель,,free-star-scholar,mzk-xcr-fcr,wikidata-synth
+architectural photographer,建築攝影師,архитектурный фотограф,,structure-camera-agent,dlt-bmh-mbr,wikidata-synth
+bicycle courier,自行车寄送员,велокурьер,,wheel-message-carry-agent,bmm-tst-kzk-mbr,wikidata-synth
+board game player,桌遊玩家,игрок в настольную игру,,board-game-play-agent,zhs-msr-krt-mbr,wikidata-synth
+book smuggler,立陶宛書本走私,книгоноша,,book-smuggle-agent,tsb-ctx-mbr,wikidata-synth
+broadcast writer,節目企劃編劇,,مُعِد محتوى برنامج,broadcast-write-agent,tvs-lfb-mbr,wikidata-synth
+business teacher,商学教师,учитель бизнеса,,trade-teach-agent,msc-tfk-mbr,wikidata-synth
+card player,牌手,игрок в карты,,card-play-agent,bzl-krt-mbr,wikidata-synth
+chess person,西洋棋棋士,"человек, связанный с шахматами",,chess-person,bdm-lcs,wikidata-synth
+chief scientific officer,首席科学家,главный научный сотрудник,,chief-science-office-agent,nhf-hfh-msf-mbr,wikidata-synth
+city head,克列缅纳亚市长,городской голова,,city-head-agent,zwb-sdz-mbr,wikidata-synth
+classical singer,声乐家,классический певец,,formal-sing-agent,mfc-lfh-mbr,wikidata-synth
+computer operator,电脑操作员,,مشغل الحواسيب,compute-operate-agent,hll-wzw-mbr,wikidata-synth
+drill instructor,教育班長,,رقيب التدريب العسكري,drill-teach-agent,tnz-tfk-mbr,wikidata-synth
+election administrator,选举官员,,قاضي الانتخابات,elect-administer-agent,htf-wzm-mbr,wikidata-synth
+factory owner,制造商,фабрикант,,factory-own-agent,bdk-xdf-mbr,wikidata-synth
+go-go dancer,Go-go dancers,танцор гоу-гоу,,go-dance-agent,ctr-tcs-mbr,wikidata-synth
+hip hop producer,嘻哈生產,битмейкер,,hip-hop-produce-agent,sfr-hnx-czk-mbr,wikidata-synth
+human rights lawyer,人权律师,адвокат по правам человека,,human-right-law-agent,lxv-mfm-msl-mbr,wikidata-synth
+information manager,信息管理员,,مدير المعلومات,information-manage-agent,tcz-wfv-mbr,wikidata-synth
+jazz singer,爵士歌手,джазовый певец,,rhythm-sing-agent,tcd-lfh-mbr,wikidata-synth
+lead vocalist,台前人物,фронтмен,,lead-voice-agent,vvc-vzn-mbr,wikidata-synth
+light novelist,輕小說作家,автор ранобэ,,light-story-author,nmm-mvd-fcs,wikidata-synth
+medical student,医学生,студент-медик,,medicine-student,hxn-fcz,wikidata-synth
+nurse scientist,护理学家,медсестра-учёный,,nurse-science-scholar,vmw-hfh-fcr,wikidata-synth
+nursing manager,護理管理,,علم إدارة التمريض,nurse-manage-agent,vmw-wfv-mbr,wikidata-synth
+passenger vehicle operator,旅客载具承运人,,مشغل مركبة الركاب,passenger-vehicle-operate-agent,vnm-dwx-wzw-mbr,wikidata-synth
+pharmaceutical chemist,药物化学家,медицинский химик,,drug-molecule-scholar,drd-src-fcr,wikidata-synth
+pharmaceutical scientist,药学家,фармаколог-исследователь,,drug-science-scholar,drd-hfh-fcr,wikidata-synth
+plant breeder,植物育种家,селекционер,,plant-breed-agent,dwf-zfh-mbr,wikidata-synth
+pole dancer,钢管舞者,танцовщик на шесте,,pole-dance-agent,bmw-tcs-mbr,wikidata-synth
+political boss,政治首領,политический босс,,state_polity-boss,zss-fcx,wikidata-synth
+prompt engineer,提示工程师,оперативный инженер,,prompt-machine-design-agent,ncb-dlb-kzs-mbr,wikidata-synth
+rebel leader,叛乱领袖,лидер восстания,,rebel-lead-agent,vnf-vvc-mbr,wikidata-synth
+road manager,地勤經理,тур-менеджер,,road-manage-agent,dlc-wfv-mbr,wikidata-synth
+rock singer,摇滚歌手,рок-певец,,rock-sing-agent,xcz-lfh-mbr,wikidata-synth
+section chief,科室主管,начальник отдела,,section-chief,lrf-nhf,wikidata-synth
+senior advisor,資政,старший советник,,elder-advise-agent,vmn-kdv-mbr,wikidata-synth
+television composer,电视作曲家,телекомпозитор,,screen-compose-agent,bht-wrt-mbr,wikidata-synth
+temporary worker,臨時工,временный работник,,temporary-work-agent,nws-kfc-mbr,wikidata-synth
+travel journalist,旅遊記者,трэвел-журналист,,travel-press_news-agent,kvx-tzf-mbr,wikidata-synth
+treasure hunter,宝藏猎人,охотник за сокровищами,,treasure-hunt-agent,cbf-zhx-mbr,wikidata-synth
+village head,村长,глава деревни,,village-head-agent,zcd-sdz-mbr,wikidata-synth
+virtual singer,虚拟歌手,виртуальный певец,,simulate-sing-agent,lvk-lfh-mbr,wikidata-synth
+voice teacher,歌唱教師,вокальный педагог,,voice-teach-agent,vzn-tfk-mbr,wikidata-synth
+web journalist,网络记者,Интернет-журналист,,web-press_news-agent,xww-tzf-mbr,wikidata-synth
+web video producer,网络视频创作人,автор видео,,web-image-produce-agent,xww-mvn-czk-mbr,wikidata-synth
+witch doctor,巫醫,знахарь,,witch-doctor,vdn-fxm,wikidata-synth
+agricultural scientist,,специалист в области сельскохозяйственных наук,عالم زراعي,farm-science-scholar,drz-hfh-fcr,wikidata-synth
+air force officer,,офицер военно-воздушных сил,ضابط جوي,air-force-office-agent,szw-mhh-msf-mbr,wikidata-synth
+amateur actor,业余演员,,,free-stage_theater-agent,mzk-btk-mbr,wikidata-synth
+amateur mathematician,業餘數學家,,,free-math-scholar,mzk-sms-fcr,wikidata-synth
+amateur photographer,,фотограф-любитель,مصور هاو,free-camera-agent,mzk-bmh-mbr,wikidata-synth
+animal rights advocate,,защитник прав животных,مدافع عن حقوق الحيوان,animal-right-defend-agent,fdl-mfm-ktk-mbr,wikidata-synth
+army officer,,армейский офицер,ضابط عسكري,army-office-agent,zsf-msf-mbr,wikidata-synth
+assistant director,助監督,,,help-direct-chief,kvm-nzd-nhf,wikidata-synth
+bell founder,,создатель колоколов,صانع الأجراس,bell-cast-metal-agent,bhw-zhr-sxm-mbr,wikidata-synth
+blues musician,,блюзовый музыкант,موسيقي بلوز,blue-music-agent,nvz-tzb-mbr,wikidata-synth
+botanical collector,,ботанический коллекционер,جامع النباتات,plant-collection-agent,dwf-msk-mbr,wikidata-synth
+bridge player,,бриджист,لاعب الجسر,bridge-play-agent,brr-krt-mbr,wikidata-synth
+business journalist,,бизнес-журналист,صحفي أعمال,trade-press_news-agent,msc-tzf-mbr,wikidata-synth
+chief content officer,首席内容官,,,chief-content-office-agent,nhf-mtf-msf-mbr,wikidata-synth
+chief director,总导演,,,chief-direct,nhf-nzd,wikidata-synth
+child singer,,ребёнок-певец,مغني طفل,child-sing-agent,fzc-lfh-mbr,wikidata-synth
+city editor,城市編輯,,,city-edit-agent,zwb-wcw-mbr,wikidata-synth
+civil rights advocate,,защитник гражданских прав,مدافع عن الحقوق المدنية,citizen-right-defend-agent,frb-mfm-ktk-mbr,wikidata-synth
+comedy writer,,комедиограф,كاتب كوميدي,comedy-write-agent,trs-lfb-mbr,wikidata-synth
+community leader,,лидер сообщества,زعيم محلي,community-lead-agent,zxm-vvc-mbr,wikidata-synth
+computer science teacher,计算机科学教师,,,compute-science-teach-agent,hll-hfh-tfk-mbr,wikidata-synth
+contemporary historian,,историк Новейшего времени,مؤرخ معاصر,present-history-scholar,wml-wmc-fcr,wikidata-synth
+correspondence chess player,,шахматист по переписке,لاعب شطرنج بالمراسلة,letter_mail-chess-play-agent,tvr-bdm-krt-mbr,wikidata-synth
+country musician,,исполнитель кантри,موسيقي كانتري,land-music-agent,cmw-tzb-mbr,wikidata-synth
+cultural activist,,культурный активист,ناشط ثقافي,culture-cause-act-agent,zsn-mtw-mbm-mbr,wikidata-synth
+cultural agent,,работник культуры,وكلاء ثقافيون,culture-agent,zsn-mbr,wikidata-synth
+cultural manager,,культурный менеджер,مدير ثقافي,culture-manage-agent,zsn-wfv-mbr,wikidata-synth
+debt collector,,коллектор,محصل الديون,debt-collection-agent,mfs-msk-mbr,wikidata-synth
+design assistant,设计助理,,,design-help-agent,kzs-kvm-mbr,wikidata-synth
+dog breeder,,собаковод,مربي الكلاب,dog-breed-agent,fbb-zfh-mbr,wikidata-synth
+dragon rider,,драконий всадник,راكب تنين,dragon-ride-agent,frr-kxk-mbr,wikidata-synth
+editorial columnist,,редактор-колумнист,محرر عمود الافتتاحية,edit-press_news-write-agent,wcw-tzf-lfb-mbr,wikidata-synth
+editorial designer,編輯設計師,,,edit-design-agent,wcw-kzs-mbr,wikidata-synth
+education activist,,деятель образования,ناشط تربوي,educate-cause-act-agent,wvm-mtw-mbm-mbr,wikidata-synth
+energy engineer,,энергетик,مهندس طاقة,energy-machine-design-agent,wbd-dlb-kzs-mbr,wikidata-synth
+energy researcher,能源研究者,,,energy-research-scholar,wbd-hht-fcr,wikidata-synth
+fantasy author,,писатель в жанре фэнтези,مؤلف فنتازيا,fantasy-author,hwf-fcs,wikidata-synth
+fashion person,,профессионал из мира моды,شخص موضة,garment-person,bfl-lcs,wikidata-synth
+female college student,女大学生,,,female-college-student,mhx-zzw-fcz,wikidata-synth
+female teacher,,женщины-преподаватели,معلمات,female-teach-agent,mhx-tfk-mbr,wikidata-synth
+fire safety inspector,火警安全檢查員,,,fire-safe-inspect-agent,zmf-nml-lzd-mbr,wikidata-synth
+food chemist,,пищевой химик,كيميائي غذائي,food-molecule-scholar,lcz-src-fcr,wikidata-synth
+game theorist,,теоретик игр,مُنظِّرُ ألعاب,game-theory-scholar,msr-hcw-fcr,wikidata-synth
+health officer,卫生官员,,,health-office-agent,vdf-msf-mbr,wikidata-synth
+horn player,,валторнист,بوَّاق,horn_music-play-agent,bct-krt-mbr,wikidata-synth
+human resource manager,,кадровик,مدير الموارد البشرية,human-resource-manage-agent,lxv-ctv-wfv-mbr,wikidata-synth
+industrial engineer,,промышленный инженер,مهندس صناعي,industry-machine-design-agent,zvc-dlb-kzs-mbr,wikidata-synth
+key opinion leader,关键意见领袖,,,key-opinion-lead-agent,drx-hvz-vvc-mbr,wikidata-synth
+kitchen assistant,,помощник повара,مساعد المطبخ,kitchen-help-agent,bdc-kvm-mbr,wikidata-synth
+language activist,,языковой активист,ناشط لغوي,language-cause-act-agent,mst-mtw-mbm-mbr,wikidata-synth
+law student,法律学生,,,law-student,msl-fcz,wikidata-synth
+lead programmer,,ведущий программист,مبرمج رئيسي,lead-program-agent,vvc-hzf-mbr,wikidata-synth
+literary translator,,литературный переводчик,مترجم أدبي,book-language-convert-agent,tsb-mst-frh-mbr,wikidata-synth
+livestock worker,,животновод,عامل الماشية,herd-work-agent,zvx-kfc-mbr,wikidata-synth
+local historian,,краевед,مؤرخ محلي,local-history-scholar,nxk-wmc-fcr,wikidata-synth
+magic collector,,коллекционер магии,جامع مقتنيات سحرية,magic-collection-agent,nth-msk-mbr,wikidata-synth
+marine engineer,,корабел,مهندس بحري,sea-machine-design-agent,xcl-dlb-kzs-mbr,wikidata-synth
+maritime historian,海事史学家,,,sea-history-scholar,xcl-wmc-fcr,wikidata-synth
+marketing manager,,маркетинг-менеджер,مدير التسويق,market-manage-agent,hdn-wfv-mbr,wikidata-synth
+military leader,,военачальник,قائد حرب,military-lead-agent,lxr-vvc-mbr,wikidata-synth
+mining assistant,,"Неквалифицированные рабочие, занятые в горнодобывающей промышленности и разработке карьеров",مساعد التعدين / مساعدة التعدين,mine-help-agent,bcr-kvm-mbr,wikidata-synth
+music interpreter,,исполнитель музыки,مترجم موسيقى,music-speak-convert-agent,tzb-tss-frh-mbr,wikidata-synth
+musical writer,音乐作家,,,music-write-agent,tzb-lfb-mbr,wikidata-synth
+natural historian,,естествоиспытатель,عالم تاريخ الطبيعة,nature-history-scholar,mkz-wmc-fcr,wikidata-synth
+nurse educator,,преподаватель сестринского дела,ممرض مدرب,nurse-educate-agent,vmw-wvm-mbr,wikidata-synth
+office manager,,офис-менеджер,مدير مكتب,office-manage-agent,msf-wfv-mbr,wikidata-synth
+oral historian,口述历史学家,,,mouth-history-scholar,sbm-wmc-fcr,wikidata-synth
+pest control worker,病虫害防治工作者,,,pest-control-work-agent,vkc-vzm-kfc-mbr,wikidata-synth
+physical education teacher,,учитель физкультуры,مدرب تربية بدنية,body-educate-teach-agent,sdh-wvm-tfk-mbr,wikidata-synth
+physical scientist,,учёный-физик,عالم فيزيائي,body-science-scholar,sdh-hfh-fcr,wikidata-synth
+private investor,散户,,,private-invest-agent,dfx-ctt-mbr,wikidata-synth
+product designer,产品设计师,,,product-design-agent,mbt-kzs-mbr,wikidata-synth
+professional hunter,,профессиональный охотник,صياد محترف,trade-hunt-agent,msc-zhx-mbr,wikidata-synth
+property caretaker,物業管理員,,,property-care-agent,cdn-kvb-mbr,wikidata-synth
+property manager,物业管理员,,,property-manage-agent,cdn-wfv-mbr,wikidata-synth
+public health nurse,公共衛生護士,,,public-health-nurse,nfv-vdf-vmw,wikidata-synth
+radio astronomer,,радиоастроном,عالم فلك راديوي,radio-star-scholar,lck-xcr-fcr,wikidata-synth
+recipe developer,食譜開發人員,,,recipe-develop-agent,khr-lff-mbr,wikidata-synth
+religious person,,религиозный человек,شخص متدين,sacred-person,nch-lcs,wikidata-synth
+rock drummer,,рок-барабанщик,طبال روك,rock-drum-agent,xcz-bxv-mbr,wikidata-synth
+romance writer,言情作家,,,romance-write-agent,vkm-lfb-mbr,wikidata-synth
+science journalist,,научный журналист,صحفي علمي,science-press_news-agent,hfh-tzf-mbr,wikidata-synth
+scientific collector,,научный коллекционер,جامع علمي,science-collection-agent,hfh-msk-mbr,wikidata-synth
+slave trader,,работорговец,تاجر رقيق,slave-exchange-agent,flh-wbx-mbr,wikidata-synth
+social educator,,социальный воспитатель,مربي اجتماعي,society-educate-agent,msd-wvm-mbr,wikidata-synth
+social media manager,,SMM-специалист,مدير التواصل الاجتماعي,society-press_news-manage-agent,msd-tzf-wfv-mbr,wikidata-synth
+special adviser,特别顾问,,,special-advise-agent,nfr-kdv-mbr,wikidata-synth
+sport historian,,историк спорта,مؤرخ رياضي,sport-history-scholar,hmv-wmc-fcr,wikidata-synth
+stable master,司牧,,,stable-master,nbc-fcc,wikidata-synth
+stage manager,,менеджер сцены,مدير خشبة,stage_theater-manage-agent,btk-wfv-mbr,wikidata-synth
+student activist,学生运动家,,,student-cause-act-agent,fcz-mtw-mbm-mbr,wikidata-synth
+student nurse,,студентка-медсестра,طالب ممرض,student-nurse,fcz-vmw,wikidata-synth
+textile designer,,текстильный дизайнер,مصمم نسيج,cloth-design-agent,dwb-kzs-mbr,wikidata-synth
+vessel captain,,капитан судна,قبطان مركب,vessel-captain,sbf-fws,wikidata-synth
+video game critic,电子游戏评论家,,,image-game-critic,mvn-msr-frv,wikidata-synth
+vote captain,桩脚,,,vote-captain,krm-fws,wikidata-synth
+war poet,戰爭詩人,,,war-verse-agent,krn-tls-mbr,wikidata-synth
+wheelchair fencer,轮椅击剑运动员,,,wheel-foil-fight-athlete,bmm-tdn-kvk-fwk,wikidata-synth
+wildlife biologist,野生生物学家,,,wild-life-scholar,nhr-vdd-fcr,wikidata-synth
+wind instrument player,,игрок на духовом инструменте,عازف آلة نفخ,wind-instrument-play-agent,wdr-bmx-krt-mbr,wikidata-synth
+woman author,,женщины-авторы,مؤلِفات,woman-author,fzr-fcs,wikidata-synth
+woman student,,студентки,طالبات,woman-student,fzr-fcz,wikidata-synth
+zoological collector,,коллекционер животных,جامع حيوانات علمي,animal-collection-agent,fdl-msk-mbr,wikidata-synth
+advertising installer,,,مثبت الإعلانات,promote-install-agent,wvw-lkc-mbr,wikidata-synth
+advertising model,,рекламная модель,,promote-pose-person,wvw-vwx-lcs,wikidata-synth
+agricultural technician,,Средний специальный персонал в сельском хозяйстве,,farm-tech-agent,drz-zxr-mbr,wikidata-synth
+alternative therapist,,альтернативный терапевт,,spare-therapy-agent,ncl-hsb-mbr,wikidata-synth
+amateur artist,,самодеятельный художник,,free-art-agent,mzk-msv-mbr,wikidata-synth
+amateur filmmaker,,кинолюбитель,,free-image-story-agent,mzk-mvn-mvd-mbr,wikidata-synth
+amateur geologist,,,هاوي علم الأرض,free-rock-scholar,mzk-xcz-fcr,wikidata-synth
+animal trader,,,تاجر دواب,animal-exchange-agent,fdl-wbx-mbr,wikidata-synth
+applied linguist,,прикладной лингвист,,use-language-scholar,kfl-mst-fcr,wikidata-synth
+archive manager,,,مدير الأرشيف,archive-manage-agent,brz-wfv-mbr,wikidata-synth
+arm wrestler,,армрестлер,,arm-grip-fight-athlete,sbn-kxf-kvk-fwk,wikidata-synth
+arts writer,,авторы текстов о искусстве,,art-write-agent,msv-lfb-mbr,wikidata-synth
+aviation historian,,историк авиации,,plane_aircraft-history-scholar,bws-wmc-fcr,wikidata-synth
+bag person,,мешочничество,,bag-person,dww-lcs,wikidata-synth
+beetle collector,,собиратель жуков,,beetle-collection-agent,fbs-msk-mbr,wikidata-synth
+body artist,,,فنان الجسم,body-art-agent,sdh-msv-mbr,wikidata-synth
+book historian,,историк книги,,book-history-scholar,tsb-wmc-fcr,wikidata-synth
+bronze sculptor,,скульптор по бронзе,,bronze-carve-agent,sct-lkz-mbr,wikidata-synth
+business architect,,Бизнес Архитектор,,trade-structure-design-agent,msc-dlt-kzs-mbr,wikidata-synth
+business coach,,бизнес-тренер,,trade-train_teach-guide,msc-klw-fzl,wikidata-synth
+business office worker,,бизнесмен,,trade-office-work-agent,msc-msf-kfc-mbr,wikidata-synth
+business person,,работник торговли,,trade-person,msc-lcs,wikidata-synth
+cactus collector,,Кактусист,,cactus-collection-agent,xzl-msk-mbr,wikidata-synth
+car collector,,коллекционер автомобилей,,car-collection-agent,dll-msk-mbr,wikidata-synth
+carpets designer,,гобеленист,,carpet-design-agent,bnl-kzs-mbr,wikidata-synth
+cave diver,,гидроспелеолог,,cave-dive-athlete,xlx-bfc-fwk,wikidata-synth
+certified care worker,,сертифицированная сиделка,,prove-care-work-agent,wlf-kvb-kfc-mbr,wikidata-synth
+chamber musician,,камерный музыкант,,chamber-music-agent,bmf-tzb-mbr,wikidata-synth
+chapter author,,автор главы,,chapter-author,kbs-fcs,wikidata-synth
+chief digital officer,,руководитель цифровой трансформации,,chief-digit-office-agent,nhf-lth-msf-mbr,wikidata-synth
+choir singer,,хорист,,choir-sing-agent,zzz-lfh-mbr,wikidata-synth
+citizen scientist,,гражданин-учёный,,citizen-science-scholar,frb-hfh-fcr,wikidata-synth
+city founder,,основатель города,,city-cast-metal-agent,zwb-zhr-sxm-mbr,wikidata-synth
+clinical pharmacist,,клинический фармацевт,,health-drug-agent,vdf-drd-mbr,wikidata-synth
+coal miner,,шахтёр-угольщик,,coal-mine-agent,sww-bcr-mbr,wikidata-synth
+coastal rower,,гребец на открытой воде,,coast-row_oar-athlete,xlc-chh-fwk,wikidata-synth
+commodity trader,,,تاجر السلع,goods-exchange-agent,lrd-wbx-mbr,wikidata-synth
+company dancer,,танцор кордебалета,,company-dance-agent,zfv-tcs-mbr,wikidata-synth
+competition climber,,спортивный скалолаз,,compete-climb-athlete,lln-xwr-fwk,wikidata-synth
+competition judge,,судья соревнований,,compete-judge,lln-fxt,wikidata-synth
+concert singer,,концертирующий певец,,concert-sing-agent,kbx-lfh-mbr,wikidata-synth
+contemporary folk singer,,фолк-певец,,present-folk-sing-agent,wml-zvv-lfh-mbr,wikidata-synth
+costume researcher,,исследователь костюмов,,garment-research-scholar,bfl-hht-fcr,wikidata-synth
+country singer,,кантри-певец,,land-sing-agent,cmw-lfh-mbr,wikidata-synth
+court musician,,придворный музыкант,,court-music-agent,zvh-tzb-mbr,wikidata-synth
+crime journalist,,,صحفي جنائي,crime-press_news-agent,kzx-tzf-mbr,wikidata-synth
+critic of religions,,,ناقد الأديان,religion-critic,hxh-frv,wikidata-synth
+dairy farmer,,доярка,,milk-farm-agent,cvh-drz-mbr,wikidata-synth
+dairy products maker,,Изготовители молочной продукции,,milk-product-make-agent,cvh-mbt-mzz-mbr,wikidata-synth
+dairy worker,,молочник,,milk-work-agent,cvh-kfc-mbr,wikidata-synth
+design consultant,,дизайнер-конструктор,,design-advise-expert,kzs-kdv-nmw,wikidata-synth
+economic agent,,хозяйственный деятель,,wealth-agent,cdb-mbr,wikidata-synth
+employment agent,,,وكيل التوظيف,employ-agent,vts-mbr,wikidata-synth
+energy consultant,,,مستشار الطاقة,energy-advise-expert,wbd-kdv-nmw,wikidata-synth
+environmental educator,,,تربوي بيئي,nature-educate-agent,mkz-wvm-mbr,wikidata-synth
+escape artist,,артист побега,,escape-art-agent,hnh-msv-mbr,wikidata-synth
+estate owner,,владелец поместья,,property-own-agent,cdn-xdf-mbr,wikidata-synth
+expedition leader,,глава экспедиции,,expedition-lead-agent,znh-vvc-mbr,wikidata-synth
+eye surgeon,,офтальмохирург,,eye-surgery-doctor,sbr-hzz-fxm,wikidata-synth
+fashion journalist,,модный журналист,,garment-press_news-agent,bfl-tzf-mbr,wikidata-synth
+fast food worker,,член бригады ресторана быстрого обслуживания,,fast-food-work-agent,nnm-lcz-kfc-mbr,wikidata-synth
+female composer,,женщина-композитор,,female-compose-agent,mhx-wrt-mbr,wikidata-synth
+finance manager,,Управляющие финансовой деятельностью,,money-manage-agent,cml-wfv-mbr,wikidata-synth
+finance teacher,,учитель финансов,,money-teach-agent,cml-tfk-mbr,wikidata-synth
+flower seller,,продавец цветов,,flower-sell-agent,xss-kzf-mbr,wikidata-synth
+folk musician,,народный музыкант,,folk-music-agent,zvv-tzb-mbr,wikidata-synth
+folk song collector,,,جامع الأغنية الشعبية,folk-sing-collection-agent,zvv-lfh-msk-mbr,wikidata-synth
+fossil collector,,коллекционер ископаемых,,fossil-collection-agent,lxz-msk-mbr,wikidata-synth
+four square player,,игрок в квадрат,,four-square-play-agent,mdt-nwn-krt-mbr,wikidata-synth
+fruit seller,,торговец фруктами,,fruit-sell-agent,xsx-kzf-mbr,wikidata-synth
+gender theorist,,теоретик гендерных исследований,,gender-theory-scholar,tcv-hcw-fcr,wikidata-synth
+gold miner,,золотоискатель,,gold-mine-agent,slt-bcr-mbr,wikidata-synth
+government scientist,,,عالم حكومي,govern-science-scholar,wvx-hfh-fcr,wikidata-synth
+graph theorist,,,مختص بنظرية البيان,graph-theory-scholar,kmt-hcw-fcr,wikidata-synth
+guitar teacher,,учитель по гитаре,,string-teach-agent,drt-tfk-mbr,wikidata-synth
+health activist,,активист здоровья,,health-cause-act-agent,vdf-mtw-mbm-mbr,wikidata-synth
+horse carrier,,коновозчик,,horse-carry-agent,fkz-kzk-mbr,wikidata-synth
+horse trader,,,تاجر خيول,horse-exchange-agent,fkz-wbx-mbr,wikidata-synth
+house owner,,домовладелец,,house-own-agent,dwv-xdf-mbr,wikidata-synth
+indoor rower,,гребец в помещениях,,inside-row_oar-athlete,zcl-chh-fwk,wikidata-synth
+industry analyst,,,محلل قطاع,industry-analyze-agent,zvc-hlk-mbr,wikidata-synth
+inline skater,,роллерблейдер,,line-ice-glide-athlete,zht-slk-twl-fwk,wikidata-synth
+jazz composer,,джазовый композитор,,rhythm-compose-agent,tcd-wrt-mbr,wikidata-synth
+jazz drummer,,джазовый ударник,,rhythm-drum-agent,tcd-bxv-mbr,wikidata-synth
+jazz organist,,джазовый органист,,rhythm-organ_music-agent,tcd-bbh-mbr,wikidata-synth
+jazz violinist,,джазовый скрипач,,rhythm-violin-agent,tcd-btc-mbr,wikidata-synth
+key keeper,,Ключник,,key-keep-agent,drx-cnb-mbr,wikidata-synth
+labor historian,,историк рабочего движения,,labor-history-scholar,zfr-wmc-fcr,wikidata-synth
+labor leader,,профсоюзный лидер,,labor-lead-agent,zfr-vvc-mbr,wikidata-synth
+land manager,,инженер-землеустроитель,,land-manage-agent,cmw-wfv-mbr,wikidata-synth
+law theorist,,теоретик права,,law-theory-scholar,msl-hcw-fcr,wikidata-synth
+legal document assistant,,помощник по юридическим документам,,law-document-help-agent,msl-tvk-kvm-mbr,wikidata-synth
+library technician,,,فني مكتبة,book-tech-agent,tsb-zxr-mbr,wikidata-synth
+local government officer,,функционер,,local-govern-office-agent,nxk-wvx-msf-mbr,wikidata-synth
+marine painter,,художник-маринист,,sea-paint-agent,xcl-bkr-mbr,wikidata-synth
+material author,,исполнитель,,material-author,mvz-fcs,wikidata-synth
+media consultant,,,مستشار إعلامي,press_news-advise-expert,tzf-kdv-nmw,wikidata-synth
+medical administrator,,медицинский администратор,,medicine-administer-agent,hxn-wzm-mbr,wikidata-synth
+mental health nurse,,,ممرضة الصحة العقلية,mind-health-nurse,mmz-vdf-vmw,wikidata-synth
+metal musician,,музыкант хеви-метала,,metal-music-agent,sxm-tzb-mbr,wikidata-synth
+mineral collector,,коллекционер минералов,,mineral-collection-agent,lxx-msk-mbr,wikidata-synth
+music editor,,музыкальный редактор,,music-edit-agent,tzb-wcw-mbr,wikidata-synth
+musical theatre composer,,композитор мюзикла,,music-stage_theater-compose-agent,tzb-btk-wrt-mbr,wikidata-synth
+ocean rower,,океанский гребец,,ocean-row_oar-athlete,xlh-chh-fwk,wikidata-synth
+oil worker,,нефтяник,,oil-work-agent,sxk-kfc-mbr,wikidata-synth
+party activist,,партийный деятель,,party-cause-act-agent,zsc-mtw-mbm-mbr,wikidata-synth
+personal historian,,биограф,,person-history-scholar,lcs-wmc-fcr,wikidata-synth
+policy analyst,,политический аналитик,,policy-analyze-agent,smr-hlk-mbr,wikidata-synth
+political historian,,,مؤرخ سياسي,state_polity-history-scholar,zss-wmc-fcr,wikidata-synth
+popular fiction writer,,,كاتب خيال شعبي,popular-fiction-write-agent,ncn-kmn-lfb-mbr,wikidata-synth
+postal inspector,,почтовый инспектор,,post_mail-inspect-agent,tzh-lzd-mbr,wikidata-synth
+postal worker,,работник почты,,post_mail-work-agent,tzh-kfc-mbr,wikidata-synth
+private pilot,,личный пилот,,private-pilot,dfx-flm,wikidata-synth
+radio engineer,,радиоинженер,,radio-machine-design-agent,lck-dlb-kzs-mbr,wikidata-synth
+radio writer,,,كاتب إذاعي,radio-write-agent,lck-lfb-mbr,wikidata-synth
+railway executive,,управляющий железной дороги,,train-manage-chief,bhz-wfv-nhf,wikidata-synth
+real estate manager,,,مدير الأصول,real-property-manage-agent,nnh-cdn-wfv-mbr,wikidata-synth
+religious reformer,,религиозный реформатор,,sacred-change-improve-agent,nch-zmd-wct-mbr,wikidata-synth
+renal physician,,Почечный врач,,kidney-medicine-doctor,svb-hxn-fxm,wikidata-synth
+research engineer,,,مهندس أبحاث,research-machine-design-agent,hht-dlb-kzs-mbr,wikidata-synth
+research scientist,,научный сотрудник,,research-science-scholar,hht-hfh-fcr,wikidata-synth
+reserve officer,,офицер резерва,,reserve-office-agent,vrx-msf-mbr,wikidata-synth
+science administrator,,научный руководитель,,science-administer-agent,hfh-wzm-mbr,wikidata-synth
+science student,,студент естественных наук,,science-student,hfh-fcz,wikidata-synth
+scientific advisor,,научный советник,,science-advise-agent,hfh-kdv-mbr,wikidata-synth
+scientific writer,,автор научных работ,,science-write-agent,hfh-lfb-mbr,wikidata-synth
+security manager,,,مدير الأمن,guard-manage-agent,fxf-wfv-mbr,wikidata-synth
+sequence director,,режиссёр сцен,,sequence-direct-chief,zvm-nzd-nhf,wikidata-synth
+service worker,,Служащие,,serve-work-agent,kld-kfc-mbr,wikidata-synth
+sheep farmer,,овцевод,,sheep-farm-agent,fsb-drz-mbr,wikidata-synth
+sign language translator,,сурдопереводчик,,sign-language-convert-agent,tsd-mst-frh-mbr,wikidata-synth
+sleep scientist,,сомнолог,,sleep-science-scholar,vbn-hfh-fcr,wikidata-synth
+social media specialist,,,مختص في وسائل التواصل الاجتماعي,society-press_news-special-expert,msd-tzf-nfr-nmw,wikidata-synth
+social planner,,социальный планировщик,,society-plan-agent,msd-hfs-mbr,wikidata-synth
+social reformer,,социальный реформатор,,society-change-improve-agent,msd-zmd-wct-mbr,wikidata-synth
+spiritual leader,,духовный лидер,,spirit-lead-agent,fzx-vvc-mbr,wikidata-synth
+sport fisher,,спортивный рыболов,,sport-fish-agent,hmv-fbt-mbr,wikidata-synth
+sports team owner,,владелец спортивной команды,,sport-team-own-agent,hmv-zhc-xdf-mbr,wikidata-synth
+stem cell researcher,,исследователь стволовых клеток,,stem-cell-research-scholar,tck-dwr-hht-fcr,wikidata-synth
+stock model,,модель стоковых фотографий,,stock_share-pose-person,cnx-vwx-lcs,wikidata-synth
+subject teacher,,предметный учитель,,subject-teach-agent,dxf-tfk-mbr,wikidata-synth
+tar player,,тарист,,tar-play-agent,fdv-krt-mbr,wikidata-synth
+team manager,,менеджер команды,,team-manage-agent,zhc-wfv-mbr,wikidata-synth
+textile scientist,,учёный-текстильщик,,cloth-science-scholar,dwb-hfh-fcr,wikidata-synth
+theatre maker,,театральный деятель,,stage_theater-make-agent,btk-mzz-mbr,wikidata-synth
+theoretical chemist,,,عالم كيمياء نظرية,theory-molecule-scholar,hcw-src-fcr,wikidata-synth
+throat singer,,горловой певец,,throat-sing-agent,sbh-lfh-mbr,wikidata-synth
+ticket controller,,контролёр,,ticket-control-agent,kfk-vzm-mbr,wikidata-synth
+toy maker,,cоздатель игрушек,,toy-make-agent,bzs-mzz-mbr,wikidata-synth
+traditional folk singer,,певец народной музыки,,habit-folk-sing-agent,mbs-zvv-lfh-mbr,wikidata-synth
+train station master,,дежурный по железнодорожной станции,,train-station-master,bhz-bth-fcc,wikidata-synth
+transport planner,,,مخطط نقل,transport-plan-agent,chx-hfs-mbr,wikidata-synth
+travel guide writer,,автор путеводителей,,travel-guide-write-agent,kvx-fzl-lfb-mbr,wikidata-synth
+underwater photographer,,подводный фотограф,,deep-camera-agent,ndh-bmh-mbr,wikidata-synth
+urban activist,,городской активист,,city-cause-act-agent,zwb-mtw-mbm-mbr,wikidata-synth
+violin teacher,,преподаватель скрипки,,violin-teach-agent,btc-tfk-mbr,wikidata-synth
+weapon historian,,историк оружия,,weapon-history-scholar,dlm-wmc-fcr,wikidata-synth
+wildlife photographer,,фотограф дикой природы,,wild-camera-agent,nhr-bmh-mbr,wikidata-synth
+winter swimmer,,зимний пловец,,winter-swim-athlete,wnm-hsd-fwk,wikidata-synth
+youth advocate,,,نصير الشباب,young-defend-agent,mhv-ktk-mbr,wikidata-synth
+additional producer,,,,extra-produce-agent,dbv-czk-mbr,wikidata-synth
+administrative lawyer,,,,administer-law-agent,wzm-msl-mbr,wikidata-synth
+administrator of an estate,,,,property-administer-agent,cdn-wzm-mbr,wikidata-synth
+adobe maker,,,,clay-make-agent,srd-mzz-mbr,wikidata-synth
+advertising salesperson,,,,promote-sell-person,wvw-kzf-lcs,wikidata-synth
+advice columnist,,,,advise-press_news-write-agent,kdv-tzf-lfb-mbr,wikidata-synth
+aerial observer,,,,air-observe-agent,szw-lvx-mbr,wikidata-synth
+aerial skier,,,,air-snow-glide-athlete,szw-wbw-twl-fwk,wikidata-synth
+agrarian reformer,,,,farm-change-improve-agent,drz-zmd-wct-mbr,wikidata-synth
+amateur composer,,,,free-compose-agent,mzk-wrt-mbr,wikidata-synth
+amateur musician,,,,free-music-agent,mzk-tzb-mbr,wikidata-synth
+amateur painter,,,,free-paint-agent,mzk-bkr-mbr,wikidata-synth
+amateur singer,,,,free-sing-agent,mzk-lfh-mbr,wikidata-synth
+animal advocate,,,,animal-defend-agent,fdl-ktk-mbr,wikidata-synth
+aquatic biologist,,,,water-life-scholar,szc-vdd-fcr,wikidata-synth
+aquatic scientist,,,,water-science-scholar,szc-hfh-fcr,wikidata-synth
+architectural consultant,,,,structure-advise-expert,dlt-kdv-nmw,wikidata-synth
+architecture teacher,,,,structure-teach-agent,dlt-tfk-mbr,wikidata-synth
+architecture writer,,,,structure-write-agent,dlt-lfb-mbr,wikidata-synth
+art librarian,,,,art-book-guard-agent,msv-tsb-fxf-mbr,wikidata-synth
+art weaver,,,,art-weave-agent,msv-mmx-mbr,wikidata-synth
+artistic researcher,,,,art-research-scholar,msv-hht-fcr,wikidata-synth
+arts critic,,,,art-critic,msv-frv,wikidata-synth
+assistant editor,,,,help-edit-agent,kvm-wcw-mbr,wikidata-synth
+balloon artist,,,,balloon-art-agent,brx-msv-mbr,wikidata-synth
+bankruptcy judge,,,,debt-judge,mfs-fxt,wikidata-synth
+bear hunter,,,,bear-hunt-agent,fbd-zhx-mbr,wikidata-synth
+bicycle dealer,,,,wheel-deal-agent,bmm-kvr-mbr,wikidata-synth
+big game hunter,,,,big-game-hunt-agent,nds-msr-zhx-mbr,wikidata-synth
+bird illustrator,,,,bird-draw-agent,fdr-xcf-mbr,wikidata-synth
+black engineer,,,,black-machine-design-agent,nsn-dlb-kzs-mbr,wikidata-synth
+blues singer,,,,blue-sing-agent,nvz-lfh-mbr,wikidata-synth
+boat captain,,,,boat-captain,drv-fws,wikidata-synth
+bomb maker,,,,bomb-make-agent,bhl-mzz-mbr,wikidata-synth
+book writer,,,,book-write-agent,tsb-lfb-mbr,wikidata-synth
+botanical librarian,,,,plant-book-guard-agent,dwf-tsb-fxf-mbr,wikidata-synth
+bottle designer,,,,bottle-design-agent,bkt-kzs-mbr,wikidata-synth
+bow hunter,,,,bow-hunt-agent,bnv-zhx-mbr,wikidata-synth
+brain scientist,,,,brain-science-scholar,skb-hfh-fcr,wikidata-synth
+broadcast engineer,,,,broadcast-machine-design-agent,tvs-dlb-kzs-mbr,wikidata-synth
+business developer,,,,trade-develop-agent,msc-lff-mbr,wikidata-synth
+business intelligence consultant,,,,trade-intelligence-advise-expert,msc-hxr-kdv-nmw,wikidata-synth
+car guard,,,,car-guard,dll-fxf,wikidata-synth
+car thief,,,,car-steal-agent,dll-cds-mbr,wikidata-synth
+case manager,,,,case-manage-agent,zms-wfv-mbr,wikidata-synth
+cash auditor,,,,cash-audit-agent,cnk-cbx-mbr,wikidata-synth
+chamber music coach,,,,chamber-music-train_teach-guide,bmf-tzb-klw-fzl,wikidata-synth
+chief of the village,,,,village-chief,zcd-nhf,wikidata-synth
+city librarian,,,,city-book-guard-agent,zwb-tsb-fxf-mbr,wikidata-synth
+civil surgeon,,,,citizen-surgery-doctor,frb-hzz-fxm,wikidata-synth
+class designer,,,,class-design-agent,zhh-kzs-mbr,wikidata-synth
+clinical engineer,,,,health-machine-design-agent,vdf-dlb-kzs-mbr,wikidata-synth
+clinical social worker,,,,health-society-work-agent,vdf-msd-kfc-mbr,wikidata-synth
+clinical trial manager,,,,health-try-manage-agent,vdf-kll-wfv-mbr,wikidata-synth
+coastal scientist,,,,coast-science-scholar,xlc-hfh-fcr,wikidata-synth
+coffee producer,,,,coffee-produce-agent,cvl-czk-mbr,wikidata-synth
+coin collector,,,,coin-collection-agent,cbn-msk-mbr,wikidata-synth
+coin dealer,,,,coin-deal-agent,cbn-kvr-mbr,wikidata-synth
+cold warrior,,,,cold-battle-soldier,nkt-kck-fck,wikidata-synth
+comic book collector,,,,humor-book-collection-agent,kmv-tsb-msk-mbr,wikidata-synth
+comics editor,,,,humor-edit-agent,kmv-wcw-mbr,wikidata-synth
+commercial assistant,,,,trade-help-agent,msc-kvm-mbr,wikidata-synth
+community nurse,,,,community-nurse,zxm-vmw,wikidata-synth
+community worker,,,,community-work-agent,zxm-kfc-mbr,wikidata-synth
+company founder,,,,company-cast-metal-agent,zfv-zhr-sxm-mbr,wikidata-synth
+computer mechanic,,,,compute-repair-agent,hll-hhd-mbr,wikidata-synth
+contact lens specialist,,,,contact-lens-special-expert,htd-tbh-nfr-nmw,wikidata-synth
+content producer,,,,content-produce-agent,mtf-czk-mbr,wikidata-synth
+contract laborer,,,,contract-labor-agent,twv-zfr-mbr,wikidata-synth
+contract servant,,,,contract-serve-agent,twv-kld-mbr,wikidata-synth
+control engineer,,,,control-machine-design-agent,vzm-dlb-kzs-mbr,wikidata-synth
+cooking teacher,,,,cook-teach-agent,fxd-tfk-mbr,wikidata-synth
+corporate designer,,,,company-design-agent,zfv-kzs-mbr,wikidata-synth
+costume producer,,,,garment-produce-agent,bfl-czk-mbr,wikidata-synth
+costume supervisor,,,,garment-supervise-agent,bfl-wvt-mbr,wikidata-synth
+country drummer,,,,land-drum-agent,cmw-bxv-mbr,wikidata-synth
+court official,,,,court-official-agent,zvh-nff-mbr,wikidata-synth
+credit analyst,,,,credit-analyze-agent,mfv-hlk-mbr,wikidata-synth
+cricket coach,,,,cricket-train_teach-guide,fbz-klw-fzl,wikidata-synth
+cricket writer,,,,cricket-write-agent,fbz-lfb-mbr,wikidata-synth
+crime historian,,,,crime-history-scholar,kzx-wmc-fcr,wikidata-synth
+dairy manager,,,,milk-manage-agent,cvh-wfv-mbr,wikidata-synth
+dance writer,,,,dance-write-agent,tcs-lfb-mbr,wikidata-synth
+data librarian,,,,data-book-guard-agent,zsd-tsb-fxf-mbr,wikidata-synth
+dental nurse,,,,tooth-nurse,shv-vmw,wikidata-synth
+dew pond maker,,,,dew-pond-make-agent,fmc-cmk-mzz-mbr,wikidata-synth
+dialect poet,,,,dialect-verse-agent,ktx-tls-mbr,wikidata-synth
+dialect writer,,,,dialect-write-agent,ktx-lfb-mbr,wikidata-synth
+digital journalist,,,,digit-press_news-agent,lth-tzf-mbr,wikidata-synth
+digital producer,,,,digit-produce-agent,lth-czk-mbr,wikidata-synth
+digital researcher,,,,digit-research-scholar,lth-hht-fcr,wikidata-synth
+director of special programs,,,,special-program-direct-chief,nfr-hzf-nzd-nhf,wikidata-synth
+disaster manager,,,,disaster-manage-agent,vtw-wfv-mbr,wikidata-synth
+disaster researcher,,,,disaster-research-scholar,vtw-hht-fcr,wikidata-synth
+disc golfer,,,,disk-club-ball-athlete,whs-zvt-dlk-fwk,wikidata-synth
+district student leader,,,,district-student-lead-agent,xnm-fcz-vvc-mbr,wikidata-synth
+document controller,,,,document-control-agent,tvk-vzm-mbr,wikidata-synth
+dog show judge,,,,dog-show-judge,fbb-kvn-fxt,wikidata-synth
+domestic worker,,,,home-work-agent,mhc-kfc-mbr,wikidata-synth
+double bass teacher,,,,two-bass-teach-agent,mdd-nrs-tfk-mbr,wikidata-synth
+drag performer,,,,drag-perform-agent,wkd-lfs-mbr,wikidata-synth
+dream interpreter,,,,dream-speak-convert-agent,hxl-tss-frh-mbr,wikidata-synth
+drug developer,,,,drug-develop-agent,drd-lff-mbr,wikidata-synth
+drum teacher,,,,drum-teach-agent,bxv-tfk-mbr,wikidata-synth
+economic geologist,,,,wealth-rock-scholar,cdb-xcz-fcr,wikidata-synth
+editorial advisor,,,,edit-advise-agent,wcw-kdv-mbr,wikidata-synth
+editorial assistant,,,,edit-help-agent,wcw-kvm-mbr,wikidata-synth
+editorial director,,,,edit-direct-chief,wcw-nzd-nhf,wikidata-synth
+education consultant,,,,educate-advise-expert,wvm-kdv-nmw,wikidata-synth
+egg seller,,,,egg-sell-agent,fkl-kzf-mbr,wikidata-synth
+endurance motorcycle rider,,,,endure-motor-ride-agent,hwk-ttm-kxk-mbr,wikidata-synth
+endurance runner,,,,endure-run-athlete,hwk-kzb-fwk,wikidata-synth
+energy manager,,,,energy-manage-agent,wbd-wfv-mbr,wikidata-synth
+energy therapist,,,,energy-therapy-agent,wbd-hsb-mbr,wikidata-synth
+environmental advocate,,,,nature-defend-agent,mkz-ktk-mbr,wikidata-synth
+environmental artist,,,,nature-art-agent,mkz-msv-mbr,wikidata-synth
+environmental auditor,,,,nature-audit-agent,mkz-cbx-mbr,wikidata-synth
+environmental journalist,,,,nature-press_news-agent,mkz-tzf-mbr,wikidata-synth
+exchange student,,,,exchange-student,wbx-fcz,wikidata-synth
+exercise gymnast,,,,exercise-flip-bar-athlete,htz-cfd-bmk-fwk,wikidata-synth
+expert botanical guide,,,,expert-plant-guide,nmw-dwf-fzl,wikidata-synth
+fairy tale scholar,,,,fairy-story-scholar,vmt-mvd-fcr,wikidata-synth
+fantasy artist,,,,fantasy-art-agent,hwf-msv-mbr,wikidata-synth
+farm laborer,,,,farm-labor-agent,drz-zfr-mbr,wikidata-synth
+fashion consultant,,,,garment-advise-expert,bfl-kdv-nmw,wikidata-synth
+fashion illustrator,,,,garment-draw-agent,bfl-xcf-mbr,wikidata-synth
+fashion show producer,,,,garment-show-produce-agent,bfl-kvn-czk-mbr,wikidata-synth
+fashion writer,,,,garment-write-agent,bfl-lfb-mbr,wikidata-synth
+field technician,,,,field-tech-agent,zcr-zxr-mbr,wikidata-synth
+figure painter,,,,figure-paint-agent,tsk-bkr-mbr,wikidata-synth
+film company owner,,,,image-company-own-agent,mvn-zfv-xdf-mbr,wikidata-synth
+film festival director,,,,image-festival-direct-chief,mvn-wnv-nzd-nhf,wikidata-synth
+film programmer,,,,image-program-agent,mvn-hzf-mbr,wikidata-synth
+film sales agent,,,,image-sell-agent,mvn-kzf-mbr,wikidata-synth
+finger painter,,,,finger-paint-agent,sfw-bkr-mbr,wikidata-synth
+flax trader,,,,flax-exchange-agent,fnm-wbx-mbr,wikidata-synth
+floor broker,,,,floor-trade-proxy,bmz-msc-vnh,wikidata-synth
+flute teacher,,,,flute-teach-agent,tdm-tfk-mbr,wikidata-synth
+fly fisherman,,,,fly-fish-catch-agent,ckb-fbt-vzs-mbr,wikidata-synth
+folk artist,,,,folk-art-agent,zvv-msv-mbr,wikidata-synth
+folk dancer,,,,folk-dance-agent,zvv-tcs-mbr,wikidata-synth
+folk poetry collector,,,,folk-verse-collection-agent,zvv-tls-msk-mbr,wikidata-synth
+food engineer,,,,food-machine-design-agent,lcz-dlb-kzs-mbr,wikidata-synth
+food historian,,,,food-history-scholar,lcz-wmc-fcr,wikidata-synth
+food process worker,,,,food-process-work-agent,lcz-mbn-kfc-mbr,wikidata-synth
+food specialist,,,,food-special-expert,lcz-nfr-nmw,wikidata-synth
+forced laborer,,,,force-labor-agent,mhh-zfr-mbr,wikidata-synth
+forest officer,,,,forest-office-agent,zfc-msf-mbr,wikidata-synth
+forest owner,,,,forest-own-agent,zfc-xdf-mbr,wikidata-synth
+fossil hunter,,,,fossil-hunt-agent,lxz-zhx-mbr,wikidata-synth
+fox hunter,,,,fox-hunt-agent,fhz-zhx-mbr,wikidata-synth
+free climber,,,,free-climb-athlete,mzk-xwr-fwk,wikidata-synth
+free-license photographer,,,,free-license-camera-agent,mzk-khk-bmh-mbr,wikidata-synth
+fruit tree caretaker,,,,fruit-tree-care-agent,xsx-xsz-kvb-mbr,wikidata-synth
+fry cook,,,,fry-cook,hnv-fxd,wikidata-synth
+furniture merchant,,,,furniture-trade-agent,bxw-msc-mbr,wikidata-synth
+garden historian,,,,garden-history-scholar,xmd-wmc-fcr,wikidata-synth
+garden writer,,,,garden-write-agent,xmd-lfb-mbr,wikidata-synth
+gender editor,,,,gender-edit-agent,tcv-wcw-mbr,wikidata-synth
+gender historian,,,,gender-history-scholar,tcv-wmc-fcr,wikidata-synth
+general sales agent,,,,general-sell-agent,nzz-kzf-mbr,wikidata-synth
+goat farmer,,,,goat-farm-agent,ffw-drz-mbr,wikidata-synth
+gong farmer,,,,gong-farm-agent,tds-drz-mbr,wikidata-synth
+graph theory student,,,,graph-theory-student,kmt-hcw-fcz,wikidata-synth
+group therapist,,,,group-therapy-agent,lcf-hsb-mbr,wikidata-synth
+gun rights advocate,,,,gun-right-defend-agent,bmb-mfm-ktk-mbr,wikidata-synth
+hand loom weaver,,,,hand-loom-weave-agent,sdw-bcw-mmx-mbr,wikidata-synth
+harp teacher,,,,harp-teach-agent,bcn-tfk-mbr,wikidata-synth
+hay seller,,,,hay-sell-agent,cxx-kzf-mbr,wikidata-synth
+head coach,,,,head-train_teach-guide,sdz-klw-fzl,wikidata-synth
+head nurse,,,,head-nurse,sdz-vmw,wikidata-synth
+head of choir,,,,choir-head-agent,zzz-sdz-mbr,wikidata-synth
+heavy metal drummer,,,,heavy-metal-drum-agent,nfm-sxm-bxv-mbr,wikidata-synth
+heavy metal singer,,,,heavy-metal-sing-agent,nfm-sxm-lfh-mbr,wikidata-synth
+help desk technician,,,,help-desk-tech-agent,kvm-tnk-zxr-mbr,wikidata-synth
+historian of men,,,,man-history-scholar,fzz-wmc-fcr,wikidata-synth
+historian of women,,,,woman-history-scholar,fzr-wmc-fcr,wikidata-synth
+home health nurse,,,,home-health-nurse,mhc-vdf-vmw,wikidata-synth
+horse-race critic,,,,horse-race-critic,fkz-znm-frv,wikidata-synth
+hospital porter,,,,hospital-load-carry-agent,tdw-dld-kzk-mbr,wikidata-synth
+ice sailor,,,,ice-sail-agent,slk-bzm-mbr,wikidata-synth
+icon designer,,,,icon-design-agent,kmz-kzs-mbr,wikidata-synth
+image consultant,,,,image-advise-expert,mvn-kdv-nmw,wikidata-synth
+industry historian,,,,industry-history-scholar,zvc-wmc-fcr,wikidata-synth
+information consultant,,,,information-advise-expert,tcz-kdv-nmw,wikidata-synth
+information officer,,,,information-office-agent,tcz-msf-mbr,wikidata-synth
+insect dealer,,,,insect-deal-agent,fbn-kvr-mbr,wikidata-synth
+insurance claim officer,,,,risk-claim-office-agent,mfk-mfh-msf-mbr,wikidata-synth
+insurance executive,,,,risk-manage-chief,mfk-wfv-nhf,wikidata-synth
+insurance inspector,,,,risk-inspect-agent,mfk-lzd-mbr,wikidata-synth
+insurance officer,,,,risk-office-agent,mfk-msf-mbr,wikidata-synth
+investment advisor,,,,invest-advise-agent,ctt-kdv-mbr,wikidata-synth
+iron founder,,,,iron-cast-metal-agent,slh-zhr-sxm-mbr,wikidata-synth
+iron sculptor,,,,iron-carve-agent,slh-lkz-mbr,wikidata-synth
+jazz harpist,,,,rhythm-harp-agent,tcd-bcn-mbr,wikidata-synth
+jazz journalist,,,,rhythm-press_news-agent,tcd-tzf-mbr,wikidata-synth
+jazz record producer,,,,rhythm-record-produce-agent,tcd-mtc-czk-mbr,wikidata-synth
+jazz writer,,,,rhythm-write-agent,tcd-lfb-mbr,wikidata-synth
+journalist of the past,,,,past-press_news-agent,mzf-tzf-mbr,wikidata-synth
+judicial police officer,,,,judge-police-office-agent,fxt-zxz-msf-mbr,wikidata-synth
+junior consultant,,,,young-advise-expert,mhv-kdv-nmw,wikidata-synth
+kit manager,,,,kit-manage-agent,bcs-wfv-mbr,wikidata-synth
+labour protection officer,,,,labor-protect-office-agent,zfr-lwl-msf-mbr,wikidata-synth
+landscape architectural historian,,,,land-structure-history-scholar,cmw-dlt-wmc-fcr,wikidata-synth
+landscape architecture teacher,,,,land-structure-teach-agent,cmw-dlt-tfk-mbr,wikidata-synth
+landscape photographer,,,,land-camera-agent,cmw-bmh-mbr,wikidata-synth
+lay minister,,,,lay-minister,kfr-fwl,wikidata-synth
+lead designer,,,,lead-design-agent,vvc-kzs-mbr,wikidata-synth
+library administrator,,,,book-administer-agent,tsb-wzm-mbr,wikidata-synth
+literary author,,,,book-author,tsb-fcs,wikidata-synth
+machine builder,,,,machine-build-agent,dlb-vvw-mbr,wikidata-synth
+mail artist,,,,post_mail-art-agent,tzh-msv-mbr,wikidata-synth
+main author,,,,main-author,nfb-fcs,wikidata-synth
+map artist,,,,map-art-agent,bmc-msv-mbr,wikidata-synth
+map collector,,,,map-collection-agent,bmc-msk-mbr,wikidata-synth
+map curator,,,,map-care-collection-agent,bmc-kvb-msk-mbr,wikidata-synth
+map librarian,,,,map-book-guard-agent,bmc-tsb-fxf-mbr,wikidata-synth
+map producer,,,,map-produce-agent,bmc-czk-mbr,wikidata-synth
+map thief,,,,map-steal-agent,bmc-cds-mbr,wikidata-synth
+marine architect,,,,sea-structure-design-agent,xcl-dlt-kzs-mbr,wikidata-synth
+marine artist,,,,sea-art-agent,xcl-msv-mbr,wikidata-synth
+marine botanist,,,,sea-plant-scholar,xcl-dwf-fcr,wikidata-synth
+marine scientist,,,,sea-science-scholar,xcl-hfh-fcr,wikidata-synth
+marine technician,,,,sea-tech-agent,xcl-zxr-mbr,wikidata-synth
+market analyst,,,,market-analyze-agent,hdn-hlk-mbr,wikidata-synth
+martial arts educator,,,,battle-art-educate-agent,kck-msv-wvm-mbr,wikidata-synth
+master baker,,,,master-bake-agent,fcc-wch-mbr,wikidata-synth
+meat plant worker,,,,meat-plant-work-agent,mhl-dwf-kfc-mbr,wikidata-synth
+meat scientist,,,,meat-science-scholar,mhl-hfh-fcr,wikidata-synth
+medical scribe,,,,medicine-hand-write-agent,hxn-sdw-lfb-mbr,wikidata-synth
+mental coach,,,,mind-train_teach-guide,mmz-klw-fzl,wikidata-synth
+metal sculptor,,,,metal-carve-agent,sxm-lkz-mbr,wikidata-synth
+military architect,,,,military-structure-design-agent,lxr-dlt-kzs-mbr,wikidata-synth
+military expedition leader,,,,military-expedition-lead-agent,lxr-znh-vvc-mbr,wikidata-synth
+military safety officer,,,,military-safe-office-agent,lxr-nml-msf-mbr,wikidata-synth
+mine operator,,,,mine-operate-agent,bcr-wzw-mbr,wikidata-synth
+mining executive,,,,mine-manage-chief,bcr-wfv-nhf,wikidata-synth
+mining investor,,,,mine-invest-agent,bcr-ctt-mbr,wikidata-synth
+mirror maker,,,,mirror-make-agent,tbw-mzz-mbr,wikidata-synth
+mixed-media artist,,,,mix-press_news-art-agent,cfl-tzf-msv-mbr,wikidata-synth
+modern poetry scholar,,,,new-verse-scholar,nnf-tls-fcr,wikidata-synth
+mouth painter,,,,mouth-paint-agent,sbm-bkr-mbr,wikidata-synth
+mud engineer,,,,mud-machine-design-agent,srw-dlb-kzs-mbr,wikidata-synth
+museum founder,,,,display-cast-metal-agent,tvm-zhr-sxm-mbr,wikidata-synth
+museum technician,,,,display-tech-agent,tvm-zxr-mbr,wikidata-synth
+music consultant,,,,music-advise-expert,tzb-kdv-nmw,wikidata-synth
+music student,,,,music-student,tzb-fcz,wikidata-synth
+music theory teacher,,,,music-theory-teach-agent,tzb-hcw-tfk-mbr,wikidata-synth
+natural history artist,,,,nature-history-art-agent,mkz-wmc-msv-mbr,wikidata-synth
+network control operator,,,,network-control-operate-agent,bbt-vzm-wzw-mbr,wikidata-synth
+network system manager,,,,network-system-manage-agent,bbt-msh-wfv-mbr,wikidata-synth
+news librarian,,,,press_news-book-guard-agent,tzf-tsb-fxf-mbr,wikidata-synth
+normal master,,,,norm-master,mhd-fcc,wikidata-synth
+number theorist,,,,number-theory-scholar,vvl-hcw-fcr,wikidata-synth
+nurse attorney,,,,nurse-court-law-agent,vmw-zvh-msl-mbr,wikidata-synth
+oil merchant,,,,oil-trade-agent,sxk-msc-mbr,wikidata-synth
+old-time musician,,,,old-time-music-agent,dst-mtk-tzb-mbr,wikidata-synth
+opera administrator,,,,sing-administer-agent,lfh-wzm-mbr,wikidata-synth
+opera coach,,,,sing-train_teach-guide,lfh-klw-fzl,wikidata-synth
+organ scholar,,,,organ_music-scholar,bbh-fcr,wikidata-synth
+organ teacher,,,,organ_music-teach-agent,bbh-tfk-mbr,wikidata-synth
+paper merchant,,,,paper-trade-agent,szr-msc-mbr,wikidata-synth
+patient advocate,,,,patient-defend-agent,nkl-ktk-mbr,wikidata-synth
+peat worker,,,,peat-work-agent,swm-kfc-mbr,wikidata-synth
+pen artist,,,,pen-art-agent,bvv-msv-mbr,wikidata-synth
+pen drawer,,,,pen-draw-agent,bvv-xcf-mbr,wikidata-synth
+pet shop owner,,,,pet-shop-own-agent,fhr-bmr-xdf-mbr,wikidata-synth
+photo collector,,,,image-collection-agent,mvn-msk-mbr,wikidata-synth
+physical exercise instructor,,,,body-exercise-teach-agent,sdh-htz-tfk-mbr,wikidata-synth
+plant cell biologist,,,,plant-cell-life-scholar,dwf-dwr-vdd-fcr,wikidata-synth
+plasma physicist,,,,plasma-matter-scholar,svc-hfw-fcr,wikidata-synth
+plow maker,,,,plow-make-agent,tth-mzz-mbr,wikidata-synth
+poetry editor,,,,verse-edit-agent,tls-wcw-mbr,wikidata-synth
+poetry teacher,,,,verse-teach-agent,tls-tfk-mbr,wikidata-synth
+police inspector,,,,police-inspect-agent,zxz-lzd-mbr,wikidata-synth
+policy advisor,,,,policy-advise-agent,smr-kdv-mbr,wikidata-synth
+political observer,,,,state_polity-observe-agent,zss-lvx-mbr,wikidata-synth
+popular educator,,,,popular-educate-agent,ncn-wvm-mbr,wikidata-synth
+postal agent,,,,post_mail-agent,tzh-mbr,wikidata-synth
+postal historian,,,,post_mail-history-scholar,tzh-wmc-fcr,wikidata-synth
+postal official,,,,post_mail-official-agent,tzh-nff-mbr,wikidata-synth
+priest of a city,,,,city-priest,zwb-fln,wikidata-synth
+print collector,,,,print-collection-agent,tfv-msk-mbr,wikidata-synth
+print publisher,,,,print-publish-agent,tfv-tcn-mbr,wikidata-synth
+prison director,,,,prison-direct-chief,bvz-nzd-nhf,wikidata-synth
+product marketing manager,,,,product-market-manage-agent,mbt-hdn-wfv-mbr,wikidata-synth
+professional actor,,,,trade-stage_theater-agent,msc-btk-mbr,wikidata-synth
+professional services manager,,,,trade-serve-manage-agent,msc-kld-wfv-mbr,wikidata-synth
+program officer,,,,program-office-agent,hzf-msf-mbr,wikidata-synth
+project officer,,,,project-office-agent,hds-msf-mbr,wikidata-synth
+protein chemist,,,,protein-molecule-scholar,fnw-src-fcr,wikidata-synth
+protein engineer,,,,protein-machine-design-agent,fnw-dlb-kzs-mbr,wikidata-synth
+protocol specialist,,,,protocol-special-expert,khl-nfr-nmw,wikidata-synth
+public health teacher,,,,public-health-teach-agent,nfv-vdf-tfk-mbr,wikidata-synth
+public historian,,,,public-history-scholar,nfv-wmc-fcr,wikidata-synth
+public transport manager,,,,public-transport-manage-agent,nfv-chx-wfv-mbr,wikidata-synth
+quick-change performer,,,,quick-change-perform-agent,vxf-zmd-lfs-mbr,wikidata-synth
+race analyst,,,,race-analyze-agent,znm-hlk-mbr,wikidata-synth
+race theorist,,,,race-theory-scholar,znm-hcw-fcr,wikidata-synth
+rackets player,,,,racket-play-agent,ztl-krt-mbr,wikidata-synth
+radio executive,,,,radio-manage-chief,lck-wfv-nhf,wikidata-synth
+railway assistant,,,,train-help-agent,bhz-kvm-mbr,wikidata-synth
+railway historian,,,,train-history-scholar,bhz-wmc-fcr,wikidata-synth
+railway official,,,,train-official-agent,bhz-nff-mbr,wikidata-synth
+range manager,,,,range-manage-agent,vzr-wfv-mbr,wikidata-synth
+real estate owner,,,,real-property-own-agent,nnh-cdn-xdf-mbr,wikidata-synth
+recipe collector,,,,recipe-collection-agent,khr-msk-mbr,wikidata-synth
+record collector,,,,record-collection-agent,mtc-msk-mbr,wikidata-synth
+research advisor,,,,research-advise-agent,hht-kdv-mbr,wikidata-synth
+research librarian,,,,research-book-guard-agent,hht-tsb-fxf-mbr,wikidata-synth
+research scholar,,,,research-scholar,hht-fcr,wikidata-synth
+reverse engineer,,,,reverse-machine-design-agent,cht-dlb-kzs-mbr,wikidata-synth
+river engineer,,,,river-machine-design-agent,xlb-dlb-kzs-mbr,wikidata-synth
+road roller operator,,,,road-roll-operate-agent,dlc-zdd-wzw-mbr,wikidata-synth
+road sign installer,,,,road-sign-install-agent,dlc-tsd-lkc-mbr,wikidata-synth
+road worker,,,,road-work-agent,dlc-kfc-mbr,wikidata-synth
+rock art specialist,,,,rock-art-special-expert,xcz-msv-nfr-nmw,wikidata-synth
+rules lawyer,,,,rule-law-agent,mfb-msl-mbr,wikidata-synth
+rural letter carrier,,,,farm-letter-carry-agent,drz-tfb-kzk-mbr,wikidata-synth
+sales representative,,,,sell-represent-agent,kzf-wlz-mbr,wikidata-synth
+sales technician,,,,sell-tech-agent,kzf-zxr-mbr,wikidata-synth
+scholar of criminal law,,,,crime-law-scholar,kzx-msl-fcr,wikidata-synth
+school nurse,,,,school-nurse,msx-vmw,wikidata-synth
+school student,,,,school-student,msx-fcz,wikidata-synth
+science fiction scholar,,,,science-fiction-scholar,hfh-kmn-fcr,wikidata-synth
+scientific diver,,,,science-dive-athlete,hfh-bfc-fwk,wikidata-synth
+scientific editor,,,,science-edit-agent,hfh-wcw-mbr,wikidata-synth
+scientific manager,,,,science-manage-agent,hfh-wfv-mbr,wikidata-synth
+scrap dealer,,,,scrap-deal-agent,xls-kvr-mbr,wikidata-synth
+security researcher,,,,guard-research-scholar,fxf-hht-fcr,wikidata-synth
+security system technician,,,,guard-system-tech-agent,fxf-msh-zxr-mbr,wikidata-synth
+seed analyst,,,,seed-analyze-agent,xsh-hlk-mbr,wikidata-synth
+service assistant,,,,serve-help-agent,kld-kvm-mbr,wikidata-synth
+session supervisor,,,,session-supervise-agent,tlb-wvt-mbr,wikidata-synth
+sex reformer,,,,sex-change-improve-agent,kxh-zmd-wct-mbr,wikidata-synth
+sign linguist,,,,sign-language-scholar,tsd-mst-fcr,wikidata-synth
+sign singer,,,,sign-sing-agent,tsd-lfh-mbr,wikidata-synth
+singing voice actor,,,,sing-voice-stage_theater-agent,lfh-vzn-btk-mbr,wikidata-synth
+skeleton trainer,,,,skeleton-train_teach-agent,ltw-klw-mbr,wikidata-synth
+small farmer,,,,small-farm-agent,nnz-drz-mbr,wikidata-synth
+soap merchant,,,,soap-trade-agent,tkc-msc-mbr,wikidata-synth
+social economist,,,,society-wealth-scholar,msd-cdb-fcr,wikidata-synth
+social-media consultant,,,,society-press_news-advise-expert,msd-tzf-kdv-nmw,wikidata-synth
+solo entertainer,,,,single-entertain-agent,dzf-wvv-mbr,wikidata-synth
+solo game developer,,,,single-game-develop-agent,dzf-msr-lff-mbr,wikidata-synth
+soul musician,,,,soul-music-agent,fls-tzb-mbr,wikidata-synth
+soul singer,,,,soul-sing-agent,fls-lfh-mbr,wikidata-synth
+space warrior,,,,space-battle-soldier,lcv-kck-fck,wikidata-synth
+special librarian,,,,special-book-guard-agent,nfr-tsb-fxf-mbr,wikidata-synth
+special school teacher,,,,special-school-teach-agent,nfr-msx-tfk-mbr,wikidata-synth
+speed climber,,,,speed-climb-athlete,wmb-xwr-fwk,wikidata-synth
+spice trader,,,,spice-exchange-agent,fdt-wbx-mbr,wikidata-synth
+spiritual assistant,,,,spirit-help-agent,fzx-kvm-mbr,wikidata-synth
+spiritual healer,,,,spirit-heal-agent,fzx-wxh-mbr,wikidata-synth
+sponge diver,,,,sponge-dive-athlete,fdk-bfc-fwk,wikidata-synth
+sports editor,,,,sport-edit-agent,hmv-wcw-mbr,wikidata-synth
+staff surgeon,,,,staff-surgery-doctor,tkw-hzz-fxm,wikidata-synth
+stage dancer,,,,stage_theater-dance-agent,btk-tcs-mbr,wikidata-synth
+stamp maker,,,,stamp-make-agent,wfb-mzz-mbr,wikidata-synth
+state protection officer,,,,state_polity-protect-office-agent,zss-lwl-msf-mbr,wikidata-synth
+steel drummer,,,,iron-drum-agent,slh-bxv-mbr,wikidata-synth
+step dancer,,,,step-dance-agent,kvf-tcs-mbr,wikidata-synth
+street singer,,,,street-sing-agent,bzt-lfh-mbr,wikidata-synth
+strip poker player,,,,strip-bluff-play-agent,xwn-nrz-krt-mbr,wikidata-synth
+student driver,,,,student-drive-agent,fcz-kzc-mbr,wikidata-synth
+subject librarian,,,,subject-book-guard-agent,dxf-tsb-fxf-mbr,wikidata-synth
+sugar works master,,,,sugar-work-master,cvm-kfc-fcc,wikidata-synth
+talent scout,,,,talent-search-guide,hxs-kxn-fzl,wikidata-synth
+tap dancer,,,,tap-dance-agent,zdb-tcs-mbr,wikidata-synth
+tax lawyer,,,,tax-law-agent,cbs-msl-mbr,wikidata-synth
+teacher of the deaf,,,,deaf-teach-agent,dnv-tfk-mbr,wikidata-synth
+technical diver,,,,tech-dive-athlete,zxr-bfc-fwk,wikidata-synth
+television engineer,,,,screen-machine-design-agent,bht-dlb-kzs-mbr,wikidata-synth
+television executive,,,,screen-manage-chief,bht-wfv-nhf,wikidata-synth
+textile historian,,,,cloth-history-scholar,dwb-wmc-fcr,wikidata-synth
+textile merchant,,,,cloth-trade-agent,dwb-msc-mbr,wikidata-synth
+textile specialist,,,,cloth-special-expert,dwb-nfr-nmw,wikidata-synth
+theatre administrator,,,,stage_theater-administer-agent,btk-wzm-mbr,wikidata-synth
+theatre photographer,,,,stage_theater-camera-agent,btk-bmh-mbr,wikidata-synth
+theatrical painter,,,,stage_theater-paint-agent,btk-bkr-mbr,wikidata-synth
+ticket seller,,,,ticket-sell-agent,kfk-kzf-mbr,wikidata-synth
+tie-dye artist,,,,tie-dye-art-agent,bnb-srt-msv-mbr,wikidata-synth
+tobacco worker,,,,tobacco-work-agent,thd-kfc-mbr,wikidata-synth
+toll collector,,,,toll-collection-agent,ctc-msk-mbr,wikidata-synth
+tour skater,,,,tour-ice-glide-athlete,hst-slk-twl-fwk,wikidata-synth
+tower guard,,,,tower-guard,thb-fxf,wikidata-synth
+traffic clerk,,,,traffic-clerk,zcm-frt,wikidata-synth
+trail runner,,,,trail-run-athlete,cmx-kzb-fwk,wikidata-synth
+transport operator,,,,transport-operate-agent,chx-wzw-mbr,wikidata-synth
+trip advisor,,,,trip-advise-agent,kxx-kdv-mbr,wikidata-synth
+trumpet teacher,,,,horn_music-teach-agent,bct-tfk-mbr,wikidata-synth
+trunk maker,,,,trunk-make-agent,xcd-mzz-mbr,wikidata-synth
+type founder,,,,type-cast-metal-agent,hfn-zhr-sxm-mbr,wikidata-synth
+ultimate player,,,,ultimate-play-agent,dck-krt-mbr,wikidata-synth
+underwater fisherman,,,,deep-fish-catch-agent,ndh-fbt-vzs-mbr,wikidata-synth
+urban farmer,,,,city-farm-agent,zwb-drz-mbr,wikidata-synth
+video game collector,,,,image-game-collection-agent,mvn-msr-msk-mbr,wikidata-synth
+voice coach,,,,voice-train_teach-guide,vzn-klw-fzl,wikidata-synth
+waste manager,,,,waste-manage-agent,mks-wfv-mbr,wikidata-synth
+water researcher,,,,water-research-scholar,szc-hht-fcr,wikidata-synth
+weapon collector,,,,weapon-collection-agent,dlm-msk-mbr,wikidata-synth
+weaving teacher,,,,weave-teach-agent,mmx-tfk-mbr,wikidata-synth
+weight analyst,,,,weight-analyze-agent,vcn-hlk-mbr,wikidata-synth
+whistle artist,,,,whistle-art-agent,zhd-msv-mbr,wikidata-synth
+witch hunter,,,,witch-hunt-agent,vdn-zhx-mbr,wikidata-synth
+woman dancer,,,,woman-dance-agent,fzr-tcs-mbr,wikidata-synth
+women letter writer,,,,woman-letter-write-agent,fzr-tfb-lfb-mbr,wikidata-synth
+wood scientist,,,,wood-science-scholar,sxx-hfh-fcr,wikidata-synth
+youth activist,,,,young-cause-act-agent,mhv-mtw-mbm-mbr,wikidata-synth
+youth care worker,,,,young-care-work-agent,mhv-kvb-kfc-mbr,wikidata-synth

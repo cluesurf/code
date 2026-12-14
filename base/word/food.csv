@@ -1,0 +1,870 @@
+name,chinese,russian,arabic,subdomain,expression,code,source
+bread,面包,хлеб,خبز,food,bread,cvd,curated
+milk,乳,молоко,حليب,drink,milk,cvh,curated
+cheese,干酪,сыры,جبن,food,cheese,cxb,curated
+butter,黄油,масло,زبدة,food,butter,cxm,curated
+egg,蛋,яйцо,بيض,food,egg,fkl,curated
+meat,肉,мясо,لحم,food,meat,mhl,curated
+fish,鱼,рыба,سمك,food,fish,fbt,curated
+rice,米,рис,أرز,food,rice,cck,curated
+wheat,小麦,пшеница,قمح,food,wheat,xck,curated
+corn,玉米,кукуруза,ذرة,food,corn,xvr,curated
+oat,燕麦,овёс,شوفان,food,oat,xxv,curated
+barley,大麦,ячмень,شعير,food,barley,czc,curated
+rye,黑麦,рожь,جاودار,food,rye,xzf,curated
+millet,小米,просо,دخن,food,millet,xzt,curated
+bean,豆,фасоль,فاصوليا,food,bean,czw,curated
+pea,豌豆,горох,بازلاء,food,pea,ccb,curated
+nut,坚果,орех,جوز,food,nut,xvf,curated
+almond,杏仁,миндаль,لوز,food,almond,xsl,curated
+apple,苹果,яблоко,تفاح,food,apple,czx,curated
+pear,梨,груша,كمثرى,food,pear,xvm,curated
+peach,桃,персик,خوخ,food,peach,xzh,curated
+lemon,柠檬,лимон,ليمون,food,lemon,cxl,curated
+lime,青柠,лайм,ليمون حامض,food,lime_fruit,xzb,curated
+grape,葡萄,виноград,عنب,food,grape,czd,curated
+berry,浆果,ягода,توت,food,berry,cvv,curated
+fig,无花果,инжир,تين,food,fig,xfh,curated
+date,椰枣,финик,تمر,food,date_fruit,xfk,curated
+banana,香蕉,банан,موز,food,banana,xzx,curated
+olive,橄榄,олива,زيتون,food,olive,xfl,curated
+onion,洋葱,лук,بصل,food,onion,xvc,curated
+cabbage,卷心菜,капуста,ملفوف,food,cabbage,cxn,curated
+beet,甜菜,свёкла,شمندر,food,beet,xfb,curated
+potato,土豆,картофель,بطاطس,food,potato,cct,curated
+cucumber,黄瓜,огурец,خيار,food,cucumber,xxm,curated
+squash,柠檬苏打,фруктовый сироп,قرع,food,squash_plant,xzz,curated
+honey,蜂蜜,мед,عسل,food,honey,cxw,curated
+sugar,糖,сахар,سكر,food,sugar,cvm,curated
+salt,盐,соль,ملح,food,salt,sxf,curated
+oil,油,масло,زيت,food,oil,sxk,curated
+soup,汤,суп,حساء,food,soup,cch,curated
+broth,清汤,бульон,مرق,food,broth,czr,curated
+stew,炖菜,рагу,يخنة,food,stew,vfw,curated
+salad,沙拉,салат,سلطة,food,salad,czs,curated
+cake,蛋糕,торт,كعكة,food,cake,bmd,curated
+cream,奶油,сливки,قشدة,food,cream,cvx,curated
+chocolate,巧克力,шоколад,شوكولاتة,food,chocolate,cxt,curated
+jam,果酱,варенье,مربى,food,jam_fruit,cvt,curated
+jelly,果冻,желе,هلام,food,jelly,czt,curated
+bun,小圆面包,булочка,كعكة صغيرة,food,bun,cvw,curated
+loaf,长条面包,буханка,رغيف,food,loaf,ccm,curated
+toast,吐司,тост,خبز محمص,food,toast,czv,curated
+tea,茶,чай,شاي,drink,tea,czf,curated
+coffee,咖啡,кофе,قهوة,drink,coffee,cvl,curated
+wine,葡萄酒,вино,نبيذ,drink,wine,czz,curated
+beer,啤酒,пиво,جعة,drink,beer,czl,curated
+juice,蔬果汁,сок,عصير,drink,juice,cvb,curated
+water,水,вода,ماء,drink,water,szc,curated
+orange,橙子,апельсин,برتقال,food,sweet-orange-citrus,nbl-dss-cxk,curated
+strawberry,草莓,клубника,فراولة,food,red-seed-berry,ndx-xsh-cvv,curated
+blueberry,蓝莓,черника,توت أزرق,food,blue-berry,nvz-cvv,curated
+blackberry,黑莓,ежевика,توت العليق الأسود,food,black-berry,nsn-cvv,curated
+raspberry,覆盆子,малина,توت العليق,food,hollow-red-berry,nfn-ndx-cvv,curated
+cherry,樱桃,вишня,كرز,food,red-pit-fruit,ndx-xld-xsx,curated
+plum,李子,слива,برقوق,food,purple-pit-fruit,dvm-xld-xsx,curated
+apricot,杏,абрикос,مشمش,food,velvet-orange-fruit,swv-dss-xsx,curated
+mango,芒果,манго,مانجو,food,sweet-tropical-fruit,nbl-dcd-xsx,curated
+pineapple,菠萝,ананас,أناناس,food,crown-tropical-fruit,bdb-dcd-xsx,curated
+coconut,椰子,кокос,جوز الهند,food,hard-shell-palm_tree-nut,nnn-drm-xfr-xvf,curated
+avocado,牛油果,авокадо,أفوكادو,food,butter-green-fruit,cxm-nzl-xsx,curated
+watermelon,西瓜,арбуз,بطيخ,food,sweet-water-squash_plant,nbl-szc-xzz,curated
+tomato,番茄,помидор,طماطم,food,red-juice-fruit,ndx-cvb-xsx,curated
+carrot,胡萝卜,морковь,جزر,food,orange-sweet-root,dss-nbl-xsc,curated
+spinach,菠菜,шпинат,سبانخ,food,dark-green-leaf,nvr-nzl-xsf,curated
+lettuce,生菜,латук,خس,food,crisp-salad-leaf,nvl-czs-xsf,curated
+broccoli,西兰花,брокколи,بروكلي,food,green-tree-vegetable,nzl-xsz-cvf,curated
+pumpkin,大南瓜,тыква,يقطين,food,big-orange-squash_plant,nds-dss-xzz,curated
+peanut,花生,арахис,فول سوداني,food,earth-pod-nut,xcc-xzs-xvf,curated
+walnut,核桃,грецкий орех,جوز,food,brain-shell-nut,skb-drm-xvf,curated
+cashew,腰果,кешью,كاجو,food,kidney-curve-nut,svb-whd-xvf,curated
+pistachio,开心果,фисташка,فستق,food,green-split-nut,nzl-kxz-xvf,curated
+hazelnut,榛子,фундук,بندق,food,round-sweet-nut,ndf-nbl-xvf,curated
+chestnut,板栗,каштан,كستناء,food,roast-brown-nut,hdx-nvc-xvf,curated
+beef,牛肉,говядина,لحم بقر,food,cow-meat,ffh-mhl,curated
+pork,猪肉,свинина,لحم خنزير,food,pig-meat,fsm-mhl,curated
+lamb meat,羊肉,баранина,لحم ضأن,food,lamb-meat,fvn-mhl,curated
+chicken meat,鸡肉,курица,لحم دجاج,food,chicken-meat,fbv-mhl,curated
+duck meat,鸭肉,утка,لحم بط,food,duck-meat,ffv-mhl,curated
+turkey meat,火鸡肉,индейка,لحم ديك رومي,food,turkey-meat,fzk-mhl,curated
+venison,鹿肉,оленина,لحم غزال,food,deer-meat,fhs-mhl,curated
+yogurt,酸奶,йогурт,زبادي,food,sour-ferment-milk,dzr-lzz-cvh,curated
+kefir,酸牛奶酒,кефир,كفير,drink,fizz-ferment-milk,cxv-lzz-cvh,curated
+tofu,豆腐,тофу,توفو,food,press-bean-milk-block,vbx-czw-cvh-dwl,curated
+miso,味噌,мисо,ميسو,food,ferment-bean-paste,lzz-czw-fnx,curated
+soy sauce,酱油,соевый соус,صلصة الصويا,food,ferment-bean-sauce,lzz-czw-cvs,curated
+tempeh,丹贝,темпех,تِمبَة,food,ferment-bean-cake,lzz-czw-bmd,curated
+seitan,面筋,сейтан,سيتان,food,wheat-protein-meat,xck-fnw-mhl,curated
+vinegar,醋,уксус,خل,food,sour-ferment-wine,dzr-lzz-czz,curated
+ghee,酥油,гхи,سمن,food,clear-melt-butter,nmh-lxn-cxm,curated
+lard,猪油,свиной жир,شحم الخنزير,food,render-pig-fat,fnl-fsm-ndd,curated
+tallow,牛油,говяжий жир,شحم البقر,food,render-cow-fat,fnl-ffh-ndd,curated
+pie,派,пирог,فطيرة,food,bake-crust-dish,wch-xlw-dlv,curated
+pasta,意大利面,паста,معكرونة,food,wheat-dough-shape,xck-czm-vvv,curated
+noodle,面条,лапша,نودلز,food,long-dough-strip,nnv-czm-xwn,curated
+dumpling,饺子,пельмень,زلابية,food,stuff-dough-bundle,sxd-czm-zfm,curated
+tortilla,玉米饼,тортилья,تورتيلا,food,flat-corn-bread,nbd-xvr-cvd,curated
+pancake,煎饼,блин,فطيرة محلاة,food,flat-pan-cake,nbd-bvf-bmd,curated
+waffle,华夫饼,вафля,وافل,food,grid-crisp-cake,hrc-nvl-bmd,curated
+crepe,可丽饼,тонкий блин,كريب,food,thin-pan-cake,ntc-bvf-bmd,curated
+porridge,粥,каша,عصيدة,food,boil-grain-meal,vtt-xcw-cfw,curated
+oatmeal,燕麦粥,овсянка,دقيق الشوفان,food,boil-oat-meal,vtt-xxv-cfw,curated
+cereal,谷物麦片,хлопья,حبوب الإفطار,food,crisp-grain-flake,nvl-xcw-wkb,curated
+cracker,苏打饼干,крекер,بسكويت مملح,food,thin-crisp-bread,ntc-nvl-cvd,curated
+biscuit,松软小饼,бисквит,بسكويت,food,soft-bake-bun,ndw-wch-cvw,curated
+cookie,曲奇饼干,печенье,كعكة محلاة,food,sweet-bake-disk,nbl-wch-whs,curated
+muffin,玛芬蛋糕,маффин,مافن,food,cup-bake-cake,bkz-wch-bmd,curated
+bagel,贝果,бейгл,بيجل,food,boil-ring-bread,vtt-vzf-cvd,curated
+pretzel,椒盐卷饼,крендель,بريتزل,food,twist-salt-bread,znn-sxf-cvd,curated
+croissant,羊角面包,круассан,كرواسون,food,crescent-butter-bread,dml-cxm-cvd,curated
+sourdough,酸面包,хлеб на закваске,خبز العجين المخمر,food,ferment-yeast-bread,lzz-fdw-cvd,curated
+naan,馕,наан,نان,food,oven-flat-bread,bwt-nbd-cvd,curated
+pita,皮塔饼,пита,خبز بيتا,food,pocket-flat-bread,bwf-nbd-cvd,curated
+brioche,布里欧修,бриошь,بريوش,food,rich-egg-bread,mvr-fkl-cvd,curated
+donut,甜甜圈,пончик,دونات,food,fry-sweet-ring,hnv-nbl-vzf,curated
+brownie,布朗尼,брауни,براوني,food,dense-chocolate-cake,dnl-cxt-bmd,curated
+baklava,果仁蜜饼,пахлава,بقلاوة,food,honey-nut-layer-cake,cxw-xvf-tbk-bmd,curated
+mochi,麻糬,моти,موتشي,food,pound-rice-cake,ltz-cck-bmd,curated
+couscous,库斯库斯,кускус,كسكس,food,steam-wheat-grain,fds-xck-xcw,curated
+quinoa,藜麦,киноа,كينوا,food,small-mountain-grain,nnz-xln-xcw,curated
+polenta,玉米糊,полента,بولينتا,food,boil-corn-paste,vtt-xvr-fnx,curated
+risotto,意大利烩饭,ризотто,ريزوتو,food,cream-broth-rice,cvx-czr-cck,curated
+sausage,香肠,колбаса,سجق,food,spice-meat-tube,fdt-mhl-dls,curated
+bacon,培根,бекон,فخذ الخنزير المملح,food,smoke-pig-strip,wtr-fsm-xwn,curated
+ham,火腿,ветчина,هام,food,cure-pig-thigh,bsn-fsm-szb,curated
+steak,牛排,стейк,ستيك,food,thick-grill-meat,nwf-tdv-mhl,curated
+roast,烤肉,жаркое,لحم مشوي,food,oven-roast-meat,bwt-hdx-mhl,curated
+curry,咖喱,карри,كاري,food,spice-sauce-stew,fdt-cvs-vfw,curated
+sushi,寿司,суши,سوشي,food,sour-rice-fish-roll,dzr-cck-fbt-zdd,curated
+ramen,拉面,рамэн,رامن,food,rich-broth-strip-soup,mvr-czr-xwn-cch,curated
+pho,越南河粉,фо,فو,food,herb-cow-broth-soup,xxt-ffh-czr-cch,curated
+taco,塔可,тако,تاكو,food,fold-corn-bread-meal,wkr-xvr-cvd-cfw,curated
+burrito,墨西哥卷饼,буррито,بوريتو,food,wrap-bean-meat-roll,bnt-czw-mhl-zdd,curated
+pizza,披萨,пицца,بيتزا,food,bake-cheese-flat-bread,wch-cxb-nbd-cvd,curated
+sandwich,三明治,сэндвич,شطيرة,food,bread-fill-meal,cvd-mmn-cfw,curated
+burger,汉堡,бургер,برجر,food,bun-meat-disk-meal,cvw-mhl-whs-cfw,curated
+omelet,煎蛋卷,омлет,عجة,food,fold-fry-egg,wkr-hnv-fkl,curated
+frittata,意式烘蛋,фриттата,فريتاتا,food,bake-vegetable-egg,wch-cvf-fkl,curated
+falafel,炸豆丸子,фалафель,فلافل,food,fry-spice-bean-ball,hnv-fdt-czw-dlk,curated
+kebab,烤肉串,кебаб,كباب,food,grill-stick-meat,tdv-dws-mhl,curated
+paella,西班牙海鲜饭,паэлья,باييلا,food,spice-rice-sea-dish,fdt-cck-xcl-dlv,curated
+biryani,印度香饭,бирьяни,برياني,food,fragrant-spice-rice-dish,dtb-fdt-cck-dlv,curated
+lasagna,千层面,лазанья,لازانيا,food,bake-layer-dough-dish,wch-tbk-czm-dlv,curated
+ravioli,意式饺子,равиоли,رافيولي,food,stuff-dough-pocket,sxd-czm-bwf,curated
+gnocchi,马铃薯团子,ньокки,نيوكي,food,soft-potato-dough-lump,ndw-cct-czm-zfd,curated
+ceviche,酸橘汁腌鱼,севиче,سيفيتشي,food,citrus-cure-raw-fish,cxk-bsn-dvt-fbt,curated
+pickle,酸黄瓜,солёный огурец,مخلل,food,salt-sour-cucumber,sxf-dzr-xxm,curated
+kimchi,泡菜,кимчи,كيمتشي,food,spice-ferment-cabbage,fdt-lzz-cxn,curated
+sauerkraut,德国酸菜,квашеная капуста,ملفوف مخلل,food,sour-ferment-cabbage,dzr-lzz-cxn,curated
+mayonnaise,蛋黄酱,майонез,مايونيز,food,whip-egg-oil-sauce,thx-fkl-sxk-cvs,curated
+mustard,芥末酱,горчица,خردل,food,sharp-seed-paste,nfc-xsh-fnx,curated
+ketchup,番茄酱,кетчуп,كاتشب,food,sweet-red-sauce,nbl-ndx-cvs,curated
+salsa,莎莎酱,сальса,صلصة,food,chop-pepper-onion-sauce,hmb-xxz-xvc-cvs,curated
+hummus,鹰嘴豆泥,хумус,حمص,food,smooth-bean-oil-paste,nhb-czw-sxk-fnx,curated
+tahini,芝麻酱,тахини,طحينة,food,grind-oil-seed-paste,vms-sxk-xsh-fnx,curated
+pesto,青酱,песто,بيستو,food,crush-basil-nut-sauce,slw-xfn-xvf-cvs,curated
+guacamole,牛油果酱,гуакамоле,جواكامولي,food,crush-green-fruit-dip,slw-nzl-xsx-whk,curated
+chutney,酸辣酱,чатни,تشاتني,food,sweet-spice-fruit-sauce,nbl-fdt-xsx-cvs,curated
+syrup,糖浆,сироп,شراب محلى,food,thick-sweet-liquid,nwf-nbl-nmk,curated
+cocoa,可可粉,какао,كاكاو,food,roast-bitter-bean-powder,hdx-nvf-czw-sls,curated
+caramel,焦糖,карамель,كراميل,food,burn-melt-sugar,vdc-lxn-cvm,curated
+ice cream,冰淇淋,мороженое,آيس كريم,food,freeze-sweet-cream,lzw-nbl-cvx,curated
+sorbet,雪葩,сорбет,سوربيه,food,freeze-sweet-fruit-ice,lzw-nbl-xsx-slk,curated
+custard,卡仕达酱,заварной крем,كاسترد,food,cook-egg-milk-cream,fxd-fkl-cvh-cvx,curated
+pudding,布丁,пудинг,بودينغ,food,soft-sweet-milk-dessert,ndw-nbl-cvh-cvr,curated
+marmalade,柑橘果酱,мармелад,مربى الحمضيات,food,bitter-citrus-peel-jam_fruit,nvf-cxk-lkt-cvt,curated
+cheesecake,芝士蛋糕,чизкейк,تشيز كيك,food,sweet-cheese-cake,nbl-cxb-bmd,curated
+meringue,蛋白霜,безе,مرينغ,food,whip-egg-sugar-foam,thx-fkl-cvm-xwv,curated
+fudge,软糖块,фадж,فادج,food,soft-butter-sugar-treat,ndw-cxm-cvm-cfr,curated
+toffee,太妃糖,ирис,توفي,food,hard-butter-sugar-treat,nnn-cxm-cvm-cfr,curated
+marzipan,杏仁糖膏,марципан,مرزبان,food,sweet-almond-paste,nbl-xsl-fnx,curated
+whiskey,威士忌,виски,ويسكي,drink,barrel-grain-liquor,bnh-xcw-cxr,curated
+vodka,伏特加酒,водка,فودكا,drink,clear-grain-liquor,nmh-xcw-cxr,curated
+rum,朗姆酒,ром,رم,drink,sugar-ferment-liquor,cvm-lzz-cxr,curated
+gin,琴酒,джин,جن,drink,herb-berry-liquor,xxt-cvv-cxr,curated
+brandy,白兰地酒,бренди,كحوليات,drink,fruit-wine-liquor,xsx-czz-cxr,curated
+tequila,龙舌兰酒,текила,تيكيلا,drink,cactus-roast-liquor,xzl-hdx-cxr,curated
+absinthe,苦艾酒,абсент,أفسنتين,drink,green-bitter-herb-liquor,nzl-nvf-xxt-cxr,curated
+sake,日本清酒,Саке,ساكي,drink,ferment-rice-wine,lzz-cck-czz,curated
+mead,蜂蜜酒,медовое вино,نَبِيذُ العَسَل,drink,ferment-honey-wine,lzz-cxw-czz,curated
+cider,苹果酒,сидр,سيدر,drink,ferment-apple-juice,lzz-czx-cvb,curated
+champagne,香槟酒,Шампанское,شمبانيا,drink,fizz-white-wine,cxv-nvb-czz,curated
+ale,爱尔啤酒,эль,مزر,drink,warm-ferment-beer,ntw-lzz-czl,curated
+lager,拉格,лагер,ليجر,drink,cold-ferment-beer,nkt-lzz-czl,curated
+stout,司陶特啤酒,Стаут,ستاوت,drink,dark-roast-beer,nvr-hdx-czl,curated
+vermouth,苦艾酒,вермут,فيرموت,drink,herb-spice-wine,xxt-fdt-czz,curated
+sherry,雪利酒,херес,خمر,drink,age-nut-wine,vzk-xvf-czz,curated
+port wine,波尔特温葡萄酒,портвейн,خمور معززة,drink,sweet-strong-red-wine,nbl-nmb-ndx-czz,curated
+espresso,浓缩咖啡,эспрессо,قهوة إسبريسو,drink,press-strong-coffee,vbx-nmb-cvl,curated
+latte,拿铁咖啡,латте,اللاتيه,drink,steam-milk-coffee,fds-cvh-cvl,curated
+cappuccino,卡布奇诺,капучино,كابتشينو,drink,foam-milk-coffee,xwv-cvh-cvl,curated
+mocha,摩卡,мокко,موكا,drink,chocolate-milk-coffee,cxt-cvh-cvl,curated
+matcha,抹茶,Маття,ماتشا,drink,stone-grind-green-tea,szl-vms-nzl-czf,curated
+green tea,绿茶,зеленый чай,شاي أخضر,drink,fresh-green-tea,nsr-nzl-czf,curated
+black tea,红茶,чёрный чай,شاي أحمر,drink,dark-roast-tea,nvr-hdx-czf,curated
+oolong,乌龙茶,Улун,أولونغ,drink,half-ferment-tea,lbs-lzz-czf,curated
+chai,香料奶茶,масала чай,شاي ماسالا,drink,spice-milk-tea,fdt-cvh-czf,curated
+herbal tea,草本茶,фиточай,شاي أعشاب,drink,steep-herb-drink,dxb-xxt-cfc,curated
+lemonade,檸檬水,лимонад,شراب الليمون,drink,sweet-lemon-water,nbl-cxl-szc,curated
+smoothie,冰沙,смузи,سموذي,drink,blend-cold-fruit-drink,znr-nkt-xsx-cfc,curated
+kombucha,紅茶菌,комбуча,كومبوتشا,drink,fizz-ferment-tea,cxv-lzz-czf,curated
+hot chocolate,热巧克力,горячий шоколад,شوكولاتة ساخنة,drink,warm-milk-chocolate-drink,ntw-cvh-cxt-cfc,curated
+milkshake,奶昔,молочный коктейль,ميلك شيك,drink,whip-cold-milk-treat,thx-nkt-cvh-cfr,curated
+lassi,印度乳酪,ласси,لسي,drink,blend-sour-milk-drink,znr-dzr-cvh-cfc,curated
+horchata,油莎草歐洽塔,Орчата,هورتشاتا,drink,sweet-rice-spice-milk,nbl-cck-fdt-cvh,curated
+kvass,格瓦斯,квас,كفاس,drink,ferment-rye-bread-drink,lzz-xzf-cvd-cfc,curated
+ginger beer,薑汁啤酒,Имбирное пиво,جعة الزنجبيل,drink,fizz-spice-root-drink,cxv-fdt-xsc-cfc,curated
+root beer,根汁汽水,корневое пиво,جعة الجذور,drink,sweet-root-bark-drink,nbl-xsc-xvk-cfc,curated
+soda,汽水,газировка,صودا,drink,fizz-sweet-water,cxv-nbl-szc,curated
+sparkling water,气泡水,газированная вода,مياه فوارة,drink,fizz-clear-water,cxv-nmh-szc,curated
+coconut water,椰子汁,кокосовое молоко (натуральное),ماء جوز الهند,drink,clear-palm_tree-nut-water,nmh-xfr-xvf-szc,curated
+almond milk,扁桃浆,миндальное молоко,حليب اللوز,drink,press-almond-milk,vbx-xsl-cvh,curated
+oat milk,燕麦奶,овсяное молоко,حليب الشوفان,drink,press-oat-milk,vbx-xxv-cvh,curated
+soy milk,豆奶,соевое молоко,حليب فول الصويا,drink,press-bean-milk,vbx-czw-cvh,curated
+olive oil,橄榄油,оливковое масло,زيت الزيتون,food,press-olive-oil,vbx-xfl-sxk,curated
+sesame oil,芝麻油,кунжутное масло,زيت السمسم,food,roast-seed-oil,hdx-xsh-sxk,curated
+coconut oil,椰子油,кокосовое масло,زيت جوز الهند,food,press-palm_tree-oil,vbx-xfr-sxk,curated
+peanut butter,花生酱,арахисовая паста,زبدة الفول السوداني,food,grind-earth-nut-paste,vms-xcc-xvf-fnx,curated
+maple syrup,枫糖浆,кленовый сироп,شراب القيقب,food,boil-tree-sap-liquid,vtt-xsz-fdn-nmk,curated
+molasses,糖蜜,меласса,دبس,food,dark-thick-sugar-liquid,nvr-nwf-cvm-nmk,curated
+brown sugar,红糖,коричневый сахар,سكر بني,food,dark-raw-sugar,nvr-dvt-cvm,curated
+sea salt,海盐,морская соль,ملح البحر,food,dry-sea-salt,nzt-xcl-sxf,curated
+cheddar,切达奶酪,чеддер,شيدر,food,sharp-age-cheese,nfc-vzk-cxb,curated
+mozzarella,马苏里拉奶酪,моцарелла,موزاريلا,food,soft-stretch-cheese,ndw-klv-cxb,curated
+parmesan,帕玛森奶酪,пармезан,بارميزان,food,hard-grain-cheese,nnn-xcw-cxb,curated
+feta,羊乳酪,фета,فيتا,food,salt-sheep-cheese,sxf-fsb-cxb,curated
+brie,布里奶酪,бри,بري,food,soft-white-crust-cheese,ndw-nvb-xlw-cxb,curated
+ricotta,里科塔奶酪,рикотта,ريكوتا,food,soft-sweet-milk-cheese,ndw-nbl-cvh-cxb,curated
+blue cheese,蓝纹奶酪,сыр с плесенью,جبن أزرق,food,mold-vein-cheese,xvx-shz-cxb,curated
+cream cheese,奶油奶酪,сливочный сыр,جبن كريمي,food,smooth-spread-cheese,nhb-kzt-cxb,curated
+sour cream,酸奶油,сметана,قشدة حامضة,food,ferment-thick-cream,lzz-nwf-cvx,curated
+whipped cream,鲜奶油,взбитые сливки,قشدة مخفوقة,food,whip-foam-cream,thx-xwv-cvx,curated
+buttermilk,酪乳,пахта,مخيض,drink,sour-butter-milk,dzr-cxm-cvh,curated
+cornbread,玉米面包,кукурузный хлеб,خبز الذرة,food,bake-corn-bread,wch-xvr-cvd,curated
+flatbread,大饼,лепёшка,خبز مسطح,food,thin-flat-bread,ntc-nbd-cvd,curated
+shortbread,黄油酥饼,песочное печенье,بسكويت الزبدة,food,crisp-butter-disk,nvl-cxm-whs,curated
+gingerbread,姜饼,пряник,خبز الزنجبيل,food,sweet-spice-root-cake,nbl-fdt-xsc-bmd,curated
+apple pie,苹果派,яблочный пирог,فطيرة التفاح,food,bake-apple-crust-dish,wch-czx-xlw-dlv,curated
+pumpkin pie,南瓜派,тыквенный пирог,فطيرة اليقطين,food,bake-squash_plant-crust-dish,wch-xzz-xlw-dlv,curated
+chicken soup,鸡汤,куриный суп,حساء الدجاج,food,warm-chicken-broth-soup,ntw-fbv-czr-cch,curated
+tomato soup,番茄汤,томатный суп,حساء الطماطم,food,smooth-red-fruit-soup,nhb-ndx-xsx-cch,curated
+miso soup,味噌汤,мисо суп,حساء الميسو,food,ferment-bean-broth-soup,lzz-czw-czr-cch,curated
+fried rice,炒饭,жареный рис,أرز مقلي,food,pan-fry-rice-dish,bvf-hnv-cck-dlv,curated
+spring roll,春卷,спринг-ролл,لفائف الربيع,food,crisp-wrap-vegetable-roll,nvl-bnt-cvf-zdd,curated
+scrambled egg,炒蛋,яичница-болтунья,بيض مخفوق,food,stir-pan-fry-egg,vht-bvf-hnv-fkl,curated
+boiled egg,水煮蛋,варёное яйцо,بيض مسلوق,food,boil-shell-egg,vtt-drm-fkl,curated
+fried egg,煎蛋,жареное яйцо,بيض مقلي,food,pan-fry-egg,bvf-hnv-fkl,curated
+mashed potato,土豆泥,картофельное пюре,بطاطس مهروسة,food,crush-butter-potato,slw-cxm-cct,curated
+baked potato,烤土豆,печёный картофель,بطاطس مشوية,food,oven-bake-potato,bwt-wch-cct,curated
+french fry,炸薯条,картофель фри,بطاطس مقلية,food,crisp-fry-potato-strip,nvl-hnv-cct-xwn,curated
+chickpea,鹰嘴豆,нут,حمص,food,round-nut-bean,ndf-xvf-czw,curated
+lentil,扁豆,чечевица,عدس,food,flat-lens-bean,nbd-tbh-czw,curated
+black bean,黑豆,чёрная фасоль,فاصوليا سوداء,food,dark-black-bean,nvr-nsn-czw,curated
+sweet potato,红薯,батат,بطاطا حلوة,food,sweet-orange-root,nbl-dss-xsc,curated
+eggplant,茄子,баклажан,باذنجان,food,purple-shine-fruit,dvm-vzb-xsx,curated
+zucchini,西葫芦,кабачок,كوسا,food,green-soft-squash_plant,nzl-ndw-xzz,curated
+cauliflower,花椰菜,цветная капуста,قرنبيط,food,white-head-cabbage,nvb-sdz-cxn,curated
+asparagus,芦笋,спаржа,هليون,food,green-spring-shoot,nzl-wnk-xvd,curated
+celery,芹菜,сельдерей,كرفس,food,crisp-green-stalk,nvl-nzl-xvl,curated
+radish,小萝卜,редис,فجل,food,sharp-red-root,nfc-ndx-xsc,curated
+turnip,芜菁,репа,لفت,food,white-round-root,nvb-ndf-xsc,curated
+kale,羽衣甘蓝,кейл,كرنب أجعد,food,curl-dark-leaf,wsk-nvr-xsf,curated
+cranberry,蔓越莓,клюква,توت بري,food,sour-marsh-berry,dzr-cmn-cvv,curated
+pomegranate,石榴,гранат,رمان,food,red-seed-crown-fruit,ndx-xsh-bdb-xsx,curated
+persimmon,柿子,хурма,كاكا,food,sweet-orange-autumn-fruit,nbl-dss-wdn-xsx,curated
+guava,番石榴,гуава,جوافة,food,pink-seed-tropical-fruit,ncm-xsh-dcd-xsx,curated
+papaya,木瓜,папайя,بابايا,food,soft-orange-tropical-fruit,ndw-dss-dcd-xsx,curated
+kiwi,猕猴桃,киви,كيوي,food,fuzz-green-sour-fruit,xzn-nzl-dzr-xsx,curated
+grapefruit,西柚,грейпфрут,جريب فروت,food,bitter-pink-citrus,nvf-ncm-cxk,curated
+cantaloupe,哈密瓜,дыня,شمام,food,net-skin-orange-squash_plant,bkl-mhr-dss-xzz,curated
+pecan,碧根果,пекан,بيكان,food,sweet-brown-shell-nut,nbl-nvc-drm-xvf,curated
+pine nut,松子,кедровый орех,صنوبر,food,sweet-pine-cone-seed,nbl-xxc-tmr-xsh,curated
+oyster,生蚝,устрица,محار,food,rough-shell-sea-clam,nct-drm-xcl-ffb,curated
+mussel,青口贝,мидия,بلح البحر,food,dark-oval-sea-clam,nvr-dsv-xcl-ffb,curated
+scallop,扇贝,морской гребешок,اسكالوب,food,fan-shell-sea-clam,bsb-drm-xcl-ffb,curated
+caviar,鱼子酱,икра,كافيار,food,salt-fish-egg,sxf-fbt-fkl,curated
+afternoon tea,下午茶,афтернун-ти,شاي ما بعد الظهيرة,drink,day-tea,crr-czf,drink-synth
+apple juice,苹果汁,яблочный сок,عصير التفاح,drink,apple-juice,czx-cvb,drink-synth
+barley tea,大麦茶,ячменный чай,شاي الشعير,drink,barley-tea,czc-czf,drink-synth
+beet juice,甜菜汁,свекольный сок,عصير شمندر,drink,beet-juice,xfb-cvb,drink-synth
+breast milk,母乳,женское молоко,حليب الثدي,drink,breast-milk,sfk-cvh,drink-synth
+butter tea,酥油茶,Часуйма,الشاي بالزبدة,drink,butter-tea,cxm-czf,drink-synth
+carbonated water,碳酸水,газированная вода,ماء مكربن,drink,fizz-water,cxv-szc,drink-synth
+carrot juice,胡萝卜汁,морковный сок,عصير الجزر,drink,root-juice,xsc-cvb,drink-synth
+cherry juice,樱桃汁,черешневый сок,عصير الكرز,drink,fruit-juice,xsx-cvb,drink-synth
+chocolate milk,巧克力牛奶,шоколадное молоко,شيكولاتة بالحليب,drink,chocolate-milk,cxt-cvh,drink-synth
+coconut milk,椰子乳,кокосовое молоко (прессовое),حليب جوز الهند,drink,palm_tree-milk,xfr-cvh,drink-synth
+coffee drink,咖啡飲品,кофейный напиток,مشروب بالقهوة,drink,coffee-drink,cvl-cfc,drink-synth
+coffee milk,咖啡牛奶,Кофейное молоко,القهوة مع الحليب,drink,coffee-milk,cvl-cvh,drink-synth
+cranberry juice,蔓越莓汁,клюквенный сок,عصير التوت البري,drink,sour-juice,dzr-cvb,drink-synth
+cucumber juice,黄瓜汁,огуречный сок,عصير الخيار,drink,cucumber-juice,xxm-cvb,drink-synth
+egg coffee,蛋咖啡,Кофе с яйцом,قهوة البيض,drink,egg-coffee,fkl-cvl,drink-synth
+espresso martini,咖啡马天尼,Эспрессо мартини,إسبريسو مارتيني,drink,coffee-dry-liquor,cvl-nzt-cxr,drink-synth
+fermented beverage,发酵饮料,ферментированный напиток,مشروب مخمر,drink,ferment-drink,lzz-cfc,drink-synth
+fermented milk,酸乳,сквашенное молоко,ألبان مخمرة,drink,ferment-milk,lzz-cvh,drink-synth
+fruit liqueur,水果利口酒,фруктовый ликёр,ليكور الفاكهة,drink,fruit-sweet-liquor,xsx-nbl-cxr,drink-synth
+fruit wine,果酒,Плодовое вино,نبيذ فاكهة,drink,fruit-wine,xsx-czz,drink-synth
+ginger ale,薑汁汽水,Имбирный эль,مزر الزنجبيل,drink,spice-beer,fdt-czl,drink-synth
+ginger tea,薑母茶,имбирный чай,شاي الزنجبيل,drink,spice-tea,fdt-czf,drink-synth
+goat milk,山羊奶,козье молоко,حليب الماعز,drink,goat-milk,ffw-cvh,drink-synth
+grape juice,葡萄汁,виноградный сок,عصير العنب,drink,grape-juice,czd-cvb,drink-synth
+grapefruit juice,葡萄柚汁,грейпфрутовый сок,عصير الجريب فروت,drink,citrus-juice,cxk-cvb,drink-synth
+grey goose,灰雁 (伏特加),Grey Goose,غراي غوس,drink,gray-goose-meat,dts-ffl-mhl,drink-synth
+hazelnut milk,榛子奶,фундучное молоко,حليب البندق,drink,nut-milk,xvf-cvh,drink-synth
+hot beverage,热饮料,горячий напиток,مشروب ساخن,drink,heat-drink,wdl-cfc,drink-synth
+iced coffee,冰咖啡,холодный кофе,قهوة مثلجة,drink,ice-coffee,slk-cvl,drink-synth
+iced tea,冰茶,холодный чай,شاي مثلج,drink,ice-tea,slk-czf,drink-synth
+jasmine tea,茉莉花茶,Чай с жасмином,شاي الياسمين,drink,flower-tea,xss-czf,drink-synth
+lemon juice,柠檬汁,лимонный сок,عصير ليمون,drink,lemon-juice,cxl-cvb,drink-synth
+lime juice,青柠汁,сок лайма,عصيرليمون حامض,drink,lime_fruit-juice,xzb-cvb,drink-synth
+long drink,長飲,Long Drink,لونغ درينك,drink,long-drink,nnv-cfc,drink-synth
+long island iced tea,长岛冰茶,Лонг-Айленд,لونغ آيلاند آيس تي,drink,long-island-ice-tea,nnv-xlm-slk-czf,drink-synth
+malt liquor,麥芽酒,Солодовый ликер,شراب الشعير,drink,barley-liquor,czc-cxr,drink-synth
+mango juice,芒果汁,сок манго,عصير المانجو,drink,tropical-juice,dcd-cvb,drink-synth
+milk coffee,牛奶咖啡,кофе с молоком,قهوة بالحليب,drink,milk-coffee,cvh-cvl,drink-synth
+milk powder,奶粉,сухое молоко,حليب مجفف,drink,milk-powder,cvh-sls,drink-synth
+milk tea,奶茶,чай с молоком,شاي حليب,drink,milk-tea,cvh-czf,drink-synth
+orange flower water,橙花水,Флёрдоранжевая вода,ماء الزهر,drink,orange-flower-water,dss-xss-szc,drink-synth
+orange juice,橙汁,апельсиновый сок,عصير البرتقال,drink,orange-juice,dss-cvb,drink-synth
+orange soft drink,橘子碳酸饮料,апельсиновый безалкогольный напиток,مشروب برتقال غازي,drink,orange-soft-drink,dss-ndw-cfc,drink-synth
+pale ale,爱尔淡啤酒,Пейл-эль,مزر الباهتة,drink,pale-beer,dsz-czl,drink-synth
+pale lager,淡拉格,Светлый лагер,الجعة الشاحبة,drink,pale-cold-beer,dsz-nkt-czl,drink-synth
+palm wine,椰花酒,пальмовое вино,لاقبي,drink,palm_tree-wine,xfr-czz,drink-synth
+pea milk,豌豆奶,гороховое молоко,حليب البازلاء,drink,pea-milk,ccb-cvh,drink-synth
+peach juice,桃汁,персиковый сок,عصير الخوخ,drink,peach-juice,xzh-cvb,drink-synth
+pear juice,梨汁,грушевый сок,عصير الكمثرى,drink,pear-juice,xvm-cvb,drink-synth
+pig milk,豬奶,свиное молоко,حليب الخنزير,drink,pig-milk,fsm-cvh,drink-synth
+plant milk,植物奶,растительное молоко,حليب نباتي,drink,herb-milk,xxt-cvh,drink-synth
+potato juice,马铃薯汁,картофельный сок,عصير البطاطس,drink,potato-juice,cct-cvb,drink-synth
+raspberry juice,树莓汁,малиновый сок,عصير التوت,drink,red-juice,ndx-cvb,drink-synth
+red wine,红葡萄酒,красное вино,نبيذ أحمر,drink,red-wine,ndx-czz,drink-synth
+rice milk,米浆,Рисовое молоко,حليب الأرز,drink,rice-milk,cck-cvh,drink-synth
+rose water,蔷薇水,розовая вода,ماء الورد,drink,rose-water,xxr-szc,drink-synth
+rye beer,裸麥啤酒,Ржаное пиво,جعة الشيلم,drink,rye-beer,xzf-czl,drink-synth
+sheep milk,羊乳,овечье молоко,حليب الغنم,drink,sheep-milk,fsb-cvh,drink-synth
+soft drink,软性饮料,освежающий напиток,مشروب غازي,drink,soft-drink,ndw-cfc,drink-synth
+sour beer,酸啤酒,Кислый эль,جعة حامضة,drink,sour-beer,dzr-czl,drink-synth
+sparkling wine,汽酒,игристое вино,نبيذ فوار,drink,fizz-wine,cxv-czz,drink-synth
+strained yogurt,脱乳清酸奶,Греческий йогурт,لبنة,drink,strain-sour-milk,wkm-dzr-cvh,drink-synth
+vegetable juice,蔬菜汁,овощной сок,عصير الخضار,drink,vegetable-juice,cvf-cvb,drink-synth
+warm alcoholic drink,熱酒,тёплый алкогольный напиток,مشروب كحولي دافئ,drink,warm-alcohol-drink,ntw-cvn-cfc,drink-synth
+wheat beer,小麦啤酒,пшеничное пиво,جعة القمح,drink,wheat-beer,xck-czl,drink-synth
+white tea,白茶,белый чай,شاي أبيض,drink,white-tea,nvb-czf,drink-synth
+white wine,白葡萄酒,белое вино,نبيذ أبيض,drink,white-wine,nvb-czz,drink-synth
+whole milk,全脂乳,цельное молоко,الحليب الكامل الدسم,drink,whole-milk,mkn-cvh,drink-synth
+wine cocktail,葡萄酒雞尾酒,винный коктейль,كوكتيل من النبيذ,drink,wine-mix-liquor,czz-cfl-cxr,drink-synth
+yellow tea,黄茶,жёлтый чай,شاي أصفر,drink,yellow-tea,nwc-czf,drink-synth
+cassava flour,食用木薯粉,маниоковая мука,دقيق الكسافا,food,root-flour,xsc-cxz,food-synth
+millet flour,小米面粉,мука из проса,دقيق الدخن,food,millet-flour,xzt-cxz,food-synth
+potato flour,马铃薯粉,картофельная мука,دقيق البطاطا,food,potato-flour,cct-cxz,food-synth
+alcoholic fruit beverage,果酒,алкогольный фруктовый напиток,,drink,alcohol-fruit-drink,cvn-xsx-cfc,drink-synth
+anise drink,茴香飲料,анисовый алкоголь,,drink,spice-drink,fdt-cfc,drink-synth
+apple cider,软西打酒,яблочный сидр,,drink,apple-wine,czx-czz,drink-synth
+banana beer,香蕉啤酒,Банановое пиво,,drink,banana-beer,xzx-czl,drink-synth
+banana wine,香蕉酒,банановое вино,,drink,banana-wine,xzx-czz,drink-synth
+barley wine,大麦酒,Ячменное вино,,drink,barley-wine,czc-czz,drink-synth
+beer cocktail,啤酒雞尾酒,Коктейли с пивом или элем,,drink,beer-mix-liquor,czl-cfl-cxr,drink-synth
+bitter lemon,苦檸檬,Bitter Lemon,,drink,bitter-lemon,nvf-cxl,drink-synth
+blended malt whisky,调和麦芽威士忌,купажированный солодовый шотландский виски,,drink,blend-barley-grain-liquor,znr-czc-xcw-cxr,drink-synth
+blended whiskey,調和式威士忌,Купажированный виски,,drink,blend-grain-liquor,znr-xcw-cxr,drink-synth
+brown ale,棕色愛爾,Коричневый эль,,drink,brown-beer,nvc-czl,drink-synth
+brown rice tea,糙米茶,коричневый рисовый чай,,drink,brown-rice-tea,nvc-cck-czf,drink-synth
+carbonated beverage,碳酸饮料,газированный напиток,,drink,fizz-drink,cxv-cfc,drink-synth
+chocolate liqueur,巧克力利口酒,Шоколадный ликёр,,drink,chocolate-sweet-liquor,cxt-nbl-cxr,drink-synth
+citrus liqueur,柑橘利口酒,цитрусовый ликёр,,drink,citrus-sweet-liquor,cxk-nbl-cxr,drink-synth
+clam juice,蛤蜊汁,Моллюсковый сок,,drink,clam-juice,ffb-cvb,drink-synth
+coffee liqueur,咖啡利口酒,кофейный ликер,,drink,coffee-sweet-liquor,cvl-nbl-cxr,drink-synth
+corn tea,玉米茶,кукурузный чай,,drink,corn-tea,xvr-czf,drink-synth
+craft beer,地方啤酒,крафтовое пиво,,drink,art-beer,msv-czl,drink-synth
+cream ale,奶油艾爾,Сливочный эль,,drink,cream-beer,cvx-czl,drink-synth
+cream liqueur,奶油利口酒,сливочный ликёр,,drink,cream-sweet-liquor,cvx-nbl-cxr,drink-synth
+cream soda,忌廉汽水,Крем-сода,,drink,cream-fizz-drink,cvx-cxv-cfc,drink-synth
+dry vermouth,干味美思,вермут,,drink,dry-herb-wine,nzt-xxt-czz,drink-synth
+dry white wine,乾白葡萄酒,сухое белое вино,,drink,dry-white-wine,nzt-nvb-czz,drink-synth
+dry wine,乾葡萄酒,сухое вино,,drink,dry-wine,nzt-czz,drink-synth
+fermented tea,黑茶,Постферментированный чай,,drink,ferment-tea,lzz-czf,drink-synth
+flower wine,花酒,вино из цветов,,drink,flower-wine,xss-czz,drink-synth
+fruit beer,水果啤酒,Фруктовое пиво,,drink,fruit-beer,xsx-czl,drink-synth
+fruit brandy,水果白蘭地,фруктовый бренди,,drink,fruit-liquor,xsx-cxr,drink-synth
+fruit tea,水果茶,фруктовый чай,,drink,fruit-tea,xsx-czf,drink-synth
+gin and tonic,金汤力,Джин-тоник,,drink,liquor-bitter-water,cxr-nvf-szc,drink-synth
+gin fizz,琴費士,Джин-физ,,drink,liquor-fizz-drink,cxr-cxv-cfc,drink-synth
+grain spirit,谷物酒,зерновой дистиллят,,drink,grain-liquor,xcw-cxr,drink-synth
+herbal liqueur,草本利口酒,Травяные ликёры,,drink,herb-sweet-liquor,xxt-nbl-cxr,drink-synth
+honey liqueur,蜂蜜利口酒,медовый ликёр,,drink,honey-sweet-liquor,cxw-nbl-cxr,drink-synth
+ice wine,冰酒,Ледяное вино,,drink,ice-wine,slk-czz,drink-synth
+lemon tea,柠檬茶,чай с лимоном,,drink,lemon-tea,cxl-czf,drink-synth
+light beer,淡啤酒,Лёгкое пиво,,drink,light-beer,nmm-czl,drink-synth
+malt beverage,麥芽飲料,солодовый напиток,,drink,barley-drink,czc-cfc,drink-synth
+malt whisky,麦芽威士忌,Солодовый виски,,drink,barley-grain-liquor,czc-xcw-cxr,drink-synth
+mild ale,爱尔轻啤酒,Мягкий эль,,drink,mild-beer,dhb-czl,drink-synth
+mixed drink,調製飲料,коктейль,,drink,mix-drink,cfl-cfc,drink-synth
+natural wine,天然葡萄酒,Натуральное вино,,drink,pure-wine,ntf-czz,drink-synth
+old ale,老愛爾,Старый эль,,drink,old-beer,dst-czl,drink-synth
+olive juice,橄欖汁,оливковый сок,,drink,olive-juice,xfl-cvb,drink-synth
+orange liqueur,橙子利口酒,апельсиновый ликёр,,drink,orange-sweet-liquor,dss-nbl-cxr,drink-synth
+orange wine,橙酒,оранжевое вино,,drink,orange-wine,dss-czz,drink-synth
+peach vodka,桃子伏特加,персиковая водка,,drink,peach-clear-liquor,xzh-nmh-cxr,drink-synth
+pumpkin juice,南瓜汁,тыквенный сок,,drink,squash_plant-juice,xzz-cvb,drink-synth
+rice wine,米酒,Рисовое вино,,drink,rice-wine,cck-czz,drink-synth
+rye whiskey,黑麦威士忌,ржаной виски (алкогольный напиток),,drink,rye-grain-liquor,xzf-xcw-cxr,drink-synth
+single malt whisky,單一麥芽威士忌,scotch single malt whisky,,drink,single-barley-grain-liquor,dzf-czc-xcw-cxr,drink-synth
+small beer,淡啤酒,столовое пиво,,drink,small-beer,nnz-czl,drink-synth
+smoked beer,煙燻啤酒,Раухбир,,drink,smoke-beer,wtr-czl,drink-synth
+steam beer,蒸氣啤酒,Паровое пиво,,drink,steam-beer,fds-czl,drink-synth
+swiss wine,瑞士葡萄酒,Виноделие в Швейцарии,,drink,hollow-wine,nfn-czz,drink-synth
+wheat whiskey,小麦威士忌,Пшеничный виски,,drink,wheat-grain-liquor,xck-xcw-cxr,drink-synth
+whiskey sour,威士忌沙瓦,Виски сауэр,,drink,liquor-sour,cxr-dzr,drink-synth
+wild turkey,野火鸡,Wild Turkey,,drink,wild-turkey-meat,nhr-fzk-mhl,drink-synth
+corn beer,玉米啤酒,,سكركة,drink,corn-beer,xvr-czl,drink-synth
+lemon-lime drink,檸檬萊姆,,شراب ليمون-ليم,drink,lemon-lime_fruit-drink,cxl-xzb-cfc,drink-synth
+mint tea,薄荷茶,,شاي النعناع,drink,mint-tea,xxh-czf,drink-synth
+sweet tea,甜茶,,شاي محلى,drink,sweet-tea,nbl-czf,drink-synth
+almond liqueur,杏仁利口酒,,,drink,almond-sweet-liquor,xsl-nbl-cxr,drink-synth
+anise liqueur,茴香利口酒,,,drink,spice-sweet-liquor,fdt-nbl-cxr,drink-synth
+bacon vodka,培根伏特加,,,drink,smoke-clear-liquor,wtr-nmh-cxr,drink-synth
+banana flavored milk,香蕉牛奶,,,drink,banana-milk,xzx-cvh,drink-synth
+barley water,大麥汁,,,drink,barley-water,czc-szc,drink-synth
+beef tea,牛肉茶,,,drink,cow-tea,ffh-czf,drink-synth
+breakfast martini,早餐馬丁尼,,,drink,morning-dry-liquor,wdv-nzt-cxr,drink-synth
+brown rice green tea,糙米綠茶,,,drink,brown-rice-green-tea,nvc-cck-nzl-czf,drink-synth
+cheese tea,奶盖茶,,,drink,cheese-tea,cxb-czf,drink-synth
+cherry cola,樱桃可乐,,,drink,fruit-dark-fizz-drink,xsx-nvr-cxv-cfc,drink-synth
+citrus soda,柑橘軟飲料,,,drink,citrus-fizz-drink,cxk-cxv-cfc,drink-synth
+coffee-leaf tea,咖啡叶茶,,,drink,coffee-leaf-tea,cvl-xsf-czf,drink-synth
+cold-pressed juice,冷壓果汁,,,drink,cold-press-juice,nkt-vbx-cvb,drink-synth
+corn whiskey,玉米威士忌,,,drink,corn-grain-liquor,xvr-xcw-cxr,drink-synth
+dark beer,烈性黑啤酒,,,drink,dark-beer,nvr-czl,drink-synth
+dry gin,乾琴酒,,,drink,dry-herb-liquor,nzt-xxt-cxr,drink-synth
+ginger wine,薑酒,,,drink,spice-wine,fdt-czz,drink-synth
+green beer,绿啤,,,drink,green-beer,nzl-czl,drink-synth
+lotus tea,荷葉茶,,,drink,lotus-tea,xfx-czf,drink-synth
+malt beer,黑麥汁,,,drink,barley-beer,czc-czl,drink-synth
+malted milk,麦乳精,,,drink,barley-milk,czc-cvh,drink-synth
+matcha soy milk,抹茶豆奶,,,drink,tea-bean-milk,czf-czw-cvh,drink-synth
+nuts liqueur,堅果利口酒,,,drink,nut-sweet-liquor,xvf-nbl-cxr,drink-synth
+orange bitters,香橙苦精,,,drink,orange-bitter-extract,dss-nvf-srk,drink-synth
+peach bitters,水蜜桃苦精,,,drink,peach-bitter-extract,xzh-nvf-srk,drink-synth
+pink gin,粉紅琴酒,,,drink,pink-herb-liquor,ncm-xxt-cxr,drink-synth
+pumpkin spice latte,南瓜拿鐵,,,drink,squash_plant-spice-milk,xzz-fdt-cvh,drink-synth
+raspberry cooler,覆盆子酷樂,,,drink,red-cool-drink,ndx-nsk-cfc,drink-synth
+raspberry liqueur,覆盆子力娇酒,,,drink,red-sweet-liquor,ndx-nbl-cxr,drink-synth
+red beer,红啤酒,,,drink,red-beer,ndx-czl,drink-synth
+red vermouth,红味美思,,,drink,red-herb-wine,ndx-xxt-czz,drink-synth
+short drink,短飲,,,drink,short-drink,nfw-cfc,drink-synth
+single barrel whiskey,单桶威士忌,,,drink,single-barrel-grain-liquor,dzf-bnh-xcw-cxr,drink-synth
+single pot still whiskey,单锅蒸馏式威士忌,,,drink,single-pot-grain-liquor,dzf-dlx-xcw-cxr,drink-synth
+sparkling cocktail,氣泡雞尾酒,,,drink,fizz-mix-liquor,cxv-cfl-cxr,drink-synth
+sweet red vermouth,甜紅威末酒,,,drink,sweet-red-herb-wine,nbl-ndx-xxt-czz,drink-synth
+sweet wine,甜酒,,,drink,sweet-wine,nbl-czz,drink-synth
+vodka martini,伏特加馬天尼,,,drink,liquor-dry,cxr-nzt,drink-synth
+whiskey cocktail,威士忌雞尾酒,,,drink,liquor-mix,cxr-cfl,drink-synth
+wine cooler,葡萄酒酷樂,,,drink,wine-cool-drink,czz-nsk-cfc,drink-synth
+wine spirit,德國白蘭地,,,drink,wine-liquor,czz-cxr,drink-synth
+winter melon punch,冬瓜茶,,,drink,winter-squash_plant-fruit-drink,wnm-xzz-xsx-cfc,drink-synth
+dairy drink,,молочный напиток,شرابٌ لبني,drink,milk-drink,cvh-cfc,drink-synth
+egg cream,,Яичный крем,كريمة البيض,drink,egg-cream,fkl-cvx,drink-synth
+grain milk,,зерновое молоко,حليب الحبوب,drink,grain-milk,xcw-cvh,drink-synth
+white coffee,,Бак сиу,قهوة بيضاء,drink,white-coffee,nvb-cvl,drink-synth
+abbey beer,,Аббатское пиво,,drink,holy-beer,ntb-czl,drink-synth
+animal milk,,молоко животных,,drink,animal-milk,fdl-cvh,drink-synth
+baked milk,,топлёное молоко,,drink,bake-milk,wch-cvh,drink-synth
+banana nectar,,банановый нектар,,drink,banana-nectar,xzx-fnv,drink-synth
+berry juice,,ягодный сок,,drink,berry-juice,cvv-cvb,drink-synth
+blackcurrant juice,,сок из чёрной смородины,,drink,black-juice,nsn-cvb,drink-synth
+bread drink,,brottrunk,,drink,bread-drink,cvd-cfc,drink-synth
+chocolate beverage,,шоколадный напиток,,drink,chocolate-drink,cxt-cfc,drink-synth
+cider spirit,,сидровый спирт,,drink,apple-liquor,czx-cxr,drink-synth
+coffee cocktail,,кофейный коктейль,,drink,coffee-mix-liquor,cvl-cfl-cxr,drink-synth
+cow yogurt,,коровий йогурт,,drink,cow-sour-milk,ffh-dzr-cvh,drink-synth
+flat water,,простая вода,,drink,flat-water,nbd-szc,drink-synth
+ice beer,,Ледовое пиво,,drink,ice-beer,slk-czl,drink-synth
+kelp tea,,кобутя,,drink,kelp-tea,xfv-czf,drink-synth
+lentil milk,,чечевичное молоко,,drink,bean-milk,czw-cvh,drink-synth
+mandarin orange juice,,мандариновый сок,,drink,citrus-orange-juice,cxk-dss-cvb,drink-synth
+matcha latte,,матча латте,,drink,tea-milk,czf-cvh,drink-synth
+mature milk,,зрелое молоко,,drink,mature-milk,nxs-cvh,drink-synth
+milk cocktail,,Молочные напитки,,drink,milk-mix-liquor,cvh-cfl-cxr,drink-synth
+orange drink,,апельсиновый напиток,,drink,orange-drink,dss-cfc,drink-synth
+plant-based beverage,,растительный напиток,,drink,herb-drink,xxt-cfc,drink-synth
+powdered tea,,Фуммацутя,,drink,powder-tea,sls-czf,drink-synth
+prune juice,,Сок из чернослива,,drink,dry-juice,nzt-cvb,drink-synth
+raisin spirit,,Изюмный дистиллят,,drink,grape-liquor,czd-cxr,drink-synth
+sour cherry juice,,вишнёвый сок,,drink,sour-fruit-juice,dzr-xsx-cvb,drink-synth
+sugar water,,сладкая вода,,drink,sugar-water,cvm-szc,drink-synth
+watermelon juice,,арбузный сок,,drink,water-juice,szc-cvb,drink-synth
+weak coffee,,цветочный кофе,,drink,weak-coffee,ntl-cvl,drink-synth
+barrel-aged beer,,,برميل البيرة المعتق,drink,barrel-old-beer,bnh-dst-czl,drink-synth
+beer from bread,,,الخمر من الخبز,drink,beer-bread,czl-cvd,drink-synth
+dried lime tea,,,شاي الليمون المجفف,drink,dry-lime_fruit-tea,nzt-xzb-czf,drink-synth
+milk punch,,,بنش الحليب,drink,milk-fruit-drink,cvh-xsx-cfc,drink-synth
+plant cream,,,قشدة نباتية,drink,herb-cream,xxt-cvx,drink-synth
+swiss lemonade,,,عصير ليمون سويسري,drink,hollow-lemon-drink,nfn-cxl-cfc,drink-synth
+amber ale,,,,drink,amber-beer,scm-czl,drink-synth
+amber lager,,,,drink,amber-cold-beer,scm-nkt-czl,drink-synth
+apple brandy,,,,drink,apple-fruit-liquor,czx-xsx-cxr,drink-synth
+baby drink,,,,drink,young-drink,mhv-cfc,drink-synth
+bacon martini,,,,drink,smoke-dry-liquor,wtr-nzt-cxr,drink-synth
+bacon soda,,,,drink,smoke-fizz-drink,wtr-cxv-cfc,drink-synth
+banana liqueur,,,,drink,banana-sweet-liquor,xzx-nbl-cxr,drink-synth
+barrel wine,,,,drink,barrel-wine,bnh-czz,drink-synth
+beer milk,,,,drink,beer-milk,czl-cvh,drink-synth
+big cola,,,,drink,big-dark-fizz-drink,nds-nvr-cxv-cfc,drink-synth
+bitter orange juice,,,,drink,bitter-orange-juice,nvf-dss-cvb,drink-synth
+black beer,,,,drink,black-beer,nsn-czl,drink-synth
+black coffee,,,,drink,black-coffee,nsn-cvl,drink-synth
+black cow vodka,,,,drink,black-cow-clear-liquor,nsn-ffh-nmh-cxr,drink-synth
+blackberry brandy,,,,drink,black-fruit-liquor,nsn-xsx-cxr,drink-synth
+blackberry liqueur,,,,drink,black-sweet-liquor,nsn-nbl-cxr,drink-synth
+blended beer,,,,drink,blend-beer,znr-czl,drink-synth
+blue cream soda,,,,drink,blue-cream-fizz-drink,nvz-cvx-cxv-cfc,drink-synth
+blue wine,,,,drink,blue-wine,nvz-czz,drink-synth
+blueberry tea,,,,drink,blue-tea,nvz-czf,drink-synth
+bright beer,,,,drink,bright-beer,ndm-czl,drink-synth
+cactus cooler,,,,drink,cactus-cool-drink,xzl-nsk-cfc,drink-synth
+caramel cappuccino,,,,drink,sugar-foam-coffee,cvm-xwv-cvl,drink-synth
+carbonated milk,,,,drink,fizz-milk,cxv-cvh,drink-synth
+cherry limeade,,,,drink,fruit-lime_fruit-drink,xsx-xzb-cfc,drink-synth
+clear cola,,,,drink,clear-dark-fizz-drink,nmh-nvr-cxv-cfc,drink-synth
+coconut brandy,,,,drink,palm_tree-fruit-liquor,xfr-xsx-cxr,drink-synth
+coconut liqueur,,,,drink,palm_tree-sweet-liquor,xfr-nbl-cxr,drink-synth
+coffee beer,,,,drink,coffee-beer,cvl-czl,drink-synth
+coffee stout,,,,drink,coffee-dark-beer,cvl-nvr-czl,drink-synth
+crab-apple juice,,,,drink,crab-apple-juice,fhk-czx-cvb,drink-synth
+craft cola,,,,drink,art-dark-fizz-drink,msv-nvr-cxv-cfc,drink-synth
+craft soda,,,,drink,art-fizz-drink,msv-cxv-cfc,drink-synth
+cream yogurt,,,,drink,cream-sour-milk,cvx-dzr-cvh,drink-synth
+dark lager,,,,drink,dark-cold-beer,nvr-nkt-czl,drink-synth
+dark roast coffee,,,,drink,dark-roast-coffee,nvr-hdx-cvl,drink-synth
+dark strong ale,,,,drink,dark-strong-beer,nvr-nmb-czl,drink-synth
+date shake,,,,drink,date_fruit-milk-shake,xfk-cvh-sxn,drink-synth
+double coffee stout,,,,drink,two-coffee-dark-beer,mdd-cvl-nvr-czl,drink-synth
+double cola,,,,drink,two-dark-fizz-drink,mdd-nvr-cxv-cfc,drink-synth
+dry beer,,,,drink,dry-beer,nzt-czl,drink-synth
+egg liqueur,,,,drink,egg-sweet-liquor,fkl-nbl-cxr,drink-synth
+elderberry wine,,,,drink,dark-wine,nvr-czz,drink-synth
+fine champagne,,,,drink,fine-fizz-wine,nks-cxv-czz,drink-synth
+fizzy apple cocktail,,,,drink,fizz-apple-mix-liquor,cxv-czx-cfl-cxr,drink-synth
+fruit yogurt,,,,drink,fruit-sour-milk,xsx-dzr-cvh,drink-synth
+fruit-flavored drink,,,,drink,fruit-drink,xsx-cfc,drink-synth
+goat milk yogurt,,,,drink,goat-milk-sour,ffw-cvh-dzr,drink-synth
+gold liquor,,,,drink,gold-liquor,slt-cxr,drink-synth
+gold tequila,,,,drink,gold-cactus-liquor,slt-xzl-cxr,drink-synth
+golden grain alcohol,,,,drink,gold-alcohol-grain,slt-cvn-xcw,drink-synth
+golden milk,,,,drink,gold-milk,slt-cvh,drink-synth
+gooseberry juice,,,,drink,green-juice,nzl-cvb,drink-synth
+grape brandy,,,,drink,grape-fruit-liquor,czd-xsx-cxr,drink-synth
+grape soda,,,,drink,grape-fizz-drink,czd-cxv-cfc,drink-synth
+grapefruit soft drink,,,,drink,citrus-soft-drink,cxk-ndw-cfc,drink-synth
+green corn juice,,,,drink,green-corn-juice,nzl-xvr-cvb,drink-synth
+green smoothie,,,,drink,green-blend-drink,nzl-znr-cfc,drink-synth
+green tea latte,,,,drink,green-tea-milk,nzl-czf-cvh,drink-synth
+green tea liqueur,,,,drink,green-tea-sweet-liquor,nzl-czf-nbl-cxr,drink-synth
+hard ginger beer,,,,drink,hard-spice-beer,nnn-fdt-czl,drink-synth
+hard soda,,,,drink,hard-fizz-drink,nnn-cxv-cfc,drink-synth
+herb juice,,,,drink,herb-juice,xxt-cvb,drink-synth
+herbal soda,,,,drink,herb-fizz-drink,xxt-cxv-cfc,drink-synth
+honey beer,,,,drink,honey-beer,cxw-czl,drink-synth
+honey blue blue,,,,drink,blue-honey,nvz-cxw,drink-synth
+hot beer,,,,drink,heat-beer,wdl-czl,drink-synth
+hot buttered rum,,,,drink,heat-butter-sugar-liquor,wdl-cxm-cvm-cxr,drink-synth
+hot lemon,,,,drink,heat-lemon,wdl-cxl,drink-synth
+ice chips,,,,drink,ice-crisp-chip,slk-nvl-xwl,drink-synth
+ice cider,,,,drink,ice-apple-wine,slk-czx-czz,drink-synth
+iced green tea,,,,drink,ice-green-tea,slk-nzl-czf,drink-synth
+iced matcha latte,,,,drink,ice-tea-milk,slk-czf-cvh,drink-synth
+imperial red ale,,,,drink,great-red-beer,nnc-ndx-czl,drink-synth
+imperial stout,,,,drink,great-dark-beer,nnc-nvr-czl,drink-synth
+juice beverage,,,,drink,juice-drink,cvb-cfc,drink-synth
+lavender latte,,,,drink,flower-milk-coffee,xss-cvh-cvl,drink-synth
+leek juice,,,,drink,onion-juice,xvc-cvb,drink-synth
+lemon and lime juice,,,,drink,lemon-lime_fruit-juice,cxl-xzb-cvb,drink-synth
+lemon brandy,,,,drink,lemon-fruit-liquor,cxl-xsx-cxr,drink-synth
+lemon liqueur,,,,drink,lemon-sweet-liquor,cxl-nbl-cxr,drink-synth
+lemon sour,,,,drink,lemon-sour-liquor,cxl-dzr-cxr,drink-synth
+local beer,,,,drink,local-beer,nxk-czl,drink-synth
+long vodka,,,,drink,long-clear-liquor,nnv-nmh-cxr,drink-synth
+lotus vodka,,,,drink,lotus-clear-liquor,xfx-nmh-cxr,drink-synth
+melon liqueur,,,,drink,squash_plant-sweet-liquor,xzz-nbl-cxr,drink-synth
+melon soda,,,,drink,squash_plant-fizz-drink,xzz-cxv-cfc,drink-synth
+mint juice,,,,drink,mint-juice,xxh-cvb,drink-synth
+mint punch,,,,drink,mint-fruit-drink,xxh-xsx-cfc,drink-synth
+mushroom tea,,,,drink,mushroom-tea,xfc-czf,drink-synth
+palm fruit juice,,,,drink,palm_tree-fruit-juice,xfr-xsx-cvb,drink-synth
+peach brandy,,,,drink,peach-fruit-liquor,xzh-xsx-cxr,drink-synth
+peach liqueur,,,,drink,peach-sweet-liquor,xzh-nbl-cxr,drink-synth
+peanut punch,,,,drink,nut-fruit-drink,xvf-xsx-cfc,drink-synth
+pear brandy,,,,drink,pear-fruit-liquor,xvm-xsx-cxr,drink-synth
+peppermint liqueur,,,,drink,mint-sweet-liquor,xxh-nbl-cxr,drink-synth
+pine liqueur,,,,drink,pine-sweet-liquor,xxc-nbl-cxr,drink-synth
+pineapple and mint juice,,,,drink,tropical-mint-juice,dcd-xxh-cvb,drink-synth
+pink grapefruit juice,,,,drink,pink-citrus-juice,ncm-cxk-cvb,drink-synth
+pumpkin ale,,,,drink,squash_plant-beer,xzz-czl,drink-synth
+pure leaf,,,,drink,pure-leaf,ntf-xsf,drink-synth
+purple grape juice,,,,drink,purple-grape-juice,dvm-czd-cvb,drink-synth
+rabbit milk,,,,drink,rabbit-milk,fvw-cvh,drink-synth
+raspberry soft drink,,,,drink,red-soft-drink,ndx-ndw-cfc,drink-synth
+raspberry vinegar,,,,drink,red-sour-wine,ndx-dzr-czz,drink-synth
+raspberry vodka,,,,drink,red-clear-liquor,ndx-nmh-cxr,drink-synth
+rice beer,,,,drink,rice-beer,cck-czl,drink-synth
+root tea,,,,drink,root-tea,xsc-czf,drink-synth
+rose juice,,,,drink,rose-juice,xxr-cvb,drink-synth
+sage tea,,,,drink,sage_herb-tea,xzv-czf,drink-synth
+salt coffee,,,,drink,salt-coffee,sxf-cvl,drink-synth
+sausage water,,,,drink,tube-water,dls-szc,drink-synth
+seed tea,,,,drink,seed-tea,xsh-czf,drink-synth
+single espresso,,,,drink,single-strong-coffee,dzf-nmb-cvl,drink-synth
+smoked lager,,,,drink,smoke-cold-beer,wtr-nkt-czl,drink-synth
+sour cherry liqueur,,,,drink,sour-fruit-sweet-liquor,dzr-xsx-nbl-cxr,drink-synth
+strawberry milk,,,,drink,red-milk,ndx-cvh,drink-synth
+strong ale,,,,drink,strong-beer,nmb-czl,drink-synth
+strong lager,,,,drink,strong-cold-beer,nmb-nkt-czl,drink-synth
+sugar-sweetened beverage,,,,drink,sugar-sweet-drink,cvm-nbl-cfc,drink-synth
+sweet potato latte,,,,drink,sweet-potato-milk-coffee,nbl-cct-cvh-cvl,drink-synth
+sweet stout,,,,drink,sweet-dark-beer,nbl-nvr-czl,drink-synth
+sweetened cocoa powder,,,,drink,sweet-chocolate-powder,nbl-cxt-sls,drink-synth
+twisted tea,,,,drink,twist-tea,znn-czf,drink-synth
+vanilla milk,,,,drink,fragrant-milk,dtb-cvh,drink-synth
+vanilla yogurt,,,,drink,fragrant-sour-milk,dtb-dzr-cvh,drink-synth
+vinegar drink,,,,drink,sour-drink,dzr-cfc,drink-synth
+violet juice,,,,drink,purple-juice,dvm-cvb,drink-synth
+wheat wine,,,,drink,wheat-wine,xck-czz,drink-synth
+white cider,,,,drink,white-apple-wine,nvb-czx-czz,drink-synth
+white grape juice,,,,drink,white-grape-juice,nvb-czd-cvb,drink-synth
+white mountain cooler,,,,drink,white-mountain-cool-drink,nvb-xln-nsk-cfc,drink-synth
+white vermouth,,,,drink,white-herb-wine,nvb-xxt-czz,drink-synth
+winter beer,,,,drink,winter-beer,wnm-czl,drink-synth
+blackberry-based beverage,,,,drink,black-drink,nsn-cfc,drink-synth
+island single malt whisky,,,,drink,island-single-barley-liquor,xlm-dzf-czc-cxr,drink-synth
+orange-flavoured sparkling water,,,,drink,orange-fizz-water,dss-cxv-szc,drink-synth
+creamy almond butter,,,,food,cream-almond-butter,cvx-xsl-cxm,food-synth
+cooked bacon,,,,food,cook-smoke-pig-meat,fxd-wtr-fsm-mhl,food-synth
+cinnamon-raisin bagels,,,,food,spice-grape-ring-bread,fdt-czd-vzf-cvd,food-synth
+egg bagels,,,,food,egg-ring-bread,fkl-vzf-cvd,food-synth
+multigrain bagels,,,,food,grain-ring-bread,xcw-vzf-cvd,food-synth
+wheat bagels,,,,food,wheat-ring-bread,xck-vzf-cvd,food-synth
+raw bamboo shoots,,,,food,raw-bamboo-shoot,dvt-xfm-xvd,food-synth
+barley malt flour,,,,food,barley-flour,czc-cxz,food-synth
+flour barley,,,,food,flour-barley,cxz-czc,food-synth
+dried cured beef,,,,food,dry-cure-cow-meat,nzt-bsn-ffh-mhl,food-synth
+raw beet greens,,,,food,raw-beet-green-leaf,dvt-xfb-nzl-xsf,food-synth
+cheese bread,,,,food,cheese-bread,cxb-cvd,food-synth
+cinnamon bread,,,,food,spice-bread,fdt-cvd,food-synth
+cracked-wheat bread,,,,food,crack-wheat-bread,zdn-xck-cvd,food-synth
+egg bread,,,,food,egg-bread,fkl-cvd,food-synth
+toasted egg bread,,,,food,toast-egg-bread,czv-fkl-cvd,food-synth
+potato bread,,,,food,potato-bread,cct-cvd,food-synth
+pumpernickel bread,,,,food,dark-bread,nvr-cvd,food-synth
+rye bread,,,,food,rye-bread,xzf-cvd,food-synth
+toasted rye bread,,,,food,toast-rye-bread,czv-xzf-cvd,food-synth
+wheat bread,,,,food,wheat-bread,xck-cvd,food-synth
+sprouted wheat bread,,,,food,sprout-wheat-bread,xcm-xck-cvd,food-synth
+toasted wheat bread,,,,food,toast-wheat-bread,czv-xck-cvd,food-synth
+white wheat bread,,,,food,white-wheat-bread,nvb-xck-cvd,food-synth
+salted butter,,,,food,salt-butter,sxf-cxm,food-synth
+raw green cabbage,,,,food,raw-green-cabbage,dvt-nzl-cxn,food-synth
+raw red cabbage,,,,food,raw-red-cabbage,dvt-ndx-cxn,food-synth
+candied fruit,,,,food,sugar-fruit,cvm-xsx,food-synth
+hard candies,,,,food,hard-sugar-treat,nnn-cvm-cfr,food-synth
+milk chocolate candies,,,,food,milk-chocolate-sugar-treat,cvh-cxt-cvm-cfr,food-synth
+sweet chocolate candies,,,,food,sweet-chocolate-sugar-treat,nbl-cxt-cvm-cfr,food-synth
+white chocolate candies,,,,food,white-chocolate-sugar-treat,nvb-cxt-cvm-cfr,food-synth
+raw baby carrots,,,,food,raw-young-orange-root,dvt-mhv-dss-xsc,food-synth
+raw mature carrots,,,,food,raw-mature-orange-root,dvt-nxs-dss-xsc,food-synth
+brie cheese,,,,food,soft-cheese,ndw-cxb,food-synth
+cheddar cheese,,,,food,sharp-cheese,nfc-cxb,food-synth
+feta cheese,,,,food,salt-cheese,sxf-cxb,food-synth
+hard type goat cheese,,,,food,hard-goat-cheese,nnn-ffw-cxb,food-synth
+soft type goat cheese,,,,food,soft-goat-cheese,ndw-ffw-cxb,food-synth
+grated parmesan cheese,,,,food,grate-hard-cheese,bcm-nnn-cxb,food-synth
+hard parmesan cheese,,,,food,hard-cheese,nnn-cxb,food-synth
+swiss cheese,,,,food,hollow-cheese,nfn-cxb,food-synth
+raw sweet cherries,,,,food,raw-sweet-pit-fruit,dvt-nbl-xld-xsx,food-synth
+chicken spread,,,,food,chicken-spread,fbv-kzt,food-synth
+raw ground chicken,,,,food,raw-grind-chicken-meat,dvt-vms-fbv-mhl,food-synth
+coconut flour,,,,food,palm_tree-flour,xfr-cxz,food-synth
+molasses cookies,,,,food,dark-sweet-disk,nvr-nbl-whs,food-synth
+white corn grain,,,,food,white-corn-grain,nvb-xvr-xcw,food-synth
+yellow corn grain,,,,food,yellow-corn-grain,nwc-xvr-xcw,food-synth
+corn oil,,,,food,corn-oil,xvr-sxk,food-synth
+milk crackers,,,,food,milk-crisp-bread,cvh-nvl-cvd,food-synth
+multigrain crackers,,,,food,grain-crisp-bread,xcw-nvl-cvd,food-synth
+regular wheat crackers,,,,food,wheat-crisp-bread,xck-nvl-cvd,food-synth
+whole-wheat crackers,,,,food,whole-wheat-crisp-bread,mkn-xck-nvl-cvd,food-synth
+heavy cream,,,,food,heavy-cream,nfm-cvx,food-synth
+dried white egg,,,,food,dry-white-egg,nzt-nvb-fkl,food-synth
+dried whole egg,,,,food,dry-whole-egg,nzt-mkn-fkl,food-synth
+whole eggs,,,,food,whole-egg,mkn-fkl,food-synth
+chicken fat,,,,food,chicken-fat,fbv-ndd,food-synth
+goose fat,,,,food,goose-fat,ffl-ndd,food-synth
+turkey fat,,,,food,turkey-fat,fzk-ndd,food-synth
+stewed dried figs,,,,food,stew-dry-fig,vfw-nzt-xfh,food-synth
+fish broth,,,,food,fish-broth,fbt-czr,food-synth
+cod liver fish oil,,,,food,cod-liver-fish-oil,ffk-sks-fbt-sxk,food-synth
+herring fish oil,,,,food,herring-fish-oil,cxc-fbt-sxk,food-synth
+salmon fish oil,,,,food,salmon-fish-oil,ftl-fbt-sxk,food-synth
+raw carp fish,,,,food,raw-carp-fish,dvt-cxd-fbt,food-synth
+tuna salad fish,,,,food,tuna-salad-fish,fzt-czs-fbt,food-synth
+almond flour,,,,food,almond-flour,xsl-cxz,food-synth
+whole grain oat flour,,,,food,whole-grain-oat-flour,mkn-xcw-xxv-cxz,food-synth
+rye flour,,,,food,rye-flour,xzf-cxz,food-synth
+fruit syrup,,,,food,fruit-sweet-liquid,xsx-nbl-nmk,food-synth
+raw deer game meat,,,,food,raw-deer-wild-meat,dvt-fhs-nhr-mhl,food-synth
+raw goat game meat,,,,food,raw-goat-wild-meat,dvt-ffw-nhr-mhl,food-synth
+frozen garlic bread,,,,food,freeze-bulb-bread,lzw-xzw-cvd,food-synth
+raw ginger root,,,,food,raw-spice-root,dvt-fdt-xsc,food-synth
+raw liver goose,,,,food,raw-liver-goose-meat,dvt-sks-ffl-mhl,food-synth
+raw grape leaves,,,,food,raw-grape-leaf,dvt-czd-xsf,food-synth
+dry brown gravy,,,,food,dry-brown-meat-sauce,nzt-nvc-mhl-cvs,food-synth
+dry chicken gravy,,,,food,dry-chicken-meat-sauce,nzt-fbv-mhl-cvs,food-synth
+dry turkey gravy,,,,food,dry-turkey-meat-sauce,nzt-fzk-mhl-cvs,food-synth
+raw green beans,,,,food,raw-green-bean,dvt-nzl-czw,food-synth
+ham and cheese spread,,,,food,pig-cheese-spread,fsm-cxb-kzt,food-synth
+ham salad spread,,,,food,pig-salad-spread,fsm-czs-kzt,food-synth
+minced ham,,,,food,chop-cure-pig-meat,hmb-bsn-fsm-mhl,food-synth
+ice cream sandwich,,,,food,ice-cream-bread-meal,slk-cvx-cvd-cfw,food-synth
+raw ground lamb,,,,food,raw-grind-lamb-meat,dvt-vms-fvn-mhl,food-synth
+dry brown lentils,,,,food,dry-brown-flat-bean,nzt-nvc-nbd-czw,food-synth
+dry lentils,,,,food,dry-flat-bean,nzt-nbd-czw,food-synth
+raw sprouted lentils,,,,food,raw-sprout-flat-bean,dvt-xcm-nbd-czw,food-synth
+raw limes,,,,food,raw-lime_fruit,dvt-xzb,food-synth
+pork liver cheese,,,,food,pig-liver-cheese,fsm-sks-cxb,food-synth
+raw lotus root,,,,food,raw-lotus-root,dvt-xfx-xsc,food-synth
+orange marmalade,,,,food,orange-citrus-jam_fruit,dss-cxk-cvt,food-synth
+raw cantaloupe melons,,,,food,raw-orange-sweet-squash_plant,dvt-dss-nbl-xzz,food-synth
+raw honeydew melons,,,,food,raw-green-sweet-squash_plant,dvt-nzl-nbl-xzz,food-synth
+dried buttermilk milk,,,,drink,dry-butter-milk,nzt-cxm-cvh,food-synth
+cooked millet,,,,food,cook-millet,fxd-xzt,food-synth
+puffed millet,,,,food,foam-millet,xwv-xzt,food-synth
+whole grain millet,,,,food,whole-grain-millet,mkn-xcw-xzt,food-synth
+raw white mushrooms,,,,food,raw-white-mushroom,dvt-nvb-xfc,food-synth
+raw coconut meat nuts,,,,food,raw-palm_tree-meat-nut,dvt-xfr-mhl-xvf,food-synth
+dried pine nuts nuts,,,,food,dry-pine-nut,nzt-xxc-xvf,food-synth
+raw pine nuts nuts,,,,food,raw-pine-nut,dvt-xxc-xvf,food-synth
+cooked oat bran,,,,food,cook-oat-grain-husk,fxd-xxv-xcw-xff,food-synth
+raw oat bran,,,,food,raw-oat-grain-husk,dvt-xxv-xcw-xff,food-synth
+almond oil,,,,food,almond-oil,xsl-sxk,food-synth
+avocado oil,,,,food,butter-oil,cxm-sxk,food-synth
+cocoa butter oil,,,,food,chocolate-butter-oil,cxt-cxm-sxk,food-synth
+hazelnut oil,,,,food,nut-oil,xvf-sxk,food-synth
+nutmeg butter oil,,,,food,spice-butter-oil,fdt-cxm-sxk,food-synth
+oat oil,,,,food,oat-oil,xxv-sxk,food-synth
+palm oil,,,,food,palm_tree-oil,xfr-sxk,food-synth
+pork olive loaf,,,,food,pig-olive-loaf,fsm-xfl-ccm,food-synth
+raw red onions,,,,food,raw-red-onion,dvt-ndx-xvc,food-synth
+raw sweet onions,,,,food,raw-sweet-onion,dvt-nbl-xvc,food-synth
+raw white onions,,,,food,raw-white-onion,dvt-nvb-xvc,food-synth
+raw yellow onions,,,,food,raw-yellow-onion,dvt-nwc-xvc,food-synth
+raw yellow peaches,,,,food,raw-yellow-peach,dvt-nwc-xzh,food-synth
+creamy peanut butter,,,,food,cream-nut-butter,cvx-xvf-cxm,food-synth
+raw green peas,,,,food,raw-green-pea,dvt-nzl-ccb,food-synth
+raw banana pepper,,,,food,raw-banana-pepper,dvt-xzx-xxz,food-synth
+sour cucumber pickles,,,,food,sour-cucumber,dzr-xxm,food-synth
+peach pie,,,,food,peach-crust-dish,xzh-xlw-dlv,food-synth
+raw ground pork,,,,food,raw-grind-pig-meat,dvt-vms-fsm-mhl,food-synth
+potato pancakes,,,,food,potato-pan-cake,cct-bvf-bmd,food-synth
+potato salad with egg,,,,food,potato-salad-egg,cct-czs-fkl,food-synth
+skin raw potatoes,,,,food,skin-raw-potato,mhr-dvt-cct,food-synth
+soft pretzels,,,,food,soft-twist-bread,ndw-znn-cvd,food-synth
+raw pumpkin leaves,,,,food,raw-squash_plant-leaf,dvt-xzz-xsf,food-synth
+rice crackers,,,,food,rice-crisp-bread,cck-nvl-cvd,food-synth
+brown rice flour,,,,food,brown-rice-flour,nvc-cck-cxz,food-synth
+cooked rice noodles,,,,food,cook-rice-dough-strip,fxd-cck-czm-xwn,food-synth
+dry rice noodles,,,,food,dry-rice-dough-strip,nzt-cck-czm-xwn,food-synth
+roast beef spread,,,,food,roast-cow-spread,hdx-ffh-kzt,food-synth
+pumpernickel rolls,,,,food,dark-bread-roll,nvr-cvd-zdd,food-synth
+raw rose-apples,,,,food,raw-rose-apple,dvt-xxr-czx,food-synth
+dark rye flour,,,,food,dark-rye-flour,nvr-xzf-cxz,food-synth
+light rye flour,,,,food,light-rye-flour,nmm-xzf-cxz,food-synth
+rye grain,,,,food,rye-grain,xzf-xcw,food-synth
+flour rye,,,,food,flour-rye,cxz-xzf,food-synth
+beef cooked salami,,,,food,cow-cook-dry-tube,ffh-fxd-nzt-dls,food-synth
+turkey cooked salami,,,,food,turkey-cook-dry-tube,fzk-fxd-nzt-dls,food-synth
+raw lotus seeds seeds,,,,food,raw-lotus-seed,dvt-xfx-xsh,food-synth
+creamy sesame butter,,,,food,cream-seed-butter,cvx-xsh-cxm,food-synth
+orange sherbet,,,,food,orange-cream-ice,dss-cvx-slk,food-synth
+light sour cream,,,,food,light-sour-cream,nmm-dzr-cvx,food-synth
+raw green soybeans,,,,food,raw-green-oil-bean,dvt-nzl-sxk-czw,food-synth
+dry spinach spaghetti,,,,food,dry-leaf-long-dough,nzt-xsf-nnv-czm,food-synth
+anise seed spices,,,,food,spice-seed,fdt-xsh,food-synth
+dried basil spices,,,,food,dry-basil-spice,nzt-xfn-fdt,food-synth
+celery seed spices,,,,food,stalk-seed-spice,xvl-xsh-fdt,food-synth
+ground cinnamon spices,,,,food,grind-spice,vms-fdt,food-synth
+fennel seed spices,,,,food,herb-seed-spice,xxt-xsh-fdt,food-synth
+dried oregano spices,,,,food,dry-herb-spice,nzt-xxt-fdt,food-synth
+black pepper spices,,,,food,black-pepper-spice,nsn-xxz-fdt,food-synth
+white pepper spices,,,,food,white-pepper-spice,nvb-xxz-fdt,food-synth
+ground sage spices,,,,food,grind-sage_herb-spice,vms-xzv-fdt,food-synth
+raw yellow squash,,,,food,raw-yellow-squash_plant,dvt-nwc-xzz,food-synth
+cheese sweet rolls,,,,food,cheese-sweet-bread-roll,cxb-nbl-cvd-zdd,food-synth
+raw tangerine juice,,,,drink,raw-citrus-juice,dvt-cxk-cvb,food-synth
+raw taro leaves,,,,food,raw-root-leaf,dvt-xsc-xsf,food-synth
+raw taro shoots,,,,food,raw-root-shoot,dvt-xsc-xvd,food-synth
+fried tofu,,,,food,fry-bean-block,hnv-czw-dwl,food-synth
+tomato powder,,,,food,red-powder,ndx-sls,food-synth
+raw grape tomatoes,,,,food,raw-grape-red-fruit,dvt-czd-ndx-xsx,food-synth
+raw green tomatoes,,,,food,raw-green-red-fruit,dvt-nzl-ndx-xsx,food-synth
+raw orange tomatoes,,,,food,raw-orange-red-fruit,dvt-dss-ndx-xsx,food-synth
+raw yellow tomatoes,,,,food,raw-yellow-red-fruit,dvt-nwc-ndx-xsx,food-synth
+cooked ground turkey,,,,food,cook-grind-turkey-meat,fxd-vms-fzk-mhl,food-synth
+raw ground turkey,,,,food,raw-grind-turkey-meat,dvt-vms-fzk-mhl,food-synth
+raw turnip greens,,,,food,raw-root-green-leaf,dvt-xsc-nzl-xsf,food-synth
+vanilla extract,,,,food,fragrant-extract,dtb-srk,food-synth
+raw ground veal,,,,food,raw-grind-young-meat,dvt-vms-mhv-mhl,food-synth
+cider vinegar,,,,food,apple-sour-wine,czx-dzr-czz,food-synth
+distilled vinegar,,,,food,pure-sour-wine,ntf-dzr-czz,food-synth
+red wine vinegar,,,,food,red-wine-sour,ndx-czz-dzr,food-synth
+hard red spring wheat,,,,food,hard-red-spring-wheat,nnn-ndx-wnk-xck,food-synth
+hard red winter wheat,,,,food,hard-red-winter-wheat,nnn-ndx-wnm-xck,food-synth
+hard white wheat,,,,food,hard-white-wheat,nnn-nvb-xck,food-synth
+soft red winter wheat,,,,food,soft-red-winter-wheat,ndw-ndx-wnm-xck,food-synth
+soft white wheat,,,,food,soft-white-wheat,ndw-nvb-xck,food-synth
+sprouted wheat,,,,food,sprout-wheat,xcm-xck,food-synth
+whole eggs dried,,,,food,whole-dry-egg,mkn-nzt-fkl,food-synth
+cooked wild rice,,,,food,cook-wild-rice,fxd-nhr-cck,food-synth
+raw dry wild rice,,,,food,raw-dry-wild-rice,dvt-nzt-nhr-cck,food-synth
+raw wild rice,,,,food,raw-wild-rice,dvt-nhr-cck,food-synth
+skim milk plain yogurt,,,,food,thin-milk-sour,ntc-cvh-dzr,food-synth
+almonds dry roasted salted,,,,food,dry-roast-salt-almond,nzt-hdx-sxf-xsl,food-synth
+salted dry roasted almonds,,,,food,salt-dry-roast-almond,sxf-nzt-hdx-xsl,food-synth
+sweetened frozen apricots,,,,food,sweet-freeze-orange-fruit,nbl-lzw-dss-xsx,food-synth
+toasted cinnamon-raisin bagels,,,,food,toast-spice-grape-bread,czv-fdt-czd-cvd,food-synth
+whole grain white bagels,,,,food,whole-grain-white-bread,mkn-xcw-nvb-cvd,food-synth
+frozen bean and cheese burrito,,,,food,freeze-bean-cheese-meal,lzw-czw-cxb-cfw,food-synth
+frozen beef and bean burrito,,,,food,freeze-cow-bean-meal,lzw-ffh-czw-cfw,food-synth
+clarified butter butter,,,,food,clear-butter,nmh-cxm,food-synth
+part skim milk mozzarella cheese,,,,food,thin-milk-soft-cheese,ntc-cvh-ndw-cxb,food-synth
+whole milk mozzarella cheese,,,,food,whole-milk-soft-cheese,mkn-cvh-ndw-cxb,food-synth
+shredded parmesan cheese,,,,food,shred-hard-cheese,ltc-nnn-cxb,food-synth
+cooked frozen chicken patty,,,,food,cook-freeze-chicken-disk,fxd-lzw-fbv-whs,food-synth
+raw skin chicken,,,,food,raw-skin-chicken-meat,dvt-mhr-fbv-mhl,food-synth
+chocolate-flavored hazelnut spread,,,,food,chocolate-nut-spread,cxt-xvf-kzt,food-synth
+regular peanut butter sandwich cookies,,,,food,nut-butter-bread-disk,xvf-cxm-cvd-whs,food-synth
+soft-type raisin cookies,,,,food,soft-grape-sweet-disk,ndw-czd-nbl-whs,food-synth
+white whole-grain corn flour,,,,food,white-whole-grain-flour,nvb-mkn-xcw-cxz,food-synth
+yellow whole-grain corn flour,,,,food,yellow-whole-grain-flour,nwc-mkn-xcw-cxz,food-synth
+yellow dried corn,,,,food,yellow-dry-corn,nwc-nzt-xvr,food-synth
+regular cheese crackers,,,,food,cheese-crisp-bread,cxb-nvl-cvd,food-synth
+whole grain cheese crackers,,,,food,whole-grain-cheese-bread,mkn-xcw-cxb-cvd,food-synth
+original flavor bean dip,,,,food,bean-thick-dip,czw-nwf-whk,food-synth
+raw white grapefruit juice,,,,drink,raw-white-citrus-juice,dvt-nvb-cxk-cvb,food-synth
+yellow prepared mustard,,,,food,yellow-sharp-paste,nwc-nfc-fnx,food-synth
+coconut water nuts,,,,food,palm_tree-water-nut,xfr-szc-xvf,food-synth
+orange pineapple juice blend,,,,drink,orange-tropical-juice,dss-dcd-cvb,food-synth
+wild plums,,,,food,wild-purple-fruit,nhr-dvm-xsx,food-synth
+raw pumpkin seeds,,,,food,raw-squash_plant-seed,dvt-xzz-xsh,food-synth
+raw sprouted radish seeds,,,,food,raw-sprout-root-seed,dvt-xcm-xsc-xsh,food-synth
+hard rolls,,,,food,hard-bread-roll,nnn-cvd-zdd,food-synth
+bacon and tomato salad dressing,,,,food,smoke-red-salad-sauce,wtr-ndx-czs-cvs,food-synth
+sweet and sour salad dressing,,,,food,sweet-sour-salad-sauce,nbl-dzr-czs-cvs,food-synth
+beef and pork cooked salami,,,,food,cow-pig-cook-tube,ffh-fsm-fxd-dls,food-synth
+beef pork sandwich spread,,,,food,cow-pig-bread-spread,ffh-fsm-cvd-kzt,food-synth
+dried lotus seeds seeds,,,,food,dry-lotus-seed,nzt-xfx-xsh,food-synth
+soy sauce made from soy,,,,food,bean-sauce,czw-cvs,food-synth
+dry roasted mature seeds soybeans,,,,food,dry-roast-mature-bean,nzt-hdx-nxs-czw,food-synth
+raw mature seeds soybeans,,,,food,raw-mature-seed-bean,dvt-nxs-xsh-czw,food-synth
+cooked spinach spaghetti,,,,food,cook-leaf-long-dough,fxd-xsf-nnv-czm,food-synth
+raw sugar-apples,,,,food,raw-sugar-apple,dvt-cvm-czx,food-synth
+dried-frozen tofu,,,,food,dry-freeze-bean-block,nzt-lzw-czw-dwl,food-synth
+salted and fermented tofu,,,,food,salt-ferment-bean-block,sxf-lzz-czw-dwl,food-synth
+whole milk plain yogurt,,,,food,whole-milk-sour,mkn-cvh-dzr,food-synth

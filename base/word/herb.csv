@@ -1,0 +1,834 @@
+name,latin,chinese,sanskrit,expression,code,source
+basil,Ocimum basilicum,罗勒,Barbari,basil,xfn,curated
+mint,Mentha,薄荷,Pudina,mint,xxh,curated
+sage,Salvia officinalis,鼠尾草,,sage_herb,xzv,curated
+lotus,Nelumbo nucifera,莲,Kamala,lotus,xfx,curated
+rose,Rosa damascena,玫瑰,Shatapatri,rose,xxr,curated
+holy basil,Ocimum sanctum,圣罗勒,Tulsi,holy-basil,ntb-xfn,curated
+ashwagandha,Withania somnifera,睡茄,Ashwagandha,calm-vital-root,nbf-dcc-xsc,curated
+turmeric,Curcuma longa,姜黄,Haridra,yellow-spice-root,nwc-fdt-xsc,curated
+ginger,Zingiber officinale,生姜,Ardraka,warm-spice-root,ntw-fdt-xsc,curated
+amla,Emblica officinalis,余甘子,Amla,sour-vital-berry,dzr-dcc-cvv,curated
+brahmi,Bacopa monnieri,假马齿苋,Brahmi,mind-water-herb,mmz-szc-xxt,curated
+gotu kola,Centella asiatica,积雪草,Mandukparni,mind-leaf-vine,mmz-xsf-xcb,curated
+shatavari,Asparagus racemosus,天门冬,Shatavari,hundred-root-herb,lbc-xsc-xxt,curated
+triphala,Terminalia chebula / bellirica / Emblica,三果宝,Triphala,three-fruit-remedy,mdb-xsx-hdv,curated
+guduchi,Tinospora cordifolia,宽筋藤,Giloy,heart-leaf-vine,mkb-xsf-xcb,curated
+neem,Azadirachta indica,印楝,Nimba,bitter-clean-tree,nvf-nnt-xsz,curated
+moringa,Moringa oleifera,辣木,Shigru,rich-pod-tree,mvr-xzs-xsz,curated
+haritaki,Terminalia chebula,诃子,Haritaki,gut-clean-fruit,skh-nnt-xsx,curated
+bibhitaki,Terminalia bellirica,毛诃子,Bibhitaki,lung-clean-fruit,ssk-nnt-xsx,curated
+arjuna,Terminalia arjuna,榄仁树皮,Arjuna,heart-shield-bark,mkb-drl-xvk,curated
+guggulu,Commiphora mukul,印度没药,Guggulu,joint-heal-resin,nfd-wxh-swt,curated
+punarnava,Boerhavia diffusa,黄细心,Punarnava,kidney-vital-herb,svb-dcc-xxt,curated
+bhringraj,Eclipta alba,墨旱莲,Bhringraj,hair-dark-herb,sds-nvr-xxt,curated
+jatamansi,Nardostachys jatamansi,甘松,Jatamansi,calm-mind-root,nbf-mmz-xsc,curated
+manjistha,Rubia cordifolia,茜草,Manjistha,red-blood-root,ndx-sbz-xsc,curated
+vasaka,Adhatoda vasica,鸭嘴花,Vasaka,breath-clear-leaf,kzd-nmh-xsf,curated
+kutki,Picrorhiza kurroa,胡黄连,Katuki,bitter-liver-root,nvf-sks-xsc,curated
+chiretta,Swertia chirata,当药,Kiratatikta,bitter-fever-herb,nvf-vsx-xxt,curated
+vetiver,Chrysopogon zizanioides,岩兰草,Ushira,cool-scent-root,nsk-hzm-xsc,curated
+asafoetida,Ferula assa-foetida,阿魏,Hingu,sharp-gut-resin,nfc-skh-swt,curated
+long pepper,Piper longum,荜茇,Pippali,long-heat-pepper,nnv-wdl-xxz,curated
+black pepper,Piper nigrum,胡椒,Maricha,black-spice-berry,nsn-fdt-cvv,curated
+cinnamon,Cinnamomum verum,桂皮,Twak,sweet-spice-bark,nbl-fdt-xvk,curated
+cardamom,Elettaria cardamomum,小豆蔻,Ela,fragrant-spice-pod,dtb-fdt-xzs,curated
+clove,Syzygium aromaticum,丁香,Lavanga,nail-spice-bud,sht-fdt-xzc,curated
+nutmeg,Myristica fragrans,肉豆蔻,Jatiphala,warm-spice-seed,ntw-fdt-xsh,curated
+saffron,Crocus sativus,藏红花,Kumkuma,red-thread-spice,ndx-dln-fdt,curated
+fennel,Foeniculum vulgare,茴香,Mishreya,sweet-fragrant-seed,nbl-dtb-xsh,curated
+cumin,Cuminum cyminum,孜然,Jeeraka,earth-spice-seed,xcc-fdt-xsh,curated
+coriander,Coriandrum sativum,芫荽,Dhanyaka,cool-citrus-seed,nsk-cxk-xsh,curated
+fenugreek,Trigonella foenum-graecum,胡芦巴,Methi,bitter-gold-seed,nvf-slt-xsh,curated
+anise,Pimpinella anisum,茴芹,,sweet-scent-seed,nbl-hzm-xsh,curated
+star anise,Illicium verum,八角,,star-spice-pod,xcr-fdt-xzs,curated
+galangal,Pluchea lanceolata,高良姜,Rasna,sharp-spice-root,nfc-fdt-xsc,curated
+lemongrass,Cymbopogon citratus,柠檬草,Bhutika,lemon-scent-grass,cxl-hzm-xfs,curated
+garlic,Allium sativum,大蒜,Rasona,sharp-white-bulb,nfc-nvb-xzw,curated
+aloe vera,Aloe vera,芦荟,Kumari,cool-gel-leaf,nsk-srv-xsf,curated
+frankincense,Boswellia serrata,乳香,Shallaki,holy-tree-resin,ntb-xsz-swt,curated
+myrrh,Myrrha,没药,Bola,bitter-red-resin,nvf-ndx-swt,curated
+sandalwood,Santalum album,檀香,Chandana,fragrant-calm-wood,dtb-nbf-sxx,curated
+camphor,Cinnamomum camphora,樟脑,Karpura,sharp-cool-resin,nfc-nsk-swt,curated
+mustard seed,Brassica juncea,芥子,Rajika,sharp-yellow-seed,nfc-nwc-xsh,curated
+sesame,Sesamum indicum,芝麻,Tila,rich-oil-seed,mvr-sxk-xsh,curated
+flaxseed,Linum usitatissimum,亚麻籽,Atasi,smooth-oil-seed,nhb-sxk-xsh,curated
+cayenne,Capsicum annuum,辣椒,,fire-red-pepper,zmf-ndx-xxz,curated
+allspice,Pimenta dioica,多香果,,blend-spice-berry,znr-fdt-cvv,curated
+juniper berry,Juniperus communis,杜松子,Hapusa,pine-blue-berry,xxc-nvz-cvv,curated
+caraway,Carum carvi,葛缕子,Krishna Jeeraka,crescent-spice-seed,dml-fdt-xsh,curated
+dill,Anethum graveolens,莳萝,Shatapushpa,feather-leaf-herb,fhf-xsf-xxt,curated
+ginseng,Ginseng Radix,人参,,human-vital-root,lxv-dcc-xsc,curated
+licorice,Glycyrrhiza glabra,甘草,Yastimadhu,sweet-herb-root,nbl-xxt-xsc,curated
+astragalus,Astragalus membranaceus,黄芪,,yellow-shield-root,nwc-drl-xsc,curated
+angelica,Angelica glauca,当归属,Granthiparni,blood-warm-root,sbz-ntw-xsc,curated
+ginkgo,Ginkgo biloba,银杏,,fan-leaf-tree,bsb-xsf-xsz,curated
+ephedra,Ephedra sinica,麻黄,,joint-stem-herb,nfd-tck-xxt,curated
+rhubarb,Rhei Radix et Rhizoma,大黄,Amlaparni,big-yellow-root,nds-nwc-xsc,curated
+peony,Paeonia lactiflora,白芍,,white-soothe-root,nvb-lfn-xsc,curated
+schisandra,Schisandra chinensis,五味子,,five-flavor-berry,mdk-vbt-cvv,curated
+goji,Lycium barbarum,枸杞,,bright-eye-berry,ndm-sbr-cvv,curated
+jujube,Zizyphi Fructus,大枣,Badara,red-sweet-date_fruit,ndx-nbl-xfk,curated
+reishi,Ganoderma lucidum,灵芝,,spirit-red-mushroom,fzx-ndx-xfc,curated
+cordyceps,Ophiocordyceps sinensis,冬虫夏草,,winter-bug-fungus,wnm-fbm-xvz,curated
+coptis,Coptis chinensis,黄连,,gold-thread-root,slt-dln-xsc,curated
+bupleurum,Bupleurum chinense,柴胡,,liver-ease-root,sks-vwb-xsc,curated
+salvia root,Salvia miltiorrhiza,丹参,,red-heart-root,ndx-mkb-xsc,curated
+eucommia,Eucommia ulmoides,杜仲,,thread-bark-tree,dln-xvk-xsz,curated
+magnolia bark,Magnoliae Cortex,厚朴,,thick-scent-bark,nwf-hzm-xvk,curated
+poria,Poria Sclerotium,茯苓,,pine-root-fungus,xxc-xsc-xvz,curated
+chrysanthemum,Chrysanthemum morifolium,菊花,,cool-eye-flower,nsk-sbr-xss,curated
+honeysuckle,Lonicera japonica,金银花,,gold-silver-flower,slt-fmn-xss,curated
+mulberry leaf,Morus alba,桑叶,,silk-tree-leaf,blt-xsz-xsf,curated
+notoginseng,Panax notoginseng,三七,,wound-stop-root,szz-zmv-xsc,curated
+chaga,Inonotus obliquus,桦褐孔菌,,black-bark-fungus,nsn-xvk-xvz,curated
+lion mane,Hericium erinaceus,猴头菇,,white-nerve-mushroom,nvb-skc-xfc,curated
+chamomile,Matricaria chamomilla,洋甘菊,,apple-calm-flower,czx-nbf-xss,curated
+lavender,Lavandula angustifolia,薰衣草,,purple-scent-flower,dvm-hzm-xss,curated
+rosemary,Salvia rosmarinus,迷迭香,,sea-dew-herb,xcl-fmc-xxt,curated
+thyme,Thymi Herba,麝香草,,bold-scent-herb,nbs-hzm-xxt,curated
+oregano,Origanum vulgare,牛至,,mountain-spice-herb,xln-fdt-xxt,curated
+peppermint,Mentha piperita,胡椒薄荷,,sharp-cool-mint,nfc-nsk-xxh,curated
+spearmint,Mentha spicata,留兰香,,sweet-leaf-mint,nbl-xsf-xxh,curated
+valerian,Valeriana wallichii,缬草,Tagar,deep-sleep-root,ndh-vbn-xsc,curated
+echinacea,Echinacea purpurea,紫锥菊,,purple-cone-flower,dvm-tmr-xss,curated
+elderberry,Sambucus nigra,接骨木果,,dark-immune-berry,nvr-lcd-cvv,curated
+hawthorn,Crataegus monogyna,山楂,,heart-thorn-berry,mkb-sdd-cvv,curated
+nettle,Urtica dioica,荨麻,,sting-leaf-herb,vhb-xsf-xxt,curated
+yarrow,Achillea millefolium,蓍草,,wound-heal-herb,szz-wxh-xxt,curated
+calendula,Calendula officinalis,金盏花,,gold-skin-flower,slt-mhr-xss,curated
+comfrey,Symphytum officinale,聚合草,,bone-knit-root,sdv-tbd-xsc,curated
+hibiscus,Hibiscus rosa-sinensis,木槿属,Japa,sour-red-flower,dzr-ndx-xss,curated
+mugwort,Artemisia vulgaris,艾草,Damanaka,dream-silver-herb,hxl-fmn-xxt,curated
+wormwood,Artemisia absinthium,苦艾,,bitter-silver-herb,nvf-fmn-xxt,curated
+dandelion,Taraxaci Herba,蒲公英,,yellow-bitter-root,nwc-nvf-xsc,curated
+burdock,Arctium lappa,牛蒡,,deep-earth-root,ndh-xcc-xsc,curated
+milk thistle,Silybum marianum,水飞蓟,,liver-thorn-seed,sks-sdd-xsh,curated
+lemon balm,Melissa officinalis,香蜂草,,lemon-calm-leaf,cxl-nbf-xsf,curated
+passionflower,Passiflora incarnata,西番莲,,calm-vine-flower,nbf-xcb-xss,curated
+skullcap,Scutellaria lateriflora,黄芩,,blue-nerve-herb,nvz-skc-xxt,curated
+kava,Piper methysticum,卡瓦胡椒,,calm-island-root,nbf-xlm-xsc,curated
+marshmallow root,Althaea officinalis,药蜀葵,,soothe-marsh-root,lfn-cmn-xsc,curated
+goldenseal,Hydrastis canadensis,白毛茛,,gold-bitter-root,slt-nvf-xsc,curated
+gentian,Gentianae Luteae Radix et Rhizoma,龙胆,,blue-bitter-root,nvz-nvf-xsc,curated
+horsetail,Equisetum arvense,问荆,,silicon-stem-herb,fdd-tck-xxt,curated
+st john wort,Hypericum perforatum,贯叶连翘,,sun-mood-flower,xwx-ccz-xss,curated
+marigold,Tagetes erecta,万寿菊,Tagetes,orange-petal-flower,dss-xxx-xss,curated
+jasmine,Jasminum grandiflorum,茉莉,Jati,night-scent-flower,wmh-hzm-xss,curated
+opium poppy,Papaver somniferum,罂粟,Ahiphena,sleep-milk-pod,vbn-cvh-xzs,curated
+cannabis,Cannabis sativa,大麻属,Bhanga,resin-leaf-herb,swt-xsf-xxt,curated
+castor,Ricinus communis,蓖麻,Eranda,thick-oil-bean,nwf-sxk-czw,curated
+nux vomica,Strychni Semen,马钱子,Visha Tinduka,horse-coin-seed,fkz-cbn-xsh,zh-organ-synth
+safflower,Carthami Flos,红花,Kusumbha,red-flower,ndx-xss,zh-organ-synth
+chicory,Cichorium intybus,菊苣,Kasani,liver-kidney-herb,sks-svb-xxt,ayurveda-synth
+costus,Saussurea costus,闭鞘姜属,Kushtha,lung-skin-herb,ssk-mhr-xxt,ayurveda-synth
+garden cress,Lepidium sativum,独行菜,Chandrashura,garden-vital-herb,xmd-dcc-xxt,ayurveda-synth
+horse gram,Macrotyloma uniflorum,双花扁豆,Kulattha,twin-flower-flat-bean,dcb-xss-nbd-czw,zh-botanical
+lac,Laccifer lacca,紫胶,Laksha,purple-resin,dvm-swt,zh-botanical
+roselle,Hibiscus sabdariffa,玫瑰茄,Ambasthaki,heart-kidney-herb,mkb-svb-xxt,ayurveda-synth
+sunn hemp,Crotalaria juncea,印度麻,Shana,fiber-wound-herb,sll-szz-xxt,ayurveda-synth
+zedoary,Curcuma zedoaria,莪术,Kachura,lung-gut-herb,ssk-skh-xxt,ayurveda-synth
+acanthopanax root bark,Acanthopanacis Cortex,五加皮,,five-bark,mdk-xvk,zh-organ-synth
+achyranthes root,Achyranthis Radix,牛膝,,cow-knee-root,ffh-ssb-xsc,zh-organ-synth
+aconite,Aconiti Tuber,川乌,,river-black-root-lump,xlb-nsn-xsc-zfd,zh-organ-synth
+akebia stem,Akebiae Caulis,木通,,wood-open-stem,sxx-nms-tck,zh-organ-synth
+alisma rhizome,Alismatis Rhizoma,泽泻,,marsh-root-stem,cmn-xsc-tck,zh-organ-synth
+aloe wood,Aquilariae Lignum,沉香,,fragrant-wood,dtb-sxx,zh-organ-synth
+alpina katsumadai seed,Alpiniae Katsumadai Semen,草豆蔻,,herb-bean-seed,xxt-czw-xsh,zh-organ-synth
+american ginseng,Panacis Quinquefolii Radix,西洋参,,west-root,zrr-xsc,zh-organ-synth
+amomum fruit,Amomi Fructus,砂仁,,sand-seed-fruit,fdm-xsh-xsx,zh-organ-synth
+amomum tsao-ko fruit,Amomi Tsao-ko Fructus,草果,,herb-fruit,xxt-xsx,zh-organ-synth
+anemarrhena rhizome,Anemarrhenae Rhizoma,知母,,mother-root-stem,fcl-xsc-tck,zh-organ-synth
+angelica dahurica root,Angelicae Dahuricae Radix,白芷,,white-root,nvb-xsc,zh-organ-synth
+angelica root,Angelicae Acutilobae Radix,日當歸,,sun-root,xwx-xsc,zh-organ-synth
+apricot kernel,Armeniacae Semen,苦杏仁,,bitter-fruit-seed,nvf-xsx-xsh,zh-organ-synth
+aralia continentalis root,Araliae Continentalis Radix,独活,,single-vital-root,dzf-dcc-xsc,zh-organ-synth
+arctium fruit,Arctii Fructus,牛蒡子,,cow-seed-fruit,ffh-xsh-xsx,zh-organ-synth
+areca peel,Arecae Pericarpium,大腹皮,,big-belly-fruit-peel,nds-skd-xsx-lkt,zh-organ-synth
+arisaema rhizome,Arisaematis Rhizoma,天南星,,sky-south-root-stem,xrt-xmt-xsc-tck,zh-organ-synth
+asiasarum root and rhizome,Asiasari Radix et Rhizoma,细辛,,fine-sharp-root-stem,nks-nfc-xsc-tck,zh-organ-synth
+asparagus tuber,Asparagi Tuber,天冬,,sky-winter-root-lump,xrt-wnm-xsc-zfd,zh-organ-synth
+aster root and rhizome,Asteris Radix et Rhizoma,紫菀,,purple-root-stem,dvm-xsc-tck,zh-organ-synth
+astragalus root,Astragali Radix,黄芪,,yellow-root,nwc-xsc,zh-organ-synth
+atractylodes rhizome,Atractylodis Rhizoma,苍术,,pale-root-stem,dsz-xsc-tck,zh-organ-synth
+atractylodes rhizome white,Atractylodis Rhizoma Alba,白术,,white-root-stem,nvb-xsc-tck,zh-organ-synth
+bearberry leaf,Uvae Ursi Folium,熊果葉,,bear-fruit-leaf,fbd-xsx-xsf,zh-organ-synth
+bitter cardamon,Alpiniae Oxyphyllae Fructus,益智,,good-wise-fruit,nmv-ntr-xsx,zh-organ-synth
+caper-spurge,Euphorbiae Lathyridis Semen,千金子,,thousand-gold-seed,lbl-slt-xsh,zh-organ-synth
+capsicum,Capsici Fructus,辣椒,,sharp-pepper-fruit,nfc-xxz-xsx,zh-organ-synth
+cardamon,Cardamomi Fructus,小豆蔲,,small-bean-fruit,nnz-czw-xsx,zh-organ-synth
+cassia seed,Cassiae Semen,决明子,,clear-bright-seed,nmh-ndm-xsh,zh-organ-synth
+cat-tail,Typhae Pollen,蒲黄,,reed-yellow-pollen,xxl-nwc-xvn,zh-organ-synth
+chinaberry,Meliae Fructus,川楝子,,river-seed-fruit,xlb-xsh-xsx,zh-organ-synth
+chrysanthemum flower,Chrysanthemi Indici Flos,野菊花,,wild-flower,nhr-xss,zh-organ-synth
+cibot rhizome,Cibotii Rhizoma,狗脊,,dog-root-stem,fbb-xsc-tck,zh-organ-synth
+"ciboule root, fistular onion stalk",Allii Fistulosi Bulbus,葱白,,onion-white-bulb,xvc-nvb-xzw,zh-organ-synth
+cimicifuga rhizome,Cimicifugae Rhizoma,升麻,,fiber-root-stem,sll-xsc-tck,zh-organ-synth
+cinnamon bark,Cinnamomi Cortex,肉桂,,meat-spice-bark,mhl-fdt-xvk,zh-organ-synth
+citrii unshiu immature peel,Citri Unshius Pericarpium Immaturus,青皮,,green-bark-fruit-peel,nzl-xvk-xsx-lkt,zh-organ-synth
+citrus unshiu peel,Citri Unshius Pericarpium,陈皮,,bark-fruit-peel,xvk-xsx-lkt,zh-organ-synth
+cnidium rhizome,Cnidii Rhizoma,川芎,,river-root-stem,xlb-xsc-tck,zh-organ-synth
+coptis rhizome,Coptidis Rhizoma,黄连,,yellow-link-root-stem,nwc-mmc-xsc-tck,zh-organ-synth
+cornus fruit,Corni Fructus,山茱萸,,mountain-fruit,xln-xsx,zh-organ-synth
+croton seed,Crotonis Semen,巴豆,,bean-seed,czw-xsh,zh-organ-synth
+curcuma longa rhizome,Curcumae Longae Rhizoma,姜黄,,yellow-root-stem,nwc-xsc-tck,zh-organ-synth
+curcuma root,Curcumae Radix,郁金,,gold-root,slt-xsc,zh-organ-synth
+cyperus rhizome,Cyperi Rhizoma,香附,,fragrant-root-stem,dtb-xsc-tck,zh-organ-synth
+dictamnus root bark,Dictamni Radicis Cortex,白鲜皮,,white-fresh-bark,nvb-nsr-xvk,zh-organ-synth
+digitalis leaf,Digitalis Folium,洋地黃,,earth-yellow-leaf,xcc-nwc-xsf,zh-organ-synth
+dioscorea rhizome,Dioscoreae Rhizoma,山药,,mountain-medicine-root-stem,xln-hxn-xsc-tck,zh-organ-synth
+dolichos seed,Dolichoris Semen,白扁豆,,white-flat-seed,nvb-nbd-xsh,zh-organ-synth
+drynaria rhizome,Drynariae Rhizoma,骨碎补,,bone-heal-root-stem,sdv-wxh-xsc-tck,zh-organ-synth
+ephedra herb,Ephedrae Herba,麻黄,,fiber-yellow-herb,sll-nwc-xxt,zh-organ-synth
+epimedium herb,Epimedii Herba,淫羊藿,,sheep-herb,fsb-xxt,zh-organ-synth
+euryale seed,Euryales Semen,芡实,,fruit-seed,xsx-xsh,zh-organ-synth
+farfarae flower,Farfarae Flos,款冬花,,winter-flower,wnm-xss,zh-organ-synth
+forsythia fruit,Forsythiae Fructus,连翘,,link-fruit,mmc-xsx,zh-organ-synth
+fritillaria bulb,Fritillariae Cirrhosae Bulbus,川贝母,,river-mother-bulb,xlb-fcl-xzw,zh-organ-synth
+fritillaria thunbergii bulb,Fritillariae Thunbergii Bulbus,浙贝母,,mother-bulb,fcl-xzw,zh-organ-synth
+gardenia fruit,Gardeniae Fructus,栀子,,seed-fruit,xsh-xsx,zh-organ-synth
+gastrodia rhizome,Gastrodiae Rhizoma,天麻,,sky-fiber-root-stem,xrt-sll-xsc-tck,zh-organ-synth
+gentian root and rhizome,Gentianae Scabrae Radix et Rhizoma,龙胆,,dragon-root-stem,frr-xsc-tck,zh-organ-synth
+geranium herb,Geranii Herba,老鹳草,,old-herb,dst-xxt,zh-organ-synth
+ginkgo leaf,Ginkgo Folium,银杏叶,,silver-fruit-leaf,fmn-xsx-xsf,zh-organ-synth
+granate bark,Granati Cortex,石榴皮,,stone-bark,szl-xvk,zh-organ-synth
+green tea leaf,Camelliae Sinensis Folium,茶叶,,tea-leaf,czf-xsf,zh-organ-synth
+hawthorn fruit,Crataegi Fructus,山楂,,mountain-medicine-fruit,xln-hxn-xsx,zh-organ-synth
+hybiscus bark,Hibisci Cortex,木槿皮,,wood-bark,sxx-xvk,zh-organ-synth
+imperata rhizome,Imperatae Rhizoma,白茅根,,white-medicine-root,nvb-hxn-xsc,zh-organ-synth
+juncus medulla,Junci Medulla,灯心草,,lamp-herb-heart-stem,tbt-xxt-mkb-tck,zh-organ-synth
+kalopanax bark,Kalopanacis Cortex,海桐皮,,sea-tree-bark,xcl-xsz-xvk,zh-organ-synth
+kochia fruit,Kochiae Fructus,地肤子,,earth-seed-fruit,xcc-xsh-xsx,zh-organ-synth
+korean aconite root,Aconiti Kusnezoffii Tuber,草乌,,herb-black-root-lump,xxt-nsn-xsc-zfd,zh-organ-synth
+leonurus herb,Leonuri Herba,益母草,,good-mother-herb,nmv-fcl-xxt,zh-organ-synth
+ligustrum fruit,Ligustri Fructus,女贞子,,female-seed-fruit,mhx-xsh-xsx,zh-organ-synth
+lindera root,Linderae Radix,乌药,,black-medicine-root,nsn-hxn-xsc,zh-organ-synth
+linseed,Lini Semen,亚麻子,,fiber-seed,sll-xsh,zh-organ-synth
+liriope tuber,Liriopis seu Ophiopogonis Tuber,麦冬,,wheat-winter-root-lump,xck-wnm-xsc-zfd,zh-organ-synth
+lithospermum root,Lithospermi Radix,紫草,,purple-herb-root,dvm-xxt-xsc,zh-organ-synth
+longan arillus,Longan Arillus,龙眼肉,,dragon-eye-seed-cover,frr-sbr-xsh-mkt,zh-organ-synth
+lonicera flower,Lonicerae Japonicae Flos,金银花,,gold-silver-medicine-flower,slt-fmn-hxn-xss,zh-organ-synth
+lonicera leaf and stem,Lonicerae Folium et Caulis,忍冬藤,,winter-vine-leaf-stem,wnm-xcb-xsf-tck,zh-organ-synth
+lycium fruit,Lycii Fructus,枸杞子,,berry-seed-fruit,cvv-xsh-xsx,zh-organ-synth
+lycium leaf,Lycii Folium,枸杞葉,,berry-leaf,cvv-xsf,zh-organ-synth
+lycium root bark,Lycii Radicis Cortex,地骨皮,,earth-bone-bark,xcc-sdv-xvk,zh-organ-synth
+lycopus herb,Lycopi Herba,泽兰,,marsh-flower-herb,cmn-xss-xxt,zh-organ-synth
+madder root,Rubiae Radix,茜草,,herb-root,xxt-xsc,zh-organ-synth
+magnolia bud,Magnoliae Flos,辛夷,,sharp-flower,nfc-xss,zh-organ-synth
+mentha herb,Menthae Herba,薄荷,,thin-lotus-herb,ntc-xfx-xxt,zh-organ-synth
+mentha oil,Oleum Menthae Japonicae,薄荷油,,thin-lotus-oil,ntc-xfx-sxk,zh-organ-synth
+morinda root,Morindae Radix,巴戟天,,sky-root,xrt-xsc,zh-organ-synth
+moutan root bark,Moutan Radicis Cortex,牡丹皮,,red-bark,ndx-xvk,zh-organ-synth
+mulberry root bark,Mori Radicis Cortex,桑白皮,,berry-white-bark,cvv-nvb-xvk,zh-organ-synth
+mume fruit,Mume Fructus,乌梅,,black-fruit,nsn-xsx,zh-organ-synth
+nelumbo seed,Nelumbinis Semen,莲子,,lotus-seed,xfx-xsh,zh-organ-synth
+ostericum root,Osterici seu Notopterygii Radix et Rhizoma,羌活,,vital-root-stem,dcc-xsc-tck,zh-organ-synth
+peach kernel,Persicae Semen,桃仁,,peach-seed,xzh-xsh,zh-organ-synth
+peanut oil,Oleum Arachidis,落花生油,,flower-raw-oil,xss-dvt-sxk,zh-organ-synth
+peony root,Paeoniae Radix,白芍,,white-herb-root,nvb-xxt-xsc,zh-organ-synth
+perilla fruit,Perillae Fructus,紫苏子,,purple-seed-fruit,dvm-xsh-xsx,zh-organ-synth
+perilla leaf,Perillae Folium,紫苏叶,,purple-leaf,dvm-xsf,zh-organ-synth
+pharbitis seed,Pharbitidis Semen,牵牛子,,cow-seed,ffh-xsh,zh-organ-synth
+phellodendron bark,Phellodendri Cortex,黄柏,,yellow-pine-bark,nwc-xxc-xvk,zh-organ-synth
+picrasma wood,Picrasmae Lignum,苦木,,bitter-wood,nvf-sxx,zh-organ-synth
+pinellia tuber,Pinelliae Tuber,半夏,,half-summer-root-lump,lbs-wnr-xsc-zfd,zh-organ-synth
+plantago seed,Plantaginis Semen,车前子,,cart-seed,bnr-xsh,zh-organ-synth
+platycodon root,Platycodonis Radix,桔梗,,citrus-root,cxk-xsc,zh-organ-synth
+pogostemon herb,Pogostemonis Herba,广藿香,,fragrant-herb,dtb-xxt,zh-organ-synth
+polygala root,Polygalae Radix,远志,,far-will-root,ntn-mmf-xsc,zh-organ-synth
+polygonatum rhizome,Polygonati Rhizoma,黄精,,yellow-medicine-root,nwc-hxn-xsc,zh-organ-synth
+polygonum multiflorum root,Polygoni Multiflori Radix,何首乌,,head-black-root,sdz-nsn-xsc,zh-organ-synth
+poncirus immature fruit,Ponciri Fructus Immaturus,枳实,,citrus-fruit,cxk-xsx,zh-organ-synth
+prepared aconite,Aconiti Lateralis Radix Preparata,附子,,seed-root,xsh-xsc,zh-organ-synth
+prepared rehmannia root,Rehmanniae Radix Preparata,熟地黄,,cook-earth-root,fxd-xcc-xsc,zh-organ-synth
+prunella spike,Prunellae Spica,夏枯草,,summer-herb-spike,wnr-xxt-zks,zh-organ-synth
+pueraria flower,Puerariae Flos,葛花,,vine-flower,xcb-xss,zh-organ-synth
+pueraria root,Puerariae Radix,葛根,,vine-root,xcb-xsc,zh-organ-synth
+raw ginger,Zingiberis Rhizoma Recens,生姜,,raw-root-stem,dvt-xsc-tck,zh-organ-synth
+red ginseng,Ginseng Radix Rubra,红参,,red-root,ndx-xsc,zh-organ-synth
+red sandal wood,Santalini Lignum Rubrum,紫檀香,,purple-fragrant-wood,dvm-dtb-sxx,zh-organ-synth
+rehmannia root,Rehmanniae Radix,地黄,,earth-yellow-root,xcc-nwc-xsc,zh-organ-synth
+rhus galls,Galla Rhois,五倍子,,five-seed-lump,mdk-xsh-zfd,zh-organ-synth
+rosa fruit,Rosae Laevigatae Fructus,金樱子,,gold-seed-fruit,slt-xsh-xsx,zh-organ-synth
+round amomum fruit,Amomi Fructus Rotundus,豆蔻,,bean-pod-fruit,czw-xzs-xsx,zh-organ-synth
+rubus fruit,Rubi Fructus,覆盆子,,cover-bowl-fruit,mkt-bkk-xsx,zh-organ-synth
+salvia miltiorrhiza root,Salviae Miltiorrhizae Radix,丹参,,red-medicine-root,ndx-hxn-xsc,zh-organ-synth
+saposhnikovia root,Saposhnikoviae Radix,防风,,guard-wind-root,fxf-wdr-xsc,zh-organ-synth
+schisandra fruit,Schisandrae Fructus,五味子,,five-seed-fruit,mdk-xsh-xsx,zh-organ-synth
+scrophularia root,Scrophulariae Radix,玄参,,dark-root,nvr-xsc,zh-organ-synth
+scutellaria root,Scutellariae Radix,黄芩,,yellow-herb-root,nwc-xxt-xsc,zh-organ-synth
+sinomenium stem and rhizome,Sinomeni Caulis et Rhizoma,防己,,guard-stem-root,fxf-tck-xsc,zh-organ-synth
+sophora flower,Sophorae Flos,槐花,,tree-flower,xsz-xss,zh-organ-synth
+sophora root,Sophorae Radix,苦参,,bitter-root,nvf-xsc,zh-organ-synth
+sparganium rhizome,Sparganii Rhizoma,三棱,,three-root-stem,mdb-xsc-tck,zh-organ-synth
+st john's wort,Hyperici Perforati Herba,贯叶金丝桃,,leaf-gold-herb,xsf-slt-xxt,zh-organ-synth
+star anis fruit,Illici Veri Fructus,八角茴香,,horn-fragrant-fruit,sbd-dtb-xsx,zh-organ-synth
+sweet hydrangea leaf,Hydrangeae Dulcis Folium,甘茶,,sweet-tea-leaf,nbl-czf-xsf,zh-organ-synth
+swertia herb,Swertiae Herba,当药,,medicine-herb,hxn-xxt,zh-organ-synth
+terminalia fruit,Terminaliae Fructus,诃子,,seed-medicine-fruit,xsh-hxn-xsx,zh-organ-synth
+trichosanthes root,Trichosanthis Radix,天花粉,,sky-flower-root,xrt-xss-xsc,zh-organ-synth
+trichosanthes seed,Trichosanthis Semen,瓜蒌子,,squash_plant-seed,xzz-xsh,zh-organ-synth
+undulatum rhubarb,Rhei Undulatai Rhizoma,種大黃,,big-yellow-root-stem,nds-nwc-xsc-tck,zh-organ-synth
+valerian root and rhizome,Valerianae Radix et Rhizoma,吉草根,,herb-root-stem,xxt-xsc-tck,zh-organ-synth
+vitex fruit,Viticis Fructus,蔓荆子,,vine-seed-fruit,xcb-xsh-xsx,zh-organ-synth
+xanthium fruit,Xanthii Fructus,苍耳子,,pale-ear-fruit,dsz-sbb-xsx,zh-organ-synth
+zanthoxylum peel,Zanthoxyli Pericarpium,花椒,,flower-pepper-fruit-peel,xss-xxz-xsx-lkt,zh-organ-synth
+zizyphus seed,Zizyphi Semen,酸枣仁,,sour-date_fruit-seed,dzr-xfk-xsh,zh-organ-synth
+benzoin,Benzoinum,安息香,,calm-fragrant,nbf-dtb,zh-botanical
+cattle gallstone,Bovis Calculus,牛黄,,cow-yellow,ffh-nwc,zh-botanical
+gambir,Gambir,阿仙藥,,spirit-medicine,fzx-hxn,zh-botanical
+gleditsia spine,Gleditsiae Spina,皂角刺,,horn-thorn,sbd-sdd,zh-botanical
+longgu,Fossilia Ossis Mastodi,龙骨,,dragon-bone,frr-sdv,zh-botanical
+oleum cinnamomi,Cinnamon Oil,肉桂油,,meat-spice-oil,mhl-fdt-sxk,zh-botanical
+pig bile,Suis Fel,猪胆粉,,pig-powder,fsm-sls,zh-botanical
+polyporus sclerotium,Polyporus,猪苓,,pig-fungus,fsm-xvz,zh-botanical
+sea cucumber,Stichopus,海蔘,,sea-cucumber,xcl-xxm,en-botanical
+abelmoschi corolla,Abelmoschi Corolla,黄蜀葵花,,yellow-flower,nwc-xss,zh-organ-synth
+abri herba,Abri Herba,鸡骨草,,chicken-bone-herb,fbv-sdv-xxt,zh-organ-synth
+abutili semen,Abutili Semen,苘麻子,,fiber-medicine-seed,sll-hxn-xsh,zh-organ-synth
+acanthopanacis senticosi radix et rhizoma,Acanthopanacis Senticosi Radix et Rhizoma,刺五加,,thorn-five-root-stem,sdd-mdk-xsc-tck,zh-organ-synth
+aconiti ciliare tuber preparata,Aconiti Ciliare Tuber Preparata,制草乌,,cure-herb-root-lump,bsn-xxt-xsc-zfd,zh-organ-synth
+aconiti koreani tuber,Aconiti Koreani Tuber,白附子,,white-seed-root-lump,nvb-xsh-xsc-zfd,zh-organ-synth
+aconiti radix cocta,Aconiti Radix Cocta,制川乌,,cure-river-root,bsn-xlb-xsc,zh-organ-synth
+acori calami rhizoma,Acori Calami Rhizoma,藏菖蒲,,reed-root-stem,xxl-xsc-tck,zh-organ-synth
+acori graminei rhizoma,Acori Graminei Rhizoma,石菖蒲,,stone-reed-root-stem,szl-xxl-xsc-tck,zh-organ-synth
+actinidiae fructus,Actinidiae Fructus,木天蓼,,wood-sky-fruit,sxx-xrt-xsx,zh-organ-synth
+adenophorae radix,Adenophorae Radix,南沙参,,south-sand-root,xmt-fdm-xsc,zh-organ-synth
+agastachis herba,Agastachis Herba,藿香,,fragrant-medicine-herb,dtb-hxn-xxt,zh-organ-synth
+agrimoniae herba,Agrimoniae Herba,仙鹤草,,spirit-bird-herb,fzx-fdr-xxt,zh-organ-synth
+ailanthi radicis cortex,Ailanthi Radicis Cortex,椿皮,,tree-bark,xsz-xvk,zh-organ-synth
+ajugae herba,Ajugae Herba,筋骨草,,tendon-bone-herb,ssx-sdv-xxt,zh-organ-synth
+akebiae fructus,Akebiae Fructus,预知子,,seed-herb-fruit,xsh-xxt-xsx,zh-organ-synth
+albiziae flos,Albiziae Flos,合欢花,,join-happy-flower,wkl-nnk-xss,zh-organ-synth
+albizziae cortex,Albizziae Cortex,合欢皮,,join-happy-bark,wkl-nnk-xvk,zh-organ-synth
+allii macrostemi bulbus,Allii Macrostemi Bulbus,薤白,,white-bulb,nvb-xzw,zh-organ-synth
+alpiniae japonica rhizoma,Alpiniae Japonica Rhizoma,山姜,,mountain-root-stem,xln-xsc-tck,zh-organ-synth
+andrographis herba,Andrographis Herba,穿心莲,,pierce-heart-herb,lhh-mkb-xxt,zh-organ-synth
+anemones raddeanae rhizoma,Anemones Raddeanae Rhizoma,两头尖,,two-head-root-stem,mdd-sdz-xsc-tck,zh-organ-synth
+apocyni veneti folium,Apocyni Veneti Folium,罗布麻叶,,fiber-leaf,sll-xsf,zh-organ-synth
+arachidis testa,Arachidis Testa,花生衣,,flower-raw-seed-skin,xss-dvt-xsh-mhr,zh-organ-synth
+arctii herba,Arctii Herba,鲜牛蒡草,,fresh-cow-herb,nsr-ffh-xxt,zh-organ-synth
+arctii radix,Arctii Radix,牛蒡根,,cow-root,ffh-xsc,zh-organ-synth
+ardisiae crenatae radix,Ardisiae Crenatae Radix,朱砂根,,red-sand-root,ndx-fdm-xsc,zh-organ-synth
+ardisiae japonicae herba,Ardisiae Japonicae Herba,矮地茶,,earth-tea-herb,xcc-czf-xxt,zh-organ-synth
+aristolochiae fructus,Aristolochiae Fructus,马兜铃,,horse-bell-fruit,fkz-bhw-xsx,zh-organ-synth
+aristolochiae herba,Aristolochiae Herba,天仙藤,,sky-spirit-herb,xrt-fzx-xxt,zh-organ-synth
+artemisiae annuae herba,Artemisiae Annuae Herba,青蒿,,green-herb,nzl-xxt,zh-organ-synth
+artemisiae argyi folium,Artemisiae Argyi Folium,艾叶,,herb-leaf,xxt-xsf,zh-organ-synth
+astragali complanati semen,Astragali Complanati Semen,沙苑子,,sand-seed,fdm-xsh,zh-organ-synth
+aucklandiae radix,Aucklandiae Radix,木香,,wood-fragrant-root,sxx-dtb-xsc,zh-organ-synth
+aurantii fructus immaturus,Aurantii Fructus Immaturus,枳壳,,citrus-shell-fruit,cxk-drm-xsx,zh-organ-synth
+aurantii pericarpium,Aurantii Pericarpium,橙皮,,citrus-bark-fruit-peel,cxk-xvk-xsx-lkt,zh-organ-synth
+baphicacanthis cusiae rhizoma et radix,Baphicacanthis Cusiae Rhizoma et Radix,南板蓝根,,south-blue-root-stem,xmt-nvz-xsc-tck,zh-organ-synth
+belamcandae rhizoma,Belamcandae Rhizoma,射干,,dry-root-stem,nzt-xsc-tck,zh-organ-synth
+benincasae semen,Benincasae Semen,冬瓜子,,winter-squash_plant-seed,wnm-xzz-xsh,zh-organ-synth
+berberidis radix,Berberidis Radix,三颗针,,three-needle-root,mdb-xxf-xsc,zh-organ-synth
+boehmeriae radix,Boehmeriae Radix,苎麻根,,fiber-root,sll-xsc,zh-organ-synth
+bolbostemmatis rhizoma,Bolbostemmatis Rhizoma,土贝母,,soil-mother-root-stem,vbd-fcl-xsc-tck,zh-organ-synth
+breeae herba,Breeae Herba,小蓟,,small-herb,nnz-xxt,zh-organ-synth
+broussonetiae fructus,Broussonetiae Fructus,楮实子,,fruit-seed-herb,xsx-xsh-xxt,zh-botanical
+bubali cornu,Bubali Cornu,水牛角,,water-cow-horn,szc-ffh-sbd,zh-organ-synth
+callicarpae caulis et folium,Callicarpae Caulis et Folium,广东紫珠,,east-purple-stem-leaf,xms-dvm-tck-xsf,zh-organ-synth
+callicarpae macrophyllae folium,Callicarpae Macrophyllae Folium,大叶紫珠,,big-purple-leaf,nds-dvm-xsf,zh-organ-synth
+canarii fructus,Canarii Fructus,青果,,green-fruit,nzl-xsx,zh-organ-synth
+canavaliae semen,Canavaliae Semen,刀豆,,knife-bean-seed,bmt-czw-xsh,zh-organ-synth
+cannabis semen,Cannabis Semen,火麻仁,,fire-fiber-seed,zmf-sll-xsh,zh-organ-synth
+caraganae radix,Caraganae Radix,骨膽草根,,bone-herb-root,sdv-xxt-xsc,zh-organ-synth
+carotae fructus,Carotae Fructus,南鹤虱,,south-bird-fruit,xmt-fdr-xsx,zh-organ-synth
+carpesii fructus,Carpesii Fructus,鹤虱,,bird-fruit,fdr-xsx,zh-organ-synth
+caryophylli fructus,Caryophylli Fructus,母丁香,,mother-fragrant-fruit,fcl-dtb-xsx,zh-organ-synth
+cassiae cortex interior,Cassiae Cortex Interior,桂心,,spice-heart-bark,fdt-mkb-xvk,zh-organ-synth
+celosiae cristatae flos,Celosiae Cristatae Flos,鸡冠花,,chicken-flower,fbv-xss,zh-organ-synth
+celosiae semen,Celosiae Semen,青葙子,,green-seed,nzl-xsh,zh-organ-synth
+centellae herba,Centellae Herba,积雪草,,snow-herb,wbw-xxt,zh-organ-synth
+cervi parvum cornu,Cervi Parvum Cornu,鹿茸,,deer-horn,fhs-sbd,zh-organ-synth
+chaenomelis fructus,Chaenomelis Fructus,木瓜,,wood-squash_plant-fruit,sxx-xzz-xsx,zh-organ-synth
+changii radix,Changii Radix,明党参,,bright-root,ndm-xsc,zh-organ-synth
+chebulae fructus immaturus,Chebulae Fructus Immaturus,西青果,,west-green-fruit,zrr-nzl-xsx,zh-organ-synth
+chelidonii herba,Chelidonii Herba,白屈菜,,white-herb,nvb-xxt,zh-organ-synth
+choerospondiatis fructus,Choerospondiatis Fructus,广枣,,date_fruit-fruit,xfk-xsx,zh-organ-synth
+chrysanthemi zawadskii herba,Chrysanthemi Zawadskii Herba,九折草,,nine-herb,mdv-xxt,zh-organ-synth
+cichorii radix,Cichorii Radix,菊苣,,flower-root,xss-xsc,zh-organ-synth
+cinnamomi ramulus,Cinnamomi Ramulus,桂枝,,spice-twig,fdt-xvs,zh-organ-synth
+cirsii herba,Cirsii Herba,大蓟,,big-herb,nds-xxt,zh-organ-synth
+cistanchis herba,Cistanchis Herba,肉苁蓉,,meat-herb,mhl-xxt,zh-organ-synth
+citri exocarpium rubrum,Citri Exocarpium Rubrum,橘红,,citrus-red-fruit-peel,cxk-ndx-xsx-lkt,zh-organ-synth
+citri fructus,Citri Fructus,香橼,,fragrant-fruit,dtb-xsx,zh-organ-synth
+citri grandis exocarpium,Citri Grandis Exocarpium,化橘红,,citrus-red-fruit,cxk-ndx-xsx,zh-organ-synth
+citri sarcodactylis fructus,Citri Sarcodactylis Fructus,佛手,,holy-hand-fruit,ntb-sdw-xsx,zh-organ-synth
+citri semen,Citri Semen,橘核,,citrus-seed,cxk-xsh,zh-organ-synth
+clematidis armandii caulis,Clematidis Armandii Caulis,川木通,,river-wood-stem,xlb-sxx-tck,zh-organ-synth
+clematidis radix,Clematidis Radix,威灵仙,,strong-spirit-root,nmb-fzx-xsc,zh-organ-synth
+clinopodii herba,Clinopodii Herba,断血流,,break-blood-herb,zmh-sbz-xxt,zh-organ-synth
+cnidi fructus,Cnidi Fructus,蛇床子,,snake-seed-fruit,fkw-xsh-xsx,zh-organ-synth
+commelinae herba,Commelinae Herba,鸭跖草,,duck-herb,ffv-xxt,zh-organ-synth
+conyzae herba,Conyzae Herba,金龙胆草,,gold-dragon-herb,slt-frr-xxt,zh-organ-synth
+coptidis rhizoma preparata cum vinum,Coptidis Rhizoma Preparata cum Vinum,黃連酒炙,,yellow-wine-root-stem,nwc-czz-xsc-tck,zh-organ-synth
+corydalis bungeanae herba,Corydalis Bungeanae Herba,苦地丁,,bitter-earth-herb,nvf-xcc-xxt,zh-organ-synth
+corydalis decumbentis rhizoma,Corydalis Decumbentis Rhizoma,夏天无,,summer-sky-root-stem,wnr-xrt-xsc-tck,zh-organ-synth
+crataegi folium,Crataegi Folium,山楂叶,,mountain-leaf,xln-xsf,zh-organ-synth
+cremastrae tuber,Cremastrae Tuber,山慈菇,,mountain-mushroom-root-lump,xln-xfc-xsc-zfd,zh-organ-synth
+curculiginis rhizoma,Curculiginis Rhizoma,仙茅,,spirit-root-stem,fzx-xsc-tck,zh-organ-synth
+cyathulae radix,Cyathulae Radix,川牛膝,,river-cow-root,xlb-ffh-xsc,zh-organ-synth
+cynanchi paniculati radix et rhizoma,Cynanchi Paniculati Radix et Rhizoma,徐长卿,,long-root-stem,nnv-xsc-tck,zh-organ-synth
+cynanchi wilfordii radix,Cynanchi Wilfordii Radix,白首烏,,white-head-root,nvb-sdz-xsc,zh-organ-synth
+dalbergiae odoriferae lignum,Dalbergiae Odoriferae Lignum,降香,,calm-fragrant-wood,nbf-dtb-sxx,zh-organ-synth
+daturae flos,Daturae Flos,洋金花,,gold-flower,slt-xss,zh-organ-synth
+dendrobii caulis,Dendrobii Caulis,石斛,,stone-stem,szl-tck,zh-organ-synth
+dendrobii officinalis caulis,Dendrobii Officinalis Caulis,铁皮石斛,,iron-bark-stem,slh-xvk-tck,zh-organ-synth
+desmodii herba,Desmodii Herba,广金钱草,,gold-coin-herb,slt-cbn-xxt,zh-organ-synth
+dianthi herba,Dianthi Herba,瞿麦,,wheat-herb,xck-xxt,zh-organ-synth
+dichroae radix,Dichroae Radix,常山,,mountain-root,xln-xsc,zh-organ-synth
+dioscorea bulbifera rhizoma,Dioscorea Bulbifera Rhizoma,黄药子,,yellow-medicine-root-stem,nwc-hxn-xsc-tck,zh-organ-synth
+dioscorea panthaicae rhizoma,Dioscorea Panthaicae Rhizoma,黄山药,,yellow-mountain-root-stem,nwc-xln-xsc-tck,zh-organ-synth
+dioscoreae hypoglaucae rhizoma,Dioscoreae Hypoglaucae Rhizoma,粉萆薢,,powder-root-stem,sls-xsc-tck,zh-organ-synth
+dioscoreae nipponicae rhizoma,Dioscoreae Nipponicae Rhizoma,穿山龙,,pierce-mountain-root-stem,lhh-xln-xsc-tck,zh-organ-synth
+dipsaci radix,Dipsaci Radix,续断,,join-break-root,wkl-zmh-xsc,zh-organ-synth
+dryopteridis crassirhizomatis rhizoma,Dryopteridis Crassirhizomatis Rhizoma,绵马贯众,,horse-root-stem,fkz-xsc-tck,zh-organ-synth
+echinopsis radix,Echinopsis Radix,禹州漏芦,,reed-root,xxl-xsc,zh-organ-synth
+ecliptae herba,Ecliptae Herba,墨旱莲,,black-lotus-herb,nsn-xfx-xxt,zh-organ-synth
+entadae caulis,Entadae Caulis,过岗龙,,dragon-stem,frr-tck,zh-organ-synth
+entadae semen,Entadae Semen,榼藤子,,vine-seed,xcb-xsh,zh-organ-synth
+ephedrae radix,Ephedrae Radix,麻黄根,,fiber-yellow-root,sll-nwc-xsc,zh-organ-synth
+equiseti herba,Equiseti Herba,木贼,,wood-herb,sxx-xxt,zh-organ-synth
+erigerontis herba,Erigerontis Herba,灯盏细辛,,lamp-fine-herb,tbt-nks-xxt,zh-organ-synth
+eriocauli flos,Eriocauli Flos,谷精草,,grain-herb-flower,xcw-xxt-xss,zh-organ-synth
+erycibae caulis,Erycibae Caulis,丁公藤,,vine-stem,xcb-tck,zh-organ-synth
+eucommiae cortex carbonisatum,Eucommiae Cortex Carbonisatum,杜仲炒炭,,fry-charcoal-bark,hnv-sch-xvk,zh-organ-synth
+eucommiae cortex preparata cum sal,Eucommiae Cortex Preparata cum Sal,杜仲鹽炙,,roast-bark,hdx-xvk,zh-organ-synth
+eupatorii herba,Eupatorii Herba,佩兰,,flower-herb,xss-xxt,zh-organ-synth
+eupatorii lindleyani herba,Eupatorii Lindleyani Herba,野马追,,wild-horse-herb,nhr-fkz-xxt,zh-organ-synth
+euphorbiae fischerianae radix,Euphorbiae Fischerianae Radix,狼毒,,wolf-poison-root,fzv-sxt-xsc,zh-organ-synth
+euphorbiae humifusae herba,Euphorbiae Humifusae Herba,地锦草,,earth-herb,xcc-xxt,zh-organ-synth
+euphorbiae kansui radix,Euphorbiae Kansui Radix,甘遂,,sweet-root,nbl-xsc,zh-organ-synth
+euphorbiae pekinensis radix,Euphorbiae Pekinensis Radix,京大戟,,big-root,nds-xsc,zh-organ-synth
+euphorbiae semen pulveratum,Euphorbiae Semen Pulveratum,千金子霜,,thousand-gold-frost-seed,lbl-slt-srs-xsh,zh-organ-synth
+fagopyri dibotryis rhizoma,Fagopyri Dibotryis Rhizoma,金荞麦,,gold-wheat-root-stem,slt-xck-xsc-tck,zh-organ-synth
+fibraureae caulis,Fibraureae Caulis,黄藤,,yellow-vine-stem,nwc-xcb-tck,zh-organ-synth
+fritillariae hupehensis bulbus,Fritillariae Hupehensis Bulbus,湖北贝母,,north-mother-bulb,xnz-fcl-xzw,zh-organ-synth
+fritillariae pallidiflorae bulbus,Fritillariae Pallidiflorae Bulbus,伊贝母,,mother-medicine-bulb,fcl-hxn-xzw,zh-organ-synth
+fritillariae ussuriensis bulbus,Fritillariae Ussuriensis Bulbus,平贝母,,mother-herb-bulb,fcl-xxt-xzw,zh-organ-synth
+galangae fructus,Galangae Fructus,红豆蔻,,red-bean-fruit,ndx-czw-xsx,zh-organ-synth
+garciniae resina,Garciniae Resina,藤黃,,vine-yellow-resin,xcb-nwc-swt,zh-organ-synth
+gei herba,Gei Herba,蓝布正,,blue-herb,nvz-xxt,zh-organ-synth
+gendarussae herba,Gendarussae Herba,小驳骨,,small-bone-herb,nnz-sdv-xxt,zh-organ-synth
+ginkgonis semen,Ginkgonis Semen,白果,,white-fruit-seed,nvb-xsx-xsh,zh-organ-synth
+ginseng folium,Ginseng Folium,人参叶,,person-root-leaf,lcs-xsc-xsf,zh-organ-synth
+glechomae herba,Glechomae Herba,连钱草,,link-coin-herb,mmc-cbn-xxt,zh-organ-synth
+gleditsiae fructus,Gleditsiae Fructus,猪牙皂,,pig-tooth-fruit,fsm-shv-xsx,zh-organ-synth
+glehniae radix,Glehniae Radix,北沙参,,north-sand-root,xnz-fdm-xsc,zh-organ-synth
+glycine semen germinatum,Glycine Semen Germinatum,大豆黄卷,,big-bean-seed,nds-czw-xsh,zh-organ-synth
+glycine semen nigra,Glycine Semen Nigra,黑豆,,black-bean-seed,nsn-czw-xsh,zh-organ-synth
+glycine semen preparata,Glycine Semen Preparata,淡豆豉,,bean-medicine-seed,czw-hxn-xsh,zh-organ-synth
+glycyrrhizae radix preparata,Glycyrrhizae Radix Preparata,甘草炒,,sweet-herb-fry-root,nbl-xxt-hnv-xsc,zh-organ-synth
+glycyrrhizae radix preparata cum mel,Glycyrrhizae Radix Preparata cum Mel,炙甘草,,roast-sweet-root,hdx-nbl-xsc,zh-organ-synth
+granati fructus,Granati Fructus,石榴子,,stone-seed-fruit,szl-xsh-xsx,zh-organ-synth
+harpagophyti radix,Harpagophyti Radix,天授根,,sky-medicine-root,xrt-hxn-xsc,zh-organ-synth
+hedysari radix,Hedysari Radix,红芪,,red-herb-root,ndx-xxt-xsc,zh-organ-synth
+hedysari radix praeparata cum melle,Hedysari Radix Praeparata cum Melle,炙红芪,,roast-red-root,hdx-ndx-xsc,zh-organ-synth
+helwingiae medulla,Helwingiae Medulla,小通草,,small-open-heart-stem,nnz-nms-mkb-tck,zh-organ-synth
+hemerocallidis radix et rhizoma,Hemerocallidis Radix et Rhizoma,萱草根,,herb-medicine-root,xxt-hxn-xsc,zh-organ-synth
+hippophae fructus,Hippophae Fructus,沙棘,,sand-fruit,fdm-xsx,zh-organ-synth
+homalomenae rhizoma,Homalomenae Rhizoma,千年健,,thousand-root-stem,lbl-xsc-tck,zh-organ-synth
+hordei fructus germinatus,Hordei Fructus Germinatus,麦芽,,wheat-sprout-fruit,xck-xcm-xsx,zh-organ-synth
+houttuyniae herba,Houttuyniae Herba,鱼腥草,,fish-herb,fbt-xxt,zh-organ-synth
+hoveniae semen seu fructus,Hoveniae Semen seu Fructus,枳椇子,,citrus-seed-fruit,cxk-xsh-xsx,zh-organ-synth
+hydnocarpi semen,Hydnocarpi Semen,大风子仁,,big-wind-seed,nds-wdr-xsh,zh-organ-synth
+hylotelephii herba,Hylotelephii Herba,景天,,sky-herb,xrt-xxt,zh-organ-synth
+hyoscyami semen,Hyoscyami Semen,天仙子,,sky-spirit-seed,xrt-fzx-xsh,zh-organ-synth
+ilicis chinensis folium,Ilicis Chinensis Folium,四季青,,green-leaf,nzl-xsf,zh-organ-synth
+ilicis cornutae folium,Ilicis Cornutae Folium,枸骨叶,,berry-bone-leaf,cvv-sdv-xsf,zh-organ-synth
+illicii cortex,Illicii Cortex,地枫皮,,earth-bark,xcc-xvk,zh-organ-synth
+impatientis caulis,Impatientis Caulis,鲜凤仙透骨草,,fresh-bird-stem,nsr-fdr-tck,zh-organ-synth
+inulae flos,Inulae Flos,旋覆花,,cover-flower,mkt-xss,zh-organ-synth
+inulae heleni radix,Inulae Heleni Radix,土木香,,soil-wood-root,vbd-sxx-xsc,zh-organ-synth
+inulae herba,Inulae Herba,金沸草,,gold-herb,slt-xxt,zh-organ-synth
+iridis tectori rhizoma,Iridis Tectori Rhizoma,川射干,,river-dry-root-stem,xlb-nzt-xsc-tck,zh-organ-synth
+isatidis folium,Isatidis Folium,大青叶,,big-green-leaf,nds-nzl-xsf,zh-organ-synth
+isatidis radix,Isatidis Radix,板蓝根,,blue-root,nvz-xsc,zh-organ-synth
+juglandis semen,Juglandis Semen,核桃仁,,peach-medicine-seed,xzh-hxn-xsh,zh-organ-synth
+kadsurae caulis,Kadsurae Caulis,滇鸡血藤,,chicken-blood-stem,fbv-sbz-tck,zh-organ-synth
+kaempferiae rhizoma,Kaempferiae Rhizoma,山柰,,mountain-medicine-root,xln-hxn-xsc,zh-organ-synth
+knoxiae radix,Knoxiae Radix,红大戟,,red-big-root,ndx-nds-xsc,zh-organ-synth
+laggerae herba,Laggerae Herba,臭灵丹草,,foul-spirit-herb,dtn-fzx-xxt,zh-organ-synth
+lagotidis herba,Lagotidis Herba,洪连,,link-herb,mmc-xxt,zh-organ-synth
+lamiophlomis herba,Lamiophlomis Herba,独一味,,single-herb,dzf-xxt,zh-organ-synth
+lilii bulbus,Lilii Bulbus,百合,,hundred-join-bulb,lbc-wkl-xzw,zh-organ-synth
+linderae ramulus,Linderae Ramulus,黃梅木,,yellow-fruit-twig,nwc-xsx-xvs,zh-organ-synth
+liquidambaris fructus,Liquidambaris Fructus,路路通,,open-fruit,nms-xsx,zh-organ-synth
+liquidambaris resina,Liquidambaris Resina,枫香脂,,fragrant-resin,dtb-swt,zh-organ-synth
+liriopes radix,Liriopes Radix,山麦冬,,mountain-wheat-root,xln-xck-xsc,zh-organ-synth
+litchi semen,Litchi Semen,荔枝核,,twig-seed,xvs-xsh,zh-organ-synth
+lobeliae chinensis herba,Lobeliae Chinensis Herba,半边莲,,half-lotus-herb,lbs-xfx-xxt,zh-organ-synth
+lonicerae flos,Lonicerae Flos,山银花,,mountain-silver-flower,xln-fmn-xss,zh-organ-synth
+lophatheri herba,Lophatheri Herba,淡竹叶,,bamboo-leaf-herb,xfm-xsf-xxt,zh-organ-synth
+loranthi ramulus et folium,Loranthi Ramulus et Folium,桑寄生,,berry-raw-twig-leaf,cvv-dvt-xvs-xsf,zh-organ-synth
+luffae fructus retinervus,Luffae Fructus Retinervus,丝瓜络,,squash_plant-fruit,xzz-xsx,zh-organ-synth
+lycopodii herba,Lycopodii Herba,伸筋草,,stretch-tendon-herb,klv-ssx-xxt,zh-organ-synth
+lysimachiae herba,Lysimachiae Herba,金钱草,,gold-coin-medicine-herb,slt-cbn-hxn-xxt,zh-organ-synth
+lysionoti herba,Lysionoti Herba,石吊兰,,stone-flower-herb,szl-xss-xxt,zh-organ-synth
+mahoniae caulis,Mahoniae Caulis,功劳木,,wood-stem,sxx-tck,zh-organ-synth
+malvae fructus,Malvae Fructus,冬葵果,,winter-flower-fruit,wnm-xss-xsx,zh-organ-synth
+margaritifera concha,Margaritifera Concha,珍珠母,,pearl-mother-shell,slm-fcl-drm,zh-organ-synth
+marsdeniae tenacissimae caulis,Marsdeniae Tenacissimae Caulis,通关藤,,open-vine-stem,nms-xcb-tck,zh-organ-synth
+maydis stigma,Maydis Stigma,玉米须,,gem-rice-flower-tip,bxr-cck-xss-zrf,zh-organ-synth
+meliae cortex,Meliae Cortex,苦楝皮,,bitter-bark,nvf-xvk,zh-organ-synth
+melo semen,Melo Semen,甜瓜子,,sweet-squash_plant-seed,nbl-xzz-xsh,zh-organ-synth
+menispermi rhizoma,Menispermi Rhizoma,北豆根,,north-bean-root-stem,xnz-czw-xsc-tck,zh-organ-synth
+momordicae semen,Momordicae Semen,木鳖子,,wood-turtle-seed,sxx-fzh-xsh,zh-organ-synth
+mori folium,Mori Folium,桑叶,,berry-medicine-leaf,cvv-hxn-xsf,zh-organ-synth
+mori fructus,Mori Fructus,桑椹,,berry-fruit,cvv-xsx,zh-organ-synth
+mori ramulus,Mori Ramulus,桑枝,,berry-twig,cvv-xvs,zh-organ-synth
+mume flos,Mume Flos,梅花,,fruit-flower,xsx-xss,zh-organ-synth
+murrayae folium et cacumen,Murrayae Folium et Cacumen,九里香,,nine-fragrant-leaf-tip,mdv-dtb-xsf-zrf,zh-organ-synth
+nardostachyos radix et rhizoma,Nardostachyos Radix et Rhizoma,甘松,,sweet-pine-root-stem,nbl-xxc-xsc-tck,zh-organ-synth
+nardotidis seu sulculii concha,Nardotidis seu Sulculii Concha,石决明,,stone-clear-shell,szl-nmh-drm,zh-organ-synth
+nelumbinis folium,Nelumbinis Folium,荷叶,,lotus-leaf,xfx-xsf,zh-organ-synth
+nelumbinis stamen,Nelumbinis Stamen,莲须,,lotus-hair-flower-thread,xfx-sds-xss-dln,zh-organ-synth
+nigellae semen,Nigellae Semen,黑种草子,,black-herb-seed,nsn-xxt-xsh,zh-organ-synth
+notoginseng radix et rhizoma,Notoginseng Radix et Rhizoma,三七,,three-seven-root-stem,mdb-mds-xsc-tck,zh-organ-synth
+oldenlandiae diffusae herba,Oldenlandiae Diffusae Herba,白花蛇舌草,,white-flower-herb,nvb-xss-xxt,zh-organ-synth
+oleum eucalypti,Oleum Eucalypti,桉葉,,leaf-oil,xsf-sxk,zh-organ-synth
+orostachydis herba,Orostachydis Herba,瓦松,,pine-herb,xxc-xxt,zh-organ-synth
+oroxyli semen,Oroxyli Semen,木蝴蝶,,wood-seed,sxx-xsh,zh-organ-synth
+panacis japonici rhizoma,Panacis Japonici Rhizoma,竹节参,,bamboo-root-stem,xfm-xsc-tck,zh-organ-synth
+panacis majoris rhizoma,Panacis Majoris Rhizoma,珠子参,,pearl-seed-root-stem,slm-xsh-xsc-tck,zh-organ-synth
+papaveris pericarpium,Papaveris Pericarpium,罂粟壳,,shell-fruit-peel,drm-xsx-lkt,zh-organ-synth
+perillae caulis,Perillae Caulis,紫苏梗,,purple-stem,dvm-tck,zh-organ-synth
+periplocae cortex,Periplocae Cortex,香加皮,,fragrant-bark,dtb-xvk,zh-organ-synth
+peucedani japonici radix,Peucedani Japonici Radix,植防風,,guard-wind-medicine-root,fxf-wdr-hxn-xsc,zh-organ-synth
+phragmitis rhizoma,Phragmitis Rhizoma,芦根,,reed-medicine-root,xxl-hxn-xsc,zh-organ-synth
+phyllanthi fructus,Phyllanthi Fructus,余甘子,,sweet-seed-fruit,nbl-xsh-xsx,zh-organ-synth
+phyllostachyos caulis in taeniam,Phyllostachyos Caulis in Taeniam,竹茹,,bamboo-stem,xfm-tck,zh-organ-synth
+physalis calyx seu fructus,Physalis Calyx seu Fructus,锦灯笼,,lamp-flower-cup-fruit,tbt-xss-bkz-xsx,zh-organ-synth
+physochlainae radix,Physochlainae Radix,华山参,,mountain-herb-root,xln-xxt-xsc,zh-organ-synth
+picriae herba,Picriae Herba,苦玄参,,bitter-dark-herb,nvf-nvr-xxt,zh-organ-synth
+picrorhizae rhizoma,Picrorhizae Rhizoma,胡黄连,,yellow-link-root,nwc-mmc-xsc,zh-organ-synth
+pinelliae rhizoma praeparatum cum alumine,Pinelliae Rhizoma Praeparatum Cum Alumine,淸半夏,,half-summer-root-stem,lbs-wnr-xsc-tck,zh-organ-synth
+pinelliae rhizoma praeparatum cum zingibere et alumine,Pinelliae Rhizoma Praeparatum Cum Zingibere et Alumine,薑半夏,,half-summer-root,lbs-wnr-xsc,zh-organ-synth
+pini folium,Pini Folium,鲜松叶,,fresh-pine-leaf,nsr-xxc-xsf,zh-organ-synth
+pini koraiensis semen,Pini Koraiensis Semen,海松子,,sea-pine-seed,xcl-xxc-xsh,zh-organ-synth
+pini pollen,Pini Pollen,松花粉,,pine-flower-pollen,xxc-xss-xvn,zh-organ-synth
+piperis kadsurae caulis,Piperis Kadsurae Caulis,海风藤,,sea-wind-stem,xcl-wdr-tck,zh-organ-synth
+plantaginis herba,Plantaginis Herba,车前草,,cart-herb,bnr-xxt,zh-organ-synth
+polygalae japonicae herba,Polygalae Japonicae Herba,瓜子金,,squash_plant-seed-herb,xzz-xsh-xxt,zh-organ-synth
+polygalae radix preparata cum glycyrrhizae radix,Polygalae Radix Preparata cum Glycyrrhizae Radix,遠志甘草煮,,will-sweet-root,mmf-nbl-xsc,zh-organ-synth
+polygalae radix preparata cum mel,Polygalae Radix Preparata cum Mel,遠志蜜炙,,will-honey-root,mmf-cxw-xsc,zh-organ-synth
+polygonati odorati rhizoma,Polygonati Odorati Rhizoma,玉竹,,gem-bamboo-root-stem,bxr-xfm-xsc-tck,zh-organ-synth
+polygoni cuspidati rhizoma et radix,Polygoni Cuspidati Rhizoma et Radix,虎杖,,tiger-root-stem,fkk-xsc-tck,zh-organ-synth
+polygoni multiflori caulis,Polygoni Multiflori Caulis,首乌藤,,head-black-stem,sdz-nsn-tck,zh-organ-synth
+polygoni multiflori radix praeparata,Polygoni Multiflori Radix Praeparata,制何首乌,,cure-head-root,bsn-sdz-xsc,zh-organ-synth
+polygoni orientalis fructus,Polygoni Orientalis Fructus,水红花子,,water-red-fruit,szc-ndx-xsx,zh-organ-synth
+polygoni perfoliati herba,Polygoni Perfoliati Herba,杠板归,,root-herb,xsc-xxt,zh-organ-synth
+poria sclertum cum pini radix,Poria Sclertum Cum Pini Radix,茯神,,divine-root,ddh-xsc,zh-organ-synth
+portulacae herba,Portulacae Herba,马齿苋,,horse-tooth-herb,fkz-shv-xxt,zh-organ-synth
+potentillae discoloris herba,Potentillae Discoloris Herba,翻白草,,white-medicine-herb,nvb-hxn-xxt,zh-organ-synth
+psammosilenes radix,Psammosilenes Radix,金铁锁,,gold-iron-root,slt-slh-xsc,zh-organ-synth
+pseudolaricis cortex,Pseudolaricis Cortex,土荆皮,,soil-bark,vbd-xvk,zh-organ-synth
+pseudostellariae radix,Pseudostellariae Radix,太子参,,seed-medicine-root,xsh-hxn-xsc,zh-organ-synth
+psoraleae semen,Psoraleae Semen,补骨脂,,heal-bone-seed,wxh-sdv-xsh,zh-organ-synth
+pterocephali herba,Pterocephali Herba,翼首草,,head-herb,sdz-xxt,zh-organ-synth
+puerariae thomsonii radix,Puerariae Thomsonii Radix,粉葛,,powder-vine-root,sls-xcb-xsc,zh-organ-synth
+pulsatillae radix,Pulsatillae Radix,白头翁,,white-head-medicine-root,nvb-sdz-hxn-xsc,zh-organ-synth
+pyrolae herba,Pyrolae Herba,鹿衔草,,deer-herb,fhs-xxt,zh-organ-synth
+pyrrosiae folium,Pyrrosiae Folium,石韦,,stone-leaf,szl-xsf,zh-organ-synth
+rabdosiae rubescentis herba,Rabdosiae Rubescentis Herba,冬凌草,,winter-herb,wnm-xxt,zh-organ-synth
+ranunculi ternati radix,Ranunculi Ternati Radix,猫爪草,,cat-claw-root,fkv-fft-xsc,zh-organ-synth
+rauwolfia radix,Rauwolfia Radix,印度蛇木,,snake-wood-root,fkw-sxx-xsc,zh-organ-synth
+rhapontici radix,Rhapontici Radix,漏芦,,reed-herb-root,xxl-xxt-xsc,zh-organ-synth
+rhei rhizoma carbonisatum,Rhei Rhizoma Carbonisatum,大黃炒炭,,big-yellow-fry-root,nds-nwc-hnv-xsc,zh-organ-synth
+rhei rhizoma preparata cum vinum,Rhei Rhizoma Preparata cum Vinum,大黃酒蒸,,big-yellow-wine-root,nds-nwc-czz-xsc,zh-organ-synth
+rhodiolae crenulatae radix et rhizoma,Rhodiolae Crenulatae Radix et Rhizoma,红景天,,red-sky-root-stem,ndx-xrt-xsc-tck,zh-organ-synth
+rhododendri daurici folium,Rhododendri Daurici Folium,满山红,,mountain-red-leaf,xln-ndx-xsf,zh-organ-synth
+rhododendri mollis flos,Rhododendri Mollis Flos,闹羊花,,sheep-flower,fsb-xss,zh-organ-synth
+ricini semen,Ricini Semen,蓖麻子,,fiber-herb-seed,sll-xxt-xsh,zh-organ-synth
+rosae chinensis flos,Rosae Chinensis Flos,月季花,,moon-flower,xrn-xss,zh-organ-synth
+rosae laevigatae radix,Rosae Laevigatae Radix,金樱根,,gold-medicine-root,slt-hxn-xsc,zh-organ-synth
+rumecis radix,Rumecis Radix,羊蹄根,,sheep-root,fsb-xsc,zh-organ-synth
+sambuci lignum,Sambuci Lignum,接骨木,,bone-wood,sdv-sxx,zh-organ-synth
+sanguisorbae radix,Sanguisorbae Radix,地楡,,earth-root,xcc-xsc,zh-organ-synth
+santali albi lignum,Santali Albi Lignum,檀香,,fragrant-medicine-wood,dtb-hxn-sxx,zh-organ-synth
+sarcandrae herba,Sarcandrae Herba,肿节风,,wind-herb,wdr-xxt,zh-organ-synth
+sargentodoxae caulis,Sargentodoxae Caulis,大血藤,,big-blood-stem,nds-sbz-tck,zh-organ-synth
+saururi herba,Saururi Herba,三白草,,three-white-herb,mdb-nvb-xxt,zh-organ-synth
+saussureae involucratae herba,Saussureae Involucratae Herba,天山雪莲,,sky-mountain-herb,xrt-xln-xxt,zh-organ-synth
+saxifragae herba,Saxifragae Herba,虎耳草,,tiger-ear-herb,fkk-sbb-xxt,zh-organ-synth
+scapharcae seu tegillarcae concha,Scapharcae seu Tegillarcae Concha,瓦楞子,,seed-shell,xsh-drm,zh-organ-synth
+schisandrae sphenantherae fructus,Schisandrae Sphenantherae Fructus,南五味子,,south-five-fruit,xmt-mdk-xsx,zh-organ-synth
+schizonepetae spica carbonisatum,Schizonepetae Spica Carbonisatum,荆芥炭,,charcoal-spike,sch-zks,zh-organ-synth
+scutellariae barbatae herba,Scutellariae Barbatae Herba,半枝莲,,half-twig-herb,lbs-xvs-xxt,zh-organ-synth
+sedi herba,Sedi Herba,垂盆草,,bowl-herb,bkk-xxt,zh-organ-synth
+selaginellae herba,Selaginellae Herba,卷柏,,pine-medicine-herb,xxc-hxn-xxt,zh-organ-synth
+sesami semen nigra,Sesami Semen Nigra,黑芝麻,,black-mushroom-seed,nsn-xfc-xsh,zh-organ-synth
+siegesbeckiae herba preparata cum vinum,Siegesbeckiae Herba Preparata cum Vinum,豨薟酒蒸,,wine-herb,czz-xxt,zh-organ-synth
+silybi fructus,Silybi Fructus,水飞蓟,,water-fruit,szc-xsx,zh-organ-synth
+sinopodophylli fructus,Sinopodophylli Fructus,小叶莲,,small-leaf-fruit,nnz-xsf-xsx,zh-organ-synth
+siphonostegiae herba,Siphonostegiae Herba,北刘寄奴,,north-herb,xnz-xxt,zh-organ-synth
+smilacis rhizoma,Smilacis Rhizoma,土茯苓,,soil-fungus-root-stem,vbd-xvz-xsc-tck,zh-organ-synth
+solani nigri herba,Solani Nigri Herba,龙葵,,dragon-flower-herb,frr-xss-xxt,zh-organ-synth
+solidaginis herba,Solidaginis Herba,一枝黄花,,twig-yellow-herb,xvs-nwc-xxt,zh-organ-synth
+sophorae fructus,Sophorae Fructus,槐角,,tree-horn-fruit,xsz-sbd-xsx,zh-organ-synth
+sophorae tonkinensis radix et rhizoma,Sophorae Tonkinensis Radix et Rhizoma,山豆根,,mountain-bean-root-stem,xln-czw-xsc-tck,zh-organ-synth
+spatholobi caulis,Spatholobi Caulis,鸡血藤,,chicken-blood-vine-stem,fbv-sbz-xcb-tck,zh-organ-synth
+stauntoniae caulis et folium,Stauntoniae Caulis et Folium,野木瓜,,wild-wood-stem-leaf,nhr-sxx-tck-xsf,zh-organ-synth
+stellariae seu gypsophilae radix,Stellariae seu Gypsophilae Radix,银柴胡,,silver-root,fmn-xsc,zh-organ-synth
+stemonae radix,Stemonae Radix,百部,,hundred-root,lbc-xsc,zh-organ-synth
+sterculiae lychnophorae semen,Sterculiae Lychnophorae Semen,胖大海,,big-sea-seed,nds-xcl-xsh,zh-organ-synth
+strychni ignatii semen,Strychni Ignatii Semen,寶豆,,bean-herb-seed,czw-xxt-xsh,zh-organ-synth
+swertiae mileensis herba,Swertiae Mileensis Herba,青叶胆,,green-leaf-herb,nzl-xsf-xxt,zh-organ-synth
+tamarics cacumen,Tamarics Cacumen,西河柳,,west-river-shoot-tip,zrr-xlb-xvd-zrf,zh-organ-synth
+terminalliae belliricae fructus,Terminalliae Belliricae Fructus,毛诃子,,hair-seed-fruit,sds-xsh-xsx,zh-organ-synth
+thujae orientalis folium,Thujae Orientalis Folium,侧柏叶,,pine-leaf,xxc-xsf,zh-organ-synth
+tinosporae radix,Tinosporae Radix,金果榄,,gold-fruit-root,slt-xsx-xsc,zh-organ-synth
+trachelospermi caulis,Trachelospermi Caulis,络石藤,,stone-vine-stem,szl-xcb-tck,zh-organ-synth
+trichosanthis fructus,Trichosanthis Fructus,瓜蒌,,squash_plant-medicine-fruit,xzz-hxn-xsx,zh-organ-synth
+trichosanthis pericarpium,Trichosanthis Pericarpium,瓜蒌皮,,squash_plant-bark-fruit-peel,xzz-xvk-xsx-lkt,zh-organ-synth
+trigonellae semen,Trigonellae Semen,胡芦巴,,reed-seed,xxl-xsh,zh-organ-synth
+turpiniae folium,Turpiniae Folium,山香圆叶,,mountain-fragrant-leaf,xln-dtb-xsf,zh-organ-synth
+ulmi cortex,Ulmi Cortex,楡白皮,,white-bark,nvb-xvk,zh-organ-synth
+uncariae ramulus cum uncus,Uncariae Ramulus cum Uncus,钩藤,,hook-vine-twig,bvb-xcb-xvs,zh-organ-synth
+valerianae jatamansi rhizoma et radix,Valerianae Jatamansi Rhizoma et Radix,蜘蛛香,,fragrant-root,dtb-xsc,zh-organ-synth
+verbenae herba,Verbenae Herba,马鞭草,,horse-whip-herb,fkz-thx-xxt,zh-organ-synth
+vignae angularis semen,Vignae Angularis Semen,赤小豆,,red-small-seed,ndx-nnz-xsh,zh-organ-synth
+violae herba,Violae Herba,紫花地丁,,purple-flower-herb,dvm-xss-xxt,zh-organ-synth
+visci ramulus et folium,Visci Ramulus et Folium,槲寄生,,raw-twig-leaf,dvt-xvs-xsf,zh-organ-synth
+viticis folium,Viticis Folium,蔓荆叶,,vine-leaf,xcb-xsf,zh-organ-synth
+viticis negundo fructus,Viticis Negundo Fructus,黄荆子,,yellow-seed-fruit,nwc-xsh-xsx,zh-organ-synth
+vladimiriae radix,Vladimiriae Radix,川木香,,river-wood-root,xlb-sxx-xsc,zh-organ-synth
+zanthoxyli radix,Zanthoxyli Radix,两面针,,two-needle-root,mdd-xxf-xsc,zh-organ-synth
+zingiberis rhizoma carbonisatum,Zingiberis Rhizoma Carbonisatum,乾薑炒炭,,fry-charcoal-root-stem,hnv-sch-xsc-tck,zh-organ-synth
+zosterae herba,Zosterae Herba,海帶,,sea-herb,xcl-xxt,zh-organ-synth
+aconite alternative,Aconitum palmatum,,Prativisha,poison-cool-herb,sxt-nsk-xxt,ayurveda-synth
+air potato,Dioscorea bulbifera,,Varahikanda,potato-vital-herb,cct-dcc-xxt,ayurveda-synth
+angled luffa,Luffa acutangula,,Koshataki,liver-blood-herb,sks-sbz-xxt,ayurveda-synth
+arisaema cum bile,Arisaema cum Bile,胆南星,,south-star,xmt-xcr,zh-botanical
+arrowleaf sida,Sida rhombifolia,,Mahabala,vital-nerve-herb,dcc-skc-xxt,ayurveda-synth
+ash gourd,Benincasa hispida,,Kushmanda,squash_plant-kidney-herb,xzz-svb-xxt,ayurveda-synth
+ashoka tree,Saraca asoca,,Ashoka,vital-tree,dcc-xsz,ayurveda-synth
+aspongopus,Aspongopus,九香虫,,nine-fragrant-bug,mdv-dtb-fbm,zh-botanical
+asthma plant,Euphorbia hirta,,Dugdhika,lung-herb,ssk-xxt,ayurveda-synth
+axlewood tree,Anogeissus latifolia,,Dhava,wound-tree,szz-xsz,ayurveda-synth
+bael tree,Aegle marmelos,,Bilva,gut-tree,skh-xsz,ayurveda-synth
+bayberry,Myrica esculenta,,Katphala,lung-cool-herb,ssk-nsk-xxt,ayurveda-synth
+beautyberry,Callicarpa macrophylla,,Priyangu,cool-skin-herb,nsk-mhr-xxt,ayurveda-synth
+bermuda grass,Cynodon dactylon,,Durva,cool-grass,nsk-xfs,ayurveda-synth
+bitter gourd,Momordica charantia,,Karvellaka,bitter-squash_plant,nvf-xzz,en-botanical
+black caraway,Nigella sativa,,Kalajaji,black-gut-herb,nsn-skh-xxt,ayurveda-synth
+black gram,Vigna mungo,,Masha,black-bean,nsn-czw,en-botanical
+black nightshade,Solanum nigrum,,Makoy,black-herb,nsn-xxt,en-botanical
+black plum,Syzygium cumini,,Jambu,blood-black-fruit,sbz-nsn-xsx,ayurveda-synth
+black vetiver,Coleus vettiveroides,,Hrivera,black-cool-herb,nsn-nsk-xxt,ayurveda-synth
+blue fountain bush,Rotheca serrata,,Bharangi,blue-bush,nvz-xvv,en-botanical
+blue water lily,Nymphaea nouchali,,Utpala,blue-water-flower,nvz-szc-xss,en-botanical
+bottle gourd,Lagenaria siceraria,,Alabu,bottle-squash_plant,bkt-xzz,en-botanical
+bovis calculus artifactus,Bovis Calculus Artifactus,人工牛黄,,person-cow-yellow,lcs-ffh-nwc,zh-botanical
+bovis calculus sativus,Bovis Calculus Sativus,体外培育牛黄,,cow-yellow-herb,ffh-nwc-xxt,zh-botanical
+broken bones plant,Oroxylum indicum,,Shyonaka,joint-herb,nfd-xxt,ayurveda-synth
+bullet wood tree,Mimusops elengi,,Bakula,wood-tree,sxx-xsz,en-botanical
+burflower tree,Neolamarckia cadamba,,Kadamba,cool-tree,nsk-xsz,ayurveda-synth
+butterfly pea,Clitoria ternatea,,Aparajita,butterfly-pea,fbf-ccb,en-botanical
+cabbage rose,Rosa centifolia,,Taruni,cabbage-rose,cxn-xxr,en-botanical
+camel thorn,Alhagi maurorum,,Yavasa,cool-wound-herb,nsk-szz-xxt,ayurveda-synth
+canscora,Canscora decussata,,Shankhini,mind-vital-herb,mmz-dcc-xxt,ayurveda-synth
+caper bush,Capparis sepiaria,,Himsra,bush-liver-herb,xvv-sks-xxt,ayurveda-synth
+caperberry,Capparis decidua,,Karira,joint-gut-herb,nfd-skh-xxt,ayurveda-synth
+carom seeds,Trachyspermum ammi,,Yavani,joint-seed,nfd-xsh,ayurveda-synth
+carrot,Daucus carota,,Grinjana,eye-root,sbr-xsc,ayurveda-synth
+ceylon oak,Schleichera oleosa,,Koshamra,oak-skin-herb,xfw-mhr-xxt,ayurveda-synth
+child life tree,Putranjiva roxburghii,,Putranjivaka,fertile-tree,nzv-xsz,ayurveda-synth
+china root,Smilax china,,Chopchini,skin-root,mhr-xsc,ayurveda-synth
+citron,Citrus medica,,Matulunga,citrus-gut-herb,cxk-skh-xxt,ayurveda-synth
+clearing nut tree,Strychnos potatorum,,Kataka,nut-tree,xvf-xsz,en-botanical
+clove oil,Clove Oil,丁香油,,fragrant-oil,dtb-sxk,zh-botanical
+cluster fig,Ficus racemosa,,Udumbara,fig-cool-herb,xfh-nsk-xxt,ayurveda-synth
+coconut,Cocos nucifera,,Narikela,cool-nut,nsk-xvf,ayurveda-synth
+coffee senna,Senna occidentalis,,Kasamarda,lung-skin-blood-herb,ssk-mhr-sbz-xxt,ayurveda-synth
+colocynth,Citrullus colocynthis,,Indravaruni,joint-gut-remedy-herb,nfd-skh-hdv-xxt,ayurveda-synth
+common yew,Taxus baccata,,Sthuneyaka,common-lung-herb,dmk-ssk-xxt,ayurveda-synth
+coriolus,Coriolus,云芝,,cloud-mushroom,wtd-xfc,zh-botanical
+cork swallow-wort,Leptadenia reticulata,,Jivanti,vital-herb,dcc-xxt,ayurveda-synth
+country mallow,Sida cordifolia,,Bala,field-herb,zcr-xxt,en-botanical
+crab's claw,Pistacia integerrima,,Karkatashringi,claw-lung-herb,fft-ssk-xxt,ayurveda-synth
+crepe ginger,Hellenia speciosa,,Kembuka,lung-root,ssk-xsc,ayurveda-synth
+crested philippine violet,Barleria cristata,,Kurabaka,purple-joint-herb,dvm-nfd-xxt,ayurveda-synth
+cubeb pepper,Piper cubeba,,Kankola,pepper-kidney-herb,xxz-svb-xxt,ayurveda-synth
+cutch tree,Acacia catechu,,Khadira,skin-tree,mhr-xsz,ayurveda-synth
+date palm,Phoenix dactylifera,,Kharjura,date_fruit-palm_tree,xfk-xfr,en-botanical
+desert date,Balanites aegyptiaca,,Ingudi,desert-date_fruit,xml-xfk,en-botanical
+desert horse purslane,Trianthema portulacastrum,,Varshabhu,desert-horse,xml-fkz,en-botanical
+desert teak,Tecomella undulata,,Rohitaka,desert-wood,xml-sxx,en-botanical
+devil's tree,Alstonia scholaris,,Saptaparna,cool-skin-tree,nsk-mhr-xsz,ayurveda-synth
+dusky fire brand,Premna integrifolia,,Agnimantha,dark-fire-ember,nvr-zmf-wtw,en-botanical
+east indian balmony,Swertia chirayita,,Chirayata,liver-skin-herb,sks-mhr-xxt,ayurveda-synth
+east indian globe thistle,Sphaeranthus indicus,,Gorakhmundi,sphere-thorn,vtz-sdd,en-botanical
+elephant creeper,Argyreia nervosa,,Vriddhadaru,elephant-vine,ffx-xcb,en-botanical
+elephant foot yam,Amorphophallus paeoniifolius,,Surana,elephant-foot-root,ffx-sdc-xsc,en-botanical
+euonymi ramuli suberalatum,Euonymi Ramuli Suberalatum,鬼箭羽,,arrow-feather,tlw-fhf,zh-botanical
+eupolyphaga,Eupolyphaga,土鳖虫,,soil-turtle-bug,vbd-fzh-fbm,zh-botanical
+fagonia,Fagonia indica,,Dhamasa,cool-skin-blood-herb,nsk-mhr-sbz-xxt,ayurveda-synth
+false black pepper,Embelia ribes,,Vidanga,false-black-pepper,nhz-nsn-xxz,en-botanical
+fever nut,Caesalpinia crista,,Latakaranja,cool-vital-nut,nsk-dcc-xvf,ayurveda-synth
+fine-leaved fumitory,Fumaria indica,,Parpataka,fine-leaf,nks-xsf,en-botanical
+fire flame bush,Woodfordia fruticosa,,Dhataki,fire-flame-bush,zmf-lzc-xvv,en-botanical
+five-leaved chaste tree,Vitex negundo,,Nirgundi,five-leaf-tree,mdk-xsf-xsz,en-botanical
+flame lily,Gloriosa superba,,Langali,flame-flower,lzc-xss,en-botanical
+flame of the forest,Butea monosperma,,Palasha,flame-forest,lzc-zfc,en-botanical
+fragrant screw pine,Pandanus odorifer,,Ketaki,fragrant-pine,dtb-xxc,en-botanical
+frog fruit,Phyla nodiflora,,Jalapippali,frog-fruit,ffc-xsx,en-botanical
+galli gigeriae endothelium corneum,Galli Gigeriae Endothelium Corneum,鸡内金,,chicken-gold,fbv-slt,zh-botanical
+ganoderma,Ganoderma,灵芝,,spirit-mushroom,fzx-xfc,zh-botanical
+giant calotrope,Calotropis gigantea,,Arka,giant-skin-herb,nzc-mhr-xxt,ayurveda-synth
+goat willow,Salix caprea,,Vetasa,goat-willow,ffw-xvt,en-botanical
+golden colchicum,Colchicum luteum,,Suranjana,gold-joint-herb,slt-nfd-xxt,ayurveda-synth
+golden eye grass,Curculigo orchioides,,Talamuli,gold-eye-grass,slt-sbr-xfs,en-botanical
+governor's plum,Flacourtia indica,,Kankataka,lung-fruit,ssk-xsx,ayurveda-synth
+greater club rush,Scirpus grossus,,Kasheruka,reed-kidney-herb,xxl-svb-xxt,ayurveda-synth
+green gram,Vigna radiata,,Mudga,green-bean,nzl-czw,en-botanical
+gum arabic tree,Acacia nilotica,,Babbula,gum-tree,fnt-xsz,en-botanical
+gymnema,Gymnema sylvestre,,Meshashringi,blood-sugar-herb,sbz-cvm-xxt,ayurveda-synth
+halfa grass,Desmostachya bipinnata,,Kusha,kidney-grass,svb-xfs,ayurveda-synth
+henbane,Hyoscyamus niger,,Aivana,calm-joint-herb,nbf-nfd-xxt,ayurveda-synth
+henna,Lawsonia inermis,,Madayantika,cool-skin-remedy-herb,nsk-mhr-hdv-xxt,ayurveda-synth
+himalayan cedar,Cedrus deodara,,Devadaru,pine-lung-herb,xxc-ssk-xxt,ayurveda-synth
+himalayan silver fir,Abies webbiana,,Talisapatra,silver-pine,fmn-xxc,en-botanical
+himalayan wild cherry,Prunus cerasoides,,Padmaka,wild-fruit,nhr-xsx,en-botanical
+hippocampus,Hippocampus,海马,,sea-horse,xcl-fkz,zh-botanical
+horse vine,Teramnus labialis,,Mashaparni,horse-vine,fkz-xcb,en-botanical
+indian aconite,Aconitum ferox,,Vatsanabha,poison-joint-herb,sxt-nfd-xxt,ayurveda-synth
+indian atees,Aconitum heterophyllum,,Ativisha,lung-cool-gut-herb,ssk-nsk-skh-xxt,ayurveda-synth
+indian bay leaf,Cinnamomum tamala,,Tamalpatra,gut-leaf,skh-xsf,ayurveda-synth
+indian beech,Pongamia pinnata,,Karanja,beech-skin-herb,xfd-mhr-xxt,ayurveda-synth
+indian borage,Coleus amboinicus,,Parnayavani,lung-gut-remedy-herb,ssk-skh-hdv-xxt,ayurveda-synth
+indian coral tree,Erythrina variegata,,Paribhadra,coral-tree,fmz-xsz,en-botanical
+indian kino tree,Pterocarpus marsupium,,Asana,skin-blood-tree,mhr-sbz-xsz,ayurveda-synth
+indian kudzu,Pueraria tuberosa,,Vidarikand,vital-fertile-herb,dcc-nzv-xxt,ayurveda-synth
+indian mallow,Abutilon indicum,,Atibala,kidney-herb,svb-xxt,ayurveda-synth
+indian oak,Barringtonia acutangula,,Hijal,oak-wound-herb,xfw-szz-xxt,ayurveda-synth
+indian redwood,Soymida febrifuga,,Mamsarohini,wound-gut-herb,szz-skh-xxt,ayurveda-synth
+indian rhubarb,Rheum emodi,,Amlaparni,liver-root,sks-xsc,ayurveda-synth
+indian rosewood,Dalbergia sissoo,,Simsapa,skin-blood-herb,mhr-sbz-xxt,ayurveda-synth
+indian snakeroot,Rauvolfia serpentina,,Sarpagandha,calm-blood-herb,nbf-sbz-xxt,ayurveda-synth
+indian spurge tree,Euphorbia neriifolia,,Snuhi,skin-gut-tree,mhr-skh-xsz,ayurveda-synth
+indian turnsole,Heliotropium indicum,,Nagadanti,skin-wound-herb,mhr-szz-xxt,ayurveda-synth
+indian willow,Salix tetrasperma,,Jalavetasa,willow-joint-herb,xvt-nfd-xxt,ayurveda-synth
+intellect tree,Celastrus paniculatus,,Jyotishmati,mind-tree,mmz-xsz,en-botanical
+ironwood tree,Mesua ferrea,,Nagakesara,skin-wound-tree,mhr-szz-xsz,ayurveda-synth
+ivy gourd,Coccinia grandis,,Bimbi,squash_plant-blood-herb,xzz-sbz-xxt,ayurveda-synth
+java long pepper,Piper retrofractum,,Chavya,long-pepper,nnv-xxz,en-botanical
+jimsonweed,Datura metel,,Dhattura,lung-skin-joint-herb,ssk-mhr-nfd-xxt,ayurveda-synth
+jivaka orchid,Malaxis acuminata,,Jivaka,vital-flower,dcc-xss,ayurveda-synth
+kamala tree,Mallotus philippensis,,Kampillaka,skin-worm-tree,mhr-fsz-xsz,ayurveda-synth
+kidney leaf morning glory,Ipomoea reniformis,,Akhuparni,kidney-leaf,svb-xsf,ayurveda-synth
+king of bitters,Andrographis paniculata,,Bhunimba,chief-liver-herb,nhf-sks-xxt,ayurveda-synth
+large-leafed mangrove,Bruguiera gymnorhiza,,Kankra,large-gut-herb,nhx-skh-xxt,ayurveda-synth
+large-leaved leea,Leea macrophylla,,Hastikarna Palasha,large-leaf,nhx-xsf,en-botanical
+leafless east indian vine,Sarcostemma acidum,,Somavalli,vital-vine,dcc-xcb,ayurveda-synth
+lebbeck tree,Albizia lebbeck,,Shirisha,lung-tree,ssk-xsz,ayurveda-synth
+lemon,Citrus limon,,Nimbu,lemon-gut-herb,cxl-skh-xxt,ayurveda-synth
+lentil,Lens culinaris,,Masura,wound-bean,szz-czw,ayurveda-synth
+leucas,Leucas cephalotes,,Dronapushpi,liver-cool-herb,sks-nsk-xxt,ayurveda-synth
+levant cotton,Gossypium herbaceum,,Karpasa,cotton-vital-herb,fmx-dcc-xxt,ayurveda-synth
+liquidambaris storax,Liquidambaris Storax,苏合香,,join-fragrant,wkl-dtb,zh-botanical
+long pepper stem,Piper chaba,,Chavika,long-pepper-stem,nnv-xxz-tck,en-botanical
+lumbricus,Lumbricus,地龙,,earth-dragon,xcc-frr,zh-botanical
+magic nut / oak gall,Quercus infectoria,,Mayaphala,nut-oak,xvf-xfw,en-botanical
+malay gooseberry,Phyllanthus acidus,,Lavali,gut-berry,skh-cvv,ayurveda-synth
+mango,Mangifera indica,,Amra,gut-vital-herb,skh-dcc-xxt,ayurveda-synth
+marking nut,Semecarpus anacardium,,Bhallataka,mark-nut,mkv-xvf,en-botanical
+marsh barbel,Asteracantha longifolia,,Kokilaksha,marsh-kidney-herb,cmn-svb-xxt,ayurveda-synth
+mexican prickly poppy,Argemone mexicana,,Satyanashi,thorn-flower,sdd-xss,en-botanical
+mineral pitch,Asphaltum punjabianum,,Shilajit,mineral-pitch_tar,lxx-swd,en-botanical
+mirabilitum praeparatum,Mirabilitum Praeparatum,西瓜霜,,west-squash_plant-frost,zrr-xzz-srs,zh-botanical
+monkey jack,Artocarpus lacoocha,,Lakuca,monkey-liver-herb,fvh-sks-xxt,ayurveda-synth
+mountain knot grass,Aerva lanata,,Bhadra,mountain-grass,xln-xfs,en-botanical
+munja grass,Saccharum munja,,Shara,kidney-cool-grass,svb-nsk-xfs,ayurveda-synth
+musk mallow,Abelmoschus moschatus,,Lata Kasturi,scent-herb,hzm-xxt,en-botanical
+muskmelon,Cucumis melo,,Kharbhuja,kidney-cool-herb,svb-nsk-xxt,ayurveda-synth
+needle-flower jasmine,Jasminum auriculatum,,Yuthika,needle-flower,xxf-xss,en-botanical
+nelumbinis plumula,Nelumbinis Plumula,莲子心,,lotus-seed-heart,xfx-xsh-mkb,zh-botanical
+night-flowering jasmine,Nyctanthes arbor-tristis,,Parijata,night-flower,wmh-xss,en-botanical
+nut grass,Cyperus rotundus,,Nagarmotha,nut-grass,xvf-xfs,en-botanical
+official elephant pepper,Scindapsus officinalis,,Gajapippali,elephant-pepper,ffx-xxz,en-botanical
+oleander,Nerium oleander,,Karavira,skin-wound-remedy-herb,mhr-szz-hdv-xxt,ayurveda-synth
+olibanum,Olibanum,乳香,,milk-fragrant,cvh-dtb,zh-botanical
+orchid tree,Bauhinia variegata,,Kanchanar,flower-tree,xss-xsz,en-botanical
+palmarosa grass,Cymbopogon martinii,,Rohisha,cool-joint-grass,nsk-nfd-xfs,ayurveda-synth
+palmyra palm,Borassus flabellifer,,Tala,palm_tree-cool-herb,xfr-nsk-xxt,ayurveda-synth
+pointed gourd,Trichosanthes dioica,,Patola,sharp-squash_plant,nfc-xzz,en-botanical
+pointed-leaved uraria,Uraria picta,,Prishniparni,sharp-leaf,nfc-xsf,en-botanical
+pomegranate,Punica granatum,,Dadima,cool-fruit,nsk-xsx,ayurveda-synth
+pomelo,Citrus maxima,,Madhukarkati,heart-gut-herb,mkb-skh-xxt,ayurveda-synth
+poriae cutis,Poriae Cutis,茯苓皮,,fungus-bark,xvz-xvk,zh-botanical
+prickly chaff flower,Achyranthes aspera,,Apamarga,gut-thorn-flower,skh-sdd-xss,ayurveda-synth
+propolis,Propolis,蜂胶,,bee-resin,fhb-swt,zh-botanical
+psyllium husk,Plantago ovata,,Ishabgula,husk-gut-herb,xff-skh-xxt,ayurveda-synth
+puncture vine,Tribulus terrestris,,Gokshura,pierce-vine,lhh-xcb,en-botanical
+purple fleabane,Psoralea corylifolia,,Bakuchi,purple-skin-herb,dvm-mhr-xxt,ayurveda-synth
+purple tephrosia,Tephrosia purpurea,,Sharapunkha,purple-liver-herb,dvm-sks-xxt,ayurveda-synth
+radish,Raphanus sativus,,Mulaka,gut-root,skh-xsc,ayurveda-synth
+ray fern,Actiniopteris radiata,,Mayurashikha,fern-wound-herb,xxd-szz-xxt,ayurveda-synth
+red physic nut,Baliospermum montanum,,Danti,red-medicine-nut,ndx-hxn-xvf,en-botanical
+red sandalwood,Pterocarpus santalinus,,Rakta Chandana,red-wood,ndx-sxx,en-botanical
+ringworm bush,Senna alata,,Dadrughna,bush-skin-herb,xvv-mhr-xxt,ayurveda-synth
+ringworm plant,Cassia tora,,Chakramarda,skin-herb,mhr-xxt,ayurveda-synth
+rosary pea,Abrus precatorius,,Gunja,skin-pea,mhr-ccb,ayurveda-synth
+roscoe's lily,Fritillaria roylei,,Kakoli,cool-flower,nsk-xss,ayurveda-synth
+rosin,Rosin,松脂,,pine-resin,xxc-swt,zh-botanical
+sacred fig,Ficus religiosa,,Ashwattha,sacred-fig,nch-xfh,en-botanical
+sage-leaved alangium,Alangium salviifolium,,Ankola,sage_herb-leaf,xzv-xsf,en-botanical
+sargassum,Sargassum,海藻,,sea-algae,xcl-xsw,zh-botanical
+scarlet mallow,Pentapetes phoenicea,,Bandhuka,red-herb,ndx-xxt,en-botanical
+sedge,Onosma bracteata,,Gojihva,cool-vital-grass,nsk-dcc-xfs,ayurveda-synth
+sessile joyweed,Alternanthera sessilis,,Matsyakshi,kidney-cool-skin-herb,svb-nsk-mhr-xxt,ayurveda-synth
+shankhpushpi,Convolvulus pluricaulis,,Shankhpushpi,mind-vital-remedy-herb,mmz-dcc-hdv-xxt,ayurveda-synth
+silk cotton tree resin,Bombax ceiba,,Mochras,silk-cotton-tree-resin,blt-fmx-xsz-swt,en-botanical
+snake mallow,Grewia hirsuta,,Nagabala,snake-herb,fkw-xxt,en-botanical
+soap pod,Senegalia rugata,,Saptala,pod-hair-herb,xzs-sds-xxt,ayurveda-synth
+soapnut,Sapindus mukorossi,,Arishtaka,skin-hair-herb,mhr-sds-xxt,ayurveda-synth
+spiked ginger lily,Hedychium spicatum,,Shati,spike-root-flower,zks-xsc-xss,en-botanical
+spiny amaranth,Amaranthus spinosus,,Tanduliyaka,spine-cool-herb,shs-nsk-xxt,ayurveda-synth
+sponge gourd,Luffa cylindrica,,Dhamargava,squash_plant-liver-herb,xzz-sks-xxt,ayurveda-synth
+star fruit,Averrhoa carambola,,Karmaranga,star-fruit,xcr-xsx,en-botanical
+stone breaker,Bergenia ligulata,,Pashanabheda,stone-break,szl-zmh,en-botanical
+stonebreaker,Phyllanthus niruri,,Tamalaki,stone-liver-herb,szl-sks-xxt,ayurveda-synth
+sugarcane,Saccharum officinarum,,Ikshu,sugar-kidney-herb,cvm-svb-xxt,ayurveda-synth
+sweet flag,Acorus calamus,,Vacha,sweet-mind-herb,nbl-mmz-xxt,ayurveda-synth
+sweet violet,Viola odorata,,Vanapsa,sweet-purple,nbl-dvm,en-botanical
+symplocos tree,Symplocos racemosa,,Lodhra,wound-skin-tree,szz-mhr-xsz,ayurveda-synth
+syngnathus,Syngnathus,海龙,,sea-dragon,xcl-frr,zh-botanical
+teak tree,Tectona grandis,,Shaka,cool-wood-tree,nsk-sxx-xsz,ayurveda-synth
+tendril-leaved solomon's seal,Polygonatum cirrhifolium,,Meda,vital-leaf,dcc-xsf,ayurveda-synth
+thorny bamboo,Bambusa bambos,,Vamsha,thorn-bamboo,sdd-xfm,en-botanical
+three-leaved caper,Crateva nurvala,,Varuna,three-leaf,mdb-xsf,en-botanical
+three-lobed kidney bean,Vigna trilobata,,Mudgaparni,three-bean,mdb-czw,en-botanical
+toothbrush tree,Salvadora persica,,Pilu,joint-tree,nfd-xsz,ayurveda-synth
+touch-me-not,Mimosa pudica,,Lajjalu,touch-wound-herb,zmz-szz-xxt,ayurveda-synth
+trogopterorum faeces,Trogopterorum Faeces,五灵脂,,five-spirit-resin,mdk-fzx-swt,zh-botanical
+true indigo,Indigofera tinctoria,,Nili,true-liver-herb,ndk-sks-xxt,ayurveda-synth
+trumpet flower,Stereospermum suaveolens,,Patala,horn-flower,sbd-xss,en-botanical
+ursi fel,Ursi Fel,熊胆粉,,bear-powder,fbd-sls,zh-botanical
+utangan seeds,Blepharis edulis,,Utingana,vital-seed,dcc-xsh,ayurveda-synth
+utrasum bead tree,Elaeocarpus ganitrus,,Rudraksha,mind-calm-tree,mmz-nbf-xsz,ayurveda-synth
+veldt grape,Cissus quadrangularis,,Asthishrinkhala,grape-wound-herb,czd-szz-xxt,ayurveda-synth
+velvet bean,Mucuna pruriens,,Kapikachhu,velvet-bean,swv-czw,en-botanical
+velvetleaf,Cissampelos pareira,,Patha,kidney-cool-gut-herb,svb-nsk-skh-xxt,ayurveda-synth
+walking maidenhair fern,Adiantum lunulatum,,Hamsapadi,walk-hair-fern,kvz-sds-xxd,en-botanical
+wallich celery,Selinum wallichianum,,Bhutakeshi,stalk-mind-herb,xvl-mmz-xxt,ayurveda-synth
+walnut,Juglans regia,,Akshotaka,mind-nut,mmz-xvf,ayurveda-synth
+water chestnut,Trapa natans,,Shrigataka,water-nut,szc-xvf,en-botanical
+water lettuce,Pistia stratiotes,,Kumbhika,water-skin-herb,szc-mhr-xxt,ayurveda-synth
+water spinach,Ipomoea aquatica,,Kalamba,water-vital-herb,szc-dcc-xxt,ayurveda-synth
+white cockscomb,Celosia argentea,,Chakragaja,white-kidney-herb,nvb-svb-xxt,ayurveda-synth
+white crossberry,Grewia tenax,,Gangeruki,white-cool-herb,nvb-nsk-xxt,ayurveda-synth
+white crown flower,Calotropis procera,,Alarka,white-crown-flower,nvb-bdb-xss,en-botanical
+white cutch tree,Senegalia suma,,Kadara,white-tree,nvb-xsz,en-botanical
+white dammar,Vateria indica,,Sarja,white-wound-herb,nvb-szz-xxt,ayurveda-synth
+white fig,Ficus infectoria,,Plaksha,white-fig,nvb-xfh,en-botanical
+white water lily,Nymphaea alba,,Kumuda,white-water-flower,nvb-szc-xss,en-botanical
+wild bitter luffa,Luffa amara,,Kakatikta,wild-bitter,nhr-nvf,en-botanical
+wild celery,Apium graveolens,,Ajmoda,wild-stalk,nhr-xvl,en-botanical
+wild cumin,Centratherum anthelminticum,,Aranya Jeeraka,wild-seed,nhr-xsh,en-botanical
+winged prickly ash,Zanthoxylum armatum,,Tumburu,thorn-gut-herb,sdd-skh-xxt,ayurveda-synth
+wood apple,Limonia acidissima,,Kapittha,wood-apple,sxx-czx,en-botanical
+yellow barleria,Barleria prionitis,,Saireyaka,yellow-skin-herb,nwc-mhr-xxt,ayurveda-synth
+yellow-berried nightshade,Solanum surattense,,Kantakari,yellow-berry-herb,nwc-cvv-xxt,en-botanical

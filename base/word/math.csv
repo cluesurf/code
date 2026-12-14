@@ -1,0 +1,1083 @@
+id,name,glyph,math_class,expression,code,source
+unicode:U+002B,plus,+,Vary,plus,dfb,curated
+unicode:U+2212,minus,−,Vary,subtract-sign,snr-tsd,curated
+unicode:U+00D7,times,×,Binary,multiply-sign,lwz-tsd,curated
+unicode:U+00F7,divide,÷,Binary,divide,vtl,curated
+unicode:U+00B1,plus-minus,±,Vary,plus-subtract-sign,dfb-snr-tsd,curated
+unicode:U+2213,minus-or-plus,∓,Vary,subtract-plus-sign,snr-dfb-tsd,curated
+unicode:U+221A,square root,√,Large,square-root-sign,nwn-xsc-tsd,curated
+unicode:U+221B,cube root,∛,Large,cube-root-sign,whx-xsc-tsd,curated
+unicode:U+221C,fourth root,∜,Large,four-root-sign,mdt-xsc-tsd,curated
+unicode:U+0021,factorial,!,Normal,product-factor-sign,mbt-zdh-tsd,curated
+curated:math:modulo,modulo,mod,Binary,divide-rest_remain-sign,vtl-lbz-tsd,curated
+unicode:U+22C5,dot product,⋅,Binary,dot-multiply-sign,whf-lwz-tsd,curated
+unicode:U+2A2F,cross product,⨯,Binary,vector-cross-multiply,sdk-nss-lwz,curated
+unicode:U+2297,tensor product,⊗,Binary,circle-multiply-tensor,whn-lwz-hxf,curated
+unicode:U+2295,direct sum,⊕,Binary,circle-plus-sum,whn-dfb-cdf,curated
+unicode:U+2218,compose,∘,Binary,compose,wrt,curated
+unicode:U+2217,asterisk operator,∗,Binary,star-math-sign,xcr-sms-tsd,curated
+unicode:U+003D,equals,=,Relation,equal,nkk,curated
+unicode:U+2260,not equal,≠,Relation,differ-equal-sign,hzw-nkk-tsd,curated
+unicode:U+2261,identical,≡,Relation,three-bar-equal-sign,mdb-bmk-nkk-tsd,curated
+unicode:U+2262,not identical,≢,Relation,differ-three-bar-equal,hzw-mdb-bmk-nkk,curated
+unicode:U+2254,colon equals,≔,Relation,define-equal-sign,wrx-nkk-tsd,curated
+unicode:U+003C,less than,<,Relation,small-order-sign,nnz-tsn-tsd,curated
+unicode:U+003E,greater than,>,Relation,great-order-sign,nnc-tsn-tsd,curated
+unicode:U+2264,less or equal,≤,Relation,small-equal-sign,nnz-nkk-tsd,curated
+unicode:U+2265,greater or equal,≥,Relation,great-equal-sign,nnc-nkk-tsd,curated
+unicode:U+226A,much less than,≪,Relation,twin-small-order-sign,dcb-nnz-tsn-tsd,curated
+unicode:U+226B,much greater than,≫,Relation,twin-great-order-sign,dcb-nnc-tsn-tsd,curated
+unicode:U+2248,approximately equal,≈,Relation,almost-equal-sign,lwh-nkk-tsd,curated
+unicode:U+2243,asymptotically equal,≃,Relation,wave-bar-equal-sign,zmc-bmk-nkk-tsd,curated
+unicode:U+221D,proportional,∝,Relation,proportion-scale-sign,ldx-lnh-tsd,curated
+unicode:U+2245,congruent,≅,Relation,match-shape-equal-sign,dlf-vvv-nkk-tsd,curated
+unicode:U+223C,similar,∼,Relation,similar,ncz,curated
+unicode:U+227A,precedes,≺,Relation,previous-order-sign,dff-tsn-tsd,curated
+unicode:U+227B,succeeds,≻,Relation,next-order-sign,nxw-tsn-tsd,curated
+unicode:U+221E,infinity,∞,Normal,infinite,lbf,curated
+unicode:U+2211,sum,∑,Large,sum,cdf,curated
+unicode:U+220F,product,∏,Large,product,mbt,curated
+unicode:U+2210,coproduct,∐,Large,reverse-product-sign,cht-mbt-tsd,curated
+unicode:U+222B,integral,∫,Large,curve-area-sum-sign,whd-zcb-cdf-tsd,curated
+unicode:U+222C,double integral,∬,Large,twin-curve-sum-sign,dcb-whd-cdf-tsd,curated
+unicode:U+222D,triple integral,∭,Large,three-curve-sum-sign,mdb-whd-cdf-tsd,curated
+unicode:U+222E,contour integral,∮,Large,loop-curve-sum-sign,bvk-whd-cdf-tsd,curated
+unicode:U+222F,surface integral,∯,Large,surface-loop-sum-sign,zcx-bvk-cdf-tsd,curated
+unicode:U+2230,volume integral,∰,Large,volume-loop-sum-sign,lbr-bvk-cdf-tsd,curated
+unicode:U+2202,partial derivative,∂,Normal,part-slope-change-sign,mkm-xlf-zmd-tsd,curated
+unicode:U+2207,nabla,∇,Unary,vector-slope-triangle,sdk-xlf-wsn,curated
+unicode:U+2206,increment,∆,Unary,delta-change-triangle,zwz-zmd-wsn,curated
+unicode:U+2032,prime,′,Normal,prime-tick-mark,dfv-zkw-mkv,curated
+unicode:U+2208,element of,∈,Relation,set-member-sign,kvt-fxn-tsd,curated
+unicode:U+2209,not element of,∉,Relation,absent-member-sign,nww-fxn-tsd,curated
+unicode:U+220B,contains as member,∋,Relation,set-contain-sign,kvt-wln-tsd,curated
+unicode:U+2282,subset,⊂,Relation,part-set-sign,mkm-kvt-tsd,curated
+unicode:U+2283,superset,⊃,Relation,whole-set-sign,mkn-kvt-tsd,curated
+unicode:U+2286,subset or equal,⊆,Relation,part-equal-set-sign,mkm-nkk-kvt-tsd,curated
+unicode:U+2287,superset or equal,⊇,Relation,whole-equal-set-sign,mkn-nkk-kvt-tsd,curated
+unicode:U+222A,union,∪,Binary,union,zsl,curated
+unicode:U+2229,intersection,∩,Binary,intersection,smt,curated
+unicode:U+2216,set minus,∖,Binary,set-subtract-sign,kvt-snr-tsd,curated
+unicode:U+2205,empty set,∅,Normal,empty-set-sign,nzs-kvt-tsd,curated
+unicode:U+2201,complement,∁,Unary,complement-set-sign,kbz-kvt-tsd,curated
+unicode:U+2135,aleph,ℵ,Alphabetic,infinite-set-size-sign,lbf-kvt-vvr-tsd,curated
+unicode:U+2200,for all,∀,Unary,whole-logic-sign,mkn-hcm-tsd,curated
+unicode:U+2203,there exists,∃,Unary,exist-logic-sign,wlw-hcm-tsd,curated
+unicode:U+2204,there does not exist,∄,Unary,absent-exist-logic-sign,nww-wlw-hcm-tsd,curated
+unicode:U+2227,logical and,∧,Binary,both-logic-sign,xtm-hcm-tsd,curated
+unicode:U+2228,logical or,∨,Binary,either-logic-sign,xtr-hcm-tsd,curated
+unicode:U+00AC,logical not,¬,Unary,deny-logic-sign,trc-hcm-tsd,curated
+unicode:U+22BB,exclusive or,⊻,Binary,unique-either-logic-sign,dch-xtr-hcm-tsd,curated
+unicode:U+21D2,implies,⇒,Relation,imply,kkr,curated
+unicode:U+21D4,if and only if,⇔,Relation,mutual-imply-sign,dhc-kkr-tsd,curated
+unicode:U+2234,therefore,∴,Relation,therefore,xhh,curated
+unicode:U+2235,because,∵,Relation,because,xtc,curated
+unicode:U+22A2,right tack,⊢,Relation,prove-logic-bar,wlf-hcm-bmk,curated
+unicode:U+22A8,true model,⊨,Relation,valid-model-bar,nwx-mfz-bmk,curated
+unicode:U+22A4,down tack,⊤,Normal,top-true-logic-bar,zcz-ndk-hcm-bmk,curated
+unicode:U+22A5,up tack,⊥,Relation,bottom-false-logic-bar,zrb-nhz-hcm-bmk,curated
+unicode:U+220E,end of proof,∎,Normal,prove-complete-square,wlf-mzs-nwn,curated
+unicode:U+27C2,perpendicular,⟂,Relation,perpendicular,dfm,curated
+unicode:U+2225,parallel,∥,Relation,parallel,dsx,curated
+unicode:U+2226,not parallel,∦,Relation,cross-parallel-sign,nss-dsx-tsd,curated
+unicode:U+2220,angle,∠,Normal,angle,wkx,curated
+unicode:U+2221,measured angle,∡,Normal,arc-measure-angle,wbl-mtv-wkx,curated
+unicode:U+2222,spherical angle,∢,Normal,sphere-surface-angle,vtz-zcx-wkx,curated
+unicode:U+221F,right angle,∟,Normal,square-corner-angle,nwn-zwd-wkx,curated
+unicode:U+007C,absolute value,|,Fence,absolute-value-bar,nwl-hfz-bmk,curated
+unicode:U+2016,norm,‖,Fence,norm,mhd,curated
+unicode:U+230A,floor,⌊,Opening,floor-bound-brace,bmz-nrx-bfs,curated
+unicode:U+2308,ceiling,⌈,Opening,ceiling-bound-brace,tms-nrx-bfs,curated
+unicode:U+21A6,maps to,↦,Relation,bar-right_side-map-arrow,bmk-zlv-bmc-tlw,curated
+unicode:U+2192,rightwards arrow,→,Relation,right_side-arrow,zlv-tlw,curated
+unicode:U+2190,leftwards arrow,←,Relation,left-arrow,xnf-tlw,curated
+unicode:U+2194,left right arrow,↔,Relation,left-right_side-arrow,xnf-zlv-tlw,curated
+unicode:U+2191,upwards arrow,↑,Relation,rise-arrow,zmr-tlw,curated
+unicode:U+2193,downwards arrow,↓,Relation,fall-arrow,ckd-tlw,curated
+unicode:U+03C0,pi,π,Alphabetic,circle-diameter-ratio,whn-vlv-ldc,curated
+curated:math:euler-number,euler number,e,Alphabetic,grow-rate-base-constant,wxs-mtz-nmr-dmz,curated
+curated:math:imaginary-unit,imaginary unit,i,Alphabetic,negative-square-root-unit,dsn-nwn-xsc-mkk,curated
+unicode:U+2115,natural numbers,ℕ,Alphabetic,whole-count-number-set,mkn-ldl-vvl-kvt,curated
+unicode:U+2124,integers,ℤ,Alphabetic,negative-positive-whole-set,dsn-dft-mkn-kvt,curated
+unicode:U+211A,rational numbers,ℚ,Alphabetic,fraction-ratio-number-set,srh-ldc-vvl-kvt,curated
+unicode:U+211D,real numbers,ℝ,Alphabetic,line-real-number-set,zht-nnh-vvl-kvt,curated
+unicode:U+2102,complex numbers,ℂ,Alphabetic,plane-complex-number-set,whv-nst-vvl-kvt,curated
+unicode:U+210D,quaternions,ℍ,Alphabetic,four-axis-number-set,mdt-hwm-vvl-kvt,curated
+unicode:U+2A1D,join,⨝,Large,join-math,wkl-sms,unicode-synth
+unicode:U+22C3,n-ary union,⋃,Large,multiple-union,dhz-zsl,unicode-synth
+unicode:U+29F8,big solidus,⧸,Large,big-slant-bar,nds-snv-bmk,unicode-synth
+unicode:U+27CC,long division,⟌,Large,long-divide,nnv-vtl,unicode-synth
+unicode:U+27D8,large up tack,⟘,Large,large-rise-pin,nhx-zmr-bsx,unicode-synth
+unicode:U+27D5,left outer join,⟕,Large,left-outer-join,xnf-zlk-wkl,unicode-synth
+unicode:U+27D7,full outer join,⟗,Large,full-outer-join,mvc-zlk-wkl,unicode-synth
+unicode:U+27D9,large down tack,⟙,Large,large-fall-pin,nhx-ckd-bsx,unicode-synth
+unicode:U+22C1,n-ary logical or,⋁,Large,multiple-logic-either,dhz-hcm-xtr,unicode-synth
+unicode:U+27D6,right outer join,⟖,Large,right_side-outer-join,zlv-zlk-wkl,unicode-synth
+unicode:U+22C0,n-ary logical and,⋀,Large,multiple-logic-both,dhz-hcm-xtm,unicode-synth
+unicode:U+2231,clockwise integral,∱,Large,spin-right_side-curve-sum,zbh-zlv-whd-cdf,unicode-synth
+unicode:U+22C2,n-ary intersection,⋂,Large,multiple-intersection,dhz-smt,unicode-synth
+unicode:U+29F9,big reverse solidus,⧹,Large,big-reverse-slant-bar,nds-cht-snv-bmk,unicode-synth
+unicode:U+2A1A,integral with union,⨚,Large,curve-sum-union,whd-cdf-zsl,unicode-synth
+unicode:U+2A09,n-ary times operator,⨉,Large,multiple-multiply,dhz-lwz,unicode-synth
+unicode:U+2A0D,finite part integral,⨍,Large,finite-part-curve-sum,dbc-mkm-whd-cdf,unicode-synth
+unicode:U+2A1B,integral with overbar,⨛,Large,curve-sum-top-bar,whd-cdf-zcz-bmk,unicode-synth
+unicode:U+2A1C,integral with underbar,⨜,Large,curve-sum-bottom-bar,whd-cdf-zrb-bmk,unicode-synth
+unicode:U+2A08,two logical or operator,⨈,Large,two-logic-either,mdd-hcm-xtr,unicode-synth
+unicode:U+2A0B,summation with integral,⨋,Large,sum-curve,cdf-whd,unicode-synth
+unicode:U+2A07,two logical and operator,⨇,Large,two-logic-both,mdd-hcm-xtm,unicode-synth
+unicode:U+2A18,integral with times sign,⨘,Large,curve-sum-multiply-sign,whd-cdf-lwz-tsd,unicode-synth
+unicode:U+2A20,z notation schema piping,⨠,Large,frame-pipe,drb-drh,unicode-synth
+unicode:U+2AFF,n-ary white vertical bar,⫿,Large,multiple-white-vertical-bar,dhz-nvb-dcx-bmk,unicode-synth
+unicode:U+2232,clockwise contour integral,∲,Large,spin-right_side-loop-sum,zbh-zlv-bvk-cdf,unicode-synth
+unicode:U+2A00,n-ary circled dot operator,⨀,Large,multiple-circle-dot,dhz-whn-whf,unicode-synth
+unicode:U+2A19,integral with intersection,⨙,Large,curve-sum-intersection,whd-cdf-smt,unicode-synth
+unicode:U+2A01,n-ary circled plus operator,⨁,Large,multiple-circle-plus,dhz-whn-dfb,unicode-synth
+unicode:U+2A06,n-ary square union operator,⨆,Large,multiple-square-union,dhz-nwn-zsl,unicode-synth
+unicode:U+2A0C,quadruple integral operator,⨌,Large,four-curve-sum,mdt-whd-cdf,unicode-synth
+unicode:U+2A0E,integral with double stroke,⨎,Large,curve-sum-twin-stroke,whd-cdf-dcb-hhl,unicode-synth
+unicode:U+2A0F,integral average with slash,⨏,Large,curve-sum-average-bar,whd-cdf-nvh-bmk,unicode-synth
+unicode:U+2A02,n-ary circled times operator,⨂,Large,multiple-circle-multiply,dhz-whn-lwz,unicode-synth
+unicode:U+2A1E,large left triangle operator,⨞,Large,large-left-triangle,nhx-xnf-wsn,unicode-synth
+unicode:U+2A21,z notation schema projection,⨡,Large,frame-cast,drb-zhr,unicode-synth
+unicode:U+2A03,n-ary union operator with dot,⨃,Large,multiple-union-dot,dhz-zsl-whf,unicode-synth
+unicode:U+2A1F,z notation schema composition,⨟,Large,frame-compose,drb-wrt,unicode-synth
+unicode:U+2233,anticlockwise contour integral,∳,Large,spin-left-loop-sum,zbh-xnf-bvk-cdf,unicode-synth
+unicode:U+2A04,n-ary union operator with plus,⨄,Large,multiple-union-plus,dhz-zsl-dfb,unicode-synth
+unicode:U+2A05,n-ary square intersection operator,⨅,Large,multiple-square-intersection,dhz-nwn-smt,unicode-synth
+unicode:U+2AFC,large triple vertical bar operator,⫼,Large,large-three-vertical-bar,nhx-mdb-dcx-bmk,unicode-synth
+unicode:U+2A17,integral with leftwards arrow with hook,⨗,Large,curve-sum-left-hook,whd-cdf-xnf-bvb,unicode-synth
+unicode:U+22BD,nor,⊽,Binary,deny-either,trc-xtr,unicode-synth
+unicode:U+22BC,nand,⊼,Binary,deny-both,trc-xtm,unicode-synth
+unicode:U+29FE,tiny,⧾,Binary,tiny-math,nwv-sms,unicode-synth
+unicode:U+2022,bullet,•,Binary,bullet-math,tmd-sms,unicode-synth
+unicode:U+002F,solidus,/,Binary,slant-bar,snv-bmk,unicode-synth
+unicode:U+25CA,lozenge,◊,Binary,slant-square,snv-nwn,unicode-synth
+unicode:U+2214,dot plus,∔,Binary,dot-plus,whf-dfb,unicode-synth
+unicode:U+228C,multiset,⊌,Binary,multiple-set,dhz-kvt,unicode-synth
+unicode:U+2238,dot minus,∸,Binary,dot-subtract,whf-snr,unicode-synth
+unicode:U+00B7,middle dot,·,Binary,middle-dot,zrw-whf,unicode-synth
+unicode:U+2293,square cap,⊓,Binary,square-cap,nwn-bms,unicode-synth
+unicode:U+2294,square cup,⊔,Binary,square-cup,nwn-bkz,unicode-synth
+unicode:U+2305,projective,⌅,Binary,cast-math,zhr-sms,unicode-synth
+unicode:U+2605,black star,★,Binary,black-star,nsn-xcr,unicode-synth
+unicode:U+2606,white star,☆,Binary,white-star,nvb-xcr,unicode-synth
+unicode:U+22BA,intercalate,⊺,Binary,insert-math,kmc-sms,unicode-synth
+unicode:U+2306,perspective,⌆,Binary,view-math,hft-sms,unicode-synth
+unicode:U+29FA,double plus,⧺,Binary,twin-plus,dcb-dfb,unicode-synth
+unicode:U+29FB,triple plus,⧻,Binary,three-plus,mdb-dfb,unicode-synth
+unicode:U+204E,low asterisk,⁎,Binary,low-star,nhc-xcr,unicode-synth
+unicode:U+229D,circled dash,⊝,Binary,circle-dash,whn-vlh,unicode-synth
+unicode:U+229E,squared plus,⊞,Binary,square-plus,nwn-dfb,unicode-synth
+unicode:U+22D3,double union,⋓,Binary,twin-union,dcb-zsl,unicode-synth
+unicode:U+25CB,white circle,○,Binary,white-circle,nvb-whn,unicode-synth
+unicode:U+25E6,white bullet,◦,Binary,white-bullet,nvb-tmd,unicode-synth
+unicode:U+27D1,and with dot,⟑,Binary,both-dot,xtm-whf,unicode-synth
+unicode:U+2040,character tie,⁀,Binary,glyph-tie,tdh-bnb,unicode-synth
+unicode:U+2296,circled minus,⊖,Binary,circle-subtract,whn-snr,unicode-synth
+unicode:U+229F,squared minus,⊟,Binary,square-subtract,nwn-snr,unicode-synth
+unicode:U+22A0,squared times,⊠,Binary,square-multiply,nwn-lwz,unicode-synth
+unicode:U+22C6,star operator,⋆,Binary,star-math,xcr-sms,unicode-synth
+unicode:U+29EB,black lozenge,⧫,Binary,black-slant-square,nsn-snv-nwn,unicode-synth
+unicode:U+2A33,smash product,⨳,Binary,smash-product,zkh-mbt,unicode-synth
+unicode:U+2044,fraction slash,⁄,Binary,fraction-slant-bar,srh-snv-bmk,unicode-synth
+unicode:U+2215,division slash,∕,Binary,divide-slant-bar,vtl-snv-bmk,unicode-synth
+unicode:U+2240,wreath product,≀,Binary,twist-product,znn-mbt,unicode-synth
+unicode:U+228E,multiset union,⊎,Binary,multiple-set-union,dhz-kvt-zsl,unicode-synth
+unicode:U+229C,circled equals,⊜,Binary,circle-equal,whn-nkk,unicode-synth
+unicode:U+22C7,division times,⋇,Binary,divide-multiply,vtl-lwz,unicode-synth
+unicode:U+29C8,squared square,⧈,Binary,square-math,nwn-sms,unicode-synth
+unicode:U+005C,reverse solidus,\,Binary,reverse-slant-bar,cht-snv-bmk,unicode-synth
+unicode:U+2219,bullet operator,∙,Binary,bullet-sign,tmd-tsd,unicode-synth
+unicode:U+223E,inverted lazy s,∾,Binary,flip-slant,cfd-snv,unicode-synth
+unicode:U+29D6,white hourglass,⧖,Binary,white-sand-clock,nvb-fdm-bkv,unicode-synth
+unicode:U+29D7,black hourglass,⧗,Binary,black-sand-clock,nsn-fdm-bkv,unicode-synth
+unicode:U+22C4,diamond operator,⋄,Binary,prism-shape,wsl-vvv,unicode-synth
+unicode:U+22CE,curly logical or,⋎,Binary,curl-logic-either,wsk-hcm-xtr,unicode-synth
+unicode:U+29B7,circled parallel,⦷,Binary,circle-parallel,whn-dsx,unicode-synth
+unicode:U+29C6,squared asterisk,⧆,Binary,square-star-math,nwn-xcr-sms,unicode-synth
+unicode:U+22CF,curly logical and,⋏,Binary,curl-logic-both,wsk-hcm-xtm,unicode-synth
+unicode:U+29C0,circled less-than,⧀,Binary,circle-small,whn-nnz,unicode-synth
+unicode:U+2A54,double logical or,⩔,Binary,twin-logic-either,dcb-hcm-xtr,unicode-synth
+unicode:U+27CF,squared logical or,⟏,Binary,square-logic-either,nwn-hcm-xtr,unicode-synth
+unicode:U+2A42,union with overbar,⩂,Binary,union-top-bar,zsl-zcz-bmk,unicode-synth
+unicode:U+2A53,double logical and,⩓,Binary,twin-logic-both,dcb-hcm-xtm,unicode-synth
+unicode:U+2AFE,white vertical bar,⫾,Binary,white-vertical-bar,nvb-dcx-bmk,unicode-synth
+unicode:U+22D2,double intersection,⋒,Binary,twin-intersection,dcb-smt,unicode-synth
+unicode:U+25F8,upper left triangle,◸,Binary,upper-left-triangle,zrn-xnf-wsn,unicode-synth
+unicode:U+25FA,lower left triangle,◺,Binary,lower-left-triangle,zld-xnf-wsn,unicode-synth
+unicode:U+25FB,white medium square,◻,Binary,white-middle-square,nvb-zrw-nwn,unicode-synth
+unicode:U+25FC,black medium square,◼,Binary,black-middle-square,nsn-zrw-nwn,unicode-synth
+unicode:U+27CE,squared logical and,⟎,Binary,square-logic-both,nwn-hcm-xtm,unicode-synth
+unicode:U+2A4F,double square union,⩏,Binary,twin-square-union,dcb-nwn-zsl,unicode-synth
+unicode:U+2299,circled dot operator,⊙,Binary,circle-dot,whn-whf,unicode-synth
+unicode:U+22A1,squared dot operator,⊡,Binary,square-dot,nwn-whf,unicode-synth
+unicode:U+25F9,upper right triangle,◹,Binary,upper-right_side-triangle,zrn-zlv-wsn,unicode-synth
+unicode:U+25FF,lower right triangle,◿,Binary,lower-right_side-triangle,zld-zlv-wsn,unicode-synth
+unicode:U+29B6,circled vertical bar,⦶,Binary,circle-vertical-bar,whn-dcx-bmk,unicode-synth
+unicode:U+29C1,circled greater-than,⧁,Binary,circle-great,whn-nnc,unicode-synth
+unicode:U+29C7,squared small circle,⧇,Binary,square-small-circle,nwn-nnz-whn,unicode-synth
+unicode:U+29F6,solidus with overbar,⧶,Binary,slant-bar-top,snv-bmk-zcz,unicode-synth
+unicode:U+229A,circled ring operator,⊚,Binary,circle-ring,whn-vzf,unicode-synth
+unicode:U+29B9,circled perpendicular,⦹,Binary,circle-perpendicular,whn-dfm,unicode-synth
+unicode:U+2A38,circled division sign,⨸,Binary,circle-divide-sign,whn-vtl-tsd,unicode-synth
+unicode:U+2A39,plus sign in triangle,⨹,Binary,plus-sign-triangle,dfb-tsd-wsn,unicode-synth
+unicode:U+2A40,intersection with dot,⩀,Binary,intersection-dot,smt-whf,unicode-synth
+unicode:U+2A41,union with minus sign,⩁,Binary,union-subtract-sign,zsl-snr-tsd,unicode-synth
+unicode:U+2A45,union with logical or,⩅,Binary,union-logic-either,zsl-hcm-xtr,unicode-synth
+unicode:U+2AF6,triple colon operator,⫶,Binary,three-twin-dot,mdb-dcb-whf,unicode-synth
+unicode:U+2298,circled division slash,⊘,Binary,circle-divide-slant-bar,whn-vtl-snv-bmk,unicode-synth
+unicode:U+2A3A,minus sign in triangle,⨺,Binary,subtract-sign-triangle,snr-tsd-wsn,unicode-synth
+unicode:U+228D,multiset multiplication,⊍,Binary,multiple-set-multiply,dhz-kvt-lwz,unicode-synth
+unicode:U+22CB,left semidirect product,⋋,Binary,left-half-direct-product,xnf-lbs-nzd-mbt,unicode-synth
+unicode:U+29B8,circled reverse solidus,⦸,Binary,circle-reverse-slant-bar,whn-cht-snv-bmk,unicode-synth
+unicode:U+2AFD,double solidus operator,⫽,Binary,twin-slant-bar,dcb-snv-bmk,unicode-synth
+unicode:U+22CC,right semidirect product,⋌,Binary,right_side-half-direct-product,zlv-lbs-nzd-mbt,unicode-synth
+unicode:U+29F5,reverse solidus operator,⧵,Binary,reverse-slant-bar-math,cht-snv-bmk-sms,unicode-synth
+unicode:U+2A25,plus sign with dot below,⨥,Binary,plus-sign-dot-bottom,dfb-tsd-whf-zrb,unicode-synth
+unicode:U+2A46,union above intersection,⩆,Binary,union-top-intersection,zsl-zcz-smt,unicode-synth
+unicode:U+2A47,intersection above union,⩇,Binary,intersection-top-union,smt-zcz-zsl,unicode-synth
+unicode:U+229B,circled asterisk operator,⊛,Binary,circle-star,whn-xcr,unicode-synth
+unicode:U+25FD,white medium small square,◽,Binary,white-middle-small-square,nvb-zrw-nnz-nwn,unicode-synth
+unicode:U+25FE,black medium small square,◾,Binary,black-middle-small-square,nsn-zrw-nnz-nwn,unicode-synth
+unicode:U+2A2A,minus sign with dot below,⨪,Binary,subtract-sign-dot-bottom,snr-tsd-whf-zrb,unicode-synth
+unicode:U+2A43,intersection with overbar,⩃,Binary,intersection-top-bar,smt-zcz-bmk,unicode-synth
+unicode:U+2A52,logical or with dot above,⩒,Binary,logic-either-dot-top,hcm-xtr-whf-zcz,unicode-synth
+unicode:U+2A5F,logical and with underbar,⩟,Binary,logic-both-bottom-bar,hcm-xtm-zrb-bmk,unicode-synth
+unicode:U+22B9,hermitian conjugate matrix,⊹,Binary,mirror-pair-matrix,tbw-zsx-zxs,unicode-synth
+unicode:U+25B2,black up-pointing triangle,▲,Binary,black-rise-point-triangle,nsn-zmr-hfd-wsn,unicode-synth
+unicode:U+25B3,white up-pointing triangle,△,Binary,white-rise-point-triangle,nvb-zmr-hfd-wsn,unicode-synth
+unicode:U+2A24,plus sign with tilde above,⨤,Binary,plus-sign-wave-top,dfb-tsd-zmc-zcz,unicode-synth
+unicode:U+2A26,plus sign with tilde below,⨦,Binary,plus-sign-wave-bottom,dfb-tsd-zmc-zrb,unicode-synth
+unicode:U+2A4E,double square intersection,⩎,Binary,twin-square-intersection,dcb-nwn-smt,unicode-synth
+unicode:U+2A51,logical and with dot above,⩑,Binary,logic-both-dot-top,hcm-xtm-whf-zcz,unicode-synth
+unicode:U+2A29,minus sign with comma above,⨩,Binary,subtract-sign-pause-top,snr-tsd-mbl-zcz,unicode-synth
+unicode:U+2A2C,minus sign with rising dots,⨬,Binary,subtract-sign-rise-dot,snr-tsd-zmr-whf,unicode-synth
+unicode:U+2A56,two intersecting logical or,⩖,Binary,two-cross-logic-either,mdd-nss-hcm-xtr,unicode-synth
+unicode:U+2A5B,logical or with middle stem,⩛,Binary,logic-either-middle-stem,hcm-xtr-zrw-tck,unicode-synth
+unicode:U+2A71,equals sign above plus sign,⩱,Binary,equal-sign-top-plus,nkk-tsd-zcz-dfb,unicode-synth
+unicode:U+2A72,plus sign above equals sign,⩲,Binary,plus-sign-top-equal,dfb-tsd-zcz-nkk,unicode-synth
+unicode:U+25BC,black down-pointing triangle,▼,Binary,black-fall-point-triangle,nsn-ckd-hfd-wsn,unicode-synth
+unicode:U+25BD,white down-pointing triangle,▽,Binary,white-fall-point-triangle,nvb-ckd-hfd-wsn,unicode-synth
+unicode:U+25C0,black left-pointing triangle,◀,Binary,black-left-point-triangle,nsn-xnf-hfd-wsn,unicode-synth
+unicode:U+25C1,white left-pointing triangle,◁,Binary,white-left-point-triangle,nvb-xnf-hfd-wsn,unicode-synth
+unicode:U+2A2B,minus sign with falling dots,⨫,Binary,subtract-sign-fall-dot,snr-tsd-ckd-whf,unicode-synth
+unicode:U+2A55,two intersecting logical and,⩕,Binary,two-cross-logic-both,mdd-nss-hcm-xtm,unicode-synth
+unicode:U+2A5A,logical and with middle stem,⩚,Binary,logic-both-middle-stem,hcm-xtm-zrw-tck,unicode-synth
+unicode:U+25B6,black right-pointing triangle,▶,Binary,black-right_side-point-triangle,nsn-zlv-hfd-wsn,unicode-synth
+unicode:U+25B7,white right-pointing triangle,▷,Binary,white-right_side-point-triangle,nvb-zlv-hfd-wsn,unicode-synth
+unicode:U+29C4,squared rising diagonal slash,⧄,Binary,square-rise-slant-bar,nwn-zmr-snv-bmk,unicode-synth
+unicode:U+2A28,plus sign with black triangle,⨨,Binary,plus-sign-black-triangle,dfb-tsd-nsn-wsn,unicode-synth
+unicode:U+2A2D,plus sign in left half circle,⨭,Binary,plus-sign-left-circle,dfb-tsd-xnf-whn,unicode-synth
+unicode:U+2A44,intersection with logical and,⩄,Binary,intersection-logic-both,smt-hcm-xtm,unicode-synth
+unicode:U+29C5,squared falling diagonal slash,⧅,Binary,square-fall-slant-bar,nwn-ckd-snv-bmk,unicode-synth
+unicode:U+2A2E,plus sign in right half circle,⨮,Binary,plus-sign-right_side-circle,dfb-tsd-zlv-whn,unicode-synth
+unicode:U+2A62,logical or with double overbar,⩢,Binary,logic-either-twin-bar,hcm-xtr-dcb-bmk,unicode-synth
+unicode:U+2A3B,multiplication sign in triangle,⨻,Binary,multiply-sign-triangle,lwz-tsd-wsn,unicode-synth
+unicode:U+2A5D,logical or with horizontal dash,⩝,Binary,logic-either-flat-dash,hcm-xtr-nbd-vlh,unicode-synth
+unicode:U+2A5E,logical and with double overbar,⩞,Binary,logic-both-twin-bar,hcm-xtm-dcb-bmk,unicode-synth
+unicode:U+2A63,logical or with double underbar,⩣,Binary,logic-either-bottom-bar,hcm-xtr-zrb-bmk,unicode-synth
+unicode:U+25B4,black up-pointing small triangle,▴,Binary,black-rise-small-triangle,nsn-zmr-nnz-wsn,unicode-synth
+unicode:U+25B5,white up-pointing small triangle,▵,Binary,white-rise-small-triangle,nvb-zmr-nnz-wsn,unicode-synth
+unicode:U+27E4,white square with leftwards tick,⟤,Binary,white-square-left-tick,nvb-nwn-xnf-zkw,unicode-synth
+unicode:U+2A5C,logical and with horizontal dash,⩜,Binary,logic-both-flat-dash,hcm-xtm-nbd-vlh,unicode-synth
+unicode:U+2A60,logical and with double underbar,⩠,Binary,logic-twin-bottom-bar,hcm-dcb-zrb-bmk,unicode-synth
+unicode:U+2A65,z notation range antirestriction,⩥,Binary,range-reverse-limit,vzr-cht-vzh,unicode-synth
+unicode:U+27E5,white square with rightwards tick,⟥,Binary,white-square-right_side-tick,nvb-nwn-zlv-zkw,unicode-synth
+unicode:U+2A22,plus sign with small circle above,⨢,Binary,plus-sign-small-top,dfb-tsd-nnz-zcz,unicode-synth
+unicode:U+2A31,multiplication sign with underbar,⨱,Binary,multiply-sign-bottom-bar,lwz-tsd-zrb-bmk,unicode-synth
+unicode:U+2A64,z notation domain antirestriction,⩤,Binary,domain-reverse-limit,msb-cht-vzh,unicode-synth
+unicode:U+25BE,black down-pointing small triangle,▾,Binary,black-fall-small-triangle,nsn-ckd-nnz-wsn,unicode-synth
+unicode:U+25BF,white down-pointing small triangle,▿,Binary,white-fall-small-triangle,nvb-ckd-nnz-wsn,unicode-synth
+unicode:U+25C2,black left-pointing small triangle,◂,Binary,black-left-small-triangle,nsn-xnf-nnz-wsn,unicode-synth
+unicode:U+25C3,white left-pointing small triangle,◃,Binary,white-left-small-triangle,nvb-xnf-nnz-wsn,unicode-synth
+unicode:U+2A30,multiplication sign with dot above,⨰,Binary,multiply-sign-dot-top,lwz-tsd-whf-zcz,unicode-synth
+unicode:U+2A48,union above bar above intersection,⩈,Binary,union-top-bar-intersection,zsl-zcz-bmk-smt,unicode-synth
+unicode:U+2A49,intersection above bar above union,⩉,Binary,intersection-top-bar-union,smt-zcz-bmk-zsl,unicode-synth
+unicode:U+25B8,black right-pointing small triangle,▸,Binary,black-right_side-small-triangle,nsn-zlv-nnz-wsn,unicode-synth
+unicode:U+25B9,white right-pointing small triangle,▹,Binary,white-right_side-small-triangle,nvb-zlv-nnz-wsn,unicode-synth
+unicode:U+25EC,white up-pointing triangle with dot,◬,Binary,white-rise-point-dot,nvb-zmr-hfd-whf,unicode-synth
+unicode:U+2A37,multiplication sign in double circle,⨷,Binary,multiply-sign-twin-circle,lwz-tsd-dcb-whn,unicode-synth
+unicode:U+22C9,left normal factor semidirect product,⋉,Binary,left-standard-factor-product,xnf-ntz-zdh-mbt,unicode-synth
+unicode:U+2A32,semidirect product with bottom closed,⨲,Binary,half-direct-product-shut,lbs-nzd-mbt-klh,unicode-synth
+unicode:U+22CA,right normal factor semidirect product,⋊,Binary,right_side-standard-factor-product,zlv-ntz-zdh-mbt,unicode-synth
+unicode:U+29F7,reverse solidus with horizontal stroke,⧷,Binary,reverse-slant-bar-stroke,cht-snv-bmk-hhl,unicode-synth
+unicode:U+2A23,plus sign with circumflex accent above,⨣,Binary,plus-sign-peak-top,dfb-tsd-lbt-zcz,unicode-synth
+unicode:U+2A34,multiplication sign in left half circle,⨴,Binary,multiply-sign-left-circle,lwz-tsd-xnf-whn,unicode-synth
+unicode:U+2A35,multiplication sign in right half circle,⨵,Binary,multiply-sign-right_side-circle,lwz-tsd-zlv-whn,unicode-synth
+unicode:U+2AF5,triple vertical bar with horizontal stroke,⫵,Binary,three-vertical-bar-stroke,mdb-dcx-bmk-hhl,unicode-synth
+unicode:U+2A36,circled multiplication sign with circumflex accent,⨶,Binary,circle-multiply-sign-accent,whn-lwz-tsd-tlz,unicode-synth
+unicode:U+231C,top left corner,⌜,Opening,top-left-corner,zcz-xnf-zwd,unicode-synth
+unicode:U+0028,left parenthesis,(,Opening,left-curve-brace,xnf-whd-bfs,unicode-synth
+unicode:U+29D8,left wiggly fence,⧘,Opening,left-wave-fence,xnf-zmc-bst,unicode-synth
+unicode:U+007B,left curly bracket,{,Opening,left-curl-brace,xnf-wsk-bfs,unicode-synth
+unicode:U+231E,bottom left corner,⌞,Opening,bottom-left-corner,zrb-xnf-zwd,unicode-synth
+unicode:U+005B,left square bracket,[,Opening,left-square-brace,xnf-nwn-bfs,unicode-synth
+unicode:U+2985,left white parenthesis,⦅,Opening,left-white-curve-brace,xnf-nvb-whd-bfs,unicode-synth
+unicode:U+2983,left white curly bracket,⦃,Opening,left-white-curl-brace,xnf-nvb-wsk-bfs,unicode-synth
+unicode:U+29DA,left double wiggly fence,⧚,Opening,left-twin-wave-fence,xnf-dcb-zmc-bst,unicode-synth
+unicode:U+2993,left arc less-than bracket,⦓,Opening,left-arc-small-brace,xnf-wbl-nnz-bfs,unicode-synth
+unicode:U+2991,left angle bracket with dot,⦑,Opening,left-angle-brace-dot,xnf-wkx-bfs-whf,unicode-synth
+unicode:U+2987,z notation left image bracket,⦇,Opening,left-image-brace,xnf-mvn-bfs,unicode-synth
+unicode:U+27E8,mathematical left angle bracket,⟨,Opening,left-angle-brace,xnf-wkx-bfs,unicode-synth
+unicode:U+2989,z notation left binding bracket,⦉,Opening,left-bind-brace,xnf-hvh-bfs,unicode-synth
+unicode:U+298B,left square bracket with underbar,⦋,Opening,left-square-brace-bar,xnf-nwn-bfs-bmk,unicode-synth
+unicode:U+2997,left black tortoise shell bracket,⦗,Opening,left-black-shell-brace,xnf-nsn-drm-bfs,unicode-synth
+unicode:U+29FC,left-pointing curved angle bracket,⧼,Opening,left-point-curve-brace,xnf-hfd-whd-bfs,unicode-synth
+unicode:U+2995,double left arc greater-than bracket,⦕,Opening,twin-left-arc-brace,dcb-xnf-wbl-bfs,unicode-synth
+unicode:U+27E6,mathematical left white square bracket,⟦,Opening,left-white-square-brace,xnf-nvb-nwn-bfs,unicode-synth
+unicode:U+27EA,mathematical left double angle bracket,⟪,Opening,left-twin-angle-brace,xnf-dcb-wkx-bfs,unicode-synth
+unicode:U+27EE,mathematical left flattened parenthesis,⟮,Opening,left-flat-curve-brace,xnf-nbd-whd-bfs,unicode-synth
+unicode:U+2772,light left tortoise shell bracket ornament,❲,Opening,thin-left-shell-brace,ntc-xnf-drm-bfs,unicode-synth
+unicode:U+298D,left square bracket with tick in top corner,⦍,Opening,left-square-brace-corner,xnf-nwn-bfs-zwd,unicode-synth
+unicode:U+27EC,mathematical left white tortoise shell bracket,⟬,Opening,left-white-shell-brace,xnf-nvb-drm-bfs,unicode-synth
+unicode:U+298F,left square bracket with tick in bottom corner,⦏,Opening,left-square-bottom-corner,xnf-nwn-zrb-zwd,unicode-synth
+unicode:U+230B,right floor,⌋,Closing,right_side-floor,zlv-bmz,unicode-synth
+unicode:U+2309,right ceiling,⌉,Closing,right_side-ceiling,zlv-tms,unicode-synth
+unicode:U+231D,top right corner,⌝,Closing,top-right_side-corner,zcz-zlv-zwd,unicode-synth
+unicode:U+0029,right parenthesis,),Closing,right_side-curve-brace,zlv-whd-bfs,unicode-synth
+unicode:U+29D9,right wiggly fence,⧙,Closing,right_side-wave-fence,zlv-zmc-bst,unicode-synth
+unicode:U+007D,right curly bracket,},Closing,right_side-curl-brace,zlv-wsk-bfs,unicode-synth
+unicode:U+231F,bottom right corner,⌟,Closing,bottom-right_side-corner,zrb-zlv-zwd,unicode-synth
+unicode:U+005D,right square bracket,],Closing,right_side-square-brace,zlv-nwn-bfs,unicode-synth
+unicode:U+2986,right white parenthesis,⦆,Closing,right_side-white-curve-brace,zlv-nvb-whd-bfs,unicode-synth
+unicode:U+2984,right white curly bracket,⦄,Closing,right_side-white-curl-brace,zlv-nvb-wsk-bfs,unicode-synth
+unicode:U+29DB,right double wiggly fence,⧛,Closing,right_side-twin-wave-fence,zlv-dcb-zmc-bst,unicode-synth
+unicode:U+2992,right angle bracket with dot,⦒,Closing,right_side-angle-brace-dot,zlv-wkx-bfs-whf,unicode-synth
+unicode:U+2988,z notation right image bracket,⦈,Closing,right_side-image-brace,zlv-mvn-bfs,unicode-synth
+unicode:U+2994,right arc greater-than bracket,⦔,Closing,right_side-arc-great-brace,zlv-wbl-nnc-bfs,unicode-synth
+unicode:U+27E9,mathematical right angle bracket,⟩,Closing,right_side-angle-brace,zlv-wkx-bfs,unicode-synth
+unicode:U+298A,z notation right binding bracket,⦊,Closing,right_side-bind-brace,zlv-hvh-bfs,unicode-synth
+unicode:U+298C,right square bracket with underbar,⦌,Closing,right_side-square-brace-bar,zlv-nwn-bfs-bmk,unicode-synth
+unicode:U+2996,double right arc less-than bracket,⦖,Closing,twin-right_side-arc-brace,dcb-zlv-wbl-bfs,unicode-synth
+unicode:U+2998,right black tortoise shell bracket,⦘,Closing,right_side-black-shell-brace,zlv-nsn-drm-bfs,unicode-synth
+unicode:U+29FD,right-pointing curved angle bracket,⧽,Closing,right_side-point-curve-brace,zlv-hfd-whd-bfs,unicode-synth
+unicode:U+27E7,mathematical right white square bracket,⟧,Closing,right_side-white-square-brace,zlv-nvb-nwn-bfs,unicode-synth
+unicode:U+27EB,mathematical right double angle bracket,⟫,Closing,right_side-twin-angle-brace,zlv-dcb-wkx-bfs,unicode-synth
+unicode:U+27EF,mathematical right flattened parenthesis,⟯,Closing,right_side-flat-curve-brace,zlv-nbd-whd-bfs,unicode-synth
+unicode:U+2773,light right tortoise shell bracket ornament,❳,Closing,thin-right_side-shell-brace,ntc-zlv-drm-bfs,unicode-synth
+unicode:U+2990,right square bracket with tick in top corner,⦐,Closing,right_side-square-brace-corner,zlv-nwn-bfs-zwd,unicode-synth
+unicode:U+27ED,mathematical right white tortoise shell bracket,⟭,Closing,right_side-white-shell-brace,zlv-nvb-drm-bfs,unicode-synth
+unicode:U+298E,right square bracket with tick in bottom corner,⦎,Closing,right_side-square-bottom-corner,zlv-nwn-zrb-zwd,unicode-synth
+unicode:U+2999,dotted fence,⦙,Fence,dot-fence,whf-bst,unicode-synth
+unicode:U+299A,vertical zigzag line,⦚,Fence,vertical-sharp-wave-line,dcx-nfc-zmc-zht,unicode-synth
+unicode:U+2982,z notation type colon,⦂,Fence,type-twin-dot,hfn-dcb-whf,unicode-synth
+unicode:U+2980,triple vertical bar delimiter,⦀,Fence,three-vertical-bar-bound,mdb-dcx-bmk-nrx,unicode-synth
+unicode:U+2236,ratio,∶,Relation,ratio-sign,ldc-tsd,unicode-synth
+unicode:U+2322,frown,⌢,Relation,arch-curve,nvk-whd,unicode-synth
+unicode:U+2323,smile,⌣,Relation,bowl-curve,bkk-whd,unicode-synth
+unicode:U+2020,dagger,†,Relation,blade-sign,xsv-tsd,unicode-synth
+unicode:U+2239,excess,∹,Relation,excess-sign,mhn-tsd,unicode-synth
+unicode:U+22A7,models,⊧,Relation,model-sign,mfz-tsd,unicode-synth
+unicode:U+22A9,forces,⊩,Relation,force-sign,mhh-tsd,unicode-synth
+unicode:U+22C8,bowtie,⋈,Relation,bow-tie,bnv-bnb,unicode-synth
+unicode:U+226C,between,≬,Relation,middle-sign,zrw-tsd,unicode-synth
+unicode:U+2050,close up,⁐,Relation,close-rise,nmx-zmr,unicode-synth
+unicode:U+22AD,not true,⊭,Relation,deny-true,trc-ndk,unicode-synth
+unicode:U+22B7,image of,⊷,Relation,image-sign,mvn-tsd,unicode-synth
+unicode:U+22B8,multimap,⊸,Relation,multiple-map,dhz-bmc,unicode-synth
+unicode:U+2241,not tilde,≁,Relation,deny-wave,trc-zmc,unicode-synth
+unicode:U+22A3,left tack,⊣,Relation,left-pin,xnf-bsx,unicode-synth
+unicode:U+22D4,pitchfork,⋔,Relation,fork-sign,tdb-tsd,unicode-synth
+unicode:U+2237,proportion,∷,Relation,proportion-sign,ldx-tsd,unicode-synth
+unicode:U+223B,homothetic,∻,Relation,scale-similar,lnh-ncz,unicode-synth
+unicode:U+2242,minus tilde,≂,Relation,subtract-wave,snr-zmc,unicode-synth
+unicode:U+225B,star equals,≛,Relation,star-equal,xcr-nkk,unicode-synth
+unicode:U+225E,measured by,≞,Relation,measure-sign,mtv-tsd,unicode-synth
+unicode:U+22B6,original of,⊶,Relation,source-sign,mth-tsd,unicode-synth
+unicode:U+27C3,open subset,⟃,Relation,open-part-set,nms-mkm-kvt,unicode-synth
+unicode:U+224B,triple tilde,≋,Relation,three-wave,mdb-zmc,unicode-synth
+unicode:U+224C,all equal to,≌,Relation,whole-equal,mkn-nkk,unicode-synth
+unicode:U+2255,equals colon,≕,Relation,equal-twin-dot,nkk-dcb-whf,unicode-synth
+unicode:U+297E,up fish tail,⥾,Relation,rise-fish-tail,zmr-fbt-fsf,unicode-synth
+unicode:U+29D3,black bowtie,⧓,Relation,black-bow-tie,nsn-bnv-bnb,unicode-synth
+unicode:U+2021,double dagger,‡,Relation,twin-blade,dcb-xsv,unicode-synth
+unicode:U+2195,up down arrow,↕,Relation,rise-fall-arrow,zmr-ckd-tlw,unicode-synth
+unicode:U+224D,equivalent to,≍,Relation,match-sign,dlf-tsd,unicode-synth
+unicode:U+2257,ring equal to,≗,Relation,ring-equal,vzf-nkk,unicode-synth
+unicode:U+226E,not less-than,≮,Relation,deny-small,trc-nnz,unicode-synth
+unicode:U+22D0,double subset,⋐,Relation,twin-part-set,dcb-mkm-kvt,unicode-synth
+unicode:U+27C4,open superset,⟄,Relation,open-whole-set,nms-mkn-kvt,unicode-synth
+unicode:U+27DC,left multimap,⟜,Relation,left-multiple-map,xnf-dhz-bmc,unicode-synth
+unicode:U+2ACF,closed subset,⫏,Relation,shut-part-set,klh-mkm-kvt,unicode-synth
+unicode:U+2AE0,short up tack,⫠,Relation,short-rise-pin,nfw-zmr-bsx,unicode-synth
+unicode:U+223D,reversed tilde,∽,Relation,reverse-wave,cht-zmc,unicode-synth
+unicode:U+225A,equiangular to,≚,Relation,equal-angle,nkk-wkx,unicode-synth
+unicode:U+225C,delta equal to,≜,Relation,delta-equal,zwz-nkk,unicode-synth
+unicode:U+22AC,does not prove,⊬,Relation,deny-prove,trc-wlf,unicode-synth
+unicode:U+22AE,does not force,⊮,Relation,deny-force,trc-mhh,unicode-synth
+unicode:U+27DE,long left tack,⟞,Relation,long-left-pin,nnv-xnf-bsx,unicode-synth
+unicode:U+297C,left fish tail,⥼,Relation,left-fish-tail,xnf-fbt-fsf,unicode-synth
+unicode:U+297F,down fish tail,⥿,Relation,fall-fish-tail,ckd-fbt-fsf,unicode-synth
+unicode:U+2AEB,double up tack,⫫,Relation,twin-rise-pin,dcb-zmr-bsx,unicode-synth
+unicode:U+2224,does not divide,∤,Relation,deny-divide,trc-vtl,unicode-synth
+unicode:U+2284,not a subset of,⊄,Relation,deny-part-set,trc-mkm-kvt,unicode-synth
+unicode:U+228F,square image of,⊏,Relation,square-image,nwn-mvn,unicode-synth
+unicode:U+22D1,double superset,⋑,Relation,twin-whole-set,dcb-mkn-kvt,unicode-synth
+unicode:U+27DD,long right tack,⟝,Relation,long-right_side-pin,nnv-zlv-bsx,unicode-synth
+unicode:U+297D,right fish tail,⥽,Relation,right_side-fish-tail,zlv-fbt-fsf,unicode-synth
+unicode:U+2ABB,double precedes,⪻,Relation,twin-previous,dcb-dff,unicode-synth
+unicode:U+2ABC,double succeeds,⪼,Relation,twin-next,dcb-nxw,unicode-synth
+unicode:U+2ABD,subset with dot,⪽,Relation,part-set-dot,mkm-kvt-whf,unicode-synth
+unicode:U+2AD0,closed superset,⫐,Relation,shut-whole-set,klh-mkn-kvt,unicode-synth
+unicode:U+2ADE,short left tack,⫞,Relation,short-left-pin,nfw-xnf-bsx,unicode-synth
+unicode:U+2ADF,short down tack,⫟,Relation,short-fall-pin,nfw-ckd-bsx,unicode-synth
+unicode:U+2196,north west arrow,↖,Relation,north-west-arrow,xnz-zrr-tlw,unicode-synth
+unicode:U+2197,north east arrow,↗,Relation,north-east-arrow,xnz-xms-tlw,unicode-synth
+unicode:U+2198,south east arrow,↘,Relation,south-east-arrow,xmt-xms-tlw,unicode-synth
+unicode:U+2199,south west arrow,↙,Relation,south-west-arrow,xmt-zrr-tlw,unicode-synth
+unicode:U+220A,small element of,∊,Relation,small-member,nnz-fxn,unicode-synth
+unicode:U+2256,ring in equal to,≖,Relation,ring-equal-sign,vzf-nkk-tsd,unicode-synth
+unicode:U+226F,not greater-than,≯,Relation,deny-great,trc-nnc,unicode-synth
+unicode:U+2281,does not succeed,⊁,Relation,deny-succeed,trc-wvl,unicode-synth
+unicode:U+2AEA,double down tack,⫪,Relation,twin-fall-pin,dcb-ckd-bsx,unicode-synth
+unicode:U+226D,not equivalent to,≭,Relation,deny-match,trc-dlf,unicode-synth
+unicode:U+2285,not a superset of,⊅,Relation,deny-whole-set,trc-mkn-kvt,unicode-synth
+unicode:U+22EE,vertical ellipsis,⋮,Relation,vertical-three-dot,dcx-mdb-whf,unicode-synth
+unicode:U+2ABE,superset with dot,⪾,Relation,whole-set-dot,mkn-kvt-whf,unicode-synth
+unicode:U+204F,reversed semicolon,⁏,Relation,reverse-dot-tail,cht-whf-fsf,unicode-synth
+unicode:U+2290,square original of,⊐,Relation,square-source,nwn-mth,unicode-synth
+unicode:U+22B2,normal subgroup of,⊲,Relation,standard-part-group,ntz-mkm-lcf,unicode-synth
+unicode:U+22D6,less-than with dot,⋖,Relation,small-dot,nnz-whf,unicode-synth
+unicode:U+27C7,or with dot inside,⟇,Relation,either-dot-inside,xtr-whf-zcl,unicode-synth
+unicode:U+2A74,double colon equal,⩴,Relation,twin-dot-equal,dcb-whf-nkk,unicode-synth
+unicode:U+21E7,upwards white arrow,⇧,Relation,rise-white-arrow,zmr-nvb-tlw,unicode-synth
+unicode:U+21F3,up down white arrow,⇳,Relation,rise-fall-white-arrow,zmr-ckd-nvb-tlw,unicode-synth
+unicode:U+2249,not almost equal to,≉,Relation,deny-almost-equal,trc-lwh-nkk,unicode-synth
+unicode:U+22D8,very much less-than,⋘,Relation,strong-great-small,nmb-nnc-nnz,unicode-synth
+unicode:U+27DB,left and right tack,⟛,Relation,left-both-right_side-pin,xnf-xtm-zlv-bsx,unicode-synth
+unicode:U+2AD5,subset above subset,⫕,Relation,part-set-top,mkm-kvt-zcz,unicode-synth
+unicode:U+2B06,upwards black arrow,⬆,Relation,rise-black-arrow,zmr-nsn-tlw,unicode-synth
+unicode:U+2B0D,up down black arrow,⬍,Relation,rise-fall-black-arrow,zmr-ckd-nsn-tlw,unicode-synth
+unicode:U+219C,leftwards wave arrow,↜,Relation,left-wave-arrow,xnf-zmc-tlw,unicode-synth
+unicode:U+21D1,upwards double arrow,⇑,Relation,rise-twin-arrow,zmr-dcb-tlw,unicode-synth
+unicode:U+21D5,up down double arrow,⇕,Relation,rise-fall-twin-arrow,zmr-ckd-dcb-tlw,unicode-synth
+unicode:U+21E1,upwards dashed arrow,⇡,Relation,rise-dash-arrow,zmr-vlh-tlw,unicode-synth
+unicode:U+227C,precedes or equal to,≼,Relation,previous-either-equal,dff-xtr-nkk,unicode-synth
+unicode:U+227D,succeeds or equal to,≽,Relation,next-either-equal,nxw-xtr-nkk,unicode-synth
+unicode:U+22DE,equal to or precedes,⋞,Relation,equal-either-previous,nkk-xtr-dff,unicode-synth
+unicode:U+22DF,equal to or succeeds,⋟,Relation,equal-either-next,nkk-xtr-nxw,unicode-synth
+unicode:U+27F5,long leftwards arrow,⟵,Relation,long-left-arrow,nnv-xnf-tlw,unicode-synth
+unicode:U+290A,upwards triple arrow,⤊,Relation,rise-three-arrow,zmr-mdb-tlw,unicode-synth
+unicode:U+2912,upwards arrow to bar,⤒,Relation,rise-arrow-bar,zmr-tlw-bmk,unicode-synth
+unicode:U+2919,leftwards arrow-tail,⤙,Relation,left-arrow-tail,xnf-tlw-fsf,unicode-synth
+unicode:U+2A6E,equals with asterisk,⩮,Relation,equal-star,nkk-xcr,unicode-synth
+unicode:U+2A9D,similar or less-than,⪝,Relation,similar-either-small,ncz-xtr-nnz,unicode-synth
+unicode:U+219D,rightwards wave arrow,↝,Relation,right_side-wave-arrow,zlv-zmc-tlw,unicode-synth
+unicode:U+21AD,left right wave arrow,↭,Relation,left-right_side-wave-arrow,xnf-zlv-zmc-tlw,unicode-synth
+unicode:U+21C8,upwards paired arrows,⇈,Relation,rise-pair-arrow,zmr-zsx-tlw,unicode-synth
+unicode:U+21E6,leftwards white arrow,⇦,Relation,left-white-arrow,xnf-nvb-tlw,unicode-synth
+unicode:U+21E9,downwards white arrow,⇩,Relation,fall-white-arrow,ckd-nvb-tlw,unicode-synth
+unicode:U+22CD,reversed tilde equals,⋍,Relation,reverse-wave-equal,cht-zmc-nkk,unicode-synth
+unicode:U+22D5,equal and parallel to,⋕,Relation,equal-both-parallel,nkk-xtm-dsx,unicode-synth
+unicode:U+22D7,greater-than with dot,⋗,Relation,great-dot,nnc-whf,unicode-synth
+unicode:U+22DC,equal to or less-than,⋜,Relation,equal-either-small,nkk-xtr-nnz,unicode-synth
+unicode:U+22FD,contains with overbar,⋽,Relation,contain-top-bar,wln-zcz-bmk,unicode-synth
+unicode:U+27F6,long rightwards arrow,⟶,Relation,long-right_side-arrow,nnv-zlv-tlw,unicode-synth
+unicode:U+27F7,long left right arrow,⟷,Relation,long-left-right_side-arrow,nnv-xnf-zlv-tlw,unicode-synth
+unicode:U+291A,rightwards arrow-tail,⤚,Relation,right_side-arrow-tail,zlv-tlw-fsf,unicode-synth
+unicode:U+2A6C,similar minus similar,⩬,Relation,similar-subtract,ncz-snr,unicode-synth
+unicode:U+2AD3,subset above superset,⫓,Relation,part-set-top-whole,mkm-kvt-zcz-mkn,unicode-synth
+unicode:U+2AD4,superset above subset,⫔,Relation,whole-set-top-part,mkn-kvt-zcz-mkm,unicode-synth
+unicode:U+2B05,leftwards black arrow,⬅,Relation,left-black-arrow,xnf-nsn-tlw,unicode-synth
+unicode:U+2B07,downwards black arrow,⬇,Relation,fall-black-arrow,ckd-nsn-tlw,unicode-synth
+unicode:U+21A5,upwards arrow from bar,↥,Relation,rise-arrow-bar-sign,zmr-tlw-bmk-tsd,unicode-synth
+unicode:U+21AF,downwards zigzag arrow,↯,Relation,fall-sharp-wave-arrow,ckd-nfc-zmc-tlw,unicode-synth
+unicode:U+21D0,leftwards double arrow,⇐,Relation,left-twin-arrow,xnf-dcb-tlw,unicode-synth
+unicode:U+21D3,downwards double arrow,⇓,Relation,fall-twin-arrow,ckd-dcb-tlw,unicode-synth
+unicode:U+21DA,leftwards triple arrow,⇚,Relation,left-three-arrow,xnf-mdb-tlw,unicode-synth
+unicode:U+21E0,leftwards dashed arrow,⇠,Relation,left-dash-arrow,xnf-vlh-tlw,unicode-synth
+unicode:U+21E3,downwards dashed arrow,⇣,Relation,fall-dash-arrow,ckd-vlh-tlw,unicode-synth
+unicode:U+21E4,leftwards arrow to bar,⇤,Relation,left-arrow-bar,xnf-tlw-bmk,unicode-synth
+unicode:U+21E8,rightwards white arrow,⇨,Relation,right_side-white-arrow,zlv-nvb-tlw,unicode-synth
+unicode:U+2251,geometrically equal to,≑,Relation,geometry-equal,hrx-nkk,unicode-synth
+unicode:U+2263,strictly equivalent to,≣,Relation,strict-match,nwt-dlf,unicode-synth
+unicode:U+22D9,very much greater-than,⋙,Relation,strong-great,nmb-nnc,unicode-synth
+unicode:U+22EA,not normal subgroup of,⋪,Relation,deny-standard-part-group,trc-ntz-mkm-lcf,unicode-synth
+unicode:U+290B,downwards triple arrow,⤋,Relation,fall-three-arrow,ckd-mdb-tlw,unicode-synth
+unicode:U+2913,downwards arrow to bar,⤓,Relation,fall-arrow-bar,ckd-tlw-bmk,unicode-synth
+unicode:U+2AD7,superset beside subset,⫗,Relation,whole-set-side-part,mkn-kvt-zcf-mkm,unicode-synth
+unicode:U+2AEC,double stroke not sign,⫬,Relation,twin-stroke-deny-sign,dcb-hhl-trc-tsd,unicode-synth
+unicode:U+2B00,north east white arrow,⬀,Relation,north-east-white-arrow,xnz-xms-nvb-tlw,unicode-synth
+unicode:U+2B01,north west white arrow,⬁,Relation,north-west-white-arrow,xnz-zrr-nvb-tlw,unicode-synth
+unicode:U+2B02,south east white arrow,⬂,Relation,south-east-white-arrow,xmt-xms-nvb-tlw,unicode-synth
+unicode:U+2B03,south west white arrow,⬃,Relation,south-west-white-arrow,xmt-zrr-nvb-tlw,unicode-synth
+unicode:U+2B04,left right white arrow,⬄,Relation,left-right_side-white-arrow,xnf-zlv-nvb-tlw,unicode-synth
+unicode:U+2B08,north east black arrow,⬈,Relation,north-east-black-arrow,xnz-xms-nsn-tlw,unicode-synth
+unicode:U+2B09,north west black arrow,⬉,Relation,north-west-black-arrow,xnz-zrr-nsn-tlw,unicode-synth
+unicode:U+2B0A,south east black arrow,⬊,Relation,south-east-black-arrow,xmt-xms-nsn-tlw,unicode-synth
+unicode:U+2B0B,south west black arrow,⬋,Relation,south-west-black-arrow,xmt-zrr-nsn-tlw,unicode-synth
+unicode:U+2B0C,left right black arrow,⬌,Relation,left-right_side-black-arrow,xnf-zlv-nsn-tlw,unicode-synth
+unicode:U+2B95,rightwards black arrow,⮕,Relation,right_side-black-arrow,zlv-nsn-tlw,unicode-synth
+unicode:U+21A8,up down arrow with base,↨,Relation,rise-fall-arrow-base,zmr-ckd-tlw-nmr,unicode-synth
+unicode:U+21C7,leftwards paired arrows,⇇,Relation,left-pair-arrow,xnf-zsx-tlw,unicode-synth
+unicode:U+21CA,downwards paired arrows,⇊,Relation,fall-pair-arrow,ckd-zsx-tlw,unicode-synth
+unicode:U+21D6,north west double arrow,⇖,Relation,north-west-twin-arrow,xnz-zrr-dcb-tlw,unicode-synth
+unicode:U+21D7,north east double arrow,⇗,Relation,north-east-twin-arrow,xnz-xms-dcb-tlw,unicode-synth
+unicode:U+21D8,south east double arrow,⇘,Relation,south-east-twin-arrow,xmt-xms-dcb-tlw,unicode-synth
+unicode:U+21D9,south west double arrow,⇙,Relation,south-west-twin-arrow,xmt-zrr-dcb-tlw,unicode-synth
+unicode:U+21DB,rightwards triple arrow,⇛,Relation,right_side-three-arrow,zlv-mdb-tlw,unicode-synth
+unicode:U+21E2,rightwards dashed arrow,⇢,Relation,right_side-dash-arrow,zlv-vlh-tlw,unicode-synth
+unicode:U+21E5,rightwards arrow to bar,⇥,Relation,right_side-arrow-bar,zlv-tlw-bmk,unicode-synth
+unicode:U+21F6,three rightwards arrows,⇶,Relation,three-right_side-arrow,mdb-zlv-tlw,unicode-synth
+unicode:U+2266,less-than over equal to,≦,Relation,small-upper-equal,nnz-zrn-nkk,unicode-synth
+unicode:U+22B0,precedes under relation,⊰,Relation,previous-lower-relate,dff-zld-hcd,unicode-synth
+unicode:U+22B1,succeeds under relation,⊱,Relation,next-lower-relate,nxw-zld-hcd,unicode-synth
+unicode:U+22F6,element of with overbar,⋶,Relation,member-top-bar,fxn-zcz-bmk,unicode-synth
+unicode:U+27F0,upwards quadruple arrow,⟰,Relation,rise-four-arrow,zmr-mdt-tlw,unicode-synth
+unicode:U+2A9E,similar or greater-than,⪞,Relation,similar-either-great,ncz-xtr-nnc,unicode-synth
+unicode:U+2AA1,double nested less-than,⪡,Relation,twin-nest-small,dcb-xrd-nnz,unicode-synth
+unicode:U+2AD6,superset above superset,⫖,Relation,whole-set-top,mkn-kvt-zcz,unicode-synth
+unicode:U+2AF7,triple nested less-than,⫷,Relation,three-nest-small,mdb-xrd-nnz,unicode-synth
+unicode:U+219F,upwards two headed arrow,↟,Relation,rise-two-head-arrow,zmr-mdd-sdz-tlw,unicode-synth
+unicode:U+21A4,leftwards arrow from bar,↤,Relation,left-arrow-bar-sign,xnf-tlw-bmk-tsd,unicode-synth
+unicode:U+21A7,downwards arrow from bar,↧,Relation,fall-arrow-bar-sign,ckd-tlw-bmk-tsd,unicode-synth
+unicode:U+21C9,rightwards paired arrows,⇉,Relation,right_side-pair-arrow,zlv-zsx-tlw,unicode-synth
+unicode:U+21DC,leftwards squiggle arrow,⇜,Relation,left-wave-arrow-sign,xnf-zmc-tlw-tsd,unicode-synth
+unicode:U+220D,small contains as member,∍,Relation,small-contain-member,nnz-wln-fxn,unicode-synth
+unicode:U+224A,almost equal or equal to,≊,Relation,almost-equal-either,lwh-nkk-xtr,unicode-synth
+unicode:U+22DD,equal to or greater-than,⋝,Relation,equal-either-great,nkk-xtr-nnc,unicode-synth
+unicode:U+22F8,element of with underbar,⋸,Relation,member-bottom-bar,fxn-zrb-bmk,unicode-synth
+unicode:U+2A67,identical with dot above,⩧,Relation,exact-equal-dot-top,nzf-nkk-whf-zcz,unicode-synth
+unicode:U+2A6D,congruent with dot above,⩭,Relation,match-shape-dot-top,dlf-vvv-whf-zcz,unicode-synth
+unicode:U+2A85,less-than or approximate,⪅,Relation,small-either-approximate,nnz-xtr-nrm,unicode-synth
+unicode:U+21A2,leftwards arrow with tail,↢,Relation,left-arrow-tail-sign,xnf-tlw-fsf-tsd,unicode-synth
+unicode:U+21A9,leftwards arrow with hook,↩,Relation,left-arrow-hook,xnf-tlw-bvb,unicode-synth
+unicode:U+21AB,leftwards arrow with loop,↫,Relation,left-arrow-loop,xnf-tlw-bvk,unicode-synth
+unicode:U+21DD,rightwards squiggle arrow,⇝,Relation,right_side-wave-arrow-sign,zlv-zmc-tlw-tsd,unicode-synth
+unicode:U+2276,less-than or greater-than,≶,Relation,small-either-great,nnz-xtr-nnc,unicode-synth
+unicode:U+2277,greater-than or less-than,≷,Relation,great-either-small,nnc-xtr-nnz,unicode-synth
+unicode:U+227E,precedes or equivalent to,≾,Relation,previous-either-match,dff-xtr-dlf,unicode-synth
+unicode:U+227F,succeeds or equivalent to,≿,Relation,next-either-match,nxw-xtr-dlf,unicode-synth
+unicode:U+22E1,does not succeed or equal,⋡,Relation,deny-succeed-either-equal,trc-wvl-xtr-nkk,unicode-synth
+unicode:U+22F5,element of with dot above,⋵,Relation,member-dot-top,fxn-whf-zcz,unicode-synth
+unicode:U+22FF,z notation bag membership,⋿,Relation,pack-member,lbb-fxn,unicode-synth
+unicode:U+27DF,up tack with circle above,⟟,Relation,rise-pin-circle-top,zmr-bsx-whn-zcz,unicode-synth
+unicode:U+27F1,downwards quadruple arrow,⟱,Relation,fall-four-arrow,ckd-mdt-tlw,unicode-synth
+unicode:U+2AA6,less-than closed by curve,⪦,Relation,small-shut-curve,nnz-klh-whd,unicode-synth
+unicode:U+2AD1,closed subset or equal to,⫑,Relation,shut-part-set-equal,klh-mkm-kvt-nkk,unicode-synth
+unicode:U+2B45,leftwards quadruple arrow,⭅,Relation,left-four-arrow,xnf-mdt-tlw,unicode-synth
+unicode:U+219E,leftwards two headed arrow,↞,Relation,left-two-head-arrow,xnf-mdd-sdz-tlw,unicode-synth
+unicode:U+21A1,downwards two headed arrow,↡,Relation,fall-two-head-arrow,ckd-mdd-sdz-tlw,unicode-synth
+unicode:U+21A3,rightwards arrow with tail,↣,Relation,right_side-arrow-tail-sign,zlv-tlw-fsf-tsd,unicode-synth
+unicode:U+21AA,rightwards arrow with hook,↪,Relation,right_side-arrow-hook,zlv-tlw-bvb,unicode-synth
+unicode:U+21AC,rightwards arrow with loop,↬,Relation,right_side-arrow-loop,zlv-tlw-bvk,unicode-synth
+unicode:U+21F2,south east arrow to corner,⇲,Relation,south-east-arrow-corner,xmt-xms-tlw-zwd,unicode-synth
+unicode:U+220C,does not contain as member,∌,Relation,deny-contain-member,trc-wln-fxn,unicode-synth
+unicode:U+2267,greater-than over equal to,≧,Relation,great-upper-equal,nnc-zrn-nkk,unicode-synth
+unicode:U+2268,less-than but not equal to,≨,Relation,small-deny-equal,nnz-trc-nkk,unicode-synth
+unicode:U+2272,less-than or equivalent to,≲,Relation,small-either-match,nnz-xtr-dlf,unicode-synth
+unicode:U+22F0,up right diagonal ellipsis,⋰,Relation,rise-right_side-diagonal-dot,zmr-zlv-dnr-whf,unicode-synth
+unicode:U+27C9,superset preceding solidus,⟉,Relation,whole-set-previous-bar,mkn-kvt-dff-bmk,unicode-synth
+unicode:U+27D2,element of opening upwards,⟒,Relation,member-open-rise,fxn-nms-zmr,unicode-synth
+unicode:U+27D4,upper left corner with dot,⟔,Relation,upper-left-corner-dot,zrn-xnf-zwd-whf,unicode-synth
+unicode:U+2923,north west arrow with hook,⤣,Relation,north-west-arrow-hook,xnz-zrr-tlw-bvb,unicode-synth
+unicode:U+2924,north east arrow with hook,⤤,Relation,north-east-arrow-hook,xnz-xms-tlw-bvb,unicode-synth
+unicode:U+2925,south east arrow with hook,⤥,Relation,south-east-arrow-hook,xmt-xms-tlw-bvb,unicode-synth
+unicode:U+2926,south west arrow with hook,⤦,Relation,south-west-arrow-hook,xmt-zrr-tlw-bvb,unicode-synth
+unicode:U+29D4,times with left half black,⧔,Relation,multiply-left-half-black,lwz-xnf-lbs-nsn,unicode-synth
+unicode:U+2A66,equals sign with dot below,⩦,Relation,equal-sign-dot-bottom,nkk-tsd-whf-zrb,unicode-synth
+unicode:U+2AA2,double nested greater-than,⪢,Relation,twin-nest-great,dcb-xrd-nnc,unicode-synth
+unicode:U+2AB3,precedes above equals sign,⪳,Relation,previous-top-equal-sign,dff-zcz-nkk-tsd,unicode-synth
+unicode:U+2AB4,succeeds above equals sign,⪴,Relation,next-top-equal-sign,nxw-zcz-nkk-tsd,unicode-synth
+unicode:U+2AF8,triple nested greater-than,⫸,Relation,three-nest-great,mdb-xrd-nnc,unicode-synth
+unicode:U+2B46,rightwards quadruple arrow,⭆,Relation,right_side-four-arrow,zlv-mdt-tlw,unicode-synth
+unicode:U+219A,leftwards arrow with stroke,↚,Relation,left-arrow-stroke,xnf-tlw-hhl,unicode-synth
+unicode:U+21A0,rightwards two headed arrow,↠,Relation,right_side-two-head-arrow,zlv-mdd-sdz-tlw,unicode-synth
+unicode:U+21BB,clockwise open circle arrow,↻,Relation,spin-right_side-open-arrow,zbh-zlv-nms-tlw,unicode-synth
+unicode:U+21FD,leftwards open-headed arrow,⇽,Relation,left-open-head-arrow,xnf-nms-sdz-tlw,unicode-synth
+unicode:U+2244,not asymptotically equal to,≄,Relation,deny-approach-equal,trc-hml-nkk,unicode-synth
+unicode:U+224E,geometrically equivalent to,≎,Relation,geometry-match,hrx-dlf,unicode-synth
+unicode:U+228A,subset of with not equal to,⊊,Relation,part-set-deny-equal,mkm-kvt-trc-nkk,unicode-synth
+unicode:U+2291,square image of or equal to,⊑,Relation,square-image-either-equal,nwn-mvn-xtr-nkk,unicode-synth
+unicode:U+22B3,contains as normal subgroup,⊳,Relation,contain-standard-part-group,wln-ntz-mkm-lcf,unicode-synth
+unicode:U+22EF,midline horizontal ellipsis,⋯,Relation,middle-flat-three-dot,zrw-nbd-mdb-whf,unicode-synth
+unicode:U+22FE,small contains with overbar,⋾,Relation,small-contain-top-bar,nnz-wln-zcz-bmk,unicode-synth
+unicode:U+27C5,left s-shaped bag delimiter,⟅,Relation,left-pack-bound,xnf-lbb-nrx,unicode-synth
+unicode:U+27D3,lower right corner with dot,⟓,Relation,lower-right_side-corner-dot,zld-zlv-zwd-whf,unicode-synth
+unicode:U+27F8,long leftwards double arrow,⟸,Relation,long-left-twin-arrow,nnv-xnf-dcb-tlw,unicode-synth
+unicode:U+290C,leftwards double dash arrow,⤌,Relation,left-twin-dash-arrow,xnf-dcb-vlh-tlw,unicode-synth
+unicode:U+290E,leftwards triple dash arrow,⤎,Relation,left-three-dash-arrow,xnf-mdb-vlh-tlw,unicode-synth
+unicode:U+291B,leftwards double arrow-tail,⤛,Relation,left-twin-arrow-tail,xnf-dcb-tlw-fsf,unicode-synth
+unicode:U+293A,top arc anticlockwise arrow,⤺,Relation,top-arc-spin-arrow,zcz-wbl-zbh-tlw,unicode-synth
+unicode:U+29D1,bowtie with left half black,⧑,Relation,bow-tie-left-black,bnv-bnb-xnf-nsn,unicode-synth
+unicode:U+29D5,times with right half black,⧕,Relation,multiply-right_side-half-black,lwz-zlv-lbs-nsn,unicode-synth
+unicode:U+2A86,greater-than or approximate,⪆,Relation,great-either-approximate,nnc-xtr-nrm,unicode-synth
+unicode:U+2AB5,precedes above not equal to,⪵,Relation,previous-top-deny-equal,dff-zcz-trc-nkk,unicode-synth
+unicode:U+2AB6,succeeds above not equal to,⪶,Relation,next-top-deny-equal,nxw-zcz-trc-nkk,unicode-synth
+unicode:U+2ABF,subset with plus sign below,⪿,Relation,part-set-plus-bottom,mkm-kvt-dfb-zrb,unicode-synth
+unicode:U+2AC5,subset of above equals sign,⫅,Relation,part-set-top-sign,mkm-kvt-zcz-tsd,unicode-synth
+unicode:U+2AD2,closed superset or equal to,⫒,Relation,shut-whole-set-equal,klh-mkn-kvt-nkk,unicode-synth
+unicode:U+2AE8,short up tack with underbar,⫨,Relation,short-rise-pin-bar,nfw-zmr-bsx-bmk,unicode-synth
+unicode:U+219B,rightwards arrow with stroke,↛,Relation,right_side-arrow-stroke,zlv-tlw-hhl,unicode-synth
+unicode:U+21AE,left right arrow with stroke,↮,Relation,left-right_side-arrow-stroke,xnf-zlv-tlw-hhl,unicode-synth
+unicode:U+21EA,upwards white arrow from bar,⇪,Relation,rise-white-arrow-bar,zmr-nvb-tlw-bmk,unicode-synth
+unicode:U+21FE,rightwards open-headed arrow,⇾,Relation,right_side-open-head-arrow,zlv-nms-sdz-tlw,unicode-synth
+unicode:U+21FF,left right open-headed arrow,⇿,Relation,left-right_side-open-arrow,xnf-zlv-nms-tlw,unicode-synth
+unicode:U+22F1,down right diagonal ellipsis,⋱,Relation,fall-right_side-diagonal-dot,ckd-zlv-dnr-whf,unicode-synth
+unicode:U+27C6,right s-shaped bag delimiter,⟆,Relation,right_side-pack-bound,zlv-lbb-nrx,unicode-synth
+unicode:U+27CB,mathematical rising diagonal,⟋,Relation,rise-slant-diagonal,zmr-snv-dnr,unicode-synth
+unicode:U+27F9,long rightwards double arrow,⟹,Relation,long-right_side-twin-arrow,nnv-zlv-dcb-tlw,unicode-synth
+unicode:U+27FA,long left right double arrow,⟺,Relation,left-right_side-twin-arrow,xnf-zlv-dcb-tlw,unicode-synth
+unicode:U+290D,rightwards double dash arrow,⤍,Relation,right_side-twin-dash-arrow,zlv-dcb-vlh-tlw,unicode-synth
+unicode:U+290F,rightwards triple dash arrow,⤏,Relation,right_side-three-dash-arrow,zlv-mdb-vlh-tlw,unicode-synth
+unicode:U+291C,rightwards double arrow-tail,⤜,Relation,right_side-twin-arrow-tail,zlv-dcb-tlw-fsf,unicode-synth
+unicode:U+29D2,bowtie with right half black,⧒,Relation,bow-tie-right_side-black,bnv-bnb-zlv-nsn,unicode-synth
+unicode:U+2A79,less-than with circle inside,⩹,Relation,small-circle-inside,nnz-whn-zcl,unicode-synth
+unicode:U+2AA7,greater-than closed by curve,⪧,Relation,great-shut-curve,nnc-klh-whd,unicode-synth
+unicode:U+2ACB,subset of above not equal to,⫋,Relation,part-set-top-equal,mkm-kvt-zcz-nkk,unicode-synth
+unicode:U+2AD9,element of opening downwards,⫙,Relation,member-open-fall,fxn-nms-ckd,unicode-synth
+unicode:U+2AE7,short down tack with overbar,⫧,Relation,short-fall-pin-bar,nfw-ckd-bsx-bmk,unicode-synth
+unicode:U+2AF3,parallel with tilde operator,⫳,Relation,parallel-wave,dsx-zmc,unicode-synth
+unicode:U+2B30,left arrow with small circle,⬰,Relation,left-arrow-small-circle,xnf-tlw-nnz-whn,unicode-synth
+unicode:U+21F4,right arrow with small circle,⇴,Relation,right_side-arrow-small-circle,zlv-tlw-nnz-whn,unicode-synth
+unicode:U+2269,greater-than but not equal to,≩,Relation,great-deny-equal,nnc-trc-nkk,unicode-synth
+unicode:U+2273,greater-than or equivalent to,≳,Relation,great-either-match,nnc-xtr-dlf,unicode-synth
+unicode:U+228B,superset of with not equal to,⊋,Relation,whole-set-deny-equal,mkn-kvt-trc-nkk,unicode-synth
+unicode:U+22F7,small element of with overbar,⋷,Relation,small-member-top-bar,nnz-fxn-zcz-bmk,unicode-synth
+unicode:U+27CD,mathematical falling diagonal,⟍,Relation,fall-slant-diagonal,ckd-snv-dnr,unicode-synth
+unicode:U+27F3,clockwise gapped circle arrow,⟳,Relation,spin-right_side-gap-arrow,zbh-zlv-vzc-tlw,unicode-synth
+unicode:U+27F4,right arrow with circled plus,⟴,Relation,right_side-arrow-circle-plus,zlv-tlw-whn-dfb,unicode-synth
+unicode:U+27FB,long leftwards arrow from bar,⟻,Relation,long-left-arrow-bar,nnv-xnf-tlw-bmk,unicode-synth
+unicode:U+2941,clockwise closed circle arrow,⥁,Relation,spin-right_side-shut-arrow,zbh-zlv-klh-tlw,unicode-synth
+unicode:U+2979,subset above rightwards arrow,⥹,Relation,part-set-top-arrow,mkm-kvt-zcz-tlw,unicode-synth
+unicode:U+2A6A,tilde operator with dot above,⩪,Relation,wave-dot-top,zmc-whf-zcz,unicode-synth
+unicode:U+2A7D,less-than or slanted equal to,⩽,Relation,small-either-slant-equal,nnz-xtr-snv-nkk,unicode-synth
+unicode:U+2A89,less-than and not approximate,⪉,Relation,small-both-deny-approximate,nnz-xtm-trc-nrm,unicode-synth
+unicode:U+2A95,slanted equal to or less-than,⪕,Relation,slant-equal-either-small,snv-nkk-xtr-nnz,unicode-synth
+unicode:U+2AA5,greater-than beside less-than,⪥,Relation,great-side-small,nnc-zcf-nnz,unicode-synth
+unicode:U+2AC0,superset with plus sign below,⫀,Relation,whole-set-plus-bottom,mkn-kvt-dfb-zrb,unicode-synth
+unicode:U+2AC6,superset of above equals sign,⫆,Relation,whole-set-top-sign,mkn-kvt-zcz-tsd,unicode-synth
+unicode:U+2ACD,square left open box operator,⫍,Relation,square-left-open-box,nwn-xnf-nms-dwt,unicode-synth
+unicode:U+21B7,clockwise top semicircle arrow,↷,Relation,spin-right_side-top-arrow,zbh-zlv-zcz-tlw,unicode-synth
+unicode:U+2270,neither less-than nor equal to,≰,Relation,deny-small-either-equal,trc-nnz-xtr-nkk,unicode-synth
+unicode:U+2292,square original of or equal to,⊒,Relation,square-source-either-equal,nwn-mth-xtr-nkk,unicode-synth
+unicode:U+22B4,normal subgroup of or equal to,⊴,Relation,standard-part-group-equal,ntz-mkm-lcf-nkk,unicode-synth
+unicode:U+22E8,precedes but not equivalent to,⋨,Relation,previous-deny-match,dff-trc-dlf,unicode-synth
+unicode:U+22E9,succeeds but not equivalent to,⋩,Relation,next-deny-match,nxw-trc-dlf,unicode-synth
+unicode:U+27FC,long rightwards arrow from bar,⟼,Relation,long-right_side-arrow-bar,nnv-zlv-tlw-bmk,unicode-synth
+unicode:U+27FF,long rightwards squiggle arrow,⟿,Relation,long-right_side-wave-arrow,nnv-zlv-zmc-tlw,unicode-synth
+unicode:U+2938,right-side arc clockwise arrow,⤸,Relation,right_side-side-arc-arrow,zlv-zcf-wbl-tlw,unicode-synth
+unicode:U+293B,bottom arc anticlockwise arrow,⤻,Relation,bottom-arc-spin-arrow,zrb-wbl-zbh-tlw,unicode-synth
+unicode:U+297A,leftwards arrow through subset,⥺,Relation,left-arrow-cross-set,xnf-tlw-nss-kvt,unicode-synth
+unicode:U+297B,superset above leftwards arrow,⥻,Relation,whole-set-top-arrow,mkn-kvt-zcz-tlw,unicode-synth
+unicode:U+2AB7,precedes above almost equal to,⪷,Relation,previous-top-almost-equal,dff-zcz-lwh-nkk,unicode-synth
+unicode:U+2AB8,succeeds above almost equal to,⪸,Relation,next-top-almost-equal,nxw-zcz-lwh-nkk,unicode-synth
+unicode:U+2AC7,subset of above tilde operator,⫇,Relation,part-set-top-wave,mkm-kvt-zcz-zmc,unicode-synth
+unicode:U+2ACC,superset of above not equal to,⫌,Relation,whole-set-top-equal,mkn-kvt-zcz-nkk,unicode-synth
+unicode:U+2ACE,square right open box operator,⫎,Relation,square-right_side-open-box,nwn-zlv-nms-dwt,unicode-synth
+unicode:U+21BA,anticlockwise open circle arrow,↺,Relation,spin-left-open-arrow,zbh-xnf-nms-tlw,unicode-synth
+unicode:U+22E2,not square image of or equal to,⋢,Relation,deny-square-image-equal,trc-nwn-mvn-nkk,unicode-synth
+unicode:U+22E4,square image of or not equal to,⋤,Relation,square-image-deny-equal,nwn-mvn-trc-nkk,unicode-synth
+unicode:U+22E6,less-than but not equivalent to,⋦,Relation,small-deny-match,nnz-trc-dlf,unicode-synth
+unicode:U+233F,apl functional symbol slash bar,⌿,Relation,table_grid-function-symbol-bar,txm-lnk-twd-bmk,unicode-synth
+unicode:U+27DA,left and right double turnstile,⟚,Relation,left-both-right_side-bar,xnf-xtm-zlv-bmk,unicode-synth
+unicode:U+2906,leftwards double arrow from bar,⤆,Relation,left-twin-arrow-bar,xnf-dcb-tlw-bmk,unicode-synth
+unicode:U+2921,north west and south east arrow,⤡,Relation,north-west-both-arrow,xnz-zrr-xtm-tlw,unicode-synth
+unicode:U+2922,north east and south west arrow,⤢,Relation,north-east-both-arrow,xnz-xms-xtm-tlw,unicode-synth
+unicode:U+2946,leftwards arrow with plus below,⥆,Relation,left-arrow-plus-bottom,xnf-tlw-dfb-zrb,unicode-synth
+unicode:U+2976,less-than above leftwards arrow,⥶,Relation,small-top-left-arrow,nnz-zcz-xnf-tlw,unicode-synth
+unicode:U+2A6B,tilde operator with rising dots,⩫,Relation,wave-rise-slant-dot,zmc-zmr-snv-whf,unicode-synth
+unicode:U+2A70,approximately equal or equal to,⩰,Relation,rough-equal-either,nct-nkk-xtr,unicode-synth
+unicode:U+2A78,equivalent with four dots above,⩸,Relation,match-four-dot-top,dlf-mdt-whf-zcz,unicode-synth
+unicode:U+2A7A,greater-than with circle inside,⩺,Relation,great-circle-inside,nnc-whn-zcl,unicode-synth
+unicode:U+2AC9,subset of above almost equal to,⫉,Relation,part-set-almost-equal,mkm-kvt-lwh-nkk,unicode-synth
+unicode:U+2AED,reversed double stroke not sign,⫭,Relation,reverse-twin-stroke-sign,cht-dcb-hhl-tsd,unicode-synth
+unicode:U+2AEF,vertical line with circle above,⫯,Relation,vertical-line-circle-top,dcx-zht-whn-zcz,unicode-synth
+unicode:U+2AF0,vertical line with circle below,⫰,Relation,vertical-line-circle-bottom,dcx-zht-whn-zrb,unicode-synth
+unicode:U+2AF2,parallel with horizontal stroke,⫲,Relation,parallel-flat-stroke,dsx-nbd-hhl,unicode-synth
+unicode:U+21B0,upwards arrow with tip leftwards,↰,Relation,rise-arrow-tip-left,zmr-tlw-zrf-xnf,unicode-synth
+unicode:U+21DE,upwards arrow with double stroke,⇞,Relation,rise-arrow-twin-stroke,zmr-tlw-dcb-hhl,unicode-synth
+unicode:U+2288,neither a subset of nor equal to,⊈,Relation,deny-part-set-equal,trc-mkm-kvt-nkk,unicode-synth
+unicode:U+27C8,reverse solidus preceding subset,⟈,Relation,reverse-slant-bar-set,cht-snv-bmk-kvt,unicode-synth
+unicode:U+2907,rightwards double arrow from bar,⤇,Relation,right_side-twin-arrow-bar,zlv-dcb-tlw-bmk,unicode-synth
+unicode:U+291D,leftwards arrow to black diamond,⤝,Relation,left-arrow-black-shape,xnf-tlw-nsn-vvv,unicode-synth
+unicode:U+2945,rightwards arrow with plus below,⥅,Relation,right_side-arrow-plus-bottom,zlv-tlw-dfb-zrb,unicode-synth
+unicode:U+29E3,equals sign and slanted parallel,⧣,Relation,equal-sign-both-parallel,nkk-tsd-xtm-dsx,unicode-synth
+unicode:U+2A73,equals sign above tilde operator,⩳,Relation,equal-sign-top-wave,nkk-tsd-zcz-zmc,unicode-synth
+unicode:U+2A7E,greater-than or slanted equal to,⩾,Relation,great-either-slant-equal,nnc-xtr-snv-nkk,unicode-synth
+unicode:U+2A8A,greater-than and not approximate,⪊,Relation,great-both-deny-approximate,nnc-xtm-trc-nrm,unicode-synth
+unicode:U+2A8D,less-than above similar or equal,⪍,Relation,small-top-similar-equal,nnz-zcz-ncz-nkk,unicode-synth
+unicode:U+2A96,slanted equal to or greater-than,⪖,Relation,slant-equal-either-great,snv-nkk-xtr-nnc,unicode-synth
+unicode:U+2AC8,superset of above tilde operator,⫈,Relation,whole-set-top-wave,mkn-kvt-zcz-zmc,unicode-synth
+unicode:U+2B11,leftwards arrow with tip upwards,⬑,Relation,left-arrow-tip-rise,xnf-tlw-zrf-zmr,unicode-synth
+unicode:U+21B1,upwards arrow with tip rightwards,↱,Relation,rise-arrow-tip-right_side,zmr-tlw-zrf-zlv,unicode-synth
+unicode:U+2271,neither greater-than nor equal to,≱,Relation,deny-great-either-equal,trc-nnc-xtr-nkk,unicode-synth
+unicode:U+27F2,anticlockwise gapped circle arrow,⟲,Relation,spin-left-gap-arrow,zbh-xnf-vzc-tlw,unicode-synth
+unicode:U+2911,rightwards arrow with dotted stem,⤑,Relation,right_side-arrow-dot-stem,zlv-tlw-whf-tck,unicode-synth
+unicode:U+291E,rightwards arrow to black diamond,⤞,Relation,right_side-arrow-black-shape,zlv-tlw-nsn-vvv,unicode-synth
+unicode:U+2939,left-side arc anticlockwise arrow,⤹,Relation,left-side-arc-arrow,xnf-zcf-wbl-tlw,unicode-synth
+unicode:U+2940,anticlockwise closed circle arrow,⥀,Relation,spin-left-shut-arrow,zbh-xnf-klh-tlw,unicode-synth
+unicode:U+2977,leftwards arrow through less-than,⥷,Relation,left-arrow-cross-small,xnf-tlw-nss-nnz,unicode-synth
+unicode:U+29CF,left triangle beside vertical bar,⧏,Relation,left-triangle-side-bar,xnf-wsn-zcf-bmk,unicode-synth
+unicode:U+29E5,identical to and slanted parallel,⧥,Relation,exact-equal-both-parallel,nzf-nkk-xtm-dsx,unicode-synth
+unicode:U+2A99,double-line equal to or less-than,⪙,Relation,twin-line-equal-small,dcb-zht-nkk-nnz,unicode-synth
+unicode:U+2ACA,superset of above almost equal to,⫊,Relation,whole-set-almost-equal,mkn-kvt-lwh-nkk,unicode-synth
+unicode:U+2B0F,rightwards arrow with tip upwards,⬏,Relation,right_side-arrow-tip-rise,zlv-tlw-zrf-zmr,unicode-synth
+unicode:U+2B44,rightwards arrow through superset,⭄,Relation,right_side-arrow-cross-set,zlv-tlw-nss-kvt,unicode-synth
+unicode:U+21B2,downwards arrow with tip leftwards,↲,Relation,fall-arrow-tip-left,ckd-tlw-zrf-xnf,unicode-synth
+unicode:U+21B6,anticlockwise top semicircle arrow,↶,Relation,spin-left-top-arrow,zbh-xnf-zcz-tlw,unicode-synth
+unicode:U+21CD,leftwards double arrow with stroke,⇍,Relation,left-twin-arrow-stroke,xnf-dcb-tlw-hhl,unicode-synth
+unicode:U+21DF,downwards arrow with double stroke,⇟,Relation,fall-arrow-twin-stroke,ckd-tlw-dcb-hhl,unicode-synth
+unicode:U+2253,image of or approximately equal to,≓,Relation,image-either-rough-equal,mvn-xtr-nct-nkk,unicode-synth
+unicode:U+2278,neither less-than nor greater-than,≸,Relation,deny-small-either-great,trc-nnz-xtr-nnc,unicode-synth
+unicode:U+2279,neither greater-than nor less-than,≹,Relation,deny-great-either-small,trc-nnc-xtr-nnz,unicode-synth
+unicode:U+2289,neither a superset of nor equal to,⊉,Relation,deny-whole-set-equal,trc-mkn-kvt-nkk,unicode-synth
+unicode:U+22DA,less-than equal to or greater-than,⋚,Relation,small-equal-either-great,nnz-nkk-xtr-nnc,unicode-synth
+unicode:U+22DB,greater-than equal to or less-than,⋛,Relation,great-equal-either-small,nnc-nkk-xtr-nnz,unicode-synth
+unicode:U+22E3,not square original of or equal to,⋣,Relation,deny-square-source-equal,trc-nwn-mth-nkk,unicode-synth
+unicode:U+22E5,square original of or not equal to,⋥,Relation,square-source-deny-equal,nwn-mth-trc-nkk,unicode-synth
+unicode:U+22E7,greater-than but not equivalent to,⋧,Relation,great-deny-match,nnc-trc-dlf,unicode-synth
+unicode:U+22EC,not normal subgroup of or equal to,⋬,Relation,deny-standard-part-equal,trc-ntz-mkm-nkk,unicode-synth
+unicode:U+293C,top arc clockwise arrow with minus,⤼,Relation,top-arc-spin-subtract,zcz-wbl-zbh-snr,unicode-synth
+unicode:U+294E,left barb up right barb up harpoon,⥎,Relation,left-barb-rise-arrow,xnf-kdw-zmr-tlw,unicode-synth
+unicode:U+2971,equals sign above rightwards arrow,⥱,Relation,equal-sign-top-arrow,nkk-tsd-zcz-tlw,unicode-synth
+unicode:U+29CE,right triangle above left triangle,⧎,Relation,right_side-triangle-top-left,zlv-wsn-zcz-xnf,unicode-synth
+unicode:U+29D0,vertical bar beside right triangle,⧐,Relation,vertical-bar-side-triangle,dcx-bmk-zcf-wsn,unicode-synth
+unicode:U+2A59,logical or overlapping logical and,⩙,Relation,logic-either-layer-both,hcm-xtr-tbk-xtm,unicode-synth
+unicode:U+2A7B,less-than with question mark above,⩻,Relation,small-question-mark-top,nnz-tfl-mkv-zcz,unicode-synth
+unicode:U+2AA4,greater-than overlapping less-than,⪤,Relation,great-layer-small,nnc-tbk-nnz,unicode-synth
+unicode:U+2AB9,precedes above not almost equal to,⪹,Relation,previous-deny-almost-equal,dff-trc-lwh-nkk,unicode-synth
+unicode:U+2ABA,succeeds above not almost equal to,⪺,Relation,next-deny-almost-equal,nxw-trc-lwh-nkk,unicode-synth
+unicode:U+2AE3,double vertical bar left turnstile,⫣,Relation,twin-vertical-bar-gate,dcb-dcx-bmk-bfr,unicode-synth
+unicode:U+2AE4,vertical bar double left turnstile,⫤,Relation,vertical-bar-twin-gate,dcx-bmk-dcb-bfr,unicode-synth
+unicode:U+2B10,leftwards arrow with tip downwards,⬐,Relation,left-arrow-tip-fall,xnf-tlw-zrf-ckd,unicode-synth
+unicode:U+21B3,downwards arrow with tip rightwards,↳,Relation,fall-arrow-tip-right_side,ckd-tlw-zrf-zlv,unicode-synth
+unicode:U+21BC,leftwards harpoon with barb upwards,↼,Relation,left-barb-arrow-rise,xnf-kdw-tlw-zmr,unicode-synth
+unicode:U+21BF,upwards harpoon with barb leftwards,↿,Relation,rise-barb-arrow-left,zmr-kdw-tlw-xnf,unicode-synth
+unicode:U+21CE,left right double arrow with stroke,⇎,Relation,left-right_side-twin-stroke,xnf-zlv-dcb-hhl,unicode-synth
+unicode:U+21CF,rightwards double arrow with stroke,⇏,Relation,right_side-twin-arrow-stroke,zlv-dcb-tlw-hhl,unicode-synth
+unicode:U+2274,neither less-than nor equivalent to,≴,Relation,deny-small-either-match,trc-nnz-xtr-dlf,unicode-synth
+unicode:U+22AA,triple vertical bar right turnstile,⊪,Relation,three-vertical-bar-gate,mdb-dcx-bmk-bfr,unicode-synth
+unicode:U+22EB,does not contain as normal subgroup,⋫,Relation,deny-contain-standard-group,trc-wln-ntz-lcf,unicode-synth
+unicode:U+27CA,vertical bar with horizontal stroke,⟊,Relation,vertical-bar-flat-stroke,dcx-bmk-nbd-hhl,unicode-synth
+unicode:U+2951,up barb left down barb left harpoon,⥑,Relation,rise-barb-left-arrow,zmr-kdw-xnf-tlw,unicode-synth
+unicode:U+2978,greater-than above rightwards arrow,⥸,Relation,great-top-right_side-arrow,nnc-zcz-zlv-tlw,unicode-synth
+unicode:U+2A8E,greater-than above similar or equal,⪎,Relation,great-top-similar-equal,nnc-zcz-ncz-nkk,unicode-synth
+unicode:U+2AE2,vertical bar triple right turnstile,⫢,Relation,vertical-bar-three-gate,dcx-bmk-mdb-bfr,unicode-synth
+unicode:U+2AE9,short up tack above short down tack,⫩,Relation,short-rise-pin-fall,nfw-zmr-bsx-ckd,unicode-synth
+unicode:U+2B0E,rightwards arrow with tip downwards,⬎,Relation,right_side-arrow-tip-fall,zlv-tlw-zrf-ckd,unicode-synth
+unicode:U+21BE,upwards harpoon with barb rightwards,↾,Relation,rise-barb-arrow-right_side,zmr-kdw-tlw-zlv,unicode-synth
+unicode:U+21C0,rightwards harpoon with barb upwards,⇀,Relation,right_side-barb-arrow-rise,zlv-kdw-tlw-zmr,unicode-synth
+unicode:U+21F7,leftwards arrow with vertical stroke,⇷,Relation,left-arrow-vertical-stroke,xnf-tlw-dcx-hhl,unicode-synth
+unicode:U+22FA,contains with long horizontal stroke,⋺,Relation,contain-long-flat-stroke,wln-nnv-nbd-hhl,unicode-synth
+unicode:U+27FD,long leftwards double arrow from bar,⟽,Relation,long-left-twin-bar,nnv-xnf-dcb-bmk,unicode-synth
+unicode:U+2905,rightwards two-headed arrow from bar,⤅,Relation,right_side-two-head-bar,zlv-mdd-sdz-bmk,unicode-synth
+unicode:U+2909,upwards arrow with horizontal stroke,⤉,Relation,rise-arrow-flat-stroke,zmr-tlw-nbd-hhl,unicode-synth
+unicode:U+294A,left barb up right barb down harpoon,⥊,Relation,left-barb-fall-arrow,xnf-kdw-ckd-tlw,unicode-synth
+unicode:U+294B,left barb down right barb up harpoon,⥋,Relation,left-fall-rise-arrow,xnf-ckd-zmr-tlw,unicode-synth
+unicode:U+294C,up barb right down barb left harpoon,⥌,Relation,rise-barb-right_side-arrow,zmr-kdw-zlv-tlw,unicode-synth
+unicode:U+294D,up barb left down barb right harpoon,⥍,Relation,rise-left-right_side-arrow,zmr-xnf-zlv-tlw,unicode-synth
+unicode:U+2970,right double arrow with rounded head,⥰,Relation,right_side-twin-arrow-head,zlv-dcb-tlw-sdz,unicode-synth
+unicode:U+2973,leftwards arrow above tilde operator,⥳,Relation,left-arrow-top-wave,xnf-tlw-zcz-zmc,unicode-synth
+unicode:U+2A9A,double-line equal to or greater-than,⪚,Relation,twin-line-equal-great,dcb-zht-nkk-nnc,unicode-synth
+unicode:U+2AC3,subset of or equal to with dot above,⫃,Relation,part-set-either-top,mkm-kvt-xtr-zcz,unicode-synth
+unicode:U+21BD,leftwards harpoon with barb downwards,↽,Relation,left-barb-arrow-fall,xnf-kdw-tlw-ckd,unicode-synth
+unicode:U+21C3,downwards harpoon with barb leftwards,⇃,Relation,fall-barb-arrow-left,ckd-kdw-tlw-xnf,unicode-synth
+unicode:U+21C4,rightwards arrow over leftwards arrow,⇄,Relation,right_side-arrow-upper-left,zlv-tlw-zrn-xnf,unicode-synth
+unicode:U+21C6,leftwards arrow over rightwards arrow,⇆,Relation,left-arrow-upper-right_side,xnf-tlw-zrn-zlv,unicode-synth
+unicode:U+21F8,rightwards arrow with vertical stroke,⇸,Relation,right_side-arrow-vertical-stroke,zlv-tlw-dcx-hhl,unicode-synth
+unicode:U+21F9,left right arrow with vertical stroke,⇹,Relation,left-right_side-vertical-stroke,xnf-zlv-dcx-hhl,unicode-synth
+unicode:U+27FE,long rightwards double arrow from bar,⟾,Relation,long-right_side-twin-bar,nnv-zlv-dcb-bmk,unicode-synth
+unicode:U+2916,rightwards two-headed arrow with tail,⤖,Relation,right_side-two-head-tail,zlv-mdd-sdz-fsf,unicode-synth
+unicode:U+2927,north west arrow and north east arrow,⤧,Relation,north-west-arrow-east,xnz-zrr-tlw-xms,unicode-synth
+unicode:U+2928,north east arrow and south east arrow,⤨,Relation,north-east-arrow-south,xnz-xms-tlw-xmt,unicode-synth
+unicode:U+2929,south east arrow and south west arrow,⤩,Relation,south-east-arrow-west,xmt-xms-tlw-zrr,unicode-synth
+unicode:U+292A,south west arrow and north west arrow,⤪,Relation,south-west-arrow-north,xmt-zrr-tlw-xnz,unicode-synth
+unicode:U+293D,top arc anticlockwise arrow with plus,⤽,Relation,top-arc-spin-plus,zcz-wbl-zbh-dfb,unicode-synth
+unicode:U+2948,left right arrow through small circle,⥈,Relation,left-right_side-arrow-circle,xnf-zlv-tlw-whn,unicode-synth
+unicode:U+294F,up barb right down barb right harpoon,⥏,Relation,rise-barb-fall-arrow,zmr-kdw-ckd-tlw,unicode-synth
+unicode:U+2952,leftwards harpoon with barb up to bar,⥒,Relation,left-barb-arrow-bar,xnf-kdw-tlw-bmk,unicode-synth
+unicode:U+2958,upwards harpoon with barb left to bar,⥘,Relation,rise-barb-arrow-bar,zmr-kdw-tlw-bmk,unicode-synth
+unicode:U+2972,tilde operator above rightwards arrow,⥲,Relation,wave-top-right_side-arrow,zmc-zcz-zlv-tlw,unicode-synth
+unicode:U+2974,rightwards arrow above tilde operator,⥴,Relation,right_side-arrow-top-wave,zlv-tlw-zcz-zmc,unicode-synth
+unicode:U+2A7C,greater-than with question mark above,⩼,Relation,great-question-mark-top,nnc-tfl-mkv-zcz,unicode-synth
+unicode:U+2AA3,double nested less-than with underbar,⪣,Relation,twin-nest-small-bar,dcb-xrd-nnz-bmk,unicode-synth
+unicode:U+2AC1,subset with multiplication sign below,⫁,Relation,part-set-multiply-bottom,mkm-kvt-lwz-zrb,unicode-synth
+unicode:U+21C1,rightwards harpoon with barb downwards,⇁,Relation,right_side-barb-arrow-fall,zlv-kdw-tlw-ckd,unicode-synth
+unicode:U+21C2,downwards harpoon with barb rightwards,⇂,Relation,fall-barb-arrow-right_side,ckd-kdw-tlw-zlv,unicode-synth
+unicode:U+2252,approximately equal to or the image of,≒,Relation,rough-equal-either-image,nct-nkk-xtr-mvn,unicode-synth
+unicode:U+2275,neither greater-than nor equivalent to,≵,Relation,deny-great-either-match,trc-nnc-xtr-dlf,unicode-synth
+unicode:U+22F2,element of with long horizontal stroke,⋲,Relation,member-long-flat-stroke,fxn-nnv-nbd-hhl,unicode-synth
+unicode:U+2908,downwards arrow with horizontal stroke,⤈,Relation,fall-arrow-flat-stroke,ckd-tlw-nbd-hhl,unicode-synth
+unicode:U+2950,left barb down right barb down harpoon,⥐,Relation,left-barb-right_side-arrow,xnf-kdw-zlv-tlw,unicode-synth
+unicode:U+2953,rightwards harpoon with barb up to bar,⥓,Relation,right_side-barb-arrow-bar,zlv-kdw-tlw-bmk,unicode-synth
+unicode:U+2954,upwards harpoon with barb right to bar,⥔,Relation,rise-barb-right_side-bar,zmr-kdw-zlv-bmk,unicode-synth
+unicode:U+2975,rightwards arrow above almost equal to,⥵,Relation,right_side-arrow-top-equal,zlv-tlw-zcz-nkk,unicode-synth
+unicode:U+2A6F,almost equal to with circumflex accent,⩯,Relation,almost-equal-peak-accent,lwh-nkk-lbt-tlz,unicode-synth
+unicode:U+2A87,less-than and single-line not equal to,⪇,Relation,small-both-single-equal,nnz-xtm-dzf-nkk,unicode-synth
+unicode:U+2AAF,precedes above single-line equals sign,⪯,Relation,previous-top-single-sign,dff-zcz-dzf-tsd,unicode-synth
+unicode:U+2AB0,succeeds above single-line equals sign,⪰,Relation,next-top-single-sign,nxw-zcz-dzf-tsd,unicode-synth
+unicode:U+2AC4,superset of or equal to with dot above,⫄,Relation,whole-set-either-top,mkn-kvt-xtr-zcz,unicode-synth
+unicode:U+22B5,contains as normal subgroup or equal to,⊵,Relation,contain-standard-part-equal,wln-ntz-mkm-nkk,unicode-synth
+unicode:U+237C,right angle with downwards zigzag arrow,⍼,Relation,right_side-angle-fall-arrow,zlv-wkx-ckd-tlw,unicode-synth
+unicode:U+2910,rightwards two-headed triple dash arrow,⤐,Relation,right_side-two-dash-arrow,zlv-mdd-vlh-tlw,unicode-synth
+unicode:U+2956,leftwards harpoon with barb down to bar,⥖,Relation,left-barb-fall-bar,xnf-kdw-ckd-bmk,unicode-synth
+unicode:U+2959,downwards harpoon with barb left to bar,⥙,Relation,fall-barb-arrow-bar,ckd-kdw-tlw-bmk,unicode-synth
+unicode:U+295A,leftwards harpoon with barb up from bar,⥚,Relation,left-barb-rise-bar,xnf-kdw-zmr-bmk,unicode-synth
+unicode:U+2960,upwards harpoon with barb left from bar,⥠,Relation,rise-barb-left-bar,zmr-kdw-xnf-bmk,unicode-synth
+unicode:U+2AB1,precedes above single-line not equal to,⪱,Relation,previous-top-single-equal,dff-zcz-dzf-nkk,unicode-synth
+unicode:U+2AB2,succeeds above single-line not equal to,⪲,Relation,next-top-single-equal,nxw-zcz-dzf-nkk,unicode-synth
+unicode:U+2AC2,superset with multiplication sign below,⫂,Relation,whole-set-multiply-bottom,mkn-kvt-lwz-zrb,unicode-synth
+unicode:U+2955,downwards harpoon with barb right to bar,⥕,Relation,fall-barb-right_side-bar,ckd-kdw-zlv-bmk,unicode-synth
+unicode:U+2957,rightwards harpoon with barb down to bar,⥗,Relation,right_side-barb-fall-bar,zlv-kdw-ckd-bmk,unicode-synth
+unicode:U+295B,rightwards harpoon with barb up from bar,⥛,Relation,right_side-barb-rise-bar,zlv-kdw-zmr-bmk,unicode-synth
+unicode:U+295C,upwards harpoon with barb right from bar,⥜,Relation,rise-arrow-right_side-bar,zmr-tlw-zlv-bmk,unicode-synth
+unicode:U+21CB,leftwards harpoon over rightwards harpoon,⇋,Relation,left-barb-arrow-right_side,xnf-kdw-tlw-zlv,unicode-synth
+unicode:U+21CC,rightwards harpoon over leftwards harpoon,⇌,Relation,right_side-barb-arrow-left,zlv-kdw-tlw-xnf,unicode-synth
+unicode:U+291F,leftwards arrow from bar to black diamond,⤟,Relation,left-arrow-bar-shape,xnf-tlw-bmk-vvv,unicode-synth
+unicode:U+292B,rising diagonal crossing falling diagonal,⤫,Relation,rise-slant-diagonal-fall,zmr-snv-dnr-ckd,unicode-synth
+unicode:U+292C,falling diagonal crossing rising diagonal,⤬,Relation,fall-slant-diagonal-rise,ckd-snv-dnr-zmr,unicode-synth
+unicode:U+2930,rising diagonal crossing south east arrow,⤰,Relation,rise-slant-diagonal-arrow,zmr-snv-dnr-tlw,unicode-synth
+unicode:U+295E,leftwards harpoon with barb down from bar,⥞,Relation,left-arrow-fall-bar,xnf-tlw-ckd-bmk,unicode-synth
+unicode:U+2961,downwards harpoon with barb left from bar,⥡,Relation,fall-barb-left-bar,ckd-kdw-xnf-bmk,unicode-synth
+unicode:U+2A88,greater-than and single-line not equal to,⪈,Relation,great-both-single-equal,nnc-xtm-dzf-nkk,unicode-synth
+unicode:U+2A9B,double-line slanted equal to or less-than,⪛,Relation,twin-line-slant-small,dcb-zht-snv-nnz,unicode-synth
+unicode:U+2A9F,similar above less-than above equals sign,⪟,Relation,similar-top-small-sign,ncz-zcz-nnz-tsd,unicode-synth
+unicode:U+2AE5,double vertical bar double left turnstile,⫥,Relation,twin-vertical-left-gate,dcb-dcx-xnf-bfr,unicode-synth
+unicode:U+2AF9,double-line slanted less-than or equal to,⫹,Relation,twin-line-slant-equal,dcb-zht-snv-nkk,unicode-synth
+unicode:U+21C5,upwards arrow leftwards of downwards arrow,⇅,Relation,rise-arrow-left-fall,zmr-tlw-xnf-ckd,unicode-synth
+unicode:U+21F5,downwards arrow leftwards of upwards arrow,⇵,Relation,fall-arrow-left-rise,ckd-tlw-xnf-zmr,unicode-synth
+unicode:U+22AB,double vertical bar double right turnstile,⊫,Relation,twin-vertical-right_side-gate,dcb-dcx-zlv-bfr,unicode-synth
+unicode:U+2920,rightwards arrow from bar to black diamond,⤠,Relation,right_side-arrow-bar-shape,zlv-tlw-bmk-vvv,unicode-synth
+unicode:U+292D,south east arrow crossing north east arrow,⤭,Relation,south-east-arrow-north,xmt-xms-tlw-xnz,unicode-synth
+unicode:U+292E,north east arrow crossing south east arrow,⤮,Relation,north-east-cross-south,xnz-xms-nss-xmt,unicode-synth
+unicode:U+292F,falling diagonal crossing north east arrow,⤯,Relation,fall-slant-diagonal-arrow,ckd-snv-dnr-tlw,unicode-synth
+unicode:U+2931,north east arrow crossing north west arrow,⤱,Relation,north-east-arrow-west,xnz-xms-tlw-zrr,unicode-synth
+unicode:U+2932,north west arrow crossing north east arrow,⤲,Relation,north-west-cross-east,xnz-zrr-nss-xms,unicode-synth
+unicode:U+2949,upwards two-headed arrow from small circle,⥉,Relation,rise-two-head-circle,zmr-mdd-sdz-whn,unicode-synth
+unicode:U+295D,downwards harpoon with barb right from bar,⥝,Relation,fall-arrow-right_side-bar,ckd-tlw-zlv-bmk,unicode-synth
+unicode:U+295F,rightwards harpoon with barb down from bar,⥟,Relation,right_side-arrow-fall-bar,zlv-tlw-ckd-bmk,unicode-synth
+unicode:U+2A8F,less-than above similar above greater-than,⪏,Relation,small-top-similar-great,nnz-zcz-ncz-nnc,unicode-synth
+unicode:U+2A90,greater-than above similar above less-than,⪐,Relation,great-top-similar-small,nnc-zcz-ncz-nnz,unicode-synth
+unicode:U+21FA,leftwards arrow with double vertical stroke,⇺,Relation,left-arrow-twin-stroke,xnf-tlw-dcb-hhl,unicode-synth
+unicode:U+2902,leftwards double arrow with vertical stroke,⤂,Relation,left-twin-vertical-stroke,xnf-dcb-dcx-hhl,unicode-synth
+unicode:U+21FB,rightwards arrow with double vertical stroke,⇻,Relation,right_side-arrow-twin-stroke,zlv-tlw-dcb-hhl,unicode-synth
+unicode:U+21FC,left right arrow with double vertical stroke,⇼,Relation,left-right_side-stroke-sign,xnf-zlv-hhl-tsd,unicode-synth
+unicode:U+22ED,does not contain as normal subgroup or equal,⋭,Relation,deny-contain-standard-equal,trc-wln-ntz-nkk,unicode-synth
+unicode:U+2903,rightwards double arrow with vertical stroke,⤃,Relation,right_side-twin-vertical-stroke,zlv-dcb-dcx-hhl,unicode-synth
+unicode:U+2904,left right double arrow with vertical stroke,⤄,Relation,left-vertical-stroke-sign,xnf-dcx-hhl-tsd,unicode-synth
+unicode:U+2942,rightwards arrow above short leftwards arrow,⥂,Relation,right_side-arrow-top-left,zlv-tlw-zcz-xnf,unicode-synth
+unicode:U+2943,leftwards arrow above short rightwards arrow,⥃,Relation,left-arrow-top-right_side,xnf-tlw-zcz-zlv,unicode-synth
+unicode:U+2944,short rightwards arrow above leftwards arrow,⥄,Relation,short-right_side-arrow-left,nfw-zlv-tlw-xnf,unicode-synth
+unicode:U+2A81,less-than or slanted equal to with dot above,⪁,Relation,small-either-slant-top,nnz-xtr-snv-zcz,unicode-synth
+unicode:U+2A9C,double-line slanted equal to or greater-than,⪜,Relation,twin-line-slant-great,dcb-zht-snv-nnc,unicode-synth
+unicode:U+2AA0,similar above greater-than above equals sign,⪠,Relation,similar-top-great-sign,ncz-zcz-nnc-tsd,unicode-synth
+unicode:U+2AFA,double-line slanted greater-than or equal to,⫺,Relation,twin-line-either-equal,dcb-zht-xtr-nkk,unicode-synth
+unicode:U+2A7F,less-than or slanted equal to with dot inside,⩿,Relation,small-either-slant-inside,nnz-xtr-snv-zcl,unicode-synth
+unicode:U+2A97,slanted equal to or less-than with dot inside,⪗,Relation,slant-equal-either-inside,snv-nkk-xtr-zcl,unicode-synth
+unicode:U+2AA8,less-than closed by curve above slanted equal,⪨,Relation,small-shut-curve-equal,nnz-klh-whd-nkk,unicode-synth
+unicode:U+2AE6,long dash from left member of double vertical,⫦,Relation,long-dash-left-vertical,nnv-vlh-xnf-dcx,unicode-synth
+unicode:U+2B47,reverse tilde operator above rightwards arrow,⭇,Relation,reverse-wave-top-arrow,cht-zmc-zcz-tlw,unicode-synth
+unicode:U+2B4C,rightwards arrow above reverse tilde operator,⭌,Relation,right_side-arrow-reverse-wave,zlv-tlw-cht-zmc,unicode-synth
+unicode:U+296A,leftwards harpoon with barb up above long dash,⥪,Relation,left-barb-arrow-dash,xnf-kdw-tlw-vlh,unicode-synth
+unicode:U+23B0,upper left or lower right curly bracket section,⎰,Relation,upper-left-either-section,zrn-xnf-xtr-lrf,unicode-synth
+unicode:U+23B1,upper right or lower left curly bracket section,⎱,Relation,upper-right_side-either-section,zrn-zlv-xtr-lrf,unicode-synth
+unicode:U+2914,rightwards arrow with tail with vertical stroke,⤔,Relation,right_side-arrow-tail-stroke,zlv-tlw-fsf-hhl,unicode-synth
+unicode:U+296C,rightwards harpoon with barb up above long dash,⥬,Relation,right_side-barb-arrow-dash,zlv-kdw-tlw-vlh,unicode-synth
+unicode:U+2A82,greater-than or slanted equal to with dot above,⪂,Relation,great-either-slant-top,nnc-xtr-snv-zcz,unicode-synth
+unicode:U+2900,rightwards two-headed arrow with vertical stroke,⤀,Relation,right_side-two-head-stroke,zlv-mdd-sdz-hhl,unicode-synth
+unicode:U+296B,leftwards harpoon with barb down below long dash,⥫,Relation,left-barb-long-dash,xnf-kdw-nnv-vlh,unicode-synth
+unicode:U+2A80,greater-than or slanted equal to with dot inside,⪀,Relation,great-either-slant-inside,nnc-xtr-snv-zcl,unicode-synth
+unicode:U+2A98,slanted equal to or greater-than with dot inside,⪘,Relation,slant-equal-dot-inside,snv-nkk-whf-zcl,unicode-synth
+unicode:U+2AA9,greater-than closed by curve above slanted equal,⪩,Relation,great-shut-curve-equal,nnc-klh-whd-nkk,unicode-synth
+unicode:U+296D,rightwards harpoon with barb down below long dash,⥭,Relation,right_side-barb-long-dash,zlv-kdw-nnv-vlh,unicode-synth
+unicode:U+29E4,equals sign and slanted parallel with tilde above,⧤,Relation,equal-sign-both-top,nkk-tsd-xtm-zcz,unicode-synth
+unicode:U+2A68,triple horizontal bar with double vertical stroke,⩨,Relation,three-flat-bar-stroke,mdb-nbd-bmk-hhl,unicode-synth
+unicode:U+2A69,triple horizontal bar with triple vertical stroke,⩩,Relation,three-flat-vertical-stroke,mdb-nbd-dcx-hhl,unicode-synth
+unicode:U+22AF,negated double vertical bar double right turnstile,⊯,Relation,deny-twin-vertical-gate,trc-dcb-dcx-bfr,unicode-synth
+unicode:U+2A77,equals sign with two dots above and two dots below,⩷,Relation,equal-sign-two-bottom,nkk-tsd-mdd-zrb,unicode-synth
+unicode:U+2A83,less-than or slanted equal to with dot above right,⪃,Relation,small-either-slant-right_side,nnz-xtr-snv-zlv,unicode-synth
+unicode:U+2A84,greater-than or slanted equal to with dot above left,⪄,Relation,great-either-slant-left,nnc-xtr-snv-xnf,unicode-synth
+unicode:U+2A8B,less-than above double-line equal above greater-than,⪋,Relation,small-top-twin-great,nnz-zcz-dcb-nnc,unicode-synth
+unicode:U+2A8C,greater-than above double-line equal above less-than,⪌,Relation,great-top-twin-small,nnc-zcz-dcb-nnz,unicode-synth
+unicode:U+2A91,less-than above greater-than above double-line equal,⪑,Relation,small-top-great-equal,nnz-zcz-nnc-nkk,unicode-synth
+unicode:U+2A92,greater-than above less-than above double-line equal,⪒,Relation,great-top-small-equal,nnc-zcz-nnz-nkk,unicode-synth
+unicode:U+22FB,contains with vertical bar at end of horizontal stroke,⋻,Relation,contain-vertical-bar-stroke,wln-dcx-bmk-hhl,unicode-synth
+unicode:U+2915,rightwards arrow with tail with double vertical stroke,⤕,Relation,right_side-tail-vertical-stroke,zlv-fsf-dcx-hhl,unicode-synth
+unicode:U+2901,rightwards two-headed arrow with double vertical stroke,⤁,Relation,right_side-two-vertical-stroke,zlv-mdd-dcx-hhl,unicode-synth
+unicode:U+22F3,element of with vertical bar at end of horizontal stroke,⋳,Relation,member-vertical-bar-stroke,fxn-dcx-bmk-hhl,unicode-synth
+unicode:U+2917,rightwards two-headed arrow with tail with vertical stroke,⤗,Relation,right_side-head-vertical-stroke,zlv-sdz-dcx-hhl,unicode-synth
+unicode:U+22FC,small contains with vertical bar at end of horizontal stroke,⋼,Relation,small-contain-vertical-stroke,nnz-wln-dcx-hhl,unicode-synth
+unicode:U+2918,rightwards two-headed arrow with tail with double vertical stroke,⤘,Relation,two-head-vertical-stroke,mdd-sdz-dcx-hhl,unicode-synth
+unicode:U+2609,sun,☉,Normal,sun-symbol,xwx-twd,unicode-synth
+unicode:U+007E,tilde,~,Normal,wave-symbol,zmc-twd,unicode-synth
+unicode:U+2302,house,⌂,Normal,house-symbol,dwv-twd,unicode-synth
+unicode:U+2641,earth,♁,Normal,earth-symbol,xcc-twd,unicode-synth
+unicode:U+2644,saturn,♄,Normal,ring-planet,vzf-cmb,unicode-synth
+unicode:U+26B2,neuter,⚲,Normal,neutral-symbol,dsd-twd,unicode-synth
+unicode:U+263F,mercury,☿,Normal,mercury-symbol,scw-twd,unicode-synth
+unicode:U+2643,jupiter,♃,Normal,giant-planet,nzc-cmb,unicode-synth
+unicode:U+002A,asterisk,*,Normal,star-symbol,xcr-twd,unicode-synth
+unicode:U+005F,low line,_,Normal,low-line,nhc-zht,unicode-synth
+unicode:U+00A5,yen sign,¥,Normal,silver-coin-sign,fmn-cbn-tsd,unicode-synth
+unicode:U+0026,ampersand,&,Normal,join-sign,wkl-tsd,unicode-synth
+unicode:U+00A2,cent sign,¢,Normal,coin-sign,cbn-tsd,unicode-synth
+unicode:U+223F,sine wave,∿,Normal,wave-sign,zmc-tsd,unicode-synth
+unicode:U+2642,male sign,♂,Normal,man-sign,fzz-tsd,unicode-synth
+unicode:U+00A3,pound sign,£,Normal,pound-sign,ltz-tsd,unicode-synth
+unicode:U+00A6,broken bar,¦,Normal,break-bar,zmh-bmk,unicode-synth
+unicode:U+00B5,micro sign,µ,Normal,million-fraction-sign,lbv-srh-tsd,unicode-synth
+unicode:U+2713,check mark,✓,Normal,check-mark,kvc-mkv,unicode-synth
+unicode:U+0023,number sign,#,Normal,number-sign,vvl-tsd,unicode-synth
+unicode:U+0024,dollar sign,$,Normal,money-sign,cml-tsd,unicode-synth
+unicode:U+00B0,degree sign,°,Normal,degree-sign,mkc-tsd,unicode-synth
+unicode:U+2640,female sign,♀,Normal,woman-sign,fzr-tsd,unicode-synth
+unicode:U+299F,acute angle,⦟,Normal,sharp-accent-angle,nfc-tlz-wkx,unicode-synth
+unicode:U+0025,percent sign,%,Normal,hundred-ratio-sign,lbc-ldc-tsd,unicode-synth
+unicode:U+002D,hyphen-minus,-,Normal,dash-subtract,vlh-snr,unicode-synth
+unicode:U+00A7,section sign,§,Normal,section-sign,lrf-tsd,unicode-synth
+unicode:U+00B4,acute accent,´,Normal,sharp-accent,nfc-tlz,unicode-synth
+unicode:U+00B6,pilcrow sign,¶,Normal,page-mark-sign,tcw-mkv-tsd,unicode-synth
+unicode:U+2033,double prime,″,Normal,twin-prime,dcb-dfv,unicode-synth
+unicode:U+2034,triple prime,‴,Normal,three-prime,mdb-dfv,unicode-synth
+unicode:U+25A0,black square,■,Normal,black-square,nsn-nwn,unicode-synth
+unicode:U+25A1,white square,□,Normal,white-square,nvb-nwn,unicode-synth
+unicode:U+25CF,black circle,●,Normal,black-circle,nsn-whn,unicode-synth
+unicode:U+25EF,large circle,◯,Normal,large-circle,nhx-whn,unicode-synth
+unicode:U+29A2,turned angle,⦢,Normal,turn-angle,wkc-wkx,unicode-synth
+unicode:U+0040,commercial at,@,Normal,trade-symbol,msc-twd,unicode-synth
+unicode:U+00A4,currency sign,¤,Normal,money-sign-symbol,cml-tsd-twd,unicode-synth
+unicode:U+2300,diameter sign,⌀,Normal,diameter-sign,vlv-tsd,unicode-synth
+unicode:U+25C6,black diamond,◆,Normal,black-prism-shape,nsn-wsl-vvv,unicode-synth
+unicode:U+25C7,white diamond,◇,Normal,white-prism-shape,nvb-wsl-vvv,unicode-synth
+unicode:U+29CC,s in triangle,⧌,Normal,triangle-symbol,wsn-twd,unicode-synth
+unicode:U+2B21,white hexagon,⬡,Normal,white-six-shape,nvb-mdh-vvv,unicode-synth
+unicode:U+2B22,black hexagon,⬢,Normal,black-six-shape,nsn-mdh-vvv,unicode-synth
+unicode:U+2035,reversed prime,‵,Normal,reverse-prime,cht-dfv,unicode-synth
+unicode:U+203B,reference mark,※,Normal,reference-mark,ksn-mkv,unicode-synth
+unicode:U+22BF,right triangle,⊿,Normal,right_side-triangle,zlv-wsn,unicode-synth
+unicode:U+2311,square lozenge,⌑,Normal,square-slant,nwn-snv,unicode-synth
+unicode:U+29A3,reversed angle,⦣,Normal,reverse-angle,cht-wkx,unicode-synth
+unicode:U+29BF,circled bullet,⦿,Normal,circle-bullet,whn-tmd,unicode-synth
+unicode:U+2B1F,black pentagon,⬟,Normal,black-five-shape,nsn-mdk-vvv,unicode-synth
+unicode:U+2B20,white pentagon,⬠,Normal,white-five-shape,nvb-mdk-vvv,unicode-synth
+unicode:U+2057,quadruple prime,⁗,Normal,four-prime,mdt-dfv,unicode-synth
+unicode:U+2319,turned not sign,⌙,Normal,turn-deny-sign,wkc-trc-tsd,unicode-synth
+unicode:U+23DC,top parenthesis,⏜,Normal,top-curve-brace,zcz-whd-bfs,unicode-synth
+unicode:U+25AD,white rectangle,▭,Normal,white-rectangle,nvb-wsr,unicode-synth
+unicode:U+266D,music flat sign,♭,Normal,music-flat-sign,tzb-nbd-tsd,unicode-synth
+unicode:U+2981,z notation spot,⦁,Normal,dot-symbol,whf-twd,unicode-synth
+unicode:U+214B,turned ampersand,⅋,Normal,turn-join-sign,wkc-wkl-tsd,unicode-synth
+unicode:U+266F,music sharp sign,♯,Normal,music-sharp-sign,tzb-nfc-tsd,unicode-synth
+unicode:U+005E,circumflex accent,^,Normal,peak-accent,lbt-tlz,unicode-synth
+unicode:U+1F78C,black tiny square,🞌,Normal,black-tiny-square,nsn-nwv-nwn,unicode-synth
+unicode:U+2310,reversed not sign,⌐,Normal,reverse-deny-sign,cht-trc-tsd,unicode-synth
+unicode:U+23DE,top curly bracket,⏞,Normal,top-curl-brace,zcz-wsk-bfs,unicode-synth
+unicode:U+29DD,tie over infinity,⧝,Normal,tie-upper-infinite,bnb-zrn-lbf,unicode-synth
+unicode:U+2B50,white medium star,⭐,Normal,white-middle-star,nvb-zrw-xcr,unicode-synth
+unicode:U+1F797,black tiny diamond,🞗,Normal,black-tiny-prism-shape,nsn-nwv-wsl-vvv,unicode-synth
+unicode:U+1F79D,black tiny lozenge,🞝,Normal,black-tiny-slant-square,nsn-nwv-snv-nwn,unicode-synth
+unicode:U+23B4,top square bracket,⎴,Normal,top-square-brace,zcz-nwn-bfs,unicode-synth
+unicode:U+23DD,bottom parenthesis,⏝,Normal,bottom-curve-brace,zrb-whd-bfs,unicode-synth
+unicode:U+25AA,black small square,▪,Normal,black-small-square,nsn-nnz-nwn,unicode-synth
+unicode:U+25AB,white small square,▫,Normal,white-small-square,nvb-nnz-nwn,unicode-synth
+unicode:U+266E,music natural sign,♮,Normal,music-pure-sign,tzb-ntf-tsd,unicode-synth
+unicode:U+272A,circled white star,✪,Normal,circle-white-star,whn-nvb-xcr,unicode-synth
+unicode:U+29B0,reversed empty set,⦰,Normal,reverse-empty-set,cht-nzs-kvt,unicode-synth
+unicode:U+2B1B,black large square,⬛,Normal,black-large-square,nsn-nhx-nwn,unicode-synth
+unicode:U+2B24,black large circle,⬤,Normal,black-large-circle,nsn-nhx-whn,unicode-synth
+unicode:U+2026,horizontal ellipsis,…,Normal,flat-three-dot,nbd-mdb-whf,unicode-synth
+unicode:U+26AA,medium white circle,⚪,Normal,middle-white-circle,zrw-nvb-whn,unicode-synth
+unicode:U+26AB,medium black circle,⚫,Normal,middle-black-circle,zrw-nsn-whn,unicode-synth
+unicode:U+299E,angle with s inside,⦞,Normal,angle-inside,wkx-zcl,unicode-synth
+unicode:U+29A4,angle with underbar,⦤,Normal,angle-bottom-bar,wkx-zrb-bmk,unicode-synth
+unicode:U+22BE,right angle with arc,⊾,Normal,right_side-angle-arc,zlv-wkx-wbl,unicode-synth
+unicode:U+23DF,bottom curly bracket,⏟,Normal,bottom-curl-brace,zrb-wsk-bfs,unicode-synth
+unicode:U+29BE,circled white bullet,⦾,Normal,circle-white-bullet,whn-nvb-tmd,unicode-synth
+unicode:U+2AE1,perpendicular with s,⫡,Normal,perpendicular-symbol,dfm-twd,unicode-synth
+unicode:U+2036,reversed double prime,‶,Normal,reverse-twin-prime,cht-dcb-dfv,unicode-synth
+unicode:U+2037,reversed triple prime,‷,Normal,reverse-three-prime,cht-mdb-dfv,unicode-synth
+unicode:U+2052,commercial minus sign,⁒,Normal,trade-subtract-sign,msc-snr-tsd,unicode-synth
+unicode:U+23B5,bottom square bracket,⎵,Normal,bottom-square-brace,zrb-nwn-bfs,unicode-synth
+unicode:U+2BC2,turned black pentagon,⯂,Normal,turn-black-five-shape,wkc-nsn-mdk-vvv,unicode-synth
+unicode:U+2BCA,top half black circle,⯊,Normal,top-half-black-circle,zcz-lbs-nsn-whn,unicode-synth
+unicode:U+25D6,left half black circle,◖,Normal,left-half-black-circle,xnf-lbs-nsn-whn,unicode-synth
+unicode:U+2736,six pointed black star,✶,Normal,six-point-black-star,mdh-hfd-nsn-xcr,unicode-synth
+unicode:U+29B1,empty set with overbar,⦱,Normal,empty-set-top-bar,nzs-kvt-zcz-bmk,unicode-synth
+unicode:U+29CB,triangle with underbar,⧋,Normal,triangle-bottom-bar,wsn-zrb-bmk,unicode-synth
+unicode:U+2B2F,white vertical ellipse,⬯,Normal,white-vertical-ellipse,nvb-dcx-wss,unicode-synth
+unicode:U+203C,double exclamation mark,‼,Normal,twin-shout-mark,dcb-tfz-mkv,unicode-synth
+unicode:U+25D7,right half black circle,◗,Normal,right_side-half-black-circle,zlv-lbs-nsn-whn,unicode-synth
+unicode:U+29BD,up arrow through circle,⦽,Normal,rise-arrow-cross-circle,zmr-tlw-nss-whn,unicode-synth
+unicode:U+29CA,triangle with dot above,⧊,Normal,triangle-dot-top,wsn-whf-zcz,unicode-synth
+unicode:U+25AE,black vertical rectangle,▮,Normal,black-vertical-rectangle,nsn-dcx-wsr,unicode-synth
+unicode:U+25AF,white vertical rectangle,▯,Normal,white-vertical-rectangle,nvb-dcx-wsr,unicode-synth
+unicode:U+2B23,horizontal black hexagon,⬣,Normal,flat-black-six-shape,nbd-nsn-mdh-vvv,unicode-synth
+unicode:U+2BCB,bottom half black circle,⯋,Normal,bottom-half-black-circle,zrb-lbs-nsn-whn,unicode-synth
+unicode:U+25E3,black lower left triangle,◣,Normal,black-lower-left-triangle,nsn-zld-xnf-wsn,unicode-synth
+unicode:U+25E4,black upper left triangle,◤,Normal,black-upper-left-triangle,nsn-zrn-xnf-wsn,unicode-synth
+unicode:U+26AC,medium small white circle,⚬,Normal,middle-small-white-circle,zrw-nnz-nvb-whn,unicode-synth
+unicode:U+29EE,error-barred white square,⧮,Normal,error-bar-white-square,krb-bmk-nvb-nwn,unicode-synth
+unicode:U+29EF,error-barred black square,⧯,Normal,error-bar-black-square,krb-bmk-nsn-nwn,unicode-synth
+unicode:U+29F2,error-barred white circle,⧲,Normal,error-bar-white-circle,krb-bmk-nvb-whn,unicode-synth
+unicode:U+29F3,error-barred black circle,⧳,Normal,error-bar-black-circle,krb-bmk-nsn-whn,unicode-synth
+unicode:U+1F799,black medium small diamond,🞙,Normal,black-middle-small-shape,nsn-zrw-nnz-vvv,unicode-synth
+unicode:U+1F79F,black medium small lozenge,🞟,Normal,black-middle-slant-square,nsn-zrw-snv-nwn,unicode-synth
+unicode:U+23E0,top tortoise shell bracket,⏠,Normal,top-shell-brace,zcz-drm-bfs,unicode-synth
+unicode:U+25E2,black lower right triangle,◢,Normal,black-lower-right_side-triangle,nsn-zld-zlv-wsn,unicode-synth
+unicode:U+25E5,black upper right triangle,◥,Normal,black-upper-right_side-triangle,nsn-zrn-zlv-wsn,unicode-synth
+unicode:U+2687,white circle with two dots,⚇,Normal,white-circle-two-dot,nvb-whn-mdd-whf,unicode-synth
+unicode:U+29A1,spherical angle opening up,⦡,Normal,sphere-angle-open-rise,vtz-wkx-nms-zmr,unicode-synth
+unicode:U+29B5,circle with horizontal bar,⦵,Normal,circle-flat-bar,whn-nbd-bmk,unicode-synth
+unicode:U+29F0,error-barred white diamond,⧰,Normal,error-bar-white-shape,krb-bmk-nvb-vvv,unicode-synth
+unicode:U+29F1,error-barred black diamond,⧱,Normal,error-bar-black-shape,krb-bmk-nsn-vvv,unicode-synth
+unicode:U+2B12,square with top half black,⬒,Normal,square-top-half-black,nwn-zcz-lbs-nsn,unicode-synth
+unicode:U+25D0,circle with left half black,◐,Normal,circle-left-half-black,whn-xnf-lbs-nsn,unicode-synth
+unicode:U+25E7,square with left half black,◧,Normal,square-left-half-black,nwn-xnf-lbs-nsn,unicode-synth
+unicode:U+2686,white circle with dot right,⚆,Normal,white-circle-dot-right_side,nvb-whn-whf-zlv,unicode-synth
+unicode:U+299B,measured angle opening left,⦛,Normal,measure-angle-open-left,mtv-wkx-nms-xnf,unicode-synth
+unicode:U+2AF1,down tack with circle below,⫱,Normal,fall-pin-circle-bottom,ckd-bsx-whn-zrb,unicode-synth
+unicode:U+2B18,diamond with top half black,⬘,Normal,prism-shape-top-black,wsl-vvv-zcz-nsn,unicode-synth
+unicode:U+2336,apl functional symbol i-beam,⌶,Normal,table_grid-function-symbol-beam,txm-lnk-twd-bmn,unicode-synth
+unicode:U+25D3,circle with upper half black,◓,Normal,circle-upper-half-black,whn-zrn-lbs-nsn,unicode-synth
+unicode:U+29A0,spherical angle opening left,⦠,Normal,sphere-angle-open-left,vtz-wkx-nms-xnf,unicode-synth
+unicode:U+29A5,reversed angle with underbar,⦥,Normal,reverse-angle-bottom-bar,cht-wkx-zrb-bmk,unicode-synth
+unicode:U+29EC,white circle with down arrow,⧬,Normal,white-circle-fall-arrow,nvb-whn-ckd-tlw,unicode-synth
+unicode:U+29ED,black circle with down arrow,⧭,Normal,black-circle-fall-arrow,nsn-whn-ckd-tlw,unicode-synth
+unicode:U+2B16,diamond with left half black,⬖,Normal,prism-shape-left-black,wsl-vvv-xnf-nsn,unicode-synth
+unicode:U+23E1,bottom tortoise shell bracket,⏡,Normal,bottom-shell-brace,zrb-drm-bfs,unicode-synth
+unicode:U+299D,measured right angle with dot,⦝,Normal,measure-right_side-angle-dot,mtv-zlv-wkx-whf,unicode-synth
+unicode:U+29EA,black diamond with down arrow,⧪,Normal,black-prism-shape-arrow,nsn-wsl-vvv-tlw,unicode-synth
+unicode:U+2B13,square with bottom half black,⬓,Normal,square-bottom-half-black,nwn-zrb-lbs-nsn,unicode-synth
+unicode:U+2B17,diamond with right half black,⬗,Normal,prism-shape-right_side-black,wsl-vvv-zlv-nsn,unicode-synth
+unicode:U+2B54,white right-pointing pentagon,⭔,Normal,white-right_side-point-shape,nvb-zlv-hfd-vvv,unicode-synth
+unicode:U+2B19,diamond with bottom half black,⬙,Normal,prism-shape-bottom-black,wsl-vvv-zrb-nsn,unicode-synth
+unicode:U+29B4,empty set with left arrow above,⦴,Normal,empty-set-left-top,nzs-kvt-xnf-zcz,unicode-synth
+unicode:U+2689,black circle with two white dots,⚉,Normal,black-circle-two-dot,nsn-whn-mdd-whf,unicode-synth
+unicode:U+29B3,empty set with right arrow above,⦳,Normal,empty-set-right_side-top,nzs-kvt-zlv-zcz,unicode-synth
+unicode:U+2688,black circle with white dot right,⚈,Normal,black-circle-white-right_side,nsn-whn-nvb-zlv,unicode-synth
+unicode:U+29B2,empty set with small circle above,⦲,Normal,empty-set-small-top,nzs-kvt-nnz-zcz,unicode-synth
+unicode:U+29DE,infinity negated with vertical bar,⧞,Normal,infinite-deny-vertical-bar,lbf-trc-dcx-bmk,unicode-synth
+unicode:U+29C2,circle with small circle to the right,⧂,Normal,circle-small-right_side,whn-nnz-zlv,unicode-synth
+unicode:U+2B15,square with lower left diagonal half black,⬕,Normal,square-lower-left-black,nwn-zld-xnf-nsn,unicode-synth
+unicode:U+25EA,square with lower right diagonal half black,◪,Normal,square-lower-right_side-black,nwn-zld-zlv-nsn,unicode-synth
+unicode:U+29BC,circled anticlockwise-rotated division sign,⦼,Normal,circle-spin-left-sign,whn-zbh-xnf-tsd,unicode-synth
+unicode:U+29E8,down-pointing triangle with left half black,⧨,Normal,fall-point-triangle-black,ckd-hfd-wsn-nsn,unicode-synth
+unicode:U+2B14,square with upper right diagonal half black,⬔,Normal,square-upper-right_side-black,nwn-zrn-zlv-nsn,unicode-synth
+unicode:U+29E9,down-pointing triangle with right half black,⧩,Normal,fall-point-half-black,ckd-hfd-lbs-nsn,unicode-synth
+unicode:U+23B6,bottom square bracket over top square bracket,⎶,Normal,bottom-square-brace-top,zrb-nwn-bfs-zcz,unicode-synth
+unicode:U+002C,comma,",",Punctuation,pause-mark,mbl-mkv,unicode-synth
+unicode:U+003A,colon,:,Punctuation,twin-dot,dcb-whf,unicode-synth
+unicode:U+2010,hyphen,‐,Punctuation,dash-mark,vlh-mkv,unicode-synth
+unicode:U+2013,en dash,–,Punctuation,half-dash,lbs-vlh,unicode-synth
+unicode:U+2014,em dash,—,Punctuation,wide-dash,nbh-vlh,unicode-synth
+unicode:U+002E,full stop,.,Punctuation,full-stop,mvc-zmv,unicode-synth
+unicode:U+2012,figure dash,‒,Punctuation,digit-dash,lth-vlh,unicode-synth
+unicode:U+003F,question mark,?,Punctuation,question-mark,tfl-mkv,unicode-synth
+unicode:U+00BF,inverted question mark,¿,Punctuation,flip-question-mark,cfd-tfl-mkv,unicode-synth
+unicode:U+00A1,inverted exclamation mark,¡,Punctuation,flip-shout-mark,cfd-tfz-mkv,unicode-synth
+unicode:U+02C7,caron,ˇ,Diacritic,wedge-mark,wfs-mkv,unicode-synth
+unicode:U+02D8,breve,˘,Diacritic,bowl-mark,bkk-mkv,unicode-synth
+unicode:U+00AF,macron,¯,Diacritic,flat-bar,nbd-bmk,unicode-synth
+unicode:U+00A8,diaeresis,¨,Diacritic,twin-dot-accent,dcb-whf-tlz,unicode-synth
+unicode:U+02D9,dot above,˙,Diacritic,dot-top,whf-zcz,unicode-synth
+unicode:U+02DA,ring above,˚,Diacritic,ring-top,vzf-zcz,unicode-synth
+unicode:U+02DC,small tilde,˜,Diacritic,small-wave,nnz-zmc,unicode-synth
+unicode:U+0060,grave accent,`,Diacritic,back-accent,zct-tlz,unicode-synth
+unicode:U+FE61,small asterisk,﹡,Special,small-star,nnz-xcr,unicode-synth
+unicode:U+FE66,small equals sign,﹦,Special,small-equal-sign-symbol,nnz-nkk-tsd-twd,unicode-synth
+unicode:U+3008,left angle bracket,〈,Special,left-angle-brace-symbol,xnf-wkx-bfs-twd,unicode-synth
+unicode:U+3009,right angle bracket,〉,Special,right_side-angle-brace-symbol,zlv-wkx-bfs-twd,unicode-synth
+unicode:U+FE68,small reverse solidus,﹨,Special,small-reverse-slant-bar,nnz-cht-snv-bmk,unicode-synth
+unicode:U+301A,left white square bracket,〚,Special,left-white-brace-symbol,xnf-nvb-bfs-twd,unicode-synth
+unicode:U+301B,right white square bracket,〛,Special,right_side-white-brace-symbol,zlv-nvb-bfs-twd,unicode-synth

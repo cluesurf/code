@@ -1,0 +1,1011 @@
+chebi_id,name,formula,chinese,russian,arabic,expression,code,source
+CHEBI:15377,water,H2O,水,,,water,szc,base-atom
+CHEBI:24866,salt,NaCl,盐,,,salt,sxf,base-atom
+CHEBI:16646,sugar,C12H22O11,糖,,,sugar,cvm,base-atom
+CHEBI:37527,acid,H+,酸,,,acid,ndr,base-atom
+CHEBI:22632,alkali,OH-,碱,,,alkali,sxl,base-atom
+CHEBI:36080,protein,,蛋白质,,,protein,fnw,base-atom
+,enzyme,,酶,,,enzyme,fmw,base-atom
+CHEBI:24621,hormone,,激素,,,hormone,svm,base-atom
+CHEBI:28017,starch,(C6H10O5)n,淀粉,,,starch,fdh,base-atom
+CHEBI:30879,alcohol,ROH,醇,,,alcohol,cvn,base-atom
+,soap,RCOONa,肥皂,,,soap,tkc,base-atom
+CHEBI:15379,oxygen gas,O2,氧气,,,two-oxygen-gas,mdd-scr-vds,curated
+CHEBI:18276,hydrogen gas,H2,氢气,,,two-hydrogen-gas,mdd-fnk-vds,curated
+CHEBI:17997,nitrogen gas,N2,氮气,,,two-nitrogen-gas,mdd-fnz-vds,curated
+CHEBI:25812,ozone,O3,臭氧,,,three-oxygen-gas,mdb-scr-vds,curated
+CHEBI:16526,carbon dioxide,CO2,二氧化碳,,,carbon-two-oxide-gas,sxs-mdd-scl-vds,curated
+CHEBI:17245,carbon monoxide,CO,一氧化碳,,,carbon-one-oxide-gas,sxs-mdn-scl-vds,curated
+CHEBI:16134,ammonia,NH3,氨气,,,nitrogen-three-hydrogen-gas,fnz-mdb-fnk-vds,curated
+CHEBI:16240,hydrogen peroxide,H2O2,过氧化氢,,,two-hydrogen-oxygen-liquid,mdd-fnk-scr-nmk,curated
+CHEBI:16136,hydrogen sulfide,H2S,硫化氢,,,hydrogen-sulfur-stink-gas,fnk-fdf-snw-vds,curated
+CHEBI:18422,sulfur dioxide,SO2,二氧化硫,,,sulfur-two-oxide-gas,fdf-mdd-scl-vds,curated
+CHEBI:29384,sulfur trioxide,SO3,三氧化硫,,,sulfur-three-oxide-gas,fdf-mdb-scl-vds,curated
+CHEBI:16480,nitric oxide,NO,一氧化氮,,,nitrogen-one-oxide-gas,fnz-mdn-scl-vds,curated
+CHEBI:749671,nitrous oxide,N2O,一氧化二氮,,,laugh-nitrogen-oxide-gas,tvn-fnz-scl-vds,curated
+CHEBI:33101,nitrogen dioxide,NO2,二氧化氮,,,brown-nitrogen-oxide-gas,nvc-fnz-scl-vds,curated
+CHEBI:17883,hydrogen chloride,HCl,氯化氢,,,hydrogen-chlorine-sharp-gas,fnk-scs-nfc-vds,curated
+CHEBI:18407,hydrogen cyanide,HCN,氰化氢,,,hydrogen-carbon-nitrogen-poison,fnk-sxs-fnz-sxt,curated
+CHEBI:16183,methane,CH4,甲烷,,,one-carbon-fuel-gas,mdn-sxs-sxc-vds,curated
+CHEBI:42266,ethane,C2H6,乙烷,,,two-carbon-fuel-gas,mdd-sxs-sxc-vds,curated
+CHEBI:32879,propane,C3H8,丙烷,,,three-carbon-fuel-gas,mdb-sxs-sxc-vds,curated
+CHEBI:37808,butane,C4H10,丁烷,,,four-carbon-fuel-gas,mdt-sxs-sxc-vds,curated
+CHEBI:17590,octane,C8H18,辛烷,,,eight-carbon-engine-fuel,mdf-sxs-bsd-sxc,curated
+CHEBI:18153,ethylene,C2H4,乙烯,,,two-carbon-ripe-gas,mdd-sxs-dvx-vds,curated
+CHEBI:27518,acetylene,C2H2,乙炔,,,two-carbon-weld-gas,mdd-sxs-hsc-vds,curated
+CHEBI:749659,hydrochloric acid,HCl,盐酸,,,hydrogen-chlorine-strong-acid,fnk-scs-nmb-ndr,curated
+CHEBI:26836,sulfuric acid,H2SO4,硫酸,,,sulfur-oxygen-strong-acid,fdf-scr-nmb-ndr,curated
+CHEBI:48107,nitric acid,HNO3,硝酸,,,nitrogen-oxygen-strong-acid,fnz-scr-nmb-ndr,curated
+CHEBI:26078,phosphoric acid,H3PO4,磷酸,,,phosphorus-oxygen-acid,swn-scr-ndr,curated
+CHEBI:28976,carbonic acid,H2CO3,碳酸,,,carbon-water-bubble-acid,sxs-szc-xcx-ndr,curated
+CHEBI:29228,hydrofluoric acid,HF,氢氟酸,,,glass-cut-strong-acid,sxv-kvd-nmb-ndr,curated
+CHEBI:33118,boric acid,H3BO3,硼酸,,,white-crystal-mild-acid,nvb-sln-dhb-ndr,curated
+CHEBI:15366,acetic acid,CH3COOH,乙酸,,,sour-wine-acid,dzr-czz-ndr,curated
+CHEBI:30769,citric acid,C6H8O7,柠檬酸,,,sour-lemon-fruit-acid,dzr-cxl-xsx-ndr,curated
+CHEBI:749277,lactic acid,C3H6O3,乳酸,,,sour-milk-muscle-acid,dzr-cvh-sdl-ndr,curated
+CHEBI:30751,formic acid,HCOOH,甲酸,,,ant-sting-burn-acid,fsx-vhb-vdc-ndr,curated
+CHEBI:16995,oxalic acid,C2H2O4,草酸,,,sharp-leaf-crystal-acid,nfc-xsf-sln-ndr,curated
+CHEBI:32145,sodium hydroxide,NaOH,氢氧化钠,,,sodium-water-strong-alkali,sws-szc-nmb-sxl,curated
+CHEBI:32035,potassium hydroxide,KOH,氢氧化钾,,,ash-metal-water-alkali,slz-sxm-szc-sxl,curated
+CHEBI:35150,calcium hydroxide,Ca(OH)2,氢氧化钙,,,calcium-water-lime-alkali,sck-szc-fnf-sxl,curated
+CHEBI:35149,magnesium hydroxide,Mg(OH)2,氢氧化镁,,,magnesium-water-milk-alkali,scc-szc-cvh-sxl,curated
+CHEBI:749304,aluminum hydroxide,Al(OH)3,氢氧化铝,,,aluminum-water-alkali,sxr-szc-sxl,curated
+CHEBI:26710,sodium chloride,NaCl,氯化钠,,,sodium-chlorine-table-salt,sws-scs-zsw-sxf,curated
+CHEBI:32139,sodium bicarbonate,NaHCO3,碳酸氢钠,,,sodium-bake-bubble-salt,sws-wch-xcx-sxf,curated
+CHEBI:29377,sodium carbonate,Na2CO3,碳酸钠,,,sodium-wash-carbon-salt,sws-hmm-sxs-sxf,curated
+CHEBI:37586,sodium phosphate,Na3PO4,磷酸钠,,,sodium-phosphorus-salt,sws-swn-sxf,curated
+CHEBI:32149,sodium sulfate,Na2SO4,硫酸钠,,,sodium-sulfur-oxide-salt,sws-fdf-scl-sxf,curated
+CHEBI:28741,sodium fluoride,NaF,氟化钠,,,sodium-tooth-guard-salt,sws-shv-fxf-sxf,curated
+CHEBI:32588,potassium chloride,KCl,氯化钾,,,ash-metal-chlorine-salt,slz-sxm-scs-sxf,curated
+CHEBI:63043,potassium nitrate,KNO3,硝酸钾,,,ash-metal-nitrogen-salt,slz-sxm-fnz-sxf,curated
+CHEBI:63038,ammonium nitrate,NH4NO3,硝酸铵,,,nitrogen-soil-blast-salt,fnz-vbd-hbr-sxf,curated
+CHEBI:31206,ammonium chloride,NH4Cl,氯化铵,,,nitrogen-chlorine-white-salt,fnz-scs-nvb-sxf,curated
+CHEBI:3312,calcium chloride,CaCl2,氯化钙,,,calcium-chlorine-salt,sck-scs-sxf,curated
+CHEBI:3311,calcium carbonate,CaCO3,碳酸钙,,,calcium-carbon-chalk-salt,sck-sxs-fms-sxf,curated
+CHEBI:31346,calcium sulfate,CaSO4,硫酸钙,,,calcium-sulfur-white-salt,sck-fdf-nvb-sxf,curated
+CHEBI:77635,calcium phosphate,Ca3(PO4)2,磷酸钙,,,calcium-bone-phosphorus-salt,sck-sdv-swn-sxf,curated
+CHEBI:31344,calcium oxide,CaO,氧化钙,,,calcium-heat-lime-oxide,sck-wdl-fnf-scl,curated
+CHEBI:234129,calcium carbide,CaC2,碳化钙,,,calcium-carbon-spark-crystal,sck-sxs-zdc-sln,curated
+CHEBI:31794,magnesium oxide,MgO,氧化镁,,,magnesium-oxide,scc-scl,curated
+CHEBI:32599,magnesium sulfate,MgSO4,硫酸镁,,,magnesium-bitter-bath-salt,scc-nvf-kct-sxf,curated
+CHEBI:31793,magnesium carbonate,MgCO3,碳酸镁,,,magnesium-white-carbon-salt,scc-nvb-sxs-sxf,curated
+CHEBI:30187,aluminum oxide,Al2O3,氧化铝,,,aluminum-hard-oxide,sxr-nnn-scl,curated
+CHEBI:755912,aluminum chloride,AlCl3,氯化铝,,,aluminum-chlorine-salt,sxr-scs-sxf,curated
+CHEBI:50816,iron oxide,Fe2O3,氧化铁,,,red-iron-rust-oxide,ndx-slh-fnr-scl,curated
+CHEBI:50814,iron sulfide,FeS,硫化铁,,,dark-iron-sulfur-salt,nvr-slh-fdf-sxf,curated
+CHEBI:134069,copper oxide,CuO,氧化铜,,,black-copper-oxide,nsn-fmv-scl,curated
+CHEBI:23414,copper sulfate,CuSO4,硫酸铜,,,blue-copper-sulfur-salt,nvz-fmv-fdf-sxf,curated
+CHEBI:748675,silver nitrate,AgNO3,硝酸银,,,silver-nitrogen-light-salt,fmn-fnz-nmm-sxf,curated
+CHEBI:30341,silver chloride,AgCl,氯化银,,,silver-chlorine-light-salt,fmn-scs-nmm-sxf,curated
+CHEBI:36560,zinc oxide,ZnO,氧化锌,,,white-zinc-sun-oxide,nvb-swx-xwx-scl,curated
+,zinc sulfide,ZnS,硫化锌,,,zinc-sulfur-salt,swx-fdf-sxf,curated
+CHEBI:35176,zinc sulfate,ZnSO4,硫酸锌,,,zinc-sulfur-oxide-salt,swx-fdf-scl-sxf,curated
+CHEBI:30563,silicon dioxide,SiO2,二氧化硅,,,silicon-two-oxide-crystal,fdd-mdd-scl-sln,curated
+CHEBI:29390,silicon carbide,SiC,碳化硅,,,hard-silicon-carbon-crystal,nnn-fdd-sxs-sln,curated
+CHEBI:81045,lead oxide,PbO,氧化铅,,,heavy-lead_metal-oxide,nfm-scx-scl,curated
+CHEBI:52990,tin oxide,SnO2,氧化锡,,,white-tin-oxide,nvb-fmb-scl,curated
+CHEBI:31823,mercury chloride,HgCl2,氯化汞,,,toxic-mercury-chlorine-salt,dcm-scw-scs-sxf,curated
+CHEBI:37372,phosphorus pentoxide,P4O10,五氧化二磷,,,phosphorus-dry-white-oxide,swn-nzt-nvb-scl,curated
+CHEBI:17790,methanol,CH3OH,甲醇,,,one-carbon-wood-alcohol,mdn-sxs-sxx-cvn,curated
+CHEBI:16236,ethanol,C2H5OH,乙醇,,,two-carbon-grain-alcohol,mdd-sxs-xcw-cvn,curated
+CHEBI:17824,isopropanol,C3H8O,异丙醇,,,three-carbon-clean-alcohol,mdb-sxs-nnt-cvn,curated
+CHEBI:30742,ethylene glycol,C2H6O2,乙二醇,,,sweet-cold-guard-alcohol,nbl-nkt-fxf-cvn,curated
+CHEBI:17754,glycerol,C3H8O3,甘油,,,thick-sweet-fat-alcohol,nwf-nbl-ndd-cvn,curated
+CHEBI:15347,acetone,C3H6O,丙酮,,,clear-paint-dissolve-liquid,nmh-bkr-trl-nmk,curated
+CHEBI:16842,formaldehyde,CH2O,甲醛,,,sharp-preserve-carbon-gas,nfc-vkl-sxs-vds,curated
+CHEBI:16716,benzene,C6H6,苯,,,six-carbon-ring-liquid,mdh-sxs-vzf-nmk,curated
+CHEBI:17578,toluene,C7H8,甲苯,,,seven-carbon-ring-liquid,mds-sxs-vzf-nmk,curated
+CHEBI:15882,phenol,C6H5OH,苯酚,,,carbon-ring-acid-alcohol,sxs-vzf-ndr-cvn,curated
+CHEBI:25698,ether,C4H10O,乙醚,,,sleep-vapor-oxygen-liquid,vbn-fdx-scr-nmk,curated
+CHEBI:35255,chloroform,CHCl3,氯仿,,,heavy-chlorine-sleep-liquid,nfm-scs-vbn-nmk,curated
+CHEBI:16199,urea,CH4N2O,尿素,,,urine-nitrogen-waste-crystal,slv-fnz-mks-sln,curated
+CHEBI:17234,glucose,C6H12O6,葡萄糖,,,blood-fuel-single-sugar,sbz-sxc-dzf-cvm,curated
+CHEBI:28757,fructose,C6H12O6,果糖,,,sweet-fruit-single-sugar,nbl-xsx-dzf-cvm,curated
+CHEBI:17992,sucrose,C12H22O11,蔗糖,,,sweet-plant-table-sugar,nbl-dwf-zsw-cvm,curated
+CHEBI:17716,lactose,C12H22O11,乳糖,,,white-milk-two-sugar,nvb-cvh-mdd-cvm,curated
+CHEBI:18246,cellulose,(C6H10O5)n,纤维素,,,tough-plant-wall-fiber,dxr-dwf-drf-sll,curated
+CHEBI:17029,chitin,(C8H13O5N)n,几丁质,,,hard-insect-shell-fiber,nnn-fbn-drm-sll,curated
+CHEBI:28087,glycogen,(C6H10O5)n,糖原,,,liver-muscle-store-sugar,sks-sdl-drn-cvm,curated
+CHEBI:6457,lignin,,木质素,,,hard-wood-wall-fiber,nnn-sxx-drf-sll,curated
+CHEBI:17309,pectin,,果胶,,,fruit-wall-gel-sugar,xsx-drf-srv-cvm,curated
+CHEBI:26848,tannin,,单宁,,,bitter-bark-brown-dye,nvf-xvk-nvc-srt,curated
+CHEBI:18059,lipid,,脂质,,,water-block-fat-molecule,szc-dwl-ndd-src,curated
+CHEBI:35366,fatty acid,RCOOH,脂肪酸,,,long-carbon-fat-acid,nnv-sxs-ndd-ndr,curated
+CHEBI:16113,cholesterol,C27H46O,胆固醇,,,ring-membrane-wax-fat,vzf-tbx-fdc-ndd,curated
+CHEBI:33709,amino acid,RCH(NH2)COOH,氨基酸,,,protein-build-amino-acid,fnw-vvw-scn-ndr,curated
+CHEBI:16670,peptide,,肽,,,short-amino-bond-chain,nfw-scn-wbn-zhz,curated
+CHEBI:3815,collagen,,胶原蛋白,,,strong-skin-bone-protein,nmb-mhr-sdv-fnw,curated
+,keratin,,角蛋白,,,tough-hair-horn-protein,dxr-sds-sbd-fnw,curated
+CHEBI:35143,hemoglobin,,血红蛋白,,,red-iron-blood-protein,ndx-slh-sbz-fnw,curated
+CHEBI:28966,chlorophyll,C55H72MgN4O5,叶绿素,,,green-magnesium-leaf-dye,nzl-scc-xsf-srt,curated
+CHEBI:89634,melanin,,黑色素,,,dark-skin-hair-dye,nvr-mhr-sds-srt,curated
+CHEBI:5291,gelatin,,明胶,,,boil-bone-protein-gel,vtt-sdv-fnw-srv,curated
+,casein,,酪蛋白,,,white-cheese-milk-protein,nvb-cxb-cvh-fnw,curated
+CHEBI:166887,gluten,,面筋蛋白,,,stretch-wheat-grain-protein,klv-xck-xcw-fnw,curated
+CHEBI:16991,dna,,脱氧核糖核酸,,,two-strand-gene-acid,mdd-xlv-sbt-ndr,curated
+CHEBI:33697,rna,,核糖核酸,,,single-strand-gene-acid,dzf-xlv-sbt-ndr,curated
+CHEBI:15422,atp,C10H16N5O13P3,三磷酸腺苷,,,cell_biology-phosphorus-energy-fuel,shl-swn-wbd-sxc,curated
+CHEBI:145810,insulin,,胰岛素,,,sugar-store-blood-hormone,cvm-drn-sbz-svm,curated
+CHEBI:33568,adrenaline,C9H13NO3,肾上腺素,,,fast-heart-alert-hormone,nnm-mkb-nlv-svm,curated
+CHEBI:18243,dopamine,C8H11NO2,多巴胺,,,reward-drive-brain-signal,zdx-kzc-skb-twn,curated
+CHEBI:28790,serotonin,C10H12N2O,血清素,,,calm-mood-brain-signal,nbf-ccz-skb-twn,curated
+CHEBI:16796,melatonin,C13H16N2O2,褪黑素,,,night-dark-sleep-hormone,wmh-nvr-vbn-svm,curated
+CHEBI:18295,histamine,C5H9N3,组胺,,,swell-allergy-immune-signal,lzf-vtb-lcd-twn,curated
+CHEBI:17650,cortisol,C21H30O5,皮质醇,,,wake-stress-guard-hormone,vvk-tvd-fxf-svm,curated
+CHEBI:50114,estrogen,C18H24O2,雌激素,,,female-cycle-grow-hormone,mhx-mbx-wxs-svm,curated
+CHEBI:17347,testosterone,C19H28O2,睾酮,,,male-muscle-grow-hormone,mhz-sdl-wxs-svm,curated
+CHEBI:7872,oxytocin,C43H66N12O12S2,催产素,,,bond-trust-birth-hormone,wbn-cnm-wmm-svm,curated
+CHEBI:15355,acetylcholine,C7H16NO2+,乙酰胆碱,,,muscle-move-nerve-signal,sdl-kfx-skc-twn,curated
+CHEBI:27732,caffeine,C8H10N4O2,咖啡因,,,coffee-wake-bitter-drug,cvl-vvk-nvf-drd,curated
+CHEBI:18723,nicotine,C10H14N2,尼古丁,,,tobacco-leaf-nerve-drug,thd-xsf-skc-drd,curated
+CHEBI:17303,morphine,C17H19NO3,吗啡,,,deep-pain-sleep-drug,ndh-vdk-vbn-drd,curated
+CHEBI:15365,aspirin,C9H8O4,阿司匹林,,,willow-fever-pain-medicine,xvt-vsx-vdk-hxn,curated
+CHEBI:17334,penicillin,C16H18N2O4S,青霉素,,,mold-bacteria-kill-medicine,xvx-fsw-kvv-hxn,curated
+CHEBI:15854,quinine,C20H24N2O2,奎宁,,,bitter-bark-fever-medicine,nvf-xvk-vsx-hxn,curated
+CHEBI:748835,menthol,C10H20O,薄荷醇,,,cool-mint-leaf-crystal,nsk-xxh-xsf-sln,curated
+CHEBI:12777,vitamin a,C20H30O,维生素A,,,night-eye-health-molecule,wmh-sbr-vdf-src,curated
+CHEBI:176838,vitamin b,,维生素B,,,nerve-energy-health-molecule,skc-wbd-vdf-src,curated
+CHEBI:176783,vitamin c,C6H8O6,维生素C,,,citrus-heal-health-molecule,cxk-wxh-vdf-src,curated
+CHEBI:27300,vitamin d,C27H44O,维生素D,,,sun-bone-health-molecule,xwx-sdv-vdf-src,curated
+CHEBI:33234,vitamin e,C29H50O2,维生素E,,,seed-oil-health-molecule,xsh-sxk-vdf-src,curated
+CHEBI:28384,vitamin k,C31H46O2,维生素K,,,leaf-blood-health-molecule,xsf-sbz-vdf-src,curated
+CHEBI:17514,cyanide,CN-,氰化物,,,fast-breath-stop-poison,nnm-kzd-zmv-sxt,curated
+CHEBI:759843,arsenic trioxide,As2O3,三氧化二砷,,,white-powder-old-poison,nvb-sls-dst-sxt,curated
+CHEBI:32146,bleach,NaClO,漂白剂,,,white-chlorine-clean-liquid,nvb-scs-nnt-nmk,curated
+CHEBI:27780,detergent,,洗涤剂,,,oil-lift-wash-soap,sxk-kxt-hmm-tkc,curated
+,nylon,,尼龙,,,strong-silk-plastic-fiber,nmb-blt-slr-sll,curated
+CHEBI:60034,polyethylene,(C2H4)n,聚乙烯,,,soft-bag-carbon-plastic,ndw-dww-sxs-slr,curated
+CHEBI:61459,silicone,(R2SiO)n,硅胶,,,heat-bend-silicon-rubber,wdl-whm-fdd-swk,curated
+,latex,,乳胶,,,white-tree-sap-rubber,nvb-xsz-fdn-swk,curated
+CHEBI:10036,wax ester,,,,,wax-sweet-oil,fdc-nbl-sxk,chebi-synth
+CHEBI:176736,lead salt,,,,,lead_metal-salt,scx-sxf,chebi-synth
+CHEBI:231592,zinc salt,,,,,zinc-salt,swx-sxf,chebi-synth
+CHEBI:33972,gold salt,,,,,gold-salt,slt-sxf,chebi-synth
+CHEBI:133331,metal oxide,,,,,metal-oxide,sxm-scl,chebi-synth
+CHEBI:23990,ethyl ester,,,,,two-carbon-sweet-oil,mdd-sxs-nbl-sxk,chebi-synth
+CHEBI:24856,iodate salt,,,,,purple-oxide-salt,dvm-scl-sxf,chebi-synth
+CHEBI:24858,iodide salt,,,,,purple-salt,dvm-sxf,chebi-synth
+CHEBI:26714,sodium salt,,,,,sodium-salt,sws-sxf,chebi-synth
+CHEBI:28963,amino sugar,,,,,amino-sugar,scn-cvm,chebi-synth
+CHEBI:29348,fatty amide,,,,,fat-nitrogen-bond,ndd-fnz-wbn,chebi-synth
+CHEBI:33968,silver salt,,,,,silver-salt,fmn-sxf,chebi-synth
+CHEBI:35698,cobalt salt,,,,,blue-metal-salt,nvz-sxm-sxf,chebi-synth
+CHEBI:35777,boron oxide,,,,,glass-element-oxide,sxv-hzt-scl,chebi-synth
+CHEBI:37183,tin hydride,,,,,tin-hydrogen-salt,fmb-fnk-sxf,chebi-synth
+CHEBI:50220,malate salt,,,,,apple-acid-salt,czx-ndr-sxf,chebi-synth
+CHEBI:5631,heavy metal,,,,,heavy-metal,nfm-sxm,chebi-synth
+CHEBI:63320,barium salt,,,,,heavy-metal-salt,nfm-sxm-sxf,chebi-synth
+CHEBI:176791,sodium amide,,,,,sodium-nitrogen-bond,sws-fnz-wbn,chebi-synth
+CHEBI:18231,arsenic acid,,,,,poison-element-acid,sxt-hzt-ndr,chebi-synth
+CHEBI:192255,caesium salt,,,,,clock-alkali-salt,bkv-sxl-sxf,chebi-synth
+CHEBI:22923,bromate salt,,,,,brown-oxide-salt,nvc-scl-sxf,chebi-synth
+CHEBI:22925,bromide salt,,,,,brown-salt,nvc-sxf,chebi-synth
+CHEBI:23014,carbon oxide,,,,,carbon-oxide,sxs-scl,chebi-synth
+CHEBI:231504,zinc nitrate,,,,,zinc-nitrogen-oxide-salt,swx-fnz-scl-sxf,chebi-synth
+CHEBI:231548,gallium salt,,,,,melt-metal-salt,lxn-sxm-sxf,chebi-synth
+CHEBI:24868,organic salt,,,,,life-carbon-salt,vdd-sxs-sxf,chebi-synth
+CHEBI:24997,lactate salt,,,,,milk-acid-salt,cvh-ndr-sxf,chebi-synth
+CHEBI:25248,methyl ester,,,,,one-carbon-sweet-oil,mdn-sxs-nbl-sxk,chebi-synth
+CHEBI:278547,sodium azide,,,,,sodium-three-nitrogen-salt,sws-mdb-fnz-sxf,chebi-synth
+CHEBI:33143,chromic acid,,,,,mirror-metal-acid,tbw-sxm-ndr,chebi-synth
+CHEBI:35156,calcium salt,,,,,calcium-salt,sck-sxf,chebi-synth
+CHEBI:35175,sulfate salt,,,,,sulfur-oxide-salt,fdf-scl-sxf,chebi-synth
+CHEBI:35478,lithium salt,,,,,light_weight-metal-salt,vxk-sxm-sxf,chebi-synth
+CHEBI:36188,malate ester,,,,,apple-acid-sweet-oil,czx-ndr-nbl-sxk,chebi-synth
+CHEBI:36572,cyanide salt,,,,,carbon-nitrogen-salt,sxs-fnz-sxf,chebi-synth
+CHEBI:37184,lead hydride,,,,,lead_metal-hydrogen-salt,scx-fnk-sxf,chebi-synth
+CHEBI:37187,lead nitrate,,,,,lead_metal-nitrogen-oxide-salt,scx-fnz-scl-sxf,chebi-synth
+CHEBI:37751,iodine oxide,,,,,purple-element-oxide,dvm-hzt-scl,chebi-synth
+CHEBI:46718,sulfide salt,,,,,sulfur-salt,fdf-sxf,chebi-synth
+CHEBI:48154,sulfur oxide,,,,,sulfur-oxide,fdf-scl,chebi-synth
+CHEBI:50133,iron hydride,,,,,iron-hydrogen-salt,slh-fnk-sxf,chebi-synth
+CHEBI:50744,citrate salt,,,,,lemon-acid-salt,cxl-ndr-sxf,chebi-synth
+CHEBI:50819,ferric oxide,,,,,three-iron-oxide,mdb-slh-scl,chebi-synth
+CHEBI:51082,nitrate salt,,,,,nitrogen-oxide-salt,fnz-scl-sxf,chebi-synth
+CHEBI:59230,acetate salt,,,,,wine-acid-salt,czz-ndr-sxf,chebi-synth
+CHEBI:59859,benzyl ether,,,,,ring-oil-oxygen-liquid,vzf-sxk-scr-nmk,chebi-synth
+CHEBI:62984,zinc acetate,,,,,zinc-wine-acid-salt,swx-czz-ndr-sxf,chebi-synth
+CHEBI:64148,oxalate salt,,,,,leaf-acid-salt,xsf-ndr-sxf,chebi-synth
+CHEBI:64709,organic acid,,,,,life-carbon-acid,vdd-sxs-ndr,chebi-synth
+CHEBI:75620,decyl oleate,,,,,ten-carbon-olive-salt,mdz-sxs-xfl-sxf,chebi-synth
+CHEBI:75626,oleyl oleate,,,,,olive-oil-salt,xfl-sxk-sxf,chebi-synth
+CHEBI:84940,ethyl oleate,,,,,two-carbon-olive-salt,mdd-sxs-xfl-sxf,chebi-synth
+CHEBI:134476,oleyl acetate,,,,,olive-oil-wine-salt,xfl-sxk-czz-sxf,chebi-synth
+CHEBI:16605,allyl alcohol,,,,,plant-carbon-alcohol,dwf-sxs-cvn,chebi-synth
+CHEBI:183063,allyl cyanide,,,,,plant-carbon-nitrogen-poison,dwf-sxs-fnz-sxt,chebi-synth
+CHEBI:22478,amino alcohol,,,,,amino-alcohol,scn-cvn,chebi-synth
+CHEBI:23109,chlorate salt,,,,,chlorine-oxide-salt,scs-scl-sxf,chebi-synth
+CHEBI:23114,chloride salt,,,,,chlorine-salt,scs-sxf,chebi-synth
+CHEBI:23118,chlorite salt,,,,,low-chlorine-salt,nhc-scs-sxf,chebi-synth
+CHEBI:23996,ethyl sulfide,,,,,two-carbon-sulfur-liquid,mdd-sxs-fdf-nmk,chebi-synth
+CHEBI:24026,fatty alcohol,,,,,fat-alcohol,ndd-cvn,chebi-synth
+CHEBI:24060,fluoride salt,,,,,fierce-salt,dbx-sxf,chebi-synth
+CHEBI:25701,organic oxide,,,,,life-carbon-oxide,vdd-sxs-scl,chebi-synth
+CHEBI:27542,methyl oleate,,,,,one-carbon-olive-salt,mdn-sxs-xfl-sxf,chebi-synth
+CHEBI:27750,ethyl acetate,,,,,two-carbon-wine-salt,mdd-sxs-czz-sxf,chebi-synth
+CHEBI:31328,butyl acetate,,,,,four-carbon-wine-salt,mdt-sxs-czz-sxf,chebi-synth
+CHEBI:33167,sodium iodide,,,,,sodium-purple-salt,sws-dvm-sxf,chebi-synth
+CHEBI:33327,silicon oxide,,,,,silicon-oxide,fdd-scl,chebi-synth
+CHEBI:33501,uranium oxide,,,,,uranium-oxide,swf-scl,chebi-synth
+CHEBI:33588,boron hydride,,,,,glass-element-hydrogen-salt,sxv-hzt-fnk-sxf,chebi-synth
+CHEBI:36832,cyanate ester,,,,,carbon-nitrogen-sweet-oil,sxs-fnz-nbl-sxk,chebi-synth
+CHEBI:37576,gallate ester,,,,,oak-acid-sweet-oil,xfw-ndr-nbl-sxk,chebi-synth
+CHEBI:37764,bromine oxide,,,,,brown-liquid-oxide,nvc-nmk-scl,chebi-synth
+CHEBI:39088,sulfite ester,,,,,low-sulfur-sweet-oil,nhc-fdf-nbl-sxk,chebi-synth
+CHEBI:46916,vinyl acetate,,,,,bond-carbon-wine-salt,wbn-sxs-czz-sxf,chebi-synth
+CHEBI:47622,acetate ester,,,,,wine-acid-sweet-oil,czz-ndr-nbl-sxk,chebi-synth
+CHEBI:47704,ammonium salt,,,,,nitrogen-hydrogen-salt,fnz-fnk-sxf,chebi-synth
+CHEBI:48840,selenite salt,,,,,moon-sulfur-salt,xrn-fdf-sxf,chebi-synth
+CHEBI:50527,arsenic oxide,,,,,poison-element-oxide,sxt-hzt-scl,chebi-synth
+CHEBI:50562,tartrate salt,,,,,grape-acid-salt,czd-ndr-sxf,chebi-synth
+CHEBI:50820,ferrous oxide,,,,,two-iron-oxide,mdd-slh-scl,chebi-synth
+CHEBI:50883,boron nitride,,,,,glass-element-nitrogen-salt,sxv-hzt-fnz-sxf,chebi-synth
+CHEBI:50886,tin disulfide,,,,,tin-two-sulfur-salt,fmb-mdd-fdf-sxf,chebi-synth
+CHEBI:50921,fumarate salt,,,,,smoke-acid-salt,wtr-ndr-sxf,chebi-synth
+CHEBI:51080,nitrate ester,,,,,nitrogen-oxide-sweet-oil,fnz-scl-nbl-sxk,chebi-synth
+CHEBI:51336,metal sulfate,,,,,metal-sulfur-oxide-salt,sxm-fdf-scl-sxf,chebi-synth
+CHEBI:51867,methyl ketone,,,,,one-carbon-liquid,mdn-sxs-nmk,chebi-synth
+CHEBI:52342,ethyl formate,,,,,two-carbon-ant-salt,mdd-sxs-fsx-sxf,chebi-synth
+CHEBI:52343,formate ester,,,,,ant-acid-sweet-oil,fsx-ndr-nbl-sxk,chebi-synth
+CHEBI:61614,vinyl polymer,,,,,bond-carbon-chain-plastic,wbn-sxs-zhz-slr,chebi-synth
+CHEBI:72325,benzoate salt,,,,,resin-acid-salt,swt-ndr-sxf,chebi-synth
+CHEBI:72819,ethyl sorbate,,,,,two-carbon-berry-salt,mdd-sxs-cvv-sxf,chebi-synth
+CHEBI:81881,lead arsenate,,,,,lead_metal-poison-oxide-salt,scx-sxt-scl-sxf,chebi-synth
+CHEBI:81908,cuprous oxide,,,,,one-copper-oxide,mdn-fmv-scl,chebi-synth
+CHEBI:83020,decyl sulfate,,,,,ten-carbon-sulfur-salt,mdz-sxs-fdf-sxf,chebi-synth
+CHEBI:83219,lactate ester,,,,,milk-acid-sweet-oil,cvh-ndr-nbl-sxk,chebi-synth
+CHEBI:83630,essential oil,,,,,scent-oil,hzm-sxk,chebi-synth
+CHEBI:83631,octyl gallate,,,,,eight-carbon-oak-salt,mdf-sxs-xfw-sxf,chebi-synth
+CHEBI:86257,lead chromate,,,,,lead_metal-yellow-oxide-salt,scx-nwc-scl-sxf,chebi-synth
+CHEBI:87247,ethyl gallate,,,,,two-carbon-oak-salt,mdd-sxs-xfw-sxf,chebi-synth
+CHEBI:87427,ethyl laurate,,,,,two-carbon-soap-salt,mdd-sxs-tkc-sxf,chebi-synth
+CHEBI:87495,octyl acetate,,,,,eight-carbon-wine-salt,mdf-sxs-czz-sxf,chebi-synth
+CHEBI:87496,octyl formate,,,,,eight-carbon-ant-salt,mdf-sxs-fsx-sxf,chebi-synth
+CHEBI:87510,hexyl acetate,,,,,six-carbon-wine-salt,mdh-sxs-czz-sxf,chebi-synth
+CHEBI:88514,butyl formate,,,,,four-carbon-ant-salt,mdt-sxs-fsx-sxf,chebi-synth
+CHEBI:115197,sodium gallate,,,,,sodium-oak-acid-salt,sws-xfw-ndr-sxf,chebi-synth
+CHEBI:132764,sodium oxalate,,,,,sodium-leaf-acid-salt,sws-xsf-ndr-sxf,chebi-synth
+CHEBI:133326,barium sulfate,,,,,heavy-metal-sulfur-salt,nfm-sxm-fdf-sxf,chebi-synth
+CHEBI:138103,inorganic acid,,,,,mineral-acid,lxx-ndr,chebi-synth
+CHEBI:156070,butyl benzoate,,,,,four-carbon-resin-salt,mdt-sxs-swt-sxf,chebi-synth
+CHEBI:156074,ethyl benzoate,,,,,two-carbon-resin-salt,mdd-sxs-swt-sxf,chebi-synth
+CHEBI:156236,octyl benzoate,,,,,eight-carbon-resin-salt,mdf-sxs-swt-sxf,chebi-synth
+CHEBI:17760,methyl sulfate,,,,,one-carbon-sulfur-salt,mdn-sxs-fdf-sxf,chebi-synth
+CHEBI:17987,benzyl alcohol,,,,,ring-oil-alcohol,vzf-sxk-cvn,chebi-synth
+CHEBI:190440,barium nitrate,,,,,heavy-metal-nitrogen-salt,nfm-sxm-fnz-sxf,chebi-synth
+CHEBI:190441,barium acetate,,,,,heavy-metal-wine-salt,nfm-sxm-czz-sxf,chebi-synth
+CHEBI:22492,amino aldehyde,,,,,amino-sharp-liquid,scn-nfc-nmk,chebi-synth
+CHEBI:24839,inorganic salt,,,,,mineral-salt,lxx-sxf,chebi-synth
+CHEBI:26218,potassium salt,,,,,ash-metal-salt,slz-sxm-sxf,chebi-synth
+CHEBI:28887,dimethyl ether,,,,,two-carbon-oxygen-liquid,mdd-sxs-scr-nmk,chebi-synth
+CHEBI:29449,hydrogen azide,,,,,hydrogen-three-nitrogen-salt,fnk-mdb-fnz-sxf,chebi-synth
+CHEBI:29901,iodine dioxide,,,,,purple-element-two-oxide,dvm-hzt-mdd-scl,chebi-synth
+CHEBI:32954,sodium acetate,,,,,sodium-wine-acid-salt,sws-czz-ndr-sxf,chebi-synth
+CHEBI:33192,sodium cyanide,,,,,sodium-carbon-nitrogen-poison,sws-sxs-fnz-sxt,chebi-synth
+CHEBI:33535,sulfur hydride,,,,,sulfur-hydrogen-salt,fdf-fnk-sxf,chebi-synth
+CHEBI:33691,helium hydride,,,,,helium-hydrogen-salt,scz-fnk-sxf,chebi-synth
+CHEBI:33693,oxygen hydride,,,,,oxygen-hydrogen-salt,scr-fnk-sxf,chebi-synth
+CHEBI:33975,magnesium salt,,,,,magnesium-salt,scc-sxf,chebi-synth
+CHEBI:35174,vanadium oxide,,,,,spring_coil-metal-oxide,btt-sxm-scl,chebi-synth
+CHEBI:35196,nitrogen oxide,,,,,nitrogen-oxide,fnz-scl,chebi-synth
+CHEBI:35510,aluminium salt,,,,,aluminum-salt,sxr-sxf,chebi-synth
+CHEBI:35746,fatty aldehyde,,,,,fat-sharp-liquid,ndd-nfc-nmk,chebi-synth
+CHEBI:36054,benzoate ester,,,,,resin-acid-sweet-oil,swt-ndr-nbl-sxk,chebi-synth
+CHEBI:36384,strontium salt,,,,,flame-metal-salt,lzc-sxm-sxf,chebi-synth
+CHEBI:37750,chlorine oxide,,,,,chlorine-oxide,scs-scl,chebi-synth
+CHEBI:37752,fluorine oxide,,,,,fierce-gas-oxide,dbx-vds-scl,chebi-synth
+CHEBI:37853,phosphate salt,,,,,phosphorus-salt,swn-sxf,chebi-synth
+CHEBI:38083,malonate ester,,,,,apple-twin-sweet-oil,czx-dcb-nbl-sxk,chebi-synth
+CHEBI:38903,phenyl cyanate,,,,,ring-carbon-nitrogen-salt,vzf-sxs-fnz-sxf,chebi-synth
+CHEBI:38906,sodium cyanate,,,,,sodium-carbon-nitrogen-salt,sws-sxs-fnz-sxf,chebi-synth
+CHEBI:38907,methyl cyanate,,,,,one-carbon-nitrogen-salt,mdn-sxs-fnz-sxf,chebi-synth
+CHEBI:40116,propyl acetate,,,,,three-carbon-wine-salt,mdb-sxs-czz-sxf,chebi-synth
+CHEBI:46721,carbonate salt,,,,,carbon-oxide-salt,sxs-scl-sxf,chebi-synth
+CHEBI:48235,chromium oxide,,,,,mirror-metal-oxide,tbw-sxm-scl,chebi-synth
+CHEBI:50477,butyrate ester,,,,,butter-acid-sweet-oil,cxm-ndr-nbl-sxk,chebi-synth
+CHEBI:50871,valerate ester,,,,,herb-acid-sweet-oil,xxt-ndr-nbl-sxk,chebi-synth
+CHEBI:51111,copper sulfide,,,,,copper-sulfur-salt,fmv-fdf-sxf,chebi-synth
+CHEBI:51381,succinate salt,,,,,amber-acid-salt,scm-ndr-sxf,chebi-synth
+CHEBI:52051,benzyl acetate,,,,,ring-oil-wine-salt,vzf-sxk-czz-sxf,chebi-synth
+CHEBI:53001,nickel sulfate,,,,,coin-metal-sulfur-salt,cbn-sxm-fdf-sxf,chebi-synth
+CHEBI:53258,sodium citrate,,,,,sodium-lemon-acid-salt,sws-cxl-ndr-sxf,chebi-synth
+CHEBI:59858,benzyl bromide,,,,,ring-oil-brown-salt,vzf-sxk-nvc-sxf,chebi-synth
+CHEBI:62965,sodium formate,,,,,sodium-ant-acid-salt,sws-fsx-ndr-sxf,chebi-synth
+CHEBI:63004,sodium bromide,,,,,sodium-brown-salt,sws-nvc-sxf,chebi-synth
+CHEBI:63005,sodium nitrate,,,,,sodium-nitrogen-oxide-salt,sws-fnz-scl-sxf,chebi-synth
+CHEBI:75228,sodium lactate,,,,,sodium-milk-acid-salt,sws-cvh-ndr-sxf,chebi-synth
+CHEBI:75229,sodium bromate,,,,,sodium-brown-oxide-salt,sws-nvc-scl-sxf,chebi-synth
+CHEBI:75625,stearyl oleate,,,,,hard-fat-olive-salt,nnn-ndd-xfl-sxf,chebi-synth
+CHEBI:77699,methyl formate,,,,,one-carbon-ant-salt,mdn-sxs-fsx-sxf,chebi-synth
+CHEBI:77700,methyl acetate,,,,,one-carbon-wine-salt,mdn-sxs-czz-sxf,chebi-synth
+CHEBI:78870,sodium nitrite,,,,,sodium-low-nitrogen-salt,sws-nhc-fnz-sxf,chebi-synth
+CHEBI:8082,phenyl acetate,,,,,ring-carbon-wine-salt,vzf-sxs-czz-sxf,chebi-synth
+CHEBI:84279,vinyl benzoate,,,,,bond-carbon-resin-salt,wbn-sxs-swt-sxf,chebi-synth
+CHEBI:85289,phenyl sulfate,,,,,ring-carbon-sulfur-salt,vzf-sxs-fdf-sxf,chebi-synth
+CHEBI:86315,methyl sulfide,,,,,one-carbon-sulfur-liquid,mdn-sxs-fdf-nmk,chebi-synth
+CHEBI:86477,sodium sulfite,,,,,sodium-low-sulfur-salt,sws-nhc-fdf-sxf,chebi-synth
+CHEBI:87362,pentyl acetate,,,,,five-carbon-wine-salt,mdk-sxs-czz-sxf,chebi-synth
+CHEBI:87368,diethyl malate,,,,,four-carbon-apple-salt,mdt-sxs-czx-sxf,chebi-synth
+CHEBI:87494,methyl laurate,,,,,one-carbon-soap-salt,mdn-sxs-tkc-sxf,chebi-synth
+CHEBI:87559,hexyl butyrate,,,,,six-carbon-butter-salt,mdh-sxs-cxm-sxf,chebi-synth
+CHEBI:88764,ethyl butyrate,,,,,two-carbon-butter-salt,mdd-sxs-cxm-sxf,chebi-synth
+CHEBI:90320,pyruvate ester,,,,,sugar-break-sweet-oil,cvm-zmh-nbl-sxk,chebi-synth
+CHEBI:113455,sodium benzoate,,,,,sodium-resin-acid-salt,sws-swt-ndr-sxf,chebi-synth
+CHEBI:156072,propyl benzoate,,,,,three-carbon-resin-salt,mdb-sxs-swt-sxf,chebi-synth
+CHEBI:156492,hexyl hexanoate,,,,,six-carbon-fat-salt,mdh-sxs-ndd-sxf,chebi-synth
+CHEBI:16385,organic sulfide,,,,,life-carbon-sulfur-salt,vdd-sxs-fdf-sxf,chebi-synth
+CHEBI:190475,caesium formate,,,,,clock-alkali-ant-salt,bkv-sxl-fsx-sxf,chebi-synth
+CHEBI:190513,calcium citrate,,,,,calcium-lemon-acid-salt,sck-cxl-ndr-sxf,chebi-synth
+CHEBI:191932,acetyl fluoride,,,,,wine-carbon-fierce-salt,czz-sxs-dbx-sxf,chebi-synth
+CHEBI:229454,yttrium nitrate,,,,,screen-metal-nitrogen-salt,bht-sxm-fnz-sxf,chebi-synth
+CHEBI:231505,gallium nitrate,,,,,melt-metal-nitrogen-salt,lxn-sxm-fnz-sxf,chebi-synth
+CHEBI:231514,caesium nitrate,,,,,clock-alkali-nitrogen-salt,bkv-sxl-fnz-sxf,chebi-synth
+CHEBI:24836,inorganic oxide,,,,,mineral-oxide,lxx-scl,chebi-synth
+CHEBI:27710,diethyl sulfide,,,,,four-carbon-sulfur-liquid,mdt-sxs-fdf-nmk,chebi-synth
+CHEBI:29678,sodium arsenite,,,,,sodium-low-poison-salt,sws-nhc-sxt-sxf,chebi-synth
+CHEBI:29874,bromine dioxide,,,,,brown-liquid-two-oxide,nvc-nmk-mdd-scl,chebi-synth
+CHEBI:29906,iodine trioxide,,,,,purple-element-three-oxide,dvm-hzt-mdb-scl,chebi-synth
+CHEBI:30079,gold tribromide,,,,,gold-three-brown-salt,slt-mdb-nvc-sxf,chebi-synth
+CHEBI:30146,lithium hydride,,,,,light_weight-metal-hydrogen-salt,vxk-sxm-fnk-sxf,chebi-synth
+CHEBI:30525,lithium nitride,,,,,light_weight-metal-nitrogen-salt,vxk-sxm-fnz-sxf,chebi-synth
+CHEBI:30812,iron dichloride,,,,,iron-two-chlorine-salt,slh-mdd-scs-sxf,chebi-synth
+CHEBI:3310,calcium acetate,,,,,calcium-wine-acid-salt,sck-czz-ndr-sxf,chebi-synth
+CHEBI:33329,silicon hydride,,,,,silicon-hydrogen-salt,fdd-fnk-sxf,chebi-synth
+CHEBI:34699,diethyl sulfate,,,,,four-carbon-sulfur-salt,mdt-sxs-fdf-sxf,chebi-synth
+CHEBI:35484,phthalate ester,,,,,ring-plastic-sweet-oil,vzf-slr-nbl-sxk,chebi-synth
+CHEBI:35725,isopropyl ester,,,,,branch-three-sweet-oil,zsr-mdb-nbl-sxk,chebi-synth
+CHEBI:35822,arsenic hydride,,,,,poison-element-hydrogen-salt,sxt-hzt-fnk-sxf,chebi-synth
+CHEBI:36181,succinate ester,,,,,amber-acid-sweet-oil,scm-ndr-nbl-sxk,chebi-synth
+CHEBI:37175,organic hydride,,,,,life-carbon-hydrogen-salt,vdd-sxs-fnk-sxf,chebi-synth
+CHEBI:37197,bismuth hydride,,,,,prism-metal-hydrogen-salt,wsl-sxm-fnk-sxf,chebi-synth
+CHEBI:37339,thorium dioxide,,,,,glow-metal-two-oxide,vdw-sxm-mdd-scl,chebi-synth
+CHEBI:37580,acetyl chloride,,,,,wine-carbon-chlorine-salt,czz-sxs-scs-sxf,chebi-synth
+CHEBI:41237,benzyl benzoate,,,,,ring-oil-resin-salt,vzf-sxk-swt-sxf,chebi-synth
+CHEBI:43451,hydrogen iodide,,,,,hydrogen-purple-salt,fnk-dvm-sxf,chebi-synth
+CHEBI:45822,sulfur monoxide,,,,,sulfur-one-oxide,fdf-mdn-scl,chebi-synth
+CHEBI:46722,carbonate ester,,,,,carbon-oxide-sweet-oil,sxs-scl-nbl-sxk,chebi-synth
+CHEBI:49976,zinc dichloride,,,,,zinc-two-chlorine-salt,swx-mdd-scs-sxf,chebi-synth
+CHEBI:50144,sodium pyruvate,,,,,sodium-sugar-break-salt,sws-cvm-zmh-sxf,chebi-synth
+CHEBI:50292,cadmium sulfate,,,,,yellow-metal-sulfur-salt,nwc-sxm-fdf-sxf,chebi-synth
+CHEBI:51850,methyl pyruvate,,,,,one-carbon-sugar-salt,mdn-sxs-cvm-sxf,chebi-synth
+CHEBI:53474,lithium sulfate,,,,,light_weight-metal-sulfur-salt,vxk-sxm-fdf-sxf,chebi-synth
+CHEBI:60579,calcium oxalate,,,,,calcium-leaf-acid-salt,sck-xsf-ndr-sxf,chebi-synth
+CHEBI:60720,sodium silicate,,,,,sodium-silicon-oxide-salt,sws-fdd-scl-sxf,chebi-synth
+CHEBI:615597,benzyl chloride,,,,,ring-oil-chlorine-salt,vzf-sxk-scs-sxf,chebi-synth
+CHEBI:62842,beryllium oxide,,,,,gem-metal-oxide,bxr-sxm-scl,chebi-synth
+CHEBI:62983,sodium malonate,,,,,sodium-apple-twin-salt,sws-czx-dcb-sxf,chebi-synth
+CHEBI:63040,ammonium iodide,,,,,nitrogen-hydrogen-purple-salt,fnz-fnk-dvm-sxf,chebi-synth
+CHEBI:63042,lithium bromide,,,,,light_weight-metal-brown-salt,vxk-sxm-nvc-sxf,chebi-synth
+CHEBI:63045,lithium acetate,,,,,light_weight-metal-wine-salt,vxk-sxm-czz-sxf,chebi-synth
+CHEBI:63317,barium chloride,,,,,heavy-metal-chlorine-salt,nfm-sxm-scs-sxf,chebi-synth
+CHEBI:64103,sodium butyrate,,,,,sodium-butter-acid-salt,sws-cxm-ndr-sxf,chebi-synth
+CHEBI:64205,calcium nitrate,,,,,calcium-nitrogen-oxide-salt,sck-fnz-scl-sxf,chebi-synth
+CHEBI:65242,sodium chlorate,,,,,sodium-chlorine-oxide-salt,sws-scs-scl-sxf,chebi-synth
+CHEBI:72775,methyl benzoate,,,,,one-carbon-resin-salt,mdn-sxs-swt-sxf,chebi-synth
+CHEBI:77732,cadmium nitrate,,,,,yellow-metal-nitrogen-salt,nwc-sxm-fnz-sxf,chebi-synth
+CHEBI:77775,sodium selenate,,,,,sodium-moon-oxide-salt,sws-xrn-scl-sxf,chebi-synth
+CHEBI:78667,sodium chlorite,,,,,sodium-low-chlorine-salt,sws-nhc-scs-sxf,chebi-synth
+CHEBI:78671,sodium chromate,,,,,sodium-yellow-oxide-salt,sws-nwc-scl-sxf,chebi-synth
+CHEBI:84059,octyl palmitate,,,,,eight-carbon-palm-salt,mdf-sxs-sss-sxf,chebi-synth
+CHEBI:84063,decyl palmitate,,,,,ten-carbon-palm-salt,mdz-sxs-sss-sxf,chebi-synth
+CHEBI:84070,sodium arsenate,,,,,sodium-poison-oxide-salt,sws-sxt-scl-sxf,chebi-synth
+CHEBI:84849,ethyl myristate,,,,,two-carbon-nut-salt,mdd-sxs-xvf-sxf,chebi-synth
+CHEBI:86055,ethyl hexanoate,,,,,two-carbon-six-salt,mdd-sxs-mdh-sxf,chebi-synth
+CHEBI:86919,phenyl benzoate,,,,,ring-carbon-resin-salt,vzf-sxs-swt-sxf,chebi-synth
+CHEBI:87380,butyl octanoate,,,,,four-carbon-eight-salt,mdt-sxs-mdf-sxf,chebi-synth
+CHEBI:87426,ethyl octanoate,,,,,two-carbon-eight-salt,mdd-sxs-mdf-sxf,chebi-synth
+CHEBI:87430,ethyl decanoate,,,,,two-carbon-ten-salt,mdd-sxs-mdz-sxf,chebi-synth
+CHEBI:87490,hexyl octanoate,,,,,six-carbon-eight-salt,mdh-sxs-mdf-sxf,chebi-synth
+CHEBI:87656,hexanoate ester,,,,,six-fat-sweet-oil,mdh-ndd-nbl-sxk,chebi-synth
+CHEBI:87657,octanoate ester,,,,,eight-fat-sweet-oil,mdf-ndd-nbl-sxk,chebi-synth
+CHEBI:87658,decanoate ester,,,,,ten-fat-sweet-oil,mdz-ndd-nbl-sxk,chebi-synth
+CHEBI:87684,pentyl butyrate,,,,,five-carbon-butter-salt,mdk-sxs-cxm-sxf,chebi-synth
+CHEBI:88321,potassium oxide,,,,,ash-metal-oxide,slz-sxm-scl,chebi-synth
+CHEBI:89561,butyl hexanoate,,,,,four-carbon-six-salt,mdt-sxs-mdh-sxf,chebi-synth
+CHEBI:89719,propyl butyrate,,,,,three-carbon-butter-salt,mdb-sxs-cxm-sxf,chebi-synth
+CHEBI:91260,disodium malate,,,,,two-sodium-apple-salt,mdd-sws-czx-sxf,chebi-synth
+CHEBI:113451,sodium ascorbate,,,,,sodium-citrus-acid-salt,sws-cxk-ndr-sxf,chebi-synth
+CHEBI:114126,sodium hexanoate,,,,,sodium-six-fat-salt,sws-mdh-ndd-sxf,chebi-synth
+CHEBI:114786,sodium disulfite,,,,,sodium-two-low-sulfur,sws-mdd-nhc-fdf,chebi-synth
+CHEBI:132100,sodium octanoate,,,,,sodium-eight-fat-salt,sws-mdf-ndd-sxf,chebi-synth
+CHEBI:139502,calcium titanate,,,,,calcium-strong-oxide-salt,sck-nmb-scl-sxf,chebi-synth
+CHEBI:165637,pentyl octanoate,,,,,five-carbon-eight-salt,mdk-sxs-mdf-sxf,chebi-synth
+CHEBI:17045,dinitrogen oxide,,,,,two-nitrogen-oxide,mdd-fnz-scl,chebi-synth
+CHEBI:190294,calcium silicate,,,,,calcium-silicon-oxide-salt,sck-fdd-scl-sxf,chebi-synth
+CHEBI:190296,calcium stearate,,,,,calcium-hard-fat-salt,sck-nnn-ndd-sxf,chebi-synth
+CHEBI:190439,barium carbonate,,,,,heavy-metal-carbon-salt,nfm-sxm-sxs-sxf,chebi-synth
+CHEBI:22475,amino acid amide,,,,,amino-acid-nitrogen-bond,scn-ndr-fnz-wbn,chebi-synth
+CHEBI:23012,carbon disulfide,,,,,carbon-two-sulfur-salt,sxs-mdd-fdf-sxf,chebi-synth
+CHEBI:25702,organic peroxide,,,,,life-carbon-oxygen-oxide,vdd-sxs-scr-scl,chebi-synth
+CHEBI:29887,bromine trioxide,,,,,brown-liquid-three-oxide,nvc-nmk-mdb-scl,chebi-synth
+CHEBI:30047,vanadium dioxide,,,,,spring_coil-metal-two-oxide,btt-sxm-mdd-scl,chebi-synth
+CHEBI:30076,gold trichloride,,,,,gold-three-chlorine-salt,slt-mdb-scs-sxf,chebi-synth
+CHEBI:30077,gold trifluoride,,,,,gold-three-fierce-salt,slt-mdb-dbx-sxf,chebi-synth
+CHEBI:30588,silicon monoxide,,,,,silicon-one-oxide,fdd-mdn-scl,chebi-synth
+CHEBI:30808,iron trichloride,,,,,iron-three-chlorine-salt,slh-mdb-scs-sxf,chebi-synth
+CHEBI:32234,titanium dioxide,,,,,strong-metal-two-oxide,nmb-sxm-mdd-scl,chebi-synth
+CHEBI:35152,barium hydroxide,,,,,heavy-metal-water-alkali,nfm-sxm-szc-sxl,chebi-synth
+CHEBI:35748,fatty acid ester,,,,,fat-acid-sweet-oil,ndd-ndr-nbl-sxk,chebi-synth
+CHEBI:35929,diethyl peroxide,,,,,four-carbon-oxygen-oxide,mdt-sxs-scr-scl,chebi-synth
+CHEBI:36903,selenium hydride,,,,,moon-element-hydrogen-salt,xrn-hzt-fnk-sxf,chebi-synth
+CHEBI:36918,antimony hydride,,,,,brittle-metal-hydrogen-salt,nrc-sxm-fnk-sxf,chebi-synth
+CHEBI:37349,phosphorus oxide,,,,,phosphorus-oxide,swn-scl,chebi-synth
+CHEBI:37548,phenyl phosphate,,,,,ring-carbon-phosphorus-salt,vzf-sxs-swn-sxf,chebi-synth
+CHEBI:37775,molybdenum oxide,,,,,forge-metal-oxide,tdd-sxm-scl,chebi-synth
+CHEBI:38909,trisodium borate,,,,,three-sodium-glass-salt,mdb-sws-sxv-sxf,chebi-synth
+CHEBI:38913,trimethyl borate,,,,,three-carbon-glass-salt,mdb-sxs-sxv-sxf,chebi-synth
+CHEBI:41330,ethyl propionate,,,,,two-carbon-three-salt,mdd-sxs-mdb-sxf,chebi-synth
+CHEBI:46643,isobutyl nitrite,,,,,branch-four-low-salt,zsr-mdt-nhc-sxf,chebi-synth
+CHEBI:47266,hydrogen bromide,,,,,hydrogen-brown-salt,fnk-nvc-sxf,chebi-synth
+CHEBI:48233,calcium peroxide,,,,,calcium-oxygen-oxide,sck-scr-scl,chebi-synth
+CHEBI:48263,chromium dioxide,,,,,mirror-metal-two-oxide,tbw-sxm-mdd-scl,chebi-synth
+CHEBI:48607,lithium chloride,,,,,light_weight-metal-chlorine-salt,vxk-sxm-scs-sxf,chebi-synth
+CHEBI:48858,dimethyl sulfite,,,,,two-carbon-low-salt,mdd-sxs-nhc-sxf,chebi-synth
+CHEBI:49659,mercury diiodide,,,,,mercury-two-purple-salt,scw-mdd-dvm-sxf,chebi-synth
+CHEBI:50569,isobutyl acetate,,,,,branch-four-wine-salt,zsr-mdt-czz-sxf,chebi-synth
+CHEBI:52357,chlorine dioxide,,,,,chlorine-two-oxide,scs-mdd-scl,chebi-synth
+CHEBI:59050,dimethyl sulfate,,,,,two-carbon-sulfur-salt,mdd-sxs-fdf-sxf,chebi-synth
+CHEBI:59650,amino fatty acid,,,,,amino-fat-acid,scn-ndd-ndr,chebi-synth
+CHEBI:62946,ammonium sulfate,,,,,nitrogen-hydrogen-sulfur-salt,fnz-fnk-fdf-sxf,chebi-synth
+CHEBI:62947,ammonium acetate,,,,,nitrogen-hydrogen-wine-salt,fnz-fnk-czz-sxf,chebi-synth
+CHEBI:63020,yttrium chloride,,,,,screen-metal-chlorine-salt,bht-sxm-scs-sxf,chebi-synth
+CHEBI:63039,caesium chloride,,,,,clock-alkali-chlorine-salt,bkv-sxl-scs-sxf,chebi-synth
+CHEBI:63050,ammonium formate,,,,,nitrogen-hydrogen-ant-salt,fnz-fnk-fsx-sxf,chebi-synth
+CHEBI:63940,sodium tungstate,,,,,sodium-heavy-oxide-salt,sws-nfm-scl-sxf,chebi-synth
+CHEBI:75955,copper(II) oxide,,,,,copper-two-oxide,fmv-mdd-scl,chebi-synth
+CHEBI:77322,methyl hexanoate,,,,,one-carbon-six-salt,mdn-sxs-mdh-sxf,chebi-synth
+CHEBI:81836,thallium sulfate,,,,,green-poison-sulfur-salt,nzl-sxt-fdf-sxf,chebi-synth
+CHEBI:8346,potassium iodide,,,,,ash-metal-purple-salt,slz-sxm-dvm-sxf,chebi-synth
+CHEBI:84997,sodium gluconate,,,,,sodium-sugar-acid-salt,sws-cvm-ndr-sxf,chebi-synth
+CHEBI:85364,ammonium bromide,,,,,nitrogen-hydrogen-brown-salt,fnz-fnk-nvc-sxf,chebi-synth
+CHEBI:86973,propyl decanoate,,,,,three-carbon-ten-salt,mdb-sxs-mdz-sxf,chebi-synth
+CHEBI:87365,propyl hexanoate,,,,,three-carbon-six-salt,mdb-sxs-mdh-sxf,chebi-synth
+CHEBI:87374,propyl octanoate,,,,,three-carbon-eight-salt,mdb-sxs-mdf-sxf,chebi-synth
+CHEBI:87388,diethyl fumarate,,,,,four-carbon-smoke-salt,mdt-sxs-wtr-sxf,chebi-synth
+CHEBI:87432,methyl octanoate,,,,,one-carbon-eight-salt,mdn-sxs-mdf-sxf,chebi-synth
+CHEBI:88215,osmium tetroxide,,,,,dense-metal-four-oxide,dnl-sxm-mdt-scl,chebi-synth
+CHEBI:89831,butyl propionate,,,,,four-carbon-three-salt,mdt-sxs-mdb-sxf,chebi-synth
+CHEBI:90101,methyl glutamate,,,,,one-carbon-grain-salt,mdn-sxs-xcw-sxf,chebi-synth
+CHEBI:91241,ammonium oxalate,,,,,nitrogen-hydrogen-leaf-salt,fnz-fnk-xsf-sxf,chebi-synth
+CHEBI:115156,disodium fumarate,,,,,two-sodium-smoke-salt,mdd-sws-wtr-sxf,chebi-synth
+CHEBI:131389,magnesium citrate,,,,,magnesium-lemon-acid-salt,scc-cxl-ndr-sxf,chebi-synth
+CHEBI:132106,sodium propionate,,,,,sodium-three-fat-salt,sws-mdb-ndd-sxf,chebi-synth
+CHEBI:136511,manganese dioxide,,,,,tough-metal-two-oxide,dxr-sxm-mdd-scl,chebi-synth
+CHEBI:144421,iron(III) citrate,,,,,iron-three-lemon-salt,slh-mdb-cxl-sxf,chebi-synth
+CHEBI:197403,zirconium nitride,,,,,heat-metal-nitrogen-salt,wdl-sxm-fnz-sxf,chebi-synth
+CHEBI:25703,organic phosphate,,,,,life-carbon-phosphorus-salt,vdd-sxs-swn-sxf,chebi-synth
+CHEBI:29416,chlorine trioxide,,,,,chlorine-three-oxide,scs-mdb-scl,chebi-synth
+CHEBI:29910,iodine tetraoxide,,,,,purple-element-four-oxide,dvm-hzt-mdt-scl,chebi-synth
+CHEBI:30044,vanadium monoxide,,,,,spring_coil-metal-one-oxide,btt-sxm-mdn-scl,chebi-synth
+CHEBI:30494,oxygen difluoride,,,,,oxygen-two-fierce-salt,scr-mdd-dbx-sxf,chebi-synth
+CHEBI:31338,calcium dibromide,,,,,calcium-two-brown-salt,sck-mdd-nvc-sxf,chebi-synth
+CHEBI:31832,methyl salicylate,,,,,one-carbon-willow-salt,mdn-sxs-xvt-sxf,chebi-synth
+CHEBI:32029,potassium acetate,,,,,ash-metal-wine-salt,slz-sxm-czz-sxf,chebi-synth
+CHEBI:32030,potassium bromide,,,,,ash-metal-brown-salt,slz-sxm-nvc-sxf,chebi-synth
+CHEBI:32036,potassium sulfate,,,,,ash-metal-sulfur-salt,slz-sxm-fdf-sxf,chebi-synth
+CHEBI:32589,potassium hydride,,,,,ash-metal-hydrogen-salt,slz-sxm-fnk-sxf,chebi-synth
+CHEBI:3309,calcium gluconate,,,,,calcium-sugar-acid-salt,sck-cvm-ndr-sxf,chebi-synth
+CHEBI:33093,boron trifluoride,,,,,glass-element-three-salt,sxv-hzt-mdb-sxf,chebi-synth
+CHEBI:33191,potassium cyanide,,,,,ash-metal-carbon-poison,slz-sxm-sxs-sxt,chebi-synth
+CHEBI:33242,inorganic hydride,,,,,mineral-hydrogen-salt,lxx-fnk-sxf,chebi-synth
+CHEBI:33587,germanium hydride,,,,,chip-element-hydrogen-salt,xwl-hzt-fnk-sxf,chebi-synth
+CHEBI:33622,aluminium hydride,,,,,aluminum-hydrogen-salt,sxr-fnk-sxf,chebi-synth
+CHEBI:33790,beryllium hydride,,,,,gem-metal-hydrogen-salt,bxr-sxm-fnk-sxf,chebi-synth
+CHEBI:33979,lithium hydroxide,,,,,light_weight-metal-water-alkali,vxk-sxm-szc-sxl,chebi-synth
+CHEBI:33988,caesium hydroxide,,,,,clock-alkali-water,bkv-sxl-szc,chebi-synth
+CHEBI:34698,diethyl phthalate,,,,,four-carbon-ring-salt,mdt-sxs-vzf-sxf,chebi-synth
+CHEBI:34887,nickel dichloride,,,,,coin-metal-two-salt,cbn-sxm-mdd-sxf,chebi-synth
+CHEBI:34918,phenyl salicylate,,,,,ring-carbon-willow-salt,vzf-sxs-xvt-sxf,chebi-synth
+CHEBI:35408,chromium fluoride,,,,,mirror-metal-fierce-salt,tbw-sxm-dbx-sxf,chebi-synth
+CHEBI:35479,alkali metal salt,,,,,alkali-metal-salt,sxl-sxm-sxf,chebi-synth
+CHEBI:35489,organic disulfide,,,,,life-carbon-two-salt,vdd-sxs-mdd-sxf,chebi-synth
+CHEBI:35696,cobalt dichloride,,,,,blue-metal-two-salt,nvz-sxm-mdd-sxf,chebi-synth
+CHEBI:35927,chlorine peroxide,,,,,chlorine-oxygen-oxide,scs-scr-scl,chebi-synth
+CHEBI:35928,dimethyl peroxide,,,,,two-carbon-oxygen-oxide,mdd-sxs-scr-scl,chebi-synth
+CHEBI:36649,tellurium hydride,,,,,earth-silver-hydrogen-salt,xcc-fmn-fnk-sxf,chebi-synth
+CHEBI:36906,noble gas hydride,,,,,noble-gas-hydrogen-salt,nfh-vds-fnk-sxf,chebi-synth
+CHEBI:38904,potassium cyanate,,,,,ash-metal-carbon-salt,slz-sxm-sxs-sxf,chebi-synth
+CHEBI:39483,sodium dichromate,,,,,sodium-orange-oxide-salt,sws-dss-scl-sxf,chebi-synth
+CHEBI:48135,organic phosphite,,,,,life-carbon-low-salt,vdd-sxs-nhc-sxf,chebi-synth
+CHEBI:48240,chromium trioxide,,,,,mirror-metal-three-oxide,tbw-sxm-mdb-scl,chebi-synth
+CHEBI:48842,dimethyl selenite,,,,,two-carbon-moon-salt,mdd-sxs-xrn-sxf,chebi-synth
+CHEBI:48843,disodium selenite,,,,,two-sodium-moon-salt,mdd-sws-xrn-sxf,chebi-synth
+CHEBI:49639,mercury dibromide,,,,,mercury-two-brown-salt,scw-mdd-nvc-sxf,chebi-synth
+CHEBI:50884,aluminium nitride,,,,,aluminum-nitrogen-salt,sxr-fnz-sxf,chebi-synth
+CHEBI:51114,copper(I) sulfide,,,,,copper-one-sulfur-salt,fmv-mdn-fdf-sxf,chebi-synth
+CHEBI:53352,chromium chloride,,,,,mirror-metal-chlorine-salt,tbw-sxm-scs-sxf,chebi-synth
+CHEBI:53473,beryllium sulfate,,,,,gem-metal-sulfur-salt,bxr-sxm-fdf-sxf,chebi-synth
+CHEBI:62888,allyl diphosphate,,,,,plant-carbon-two-salt,dwf-sxs-mdd-sxf,chebi-synth
+CHEBI:62964,magnesium acetate,,,,,magnesium-wine-acid-salt,scc-czz-ndr-sxf,chebi-synth
+CHEBI:63316,potassium formate,,,,,ash-metal-ant-salt,slz-sxm-fsx-sxf,chebi-synth
+CHEBI:64736,magnesium nitrate,,,,,magnesium-nitrogen-oxide-salt,scc-fnz-scl-sxf,chebi-synth
+CHEBI:6504,lithium carbonate,,,,,light_weight-metal-carbon-salt,vxk-sxm-sxs-sxf,chebi-synth
+CHEBI:66871,ammonium fluoride,,,,,nitrogen-hydrogen-fierce-salt,fnz-fnk-dbx-sxf,chebi-synth
+CHEBI:74772,aluminium sulfate,,,,,aluminum-sulfur-oxide-salt,sxr-fdf-scl-sxf,chebi-synth
+CHEBI:75227,sodium metaborate,,,,,sodium-glass-alkali-salt,sws-sxv-sxl-sxf,chebi-synth
+CHEBI:76004,dimethyl fumarate,,,,,two-carbon-smoke-salt,mdd-sxs-wtr-sxf,chebi-synth
+CHEBI:77868,potassium sorbate,,,,,ash-metal-berry-salt,slz-sxm-cvv-sxf,chebi-synth
+CHEBI:78672,rubidium chloride,,,,,red-alkali-chlorine-salt,ndx-sxl-scs-sxf,chebi-synth
+CHEBI:84066,stearyl palmitate,,,,,hard-fat-palm-salt,nnn-ndd-sss-sxf,chebi-synth
+CHEBI:86235,ferrous carbonate,,,,,two-iron-carbon-salt,mdd-slh-sxs-sxf,chebi-synth
+CHEBI:87500,isobutyl benzoate,,,,,branch-four-resin-salt,zsr-mdt-swt-sxf,chebi-synth
+CHEBI:87683,isobutyl butyrate,,,,,branch-four-butter-salt,zsr-mdt-cxm-sxf,chebi-synth
+CHEBI:88212,lead(II) chloride,,,,,lead_metal-two-chlorine-salt,scx-mdd-scs-sxf,chebi-synth
+CHEBI:89828,propyl propionate,,,,,three-carbon-fat-salt,mdb-sxs-ndd-sxf,chebi-synth
+CHEBI:132103,sodium perchlorate,,,,,sodium-high-chlorine-salt,sws-nnx-scs-sxf,chebi-synth
+CHEBI:132112,sodium thiosulfate,,,,,sodium-two-sulfur-oxide,sws-mdd-fdf-scl,chebi-synth
+CHEBI:16017,benzyl thiocyanate,,,,,ring-oil-sulfur-salt,vzf-sxk-fdf-sxf,chebi-synth
+CHEBI:18219,ammonium hydroxide,,,,,nitrogen-hydrogen-water-alkali,fnz-fnk-szc-sxl,chebi-synth
+CHEBI:229630,ammonium carbonate,,,,,nitrogen-hydrogen-carbon-salt,fnz-fnk-sxs-sxf,chebi-synth
+CHEBI:24837,inorganic peroxide,,,,,mineral-oxygen-oxide,lxx-scr-scl,chebi-synth
+CHEBI:29893,bromine tetraoxide,,,,,brown-liquid-four-oxide,nvc-nmk-mdt-scl,chebi-synth
+CHEBI:30338,silver trifluoride,,,,,silver-three-fierce-salt,fmn-mdb-dbx-sxf,chebi-synth
+CHEBI:30521,tungsten disulfide,,,,,bulb-metal-two-salt,xzw-sxm-mdd-sxf,chebi-synth
+CHEBI:30952,sodium thiocyanate,,,,,sodium-sulfur-nitrogen-salt,sws-fdf-fnz-sxf,chebi-synth
+CHEBI:32108,rubidium hydroxide,,,,,red-alkali-water,ndx-sxl-szc,chebi-synth
+CHEBI:35123,hydrogen manganate,,,,,hydrogen-green-oxide-salt,fnk-nzl-scl-sxf,chebi-synth
+CHEBI:35437,calcium difluoride,,,,,calcium-two-fierce-salt,sck-mdd-dbx-sxf,chebi-synth
+CHEBI:35456,cadmium dichloride,,,,,yellow-metal-two-salt,nwc-sxm-mdd-sxf,chebi-synth
+CHEBI:35458,cerium trichloride,,,,,spark-metal-three-salt,zdc-sxm-mdb-sxf,chebi-synth
+CHEBI:35607,trisodium vanadate,,,,,three-sodium-spring_coil-salt,mdb-sws-btt-sxf,chebi-synth
+CHEBI:35879,phosphorus hydride,,,,,phosphorus-hydrogen-salt,swn-fnk-sxf,chebi-synth
+CHEBI:36093,inorganic chloride,,,,,mineral-chlorine-salt,lxx-scs-sxf,chebi-synth
+CHEBI:36596,dimethyl carbonate,,,,,two-carbon-oxide-salt,mdd-sxs-scl-sxf,chebi-synth
+CHEBI:37186,lead tetrafluoride,,,,,lead_metal-four-fierce-salt,scx-mdt-dbx-sxf,chebi-synth
+CHEBI:37370,phosphorus dioxide,,,,,phosphorus-two-oxide,swn-mdd-scl,chebi-synth
+CHEBI:4613,dimethyl telluride,,,,,two-carbon-earth-salt,mdd-sxs-xcc-sxf,chebi-synth
+CHEBI:51110,copper(II) sulfide,,,,,copper-two-sulfur-salt,fmv-mdd-fdf-sxf,chebi-synth
+CHEBI:53472,copper(I) chloride,,,,,copper-one-chlorine-salt,fmv-mdn-scs-sxf,chebi-synth
+CHEBI:59811,acetyl diphosphate,,,,,wine-carbon-two-salt,czz-sxs-mdd-sxf,chebi-synth
+CHEBI:63076,diammonium citrate,,,,,two-nitrogen-lemon-salt,mdd-fnz-cxl-sxf,chebi-synth
+CHEBI:66872,potassium fluoride,,,,,ash-metal-fierce-salt,slz-sxm-dbx-sxf,chebi-synth
+CHEBI:71240,sodium diphosphate,,,,,sodium-two-phosphorus-salt,sws-mdd-swn-sxf,chebi-synth
+CHEBI:75249,potassium chromate,,,,,ash-metal-yellow-salt,slz-sxm-nwc-sxf,chebi-synth
+CHEBI:78036,copper(II) nitrate,,,,,copper-two-nitrogen-salt,fmv-mdd-fnz-sxf,chebi-synth
+CHEBI:78493,organic trisulfide,,,,,life-carbon-three-salt,vdd-sxs-mdb-sxf,chebi-synth
+CHEBI:87421,isobutyl hexanoate,,,,,branch-four-six-salt,zsr-mdt-mdh-sxf,chebi-synth
+CHEBI:87570,isobutyl decanoate,,,,,branch-four-ten-salt,zsr-mdt-mdz-sxf,chebi-synth
+CHEBI:91249,ammonium molybdate,,,,,nitrogen-hydrogen-heat-salt,fnz-fnk-wdl-sxf,chebi-synth
+CHEBI:115087,monosodium fumarate,,,,,one-sodium-smoke-salt,mdn-sws-wtr-sxf,chebi-synth
+CHEBI:134436,titanium(III) oxide,,,,,strong-metal-three-oxide,nmb-sxm-mdb-scl,chebi-synth
+CHEBI:143907,manganese hydroxide,,,,,tough-metal-water-alkali,dxr-sxm-szc-sxl,chebi-synth
+CHEBI:156543,ammonium persulfate,,,,,nitrogen-hydrogen-high-salt,fnz-fnk-nnx-sxf,chebi-synth
+CHEBI:176735,inorganic lead salt,,,,,mineral-lead_metal-salt,lxx-scx-sxf,chebi-synth
+CHEBI:183313,trimethyl phosphite,,,,,three-carbon-low-salt,mdb-sxs-nhc-sxf,chebi-synth
+CHEBI:231512,indium(III) nitrate,,,,,soft-metal-three-salt,ndw-sxm-mdb-sxf,chebi-synth
+CHEBI:24838,inorganic phosphate,,,,,mineral-phosphorus-salt,lxx-swn-sxf,chebi-synth
+CHEBI:29420,chlorine tetraoxide,,,,,chlorine-four-oxide,scs-mdt-scl,chebi-synth
+CHEBI:29799,dinitrogen trioxide,,,,,two-nitrogen-three-oxide,mdd-fnz-mdb-scl,chebi-synth
+CHEBI:30496,sulfur hexafluoride,,,,,sulfur-six-fierce-salt,fdf-mdh-dbx-sxf,chebi-synth
+CHEBI:30627,molybdenum trioxide,,,,,forge-metal-three-oxide,tdd-sxm-mdb-scl,chebi-synth
+CHEBI:32598,calcium diphosphate,,,,,calcium-two-phosphorus-salt,sck-mdd-swn-sxf,chebi-synth
+CHEBI:33142,hydrogen dichromate,,,,,hydrogen-orange-oxide-salt,fnk-dss-scl-sxf,chebi-synth
+CHEBI:35151,beryllium hydroxide,,,,,gem-metal-water-alkali,bxr-sxm-szc-sxl,chebi-synth
+CHEBI:35153,strontium hydroxide,,,,,flame-metal-water-alkali,lzc-sxm-szc-sxl,chebi-synth
+CHEBI:37583,trisodium phosphate,,,,,three-sodium-phosphorus-salt,mdb-sws-swn-sxf,chebi-synth
+CHEBI:37996,organic thiosulfate,,,,,life-carbon-two-oxide,vdd-sxs-mdd-scl,chebi-synth
+CHEBI:38495,aluminium phosphide,,,,,aluminum-phosphorus-metal,sxr-swn-sxm,chebi-synth
+CHEBI:38700,organic sodium salt,,,,,life-carbon-sodium-salt,vdd-sxs-sws-sxf,chebi-synth
+CHEBI:38911,tripotassium borate,,,,,three-ash-glass-salt,mdb-slz-sxv-sxf,chebi-synth
+CHEBI:46324,trimethyl phosphate,,,,,three-carbon-phosphorus-salt,mdb-sxs-swn-sxf,chebi-synth
+CHEBI:47866,dioxygen difluoride,,,,,two-oxygen-fierce-salt,mdd-scr-dbx-sxf,chebi-synth
+CHEBI:49553,copper(II) chloride,,,,,copper-two-chlorine-salt,fmv-mdd-scs-sxf,chebi-synth
+CHEBI:49801,platinum dichloride,,,,,noble-metal-two-salt,nfh-sxm-mdd-sxf,chebi-synth
+CHEBI:50356,organic iodide salt,,,,,life-carbon-purple-salt,vdd-sxs-dvm-sxf,chebi-synth
+CHEBI:50425,inorganic disulfide,,,,,mineral-two-sulfur-salt,lxx-mdd-fdf-sxf,chebi-synth
+CHEBI:63952,arsenic trichloride,,,,,poison-element-three-salt,sxt-hzt-mdb-sxf,chebi-synth
+CHEBI:747291,magnesium phosphate,,,,,magnesium-phosphorus-salt,scc-swn-sxf,chebi-synth
+CHEBI:75192,thallium(I) acetate,,,,,green-poison-one-salt,nzl-sxt-mdn-sxf,chebi-synth
+CHEBI:75221,sodium metavanadate,,,,,sodium-chain-oxide-salt,sws-zhz-scl-sxf,chebi-synth
+CHEBI:84262,isopropyl palmitate,,,,,branch-three-palm-salt,zsr-mdb-sss-sxf,chebi-synth
+CHEBI:132767,ferric pyrophosphate,,,,,three-iron-heat-salt,mdb-slh-wdl-sxf,chebi-synth
+CHEBI:147402,ammonium thiosulfate,,,,,nitrogen-hydrogen-two-oxide,fnz-fnk-mdd-scl,chebi-synth
+CHEBI:231886,ethyl methyl sulfide,,,,,two-carbon-one-liquid,mdd-sxs-mdn-nmk,chebi-synth
+CHEBI:30231,nitrogen trifluoride,,,,,nitrogen-three-fierce-salt,fnz-mdb-dbx-sxf,chebi-synth
+CHEBI:30235,uranium hexafluoride,,,,,uranium-six-fierce-salt,swf-mdh-dbx-sxf,chebi-synth
+CHEBI:30392,nickel tetrafluoride,,,,,coin-metal-four-salt,cbn-sxm-mdt-sxf,chebi-synth
+CHEBI:30495,sulfur tetrafluoride,,,,,sulfur-four-fierce-salt,fdf-mdt-dbx-sxf,chebi-synth
+CHEBI:30704,molybdenum disulfide,,,,,forge-metal-two-salt,tdd-sxm-mdd-sxf,chebi-synth
+CHEBI:36383,strontium dichloride,,,,,flame-metal-two-salt,lzc-sxm-mdd-sxf,chebi-synth
+CHEBI:37382,nitrogen trichloride,,,,,nitrogen-three-chlorine-salt,fnz-mdb-scs-sxf,chebi-synth
+CHEBI:38703,isopropyl salicylate,,,,,branch-three-willow-salt,zsr-mdb-xvt-sxf,chebi-synth
+CHEBI:38892,disodium tetraborate,,,,,two-sodium-four-salt,mdd-sws-mdt-sxf,chebi-synth
+CHEBI:48369,organic bromide salt,,,,,life-carbon-brown-salt,vdd-sxs-nvc-sxf,chebi-synth
+CHEBI:49499,beryllium difluoride,,,,,gem-metal-two-salt,bxr-sxm-mdd-sxf,chebi-synth
+CHEBI:51031,organic calcium salt,,,,,life-carbon-calcium-salt,vdd-sxs-sck-sxf,chebi-synth
+CHEBI:52105,organic lithium salt,,,,,life-carbon-light_weight-salt,vdd-sxs-vxk-sxf,chebi-synth
+CHEBI:52353,chlorine perchlorate,,,,,chlorine-high-salt,scs-nnx-sxf,chebi-synth
+CHEBI:53444,potassium dichromate,,,,,ash-metal-orange-salt,slz-sxm-dss-sxf,chebi-synth
+CHEBI:59549,essential fatty acid,,,,,scent-fat-acid,hzm-ndd-ndr,chebi-synth
+CHEBI:64220,monosodium glutamate,,,,,one-sodium-grain-salt,mdn-sws-xcw-sxf,chebi-synth
+CHEBI:6636,magnesium dichloride,,,,,magnesium-two-chlorine-salt,scc-mdd-scs-sxf,chebi-synth
+CHEBI:74856,antimony trichloride,,,,,brittle-metal-three-salt,nrc-sxm-mdb-sxf,chebi-synth
+CHEBI:143100,organic ammonium salt,,,,,life-carbon-nitrogen-salt,vdd-sxs-fnz-sxf,chebi-synth
+CHEBI:22529,amino sugar phosphate,,,,,amino-sugar-phosphorus-salt,scn-cvm-swn-sxf,chebi-synth
+CHEBI:229458,thallium(III) nitrate,,,,,green-poison-three-salt,nzl-sxt-mdb-sxf,chebi-synth
+CHEBI:231515,lanthanum trichloride,,,,,lens-metal-three-salt,tbh-sxm-mdb-sxf,chebi-synth
+CHEBI:29803,dinitrogen tetraoxide,,,,,two-nitrogen-four-oxide,mdd-fnz-mdt-scl,chebi-synth
+CHEBI:30434,selenium hexafluoride,,,,,moon-element-six-salt,xrn-hzt-mdh-sxf,chebi-synth
+CHEBI:33044,chromium hexafluoride,,,,,mirror-metal-six-salt,tbw-sxm-mdh-sxf,chebi-synth
+CHEBI:36094,organic chloride salt,,,,,life-carbon-chlorine-salt,vdd-sxs-scs-sxf,chebi-synth
+CHEBI:38702,inorganic sodium salt,,,,,mineral-sodium-salt,lxx-sws-sxf,chebi-synth
+CHEBI:49464,aluminium trifluoride,,,,,aluminum-three-fierce-salt,sxr-mdb-dbx-sxf,chebi-synth
+CHEBI:53471,chromium(III) sulfate,,,,,mirror-metal-three-salt,tbw-sxm-mdb-sxf,chebi-synth
+CHEBI:747292,dimagnesium phosphate,,,,,two-magnesium-phosphorus-salt,mdd-scc-swn-sxf,chebi-synth
+CHEBI:86360,manganese(II) sulfate,,,,,tough-metal-two-salt,dxr-sxm-mdd-sxf,chebi-synth
+CHEBI:190301,tripotassium phosphate,,,,,three-ash-phosphorus-salt,mdb-slz-swn-sxf,chebi-synth
+CHEBI:231499,titanium tetrachloride,,,,,strong-metal-four-salt,nmb-sxm-mdt-sxf,chebi-synth
+CHEBI:24840,inorganic sulfate salt,,,,,mineral-sulfur-oxide-salt,lxx-fdf-scl-sxf,chebi-synth
+CHEBI:30205,phosphorus trifluoride,,,,,phosphorus-three-fierce-salt,swn-mdb-dbx-sxf,chebi-synth
+CHEBI:30334,phosphorus trichloride,,,,,phosphorus-three-chlorine-salt,swn-mdb-scs-sxf,chebi-synth
+CHEBI:30435,selenium tetrafluoride,,,,,moon-element-four-salt,xrn-hzt-mdt-sxf,chebi-synth
+CHEBI:30469,tellurium hexafluoride,,,,,earth-silver-six-salt,xcc-fmn-mdh-sxf,chebi-synth
+CHEBI:30625,molybdenum trifluoride,,,,,forge-metal-three-salt,tdd-sxm-mdb-sxf,chebi-synth
+CHEBI:33978,alkali metal hydroxide,,,,,alkali-metal-water,sxl-sxm-szc,chebi-synth
+CHEBI:50394,organic potassium salt,,,,,life-carbon-ash-salt,vdd-sxs-slz-sxf,chebi-synth
+CHEBI:51084,inorganic nitrate salt,,,,,mineral-nitrogen-oxide-salt,lxx-fnz-scl-sxf,chebi-synth
+CHEBI:53434,palladium(II) chloride,,,,,sponge-metal-two-salt,fdk-sxm-mdd-sxf,chebi-synth
+CHEBI:6854,allyl methyl disulfide,,,,,plant-carbon-one-liquid,dwf-sxs-mdn-nmk,chebi-synth
+CHEBI:78206,fatty acid ethyl ester,,,,,fat-acid-two-oil,ndd-ndr-mdd-sxk,chebi-synth
+CHEBI:83121,decyl hydrogen sulfate,,,,,ten-carbon-hydrogen-salt,mdz-sxs-fnk-sxf,chebi-synth
+CHEBI:83122,octyl hydrogen sulfate,,,,,eight-carbon-hydrogen-salt,mdf-sxs-fnk-sxf,chebi-synth
+CHEBI:147406,inorganic ammonium salt,,,,,mineral-nitrogen-hydrogen-salt,lxx-fnz-fnk-sxf,chebi-synth
+CHEBI:148438,potassium metaphosphate,,,,,ash-metal-ring-salt,slz-sxm-vzf-sxf,chebi-synth
+CHEBI:27905,phenyl hydrogen sulfate,,,,,ring-carbon-hydrogen-salt,vzf-sxs-fnk-sxf,chebi-synth
+CHEBI:30468,tellurium tetrafluoride,,,,,earth-silver-four-salt,xcc-fmn-mdt-sxf,chebi-synth
+CHEBI:30708,molybdenum hexafluoride,,,,,forge-metal-six-salt,tdd-sxm-mdh-sxf,chebi-synth
+CHEBI:31604,ferric ammonium citrate,,,,,three-iron-nitrogen-salt,mdb-slh-fnz-sxf,chebi-synth
+CHEBI:4986,fatty acid methyl ester,,,,,fat-acid-one-oil,ndd-ndr-mdn-sxk,chebi-synth
+CHEBI:77566,zirconium tetrachloride,,,,,heat-metal-four-salt,wdl-sxm-mdt-sxf,chebi-synth
+CHEBI:86151,ammonium nickel sulfate,,,,,nitrogen-hydrogen-coin-salt,fnz-fnk-cbn-sxf,chebi-synth
+CHEBI:86157,cadmium sulfate hydrate,,,,,yellow-sulfur-water-salt,nwc-fdf-szc-sxf,chebi-synth
+CHEBI:132762,zinc sulfate hexahydrate,,,,,zinc-sulfur-water-salt,swx-fdf-szc-sxf,chebi-synth
+CHEBI:30335,phosphorus pentachloride,,,,,phosphorus-five-chlorine-salt,swn-mdk-scs-sxf,chebi-synth
+CHEBI:30634,molybdenum tetrachloride,,,,,forge-metal-four-salt,tdd-sxm-mdt-sxf,chebi-synth
+CHEBI:30635,molybdenum pentachloride,,,,,forge-metal-five-salt,tdd-sxm-mdk-sxf,chebi-synth
+CHEBI:32142,sodium citrate dihydrate,,,,,sodium-lemon-water-salt,sws-cxl-szc-sxf,chebi-synth
+CHEBI:52165,organic perchlorate salt,,,,,life-carbon-high-salt,vdd-sxs-nnx-sxf,chebi-synth
+CHEBI:91238,calcium ammonium nitrate,,,,,calcium-nitrogen-hydrogen-salt,sck-fnz-fnk-sxf,chebi-synth
+CHEBI:32138,sodium acetate trihydrate,,,,,sodium-wine-water-salt,sws-czz-szc-sxf,chebi-synth
+CHEBI:32312,zinc sulfate heptahydrate,,,,,zinc-seven-sulfur-salt,swx-mds-fdf-sxf,chebi-synth
+CHEBI:32583,calcium sulfate dihydrate,,,,,calcium-sulfur-water-salt,sck-fdf-szc-sxf,chebi-synth
+CHEBI:32596,calcium hydrogenphosphate,,,,,calcium-hydrogen-phosphorus-salt,sck-fnk-swn-sxf,chebi-synth
+CHEBI:86153,barium chloride dihydrate,,,,,heavy-chlorine-water-salt,nfm-scs-szc-sxf,chebi-synth
+CHEBI:147419,ammonium phosphate sulfate,,,,,nitrogen-hydrogen-phosphorus-salt,fnz-fnk-swn-sxf,chebi-synth
+CHEBI:147420,ammonium nitrate phosphate,,,,,nitrogen-hydrogen-oxide-salt,fnz-fnk-scl-sxf,chebi-synth
+CHEBI:27708,diethyl hydrogen phosphate,,,,,four-carbon-hydrogen-salt,mdt-sxs-fnk-sxf,chebi-synth
+CHEBI:32586,sodium sulfate decahydrate,,,,,sodium-sulfur-water-salt,sws-fdf-szc-sxf,chebi-synth
+CHEBI:34683,disodium hydrogenphosphate,,,,,two-sodium-hydrogen-salt,mdd-sws-fnk-sxf,chebi-synth
+CHEBI:42383,ethyl dihydrogen phosphate,,,,,two-carbon-hydrogen-salt,mdd-sxs-fnk-sxf,chebi-synth
+CHEBI:53437,nickel sulfate hexahydrate,,,,,coin-sulfur-water-salt,cbn-fdf-szc-sxf,chebi-synth
+CHEBI:63939,sodium tungstate dihydrate,,,,,sodium-heavy-water-salt,sws-nfm-szc-sxf,chebi-synth
+CHEBI:75213,sodium molybdate dihydrate,,,,,sodium-heat-water-salt,sws-wdl-szc-sxf,chebi-synth
+CHEBI:76209,sodium sulfide nonahydrate,,,,,sodium-nine-sulfur-salt,sws-mdv-fdf-sxf,chebi-synth
+CHEBI:77719,sodium dihydrogen arsenate,,,,,sodium-two-hydrogen-salt,sws-mdd-fnk-sxf,chebi-synth
+CHEBI:78074,tin(II) chloride dihydrate,,,,,tin-chlorine-water-salt,fmb-scs-szc-sxf,chebi-synth
+CHEBI:86158,calcium chloride dihydrate,,,,,calcium-chlorine-water-salt,sck-scs-szc-sxf,chebi-synth
+CHEBI:132095,sodium metavanadate hydrate,,,,,sodium-chain-water-salt,sws-zhz-szc-sxf,chebi-synth
+CHEBI:132108,sodium silicate nonahydrate,,,,,sodium-silicon-water-salt,sws-fdd-szc-sxf,chebi-synth
+CHEBI:16729,formyl dihydrogen phosphate,,,,,ant-carbon-two-salt,fsx-sxs-mdd-sxf,chebi-synth
+CHEBI:32584,calcium sulfate hemihydrate,,,,,calcium-half-sulfur-salt,sck-lbs-fdf-sxf,chebi-synth
+CHEBI:340824,methyl dihydrogen phosphate,,,,,one-carbon-two-salt,mdn-sxs-mdd-sxf,chebi-synth
+CHEBI:53503,cobalt chloride hexahydrate,,,,,blue-chlorine-water-salt,nvz-scs-szc-sxf,chebi-synth
+CHEBI:53504,nickel sulfate heptahydrate,,,,,coin-seven-sulfur-salt,cbn-mds-fdf-sxf,chebi-synth
+CHEBI:53542,nickel chloride hexahydrate,,,,,coin-chlorine-water-salt,cbn-scs-szc-sxf,chebi-synth
+CHEBI:59199,calcium acetate monohydrate,,,,,calcium-wine-water-salt,sck-czz-szc-sxf,chebi-synth
+CHEBI:63006,magnesium formate dihydrate,,,,,magnesium-ant-water-salt,scc-fsx-szc-sxf,chebi-synth
+CHEBI:86463,potassium aluminium sulfate,,,,,ash-metal-aluminum-salt,slz-sxm-sxr-sxf,chebi-synth
+CHEBI:149425,ammonium magnesium phosphate,,,,,nitrogen-hydrogen-magnesium-salt,fnz-fnk-scc-sxf,chebi-synth
+CHEBI:63686,sodium succinate hexahydrate,,,,,sodium-amber-water-salt,sws-scm-szc-sxf,chebi-synth
+CHEBI:64754,lithium citrate tetrahydrate,,,,,light_weight-lemon-water-salt,vxk-cxl-szc-sxf,chebi-synth
+CHEBI:86156,cadmium nitrate tetrahydrate,,,,,yellow-nitrogen-water-salt,nwc-fnz-szc-sxf,chebi-synth
+CHEBI:86159,calcium nitrate tetrahydrate,,,,,calcium-nitrogen-water-salt,sck-fnz-szc-sxf,chebi-synth
+CHEBI:86249,iron dichloride tetrahydrate,,,,,iron-two-water-salt,slh-mdd-szc-sxf,chebi-synth
+CHEBI:86254,iron trichloride hexahydrate,,,,,iron-three-water-salt,slh-mdb-szc-sxf,chebi-synth
+CHEBI:91243,calcium chloride hexahydrate,,,,,calcium-six-chlorine-salt,sck-mdh-scs-sxf,chebi-synth
+CHEBI:132099,sodium molybdate tetrahydrate,,,,,sodium-four-heat-salt,sws-mdt-wdl-sxf,chebi-synth
+CHEBI:132765,sodium metavanadate dihydrate,,,,,sodium-two-chain-salt,sws-mdd-zhz-sxf,chebi-synth
+CHEBI:144434,iron(III) citrate monohydrate,,,,,iron-lemon-water-salt,slh-cxl-szc-sxf,chebi-synth
+CHEBI:62982,ammonium dihydrogen phosphate,,,,,nitrogen-hydrogen-two-salt,fnz-fnk-mdd-sxf,chebi-synth
+CHEBI:63051,diammonium hydrogen phosphate,,,,,two-nitrogen-hydrogen-salt,mdd-fnz-fnk-sxf,chebi-synth
+CHEBI:64746,potassium citrate monohydrate,,,,,ash-lemon-water-salt,slz-cxl-szc-sxf,chebi-synth
+CHEBI:86318,copper(II) chloride dihydrate,,,,,copper-chlorine-water-salt,fmv-scs-szc-sxf,chebi-synth
+CHEBI:86473,sodium molybdate heptahydrate,,,,,sodium-seven-heat-salt,sws-mds-wdl-sxf,chebi-synth
+CHEBI:131361,disodium selenite pentahydrate,,,,,two-moon-water-salt,mdd-xrn-szc-sxf,chebi-synth
+CHEBI:131394,magnesium dichloride dihydrate,,,,,magnesium-two-water-salt,scc-mdd-szc-sxf,chebi-synth
+CHEBI:131527,dipotassium hydrogen phosphate,,,,,two-ash-hydrogen-salt,mdd-slz-fnk-sxf,chebi-synth
+CHEBI:31795,magnesium sulfate heptahydrate,,,,,magnesium-sulfur-water-salt,scc-fdf-szc-sxf,chebi-synth
+CHEBI:44052,isopropyl dihydrogen phosphate,,,,,branch-three-two-salt,zsr-mdb-mdd-sxf,chebi-synth
+CHEBI:53502,beryllium sulfate tetrahydrate,,,,,gem-sulfur-water-salt,bxr-fdf-szc-sxf,chebi-synth
+CHEBI:63036,potassium dihydrogen phosphate,,,,,ash-metal-two-salt,slz-sxm-mdd-sxf,chebi-synth
+CHEBI:91246,copper(II) sulfate hexahydrate,,,,,copper-sulfur-water-salt,fmv-fdf-szc-sxf,chebi-synth
+CHEBI:132107,trisodium phosphate decahydrate,,,,,three-phosphorus-water-salt,mdb-swn-szc-sxf,chebi-synth
+CHEBI:31440,copper(II) sulfate pentahydrate,,,,,copper-five-sulfur-salt,fmv-mdk-fdf-sxf,chebi-synth
+CHEBI:32150,sodium thiosulfate pentahydrate,,,,,sodium-two-water-oxide,sws-mdd-szc-scl,chebi-synth
+CHEBI:86356,manganese(II) sulfate dihydrate,,,,,tough-sulfur-water-salt,dxr-fdf-szc-sxf,chebi-synth
+CHEBI:131366,disodium tetraborate decahydrate,,,,,two-four-water-salt,mdd-mdt-szc-sxf,chebi-synth
+CHEBI:131395,manganese(II) chloride dihydrate,,,,,tough-chlorine-water-salt,dxr-scs-szc-sxf,chebi-synth
+CHEBI:177382,sodium pyrophosphate decahydrate,,,,,sodium-ten-heat-salt,sws-mdz-wdl-sxf,chebi-synth
+CHEBI:36385,strontium dichloride hexahydrate,,,,,flame-two-water-salt,lzc-mdd-szc-sxf,chebi-synth
+CHEBI:38888,disodium tetraborate octahydrate,,,,,two-eight-four-salt,mdd-mdf-mdt-sxf,chebi-synth
+CHEBI:86345,magnesium dichloride hexahydrate,,,,,magnesium-six-two-salt,scc-mdh-mdd-sxf,chebi-synth
+CHEBI:86355,magnesium dichloride monohydrate,,,,,magnesium-one-two-salt,scc-mdn-mdd-sxf,chebi-synth
+CHEBI:91245,copper(II) chloride pentahydrate,,,,,copper-five-chlorine-salt,fmv-mdk-scs-sxf,chebi-synth
+CHEBI:131523,manganese(II) sulfate hexahydrate,,,,,tough-six-sulfur-salt,dxr-mdh-fdf-sxf,chebi-synth
+CHEBI:30115,aluminium trichloride hexahydrate,,,,,aluminum-three-water-salt,sxr-mdb-szc-sxf,chebi-synth
+CHEBI:86364,manganese(II) sulfate monohydrate,,,,,tough-one-sulfur-salt,dxr-mdn-fdf-sxf,chebi-synth
+CHEBI:131524,manganese(II) sulfate pentahydrate,,,,,tough-five-sulfur-salt,dxr-mdk-fdf-sxf,chebi-synth
+CHEBI:86358,manganese(II) sulfate tetrahydrate,,,,,tough-four-sulfur-salt,dxr-mdt-fdf-sxf,chebi-synth
+CHEBI:4496,calcium hydrogenphosphate dihydrate,,,,,calcium-hydrogen-water-salt,sck-fnk-szc-sxf,chebi-synth
+CHEBI:86149,ammonium nickel sulfate hexahydrate,,,,,nitrogen-sulfur-water-salt,fnz-fdf-szc-sxf,chebi-synth
+CHEBI:86368,manganese(II) chloride tetrahydrate,,,,,tough-four-chlorine-salt,dxr-mdt-scs-sxf,chebi-synth
+CHEBI:76181,ferrous ammonium sulfate hexahydrate,,,,,two-sulfur-water-salt,mdd-fdf-szc-sxf,chebi-synth
+CHEBI:91258,disodium hydrogenphosphate dihydrate,,,,,two-hydrogen-water-salt,mdd-fnk-szc-sxf,chebi-synth
+CHEBI:131378,ferrous ammonium sulfate heptahydrate,,,,,two-seven-sulfur-salt,mdd-mds-fdf-sxf,chebi-synth
+CHEBI:149427,ammonium magnesium phosphate hexahydrate,,,,,nitrogen-phosphorus-water-salt,fnz-swn-szc-sxf,chebi-synth
+CHEBI:149428,ammonium magnesium phosphate monohydrate,,,,,nitrogen-one-phosphorus-salt,fnz-mdn-swn-sxf,chebi-synth
+CHEBI:2427,Acid amide,,,,,acid-nitrogen-bond,ndr-fnz-wbn,chebi-synth
+CHEBI:752977,orange oil,,,,,orange-oil,dss-sxk,chebi-synth
+CHEBI:753555,green soap,,,,,green-soap,nzl-tkc,chebi-synth
+CHEBI:35751,fatty ether,,,,,fat-oxygen-liquid,ndd-scr-nmk,chebi-synth
+CHEBI:754044,mineral oil,,,,,mineral-oil,lxx-sxk,chebi-synth
+CHEBI:755947,zinc oleate,,,,,zinc-olive-oil-salt,swx-xfl-sxk-sxf,chebi-synth
+CHEBI:81293,Vinyl ether,,,,,bond-carbon-oxygen-liquid,wbn-sxs-scr-nmk,chebi-synth
+CHEBI:46648,nitrite salt,,,,,low-nitrogen-salt,nhc-fnz-sxf,chebi-synth
+CHEBI:48857,sulfite salt,,,,,low-sulfur-salt,nhc-fdf-sxf,chebi-synth
+CHEBI:50293,cadmium salt,,,,,yellow-metal-salt,nwc-sxm-sxf,chebi-synth
+CHEBI:81053,Zinc lactate,,,,,zinc-milk-acid-salt,swx-cvh-ndr-sxf,chebi-synth
+CHEBI:90628,benzyl ester,,,,,ring-oil-sweet,vzf-sxk-nbl,chebi-synth
+CHEBI:165655,Lauryl oleate,,,,,soap-oil-olive-salt,tkc-sxk-xfl-sxf,chebi-synth
+CHEBI:165698,Oleyl laurate,,,,,olive-oil-soap-salt,xfl-sxk-tkc-sxf,chebi-synth
+CHEBI:169137,Butyl lactate,,,,,four-carbon-milk-salt,mdt-sxs-cvh-sxf,chebi-synth
+CHEBI:173360,Butyl nitrite,,,,,four-carbon-low-salt,mdt-sxs-nhc-sxf,chebi-synth
+CHEBI:177668,vinyl sulfide,,,,,bond-carbon-sulfur-liquid,wbn-sxs-fdf-nmk,chebi-synth
+CHEBI:179392,decyl formate,,,,,ten-carbon-ant-salt,mdz-sxs-fsx-sxf,chebi-synth
+CHEBI:179750,Decyl acetate,,,,,ten-carbon-wine-salt,mdz-sxs-czz-sxf,chebi-synth
+CHEBI:179998,Hexyl formate,,,,,six-carbon-ant-salt,mdh-sxs-fsx-sxf,chebi-synth
+CHEBI:233578,cadmium oxide,,,,,yellow-metal-oxide,nwc-sxm-scl,chebi-synth
+CHEBI:37761,metal hydride,,,,,metal-hydrogen-salt,sxm-fnk-sxf,chebi-synth
+CHEBI:747276,allyl lactate,,,,,plant-carbon-milk-salt,dwf-sxs-cvh-sxf,chebi-synth
+CHEBI:755954,sodium borate,,,,,sodium-glass-oxide-salt,sws-sxv-scl-sxf,chebi-synth
+CHEBI:757021,bismuth oxide,,,,,prism-metal-oxide,wsl-sxm-scl,chebi-synth
+CHEBI:81708,Sodium iodate,,,,,sodium-purple-oxide-salt,sws-dvm-scl-sxf,chebi-synth
+CHEBI:81860,Sodium oleate,,,,,sodium-olive-oil-salt,sws-xfl-sxk-sxf,chebi-synth
+CHEBI:165206,Hexyl benzoate,,,,,six-carbon-resin-salt,mdh-sxs-swt-sxf,chebi-synth
+CHEBI:165651,Heptyl acetate,,,,,seven-carbon-wine-salt,mds-sxs-czz-sxf,chebi-synth
+CHEBI:165705,Oleyl stearate,,,,,olive-oil-hard-salt,xfl-sxk-nnn-sxf,chebi-synth
+CHEBI:167785,Ethyl malonate,,,,,two-carbon-apple-salt,mdd-sxs-czx-sxf,chebi-synth
+CHEBI:168003,Starch acetate,,,,,starch-wine-acid-salt,fdh-czz-ndr-sxf,chebi-synth
+CHEBI:169062,Allyl butyrate,,,,,plant-carbon-butter-salt,dwf-sxs-cxm-sxf,chebi-synth
+CHEBI:173323,Propyl formate,,,,,three-carbon-ant-salt,mdb-sxs-fsx-sxf,chebi-synth
+CHEBI:173421,Ethyl pyruvate,,,,,two-carbon-sugar-salt,mdd-sxs-cvm-sxf,chebi-synth
+CHEBI:173428,Pentyl formate,,,,,five-carbon-ant-salt,mdk-sxs-fsx-sxf,chebi-synth
+CHEBI:179779,decyl butyrate,,,,,ten-carbon-butter-salt,mdz-sxs-cxm-sxf,chebi-synth
+CHEBI:179932,Heptyl formate,,,,,seven-carbon-ant-salt,mds-sxs-fsx-sxf,chebi-synth
+CHEBI:180290,Allyl valerate,,,,,plant-carbon-herb-salt,dwf-sxs-xxt-sxf,chebi-synth
+CHEBI:183024,Allyl benzoate,,,,,plant-carbon-resin-salt,dwf-sxs-swt-sxf,chebi-synth
+CHEBI:184449,Zinc carbonate,,,,,zinc-carbon-oxide-salt,swx-sxs-scl-sxf,chebi-synth
+CHEBI:184593,Methyl sorbate,,,,,one-carbon-berry-salt,mdn-sxs-cvv-sxf,chebi-synth
+CHEBI:231590,lanthanum salt,,,,,lens-metal-salt,tbh-sxm-sxf,chebi-synth
+CHEBI:29708,Zinc gluconate,,,,,zinc-sugar-acid-salt,swx-cvm-ndr-sxf,chebi-synth
+CHEBI:37799,tungsten oxide,,,,,bulb-metal-oxide,xzw-sxm-scl,chebi-synth
+CHEBI:38901,boron fluoride,,,,,glass-element-fierce-salt,sxv-hzt-dbx-sxf,chebi-synth
+CHEBI:6859,Methyl oxalate,,,,,one-carbon-leaf-salt,mdn-sxs-xsf-sxf,chebi-synth
+CHEBI:747275,benzyl lactate,,,,,ring-oil-milk-salt,vzf-sxk-cvh-sxf,chebi-synth
+CHEBI:748005,cupric sulfate,,,,,two-copper-sulfur-salt,mdd-fmv-fdf-sxf,chebi-synth
+CHEBI:755280,ferric citrate,,,,,three-iron-lemon-salt,mdb-slh-cxl-sxf,chebi-synth
+CHEBI:756545,cerium oxalate,,,,,spark-metal-leaf-salt,zdc-sxm-xsf-sxf,chebi-synth
+CHEBI:758632,ferric sulfate,,,,,three-iron-sulfur-salt,mdb-slh-fdf-sxf,chebi-synth
+CHEBI:81718,Calcium iodide,,,,,calcium-purple-salt,sck-dvm-sxf,chebi-synth
+CHEBI:81882,Mercuric oxide,,,,,two-mercury-oxide,mdd-scw-scl,chebi-synth
+CHEBI:81884,Zinc phosphide,,,,,zinc-phosphorus-metal,swx-swn-sxm,chebi-synth
+CHEBI:82379,Allyl chloride,,,,,plant-carbon-chlorine-salt,dwf-sxs-scs-sxf,chebi-synth
+CHEBI:89658,Acetyl citrate,,,,,wine-carbon-lemon-salt,czz-sxs-cxl-sxf,chebi-synth
+CHEBI:157700,bismuth citrate,,,,,prism-metal-lemon-salt,wsl-sxm-cxl-sxf,chebi-synth
+CHEBI:165701,Oleyl myristate,,,,,olive-oil-nut-salt,xfl-sxk-xvf-sxf,chebi-synth
+CHEBI:165703,Oleyl palmitate,,,,,olive-oil-palm-salt,xfl-sxk-sss-sxf,chebi-synth
+CHEBI:168459,Stearyl citrate,,,,,hard-fat-lemon-salt,nnn-ndd-cxl-sxf,chebi-synth
+CHEBI:174368,Hexyl decanoate,,,,,six-carbon-ten-salt,mdh-sxs-mdz-sxf,chebi-synth
+CHEBI:174371,Octyl octanoate,,,,,eight-carbon-fat-salt,mdf-sxs-ndd-sxf,chebi-synth
+CHEBI:179373,Heptyl butyrate,,,,,seven-carbon-butter-salt,mds-sxs-cxm-sxf,chebi-synth
+CHEBI:179717,decyl decanoate,,,,,ten-carbon-fat-salt,mdz-sxs-ndd-sxf,chebi-synth
+CHEBI:179736,decyl hexanoate,,,,,ten-carbon-six-salt,mdz-sxs-mdh-sxf,chebi-synth
+CHEBI:179787,octyl hexanoate,,,,,eight-carbon-six-salt,mdf-sxs-mdh-sxf,chebi-synth
+CHEBI:180407,Phenyl butyrate,,,,,ring-carbon-butter-salt,vzf-sxs-cxm-sxf,chebi-synth
+CHEBI:195048,PENTYL BENZOATE,,,,,five-carbon-resin-salt,mdk-sxs-swt-sxf,chebi-synth
+CHEBI:196217,octyl decanoate,,,,,eight-carbon-ten-salt,mdf-sxs-mdz-sxf,chebi-synth
+CHEBI:196218,decyl octanoate,,,,,ten-carbon-eight-salt,mdz-sxs-mdf-sxf,chebi-synth
+CHEBI:232796,cadmium acetate,,,,,yellow-metal-wine-salt,nwc-sxm-czz-sxf,chebi-synth
+CHEBI:69188,Methyl stearate,,,,,one-carbon-hard-salt,mdn-sxs-nnn-sxf,chebi-synth
+CHEBI:748881,cupric chloride,,,,,two-copper-chlorine-salt,mdd-fmv-scs-sxf,chebi-synth
+CHEBI:749323,ferrous sulfate,,,,,two-iron-sulfur-salt,mdd-slh-fdf-sxf,chebi-synth
+CHEBI:749667,mercuric iodide,,,,,two-mercury-purple-salt,mdd-scw-dvm-sxf,chebi-synth
+CHEBI:749818,indium chloride,,,,,soft-metal-chlorine-salt,ndw-sxm-scs-sxf,chebi-synth
+CHEBI:754399,gallium citrate,,,,,melt-metal-lemon-salt,lxn-sxm-cxl-sxf,chebi-synth
+CHEBI:754591,ferrous citrate,,,,,two-iron-lemon-salt,mdd-slh-cxl-sxf,chebi-synth
+CHEBI:81048,Ferrous lactate,,,,,two-iron-milk-salt,mdd-slh-cvh-sxf,chebi-synth
+CHEBI:81055,Calcium sulfide,,,,,calcium-sulfur-salt,sck-fdf-sxf,chebi-synth
+CHEBI:81851,Calcium formate,,,,,calcium-ant-acid-salt,sck-fsx-ndr-sxf,chebi-synth
+CHEBI:88806,Methyl butyrate,,,,,one-carbon-butter-salt,mdn-sxs-cxm-sxf,chebi-synth
+CHEBI:135934,selenium sulfide,,,,,moon-element-sulfur-salt,xrn-hzt-fdf-sxf,chebi-synth
+CHEBI:135985,ferric hydroxide,,,,,three-iron-water-alkali,mdb-slh-szc-sxl,chebi-synth
+CHEBI:143577,methyl decanoate,,,,,one-carbon-ten-salt,mdn-sxs-mdz-sxf,chebi-synth
+CHEBI:166457,Allyl propionate,,,,,plant-carbon-three-salt,dwf-sxs-mdb-sxf,chebi-synth
+CHEBI:169338,Diethyl tartrate,,,,,four-carbon-grape-salt,mdt-sxs-czd-sxf,chebi-synth
+CHEBI:172092,Pentyl decanoate,,,,,five-carbon-ten-salt,mdk-sxs-mdz-sxf,chebi-synth
+CHEBI:172098,Heptyl octanoate,,,,,seven-carbon-eight-salt,mds-sxs-mdf-sxf,chebi-synth
+CHEBI:173949,Butyl salicylate,,,,,four-carbon-willow-salt,mdt-sxs-xvt-sxf,chebi-synth
+CHEBI:179378,formyl decanoate,,,,,ant-carbon-ten-salt,fsx-sxs-mdz-sxf,chebi-synth
+CHEBI:179880,formyl octanoate,,,,,ant-carbon-eight-salt,fsx-sxs-mdf-sxf,chebi-synth
+CHEBI:179992,formyl hexanoate,,,,,ant-carbon-six-salt,fsx-sxs-mdh-sxf,chebi-synth
+CHEBI:180104,decyl propionate,,,,,ten-carbon-three-salt,mdz-sxs-mdb-sxf,chebi-synth
+CHEBI:190495,organic tin salt,,,,,life-carbon-tin-salt,vdd-sxs-fmb-sxf,chebi-synth
+CHEBI:190512,calcium tartrate,,,,,calcium-grape-acid-salt,sck-czd-ndr-sxf,chebi-synth
+CHEBI:234557,sodium palmitate,,,,,sodium-palm-fat-salt,sws-sss-ndd-sxf,chebi-synth
+CHEBI:25256,methyl phosphate,,,,,one-carbon-phosphorus-salt,mdn-sxs-swn-sxf,chebi-synth
+CHEBI:31431,Copper gluconate,,,,,copper-sugar-acid-salt,fmv-cvm-ndr-sxf,chebi-synth
+CHEBI:31607,Ferrous fumarate,,,,,two-iron-smoke-salt,mdd-slh-wtr-sxf,chebi-synth
+CHEBI:34762,Ferric gluconate,,,,,three-iron-sugar-salt,mdb-slh-cvm-sxf,chebi-synth
+CHEBI:69187,Methyl palmitate,,,,,one-carbon-palm-salt,mdn-sxs-sss-sxf,chebi-synth
+CHEBI:747274,isobutyl lactate,,,,,branch-four-milk-salt,zsr-mdt-cvh-sxf,chebi-synth
+CHEBI:749223,sodium succinate,,,,,sodium-amber-acid-salt,sws-scm-ndr-sxf,chebi-synth
+CHEBI:749313,ammonium lactate,,,,,nitrogen-hydrogen-milk-salt,fnz-fnk-cvh-sxf,chebi-synth
+CHEBI:749356,aluminum acetate,,,,,aluminum-wine-acid-salt,sxr-czz-ndr-sxf,chebi-synth
+CHEBI:752522,sodium glutamate,,,,,sodium-grain-amino-salt,sws-xcw-scn-sxf,chebi-synth
+CHEBI:755201,ferrous chloride,,,,,two-iron-chlorine-salt,mdd-slh-scs-sxf,chebi-synth
+CHEBI:755842,ferrous tartrate,,,,,two-iron-grape-salt,mdd-slh-czd-sxf,chebi-synth
+CHEBI:81880,Calcium arsenate,,,,,calcium-poison-oxide-salt,sck-sxt-scl-sxf,chebi-synth
+CHEBI:81907,Copper hydroxide,,,,,copper-water-alkali,fmv-szc-sxl,chebi-synth
+CHEBI:82281,Indium phosphide,,,,,soft-metal-phosphorus,ndw-sxm-swn,chebi-synth
+CHEBI:82283,Tungsten carbide,,,,,bulb-metal-carbon-crystal,xzw-sxm-sxs-sln,chebi-synth
+CHEBI:88839,Ethyl salicylate,,,,,two-carbon-willow-salt,mdd-sxs-xvt-sxf,chebi-synth
+CHEBI:135933,stannous fluoride,,,,,two-tin-fierce-salt,mdd-fmb-dbx-sxf,chebi-synth
+CHEBI:165211,Benzyl salicylate,,,,,ring-oil-willow-salt,vzf-sxk-xvt-sxf,chebi-synth
+CHEBI:169507,Diethyl succinate,,,,,four-carbon-amber-salt,mdt-sxs-scm-sxf,chebi-synth
+CHEBI:172491,Isopropyl citrate,,,,,branch-three-lemon-salt,zsr-mdb-cxl-sxf,chebi-synth
+CHEBI:173325,Isopropyl formate,,,,,branch-three-ant-salt,zsr-mdb-fsx-sxf,chebi-synth
+CHEBI:173463,Diethyl carbonate,,,,,four-carbon-oxide-salt,mdt-sxs-scl-sxf,chebi-synth
+CHEBI:180401,Benzyl propionate,,,,,ring-oil-three-salt,vzf-sxk-mdb-sxf,chebi-synth
+CHEBI:183082,allyl thiocyanate,,,,,plant-carbon-sulfur-salt,dwf-sxs-fdf-sxf,chebi-synth
+CHEBI:190421,organic iron salt,,,,,life-carbon-iron-salt,vdd-sxs-slh-sxf,chebi-synth
+CHEBI:190431,organic zinc salt,,,,,life-carbon-zinc-salt,vdd-sxs-swx-sxf,chebi-synth
+CHEBI:190478,organic lead salt,,,,,life-carbon-lead_metal-salt,vdd-sxs-scx-sxf,chebi-synth
+CHEBI:230546,isopropyl acetate,,,,,branch-three-wine-salt,zsr-mdb-czz-sxf,chebi-synth
+CHEBI:232610,potassium nitrite,,,,,ash-metal-low-salt,slz-sxm-nhc-sxf,chebi-synth
+CHEBI:232800,cadmium telluride,,,,,yellow-metal-earth-salt,nwc-sxm-xcc-sxf,chebi-synth
+CHEBI:31608,Ferrous gluconate,,,,,two-iron-sugar-salt,mdd-slh-cvm-sxf,chebi-synth
+CHEBI:46890,silicon hydroxide,,,,,silicon-water-alkali,fdd-szc-sxl,chebi-synth
+CHEBI:747199,strontium sulfate,,,,,flame-metal-sulfur-salt,lzc-sxm-fdf-sxf,chebi-synth
+CHEBI:747200,zirconium dioxide,,,,,heat-metal-two-oxide,wdl-sxm-mdd-scl,chebi-synth
+CHEBI:749293,potassium lactate,,,,,ash-metal-milk-salt,slz-sxm-cvh-sxf,chebi-synth
+CHEBI:749787,mercuric chloride,,,,,two-mercury-chlorine-salt,mdd-scw-scs-sxf,chebi-synth
+CHEBI:750456,manganese sulfate,,,,,tough-metal-sulfur-salt,dxr-sxm-fdf-sxf,chebi-synth
+CHEBI:751723,ammonium benzoate,,,,,nitrogen-hydrogen-resin-salt,fnz-fnk-swt-sxf,chebi-synth
+CHEBI:752051,ammonium valerate,,,,,nitrogen-hydrogen-herb-salt,fnz-fnk-xxt-sxf,chebi-synth
+CHEBI:753853,bismuth carbonate,,,,,prism-metal-carbon-salt,wsl-sxm-sxs-sxf,chebi-synth
+CHEBI:754003,bismuth aluminate,,,,,prism-metal-aluminum-salt,wsl-sxm-sxr-sxf,chebi-synth
+CHEBI:754409,chromic phosphate,,,,,mirror-metal-phosphorus-salt,tbw-sxm-swn-sxf,chebi-synth
+CHEBI:754791,calcium ascorbate,,,,,calcium-citrus-acid-salt,sck-cxk-ndr-sxf,chebi-synth
+CHEBI:754916,strontium nitrate,,,,,flame-metal-nitrogen-salt,lzc-sxm-fnz-sxf,chebi-synth
+CHEBI:755744,ferrous succinate,,,,,two-iron-amber-salt,mdd-slh-scm-sxf,chebi-synth
+CHEBI:755772,magnesium lactate,,,,,magnesium-milk-acid-salt,scc-cvh-ndr-sxf,chebi-synth
+CHEBI:755776,lithium succinate,,,,,light_weight-metal-amber-salt,vxk-sxm-scm-sxf,chebi-synth
+CHEBI:755787,ferrous ascorbate,,,,,two-iron-citrus-salt,mdd-slh-cxk-sxf,chebi-synth
+CHEBI:82289,Antimony trioxide,,,,,brittle-metal-three-oxide,nrc-sxm-mdb-scl,chebi-synth
+CHEBI:89873,Methyl propionate,,,,,one-carbon-three-salt,mdn-sxs-mdb-sxf,chebi-synth
+CHEBI:9180,Sodium salicylate,,,,,sodium-willow-acid-salt,sws-xvt-ndr-sxf,chebi-synth
+CHEBI:165393,Dimethyl succinate,,,,,two-carbon-amber-salt,mdd-sxs-scm-sxf,chebi-synth
+CHEBI:179171,Methyl hexyl ether,,,,,one-carbon-six-liquid,mdn-sxs-mdh-nmk,chebi-synth
+CHEBI:179748,Isobutyl octanoate,,,,,branch-four-eight-salt,zsr-mdt-mdf-sxf,chebi-synth
+CHEBI:180402,Isopropyl benzoate,,,,,branch-three-resin-salt,zsr-mdb-swt-sxf,chebi-synth
+CHEBI:186946,Diammonium sulfite,,,,,two-nitrogen-low-salt,mdd-fnz-nhc-sxf,chebi-synth
+CHEBI:190470,organic boron salt,,,,,life-carbon-glass-salt,vdd-sxs-sxv-sxf,chebi-synth
+CHEBI:190494,inorganic tin salt,,,,,mineral-tin-salt,lxx-fmb-sxf,chebi-synth
+CHEBI:192179,Benzyl ethyl ether,,,,,ring-oil-two-liquid,vzf-sxk-mdd-nmk,chebi-synth
+CHEBI:195768,Benzyl butyl ether,,,,,ring-oil-four-liquid,vzf-sxk-mdt-nmk,chebi-synth
+CHEBI:229410,Vinyl lauryl ether,,,,,bond-carbon-soap-liquid,wbn-sxs-tkc-nmk,chebi-synth
+CHEBI:4609,Dimethyl phthalate,,,,,two-carbon-ring-salt,mdd-sxs-vzf-sxf,chebi-synth
+CHEBI:750272,cobaltous chloride,,,,,two-blue-chlorine-salt,mdd-nvz-scs-sxf,chebi-synth
+CHEBI:751303,potassium benzoate,,,,,ash-metal-resin-salt,slz-sxm-swt-sxf,chebi-synth
+CHEBI:754025,magnesium silicate,,,,,magnesium-silicon-oxide-salt,scc-fdd-scl-sxf,chebi-synth
+CHEBI:755913,aluminum phosphate,,,,,aluminum-phosphorus-salt,sxr-swn-sxf,chebi-synth
+CHEBI:759091,manganese chloride,,,,,tough-metal-chlorine-salt,dxr-sxm-scs-sxf,chebi-synth
+CHEBI:81304,Magnesium peroxide,,,,,magnesium-oxygen-oxide,scc-scr-scl,chebi-synth
+CHEBI:81716,Calcium propionate,,,,,calcium-three-fat-salt,sck-mdb-ndd-sxf,chebi-synth
+CHEBI:89718,Isopropyl butyrate,,,,,branch-three-butter-salt,zsr-mdb-cxm-sxf,chebi-synth
+CHEBI:173947,Isobutyl salicylate,,,,,branch-four-willow-salt,zsr-mdt-xvt-sxf,chebi-synth
+CHEBI:179389,Isopropyl octanoate,,,,,branch-three-eight-salt,zsr-mdb-mdf-sxf,chebi-synth
+CHEBI:179876,Isopropyl hexanoate,,,,,branch-three-six-salt,zsr-mdb-mdh-sxf,chebi-synth
+CHEBI:190415,organic copper salt,,,,,life-carbon-copper-salt,vdd-sxs-fmv-sxf,chebi-synth
+CHEBI:190420,inorganic iron salt,,,,,mineral-iron-salt,lxx-slh-sxf,chebi-synth
+CHEBI:190430,inorganic zinc salt,,,,,mineral-zinc-salt,lxx-swx-sxf,chebi-synth
+CHEBI:190442,organic barium salt,,,,,life-carbon-heavy-salt,vdd-sxs-nfm-sxf,chebi-synth
+CHEBI:190486,organic nickel salt,,,,,life-carbon-coin-salt,vdd-sxs-cbn-sxf,chebi-synth
+CHEBI:190503,organic cobalt salt,,,,,life-carbon-blue-salt,vdd-sxs-nvz-sxf,chebi-synth
+CHEBI:32032,Potassium gluconate,,,,,ash-metal-sugar-salt,slz-sxm-cvm-sxf,chebi-synth
+CHEBI:750449,lanthanum carbonate,,,,,lens-metal-carbon-salt,tbh-sxm-sxs-sxf,chebi-synth
+CHEBI:751738,ammonium salicylate,,,,,nitrogen-hydrogen-willow-salt,fnz-fnk-xvt-sxf,chebi-synth
+CHEBI:756214,magnesium gluconate,,,,,magnesium-sugar-acid-salt,scc-cvm-ndr-sxf,chebi-synth
+CHEBI:173571,Phenyl vinyl sulfide,,,,,ring-carbon-bond-liquid,vzf-sxs-wbn-nmk,chebi-synth
+CHEBI:173898,Butyl ethyl malonate,,,,,four-carbon-two-salt,mdt-sxs-mdd-sxf,chebi-synth
+CHEBI:175511,Butyl oleate sulfate,,,,,four-carbon-olive-salt,mdt-sxs-xfl-sxf,chebi-synth
+CHEBI:190437,organic arsenic salt,,,,,life-carbon-poison-salt,vdd-sxs-sxt-sxf,chebi-synth
+CHEBI:190444,organic bismuth salt,,,,,life-carbon-prism-salt,vdd-sxs-wsl-sxf,chebi-synth
+CHEBI:190468,inorganic boron salt,,,,,mineral-glass-element-salt,lxx-sxv-hzt-sxf,chebi-synth
+CHEBI:190472,organic cadmium salt,,,,,life-carbon-yellow-salt,vdd-sxs-nwc-sxf,chebi-synth
+CHEBI:190474,organic caesium salt,,,,,life-carbon-clock-salt,vdd-sxs-bkv-sxf,chebi-synth
+CHEBI:190481,organic mercury salt,,,,,life-carbon-mercury-salt,vdd-sxs-scw-sxf,chebi-synth
+CHEBI:232589,copper(II) hydroxide,,,,,copper-two-water-alkali,fmv-mdd-szc-sxl,chebi-synth
+CHEBI:234148,sodium hypophosphite,,,,,sodium-weak-phosphorus-salt,sws-ntl-swn-sxf,chebi-synth
+CHEBI:31342,Calcium hypochlorite,,,,,calcium-white-chlorine-salt,sck-nvb-scs-sxf,chebi-synth
+CHEBI:37760,alkali metal hydride,,,,,alkali-metal-hydrogen-salt,sxl-sxm-fnk-sxf,chebi-synth
+CHEBI:6640,Magnesium salicylate,,,,,magnesium-willow-acid-salt,scc-xvt-ndr-sxf,chebi-synth
+CHEBI:750373,sodium metabisulfite,,,,,sodium-dry-sulfur-salt,sws-nzt-fdf-sxf,chebi-synth
+CHEBI:752537,strontium salicylate,,,,,flame-metal-willow-salt,lzc-sxm-xvt-sxf,chebi-synth
+CHEBI:755811,potassium salicylate,,,,,ash-metal-willow-salt,slz-sxm-xvt-sxf,chebi-synth
+CHEBI:89827,Isopropyl propionate,,,,,branch-three-fat-salt,zsr-mdb-ndd-sxf,chebi-synth
+CHEBI:173639,Butyl ethyl disulfide,,,,,four-carbon-two-liquid,mdt-sxs-mdd-nmk,chebi-synth
+CHEBI:184579,Magnesium perchlorate,,,,,magnesium-high-chlorine-salt,scc-nnx-scs-sxf,chebi-synth
+CHEBI:190413,organic chromium salt,,,,,life-carbon-mirror-salt,vdd-sxs-tbw-sxf,chebi-synth
+CHEBI:190414,inorganic copper salt,,,,,mineral-copper-salt,lxx-fmv-sxf,chebi-synth
+CHEBI:190417,organic fluoride salt,,,,,life-carbon-fierce-salt,vdd-sxs-dbx-sxf,chebi-synth
+CHEBI:190418,inorganic iodine salt,,,,,mineral-purple-element-salt,lxx-dvm-hzt-sxf,chebi-synth
+CHEBI:190429,organic selenium salt,,,,,life-carbon-moon-salt,vdd-sxs-xrn-sxf,chebi-synth
+CHEBI:190435,organic antimony salt,,,,,life-carbon-brittle-salt,vdd-sxs-nrc-sxf,chebi-synth
+CHEBI:190438,inorganic barium salt,,,,,mineral-heavy-metal-salt,lxx-nfm-sxm-sxf,chebi-synth
+CHEBI:190484,inorganic nickel salt,,,,,mineral-coin-metal-salt,lxx-cbn-sxm-sxf,chebi-synth
+CHEBI:190488,organic rubidium salt,,,,,life-carbon-red-salt,vdd-sxs-ndx-sxf,chebi-synth
+CHEBI:190498,organic titanium salt,,,,,life-carbon-strong-salt,vdd-sxs-nmb-sxf,chebi-synth
+CHEBI:190500,organic vanadium salt,,,,,life-carbon-spring_coil-salt,vdd-sxs-btt-sxf,chebi-synth
+CHEBI:190502,inorganic cobalt salt,,,,,mineral-blue-metal-salt,lxx-nvz-sxm-sxf,chebi-synth
+CHEBI:192308,Benzyl methyl sulfide,,,,,ring-oil-one-liquid,vzf-sxk-mdn-nmk,chebi-synth
+CHEBI:749301,potassium perchlorate,,,,,ash-metal-high-salt,slz-sxm-nnx-sxf,chebi-synth
+CHEBI:754875,calcium hypophosphite,,,,,calcium-weak-phosphorus-salt,sck-ntl-swn-sxf,chebi-synth
+CHEBI:755774,ferric sodium citrate,,,,,three-iron-sodium-salt,mdb-slh-sws-sxf,chebi-synth
+CHEBI:89209,Ethyl isobutyl ketone,,,,,two-carbon-branch-liquid,mdd-sxs-zsr-nmk,chebi-synth
+CHEBI:173572,Ethyl propyl disulfide,,,,,two-carbon-three-liquid,mdd-sxs-mdb-nmk,chebi-synth
+CHEBI:173726,Butyl propyl disulfide,,,,,four-carbon-three-liquid,mdt-sxs-mdb-nmk,chebi-synth
+CHEBI:190295,inorganic calcium salt,,,,,mineral-calcium-salt,lxx-sck-sxf,chebi-synth
+CHEBI:190299,organic magnesium salt,,,,,life-carbon-magnesium-salt,vdd-sxs-scc-sxf,chebi-synth
+CHEBI:190423,organic manganese salt,,,,,life-carbon-tough-salt,vdd-sxs-dxr-sxf,chebi-synth
+CHEBI:190433,organic aluminium salt,,,,,life-carbon-aluminum-salt,vdd-sxs-sxr-sxf,chebi-synth
+CHEBI:190436,inorganic arsenic salt,,,,,mineral-poison-element-salt,lxx-sxt-hzt-sxf,chebi-synth
+CHEBI:190443,inorganic bismuth salt,,,,,mineral-prism-metal-salt,lxx-wsl-sxm-sxf,chebi-synth
+CHEBI:190471,inorganic cadmium salt,,,,,mineral-yellow-metal-salt,lxx-nwc-sxm-sxf,chebi-synth
+CHEBI:190473,inorganic caesium salt,,,,,mineral-clock-alkali-salt,lxx-bkv-sxl-sxf,chebi-synth
+CHEBI:190477,organic lanthanum salt,,,,,life-carbon-lens-salt,vdd-sxs-tbh-sxf,chebi-synth
+CHEBI:190479,inorganic lithium salt,,,,,mineral-light_weight-metal-salt,lxx-vxk-sxm-sxf,chebi-synth
+CHEBI:190480,inorganic mercury salt,,,,,mineral-mercury-salt,lxx-scw-sxf,chebi-synth
+CHEBI:190491,organic strontium salt,,,,,life-carbon-flame-salt,vdd-sxs-lzc-sxf,chebi-synth
+CHEBI:234147,sodium ferrous citrate,,,,,sodium-two-iron-salt,sws-mdd-slh-sxf,chebi-synth
+CHEBI:82344,Methyl isobutyl ketone,,,,,one-carbon-branch-liquid,mdn-sxs-zsr-nmk,chebi-synth
+CHEBI:167086,Methyl pentyl disulfide,,,,,one-carbon-five-liquid,mdn-sxs-mdk-nmk,chebi-synth
+CHEBI:190412,inorganic chromium salt,,,,,mineral-mirror-metal-salt,lxx-tbw-sxm-sxf,chebi-synth
+CHEBI:190416,inorganic fluoride salt,,,,,mineral-fierce-salt,lxx-dbx-sxf,chebi-synth
+CHEBI:190425,organic molybdenum salt,,,,,life-carbon-forge-salt,vdd-sxs-tdd-sxf,chebi-synth
+CHEBI:190428,inorganic selenium salt,,,,,mineral-moon-element-salt,lxx-xrn-hzt-sxf,chebi-synth
+CHEBI:190434,inorganic antimony salt,,,,,mineral-brittle-metal-salt,lxx-nrc-sxm-sxf,chebi-synth
+CHEBI:190487,inorganic rubidium salt,,,,,mineral-red-alkali-salt,lxx-ndx-sxl-sxf,chebi-synth
+CHEBI:190497,inorganic titanium salt,,,,,mineral-strong-metal-salt,lxx-nmb-sxm-sxf,chebi-synth
+CHEBI:190499,inorganic vanadium salt,,,,,mineral-spring_coil-metal-salt,lxx-btt-sxm-sxf,chebi-synth
+CHEBI:229803,propyl hydrogen sulfate,,,,,three-carbon-hydrogen-salt,mdb-sxs-fnk-sxf,chebi-synth
+CHEBI:752303,potassium metabisulfite,,,,,ash-metal-dry-salt,slz-sxm-nzt-sxf,chebi-synth
+CHEBI:752690,sodium stearyl fumarate,,,,,sodium-hard-fat-salt,sws-nnn-ndd-sxf,chebi-synth
+CHEBI:89629,Methyl propyl disulfide,,,,,one-carbon-three-liquid,mdn-sxs-mdb-nmk,chebi-synth
+CHEBI:190297,inorganic magnesium salt,,,,,mineral-magnesium-salt,lxx-scc-sxf,chebi-synth
+CHEBI:190303,inorganic potassium salt,,,,,mineral-ash-metal-salt,lxx-slz-sxm-sxf,chebi-synth
+CHEBI:190422,inorganic manganese salt,,,,,mineral-tough-metal-salt,lxx-dxr-sxm-sxf,chebi-synth
+CHEBI:190432,inorganic aluminium salt,,,,,mineral-aluminum-salt,lxx-sxr-sxf,chebi-synth
+CHEBI:190476,inorganic lanthanum salt,,,,,mineral-lens-metal-salt,lxx-tbh-sxm-sxf,chebi-synth
+CHEBI:190490,inorganic strontium salt,,,,,mineral-flame-metal-salt,lxx-lzc-sxm-sxf,chebi-synth
+CHEBI:192406,Beryllium fluoride oxide,,,,,gem-metal-fierce-oxide,bxr-sxm-dbx-scl,chebi-synth
+CHEBI:173725,Butyl isopropyl disulfide,,,,,four-carbon-branch-liquid,mdt-sxs-zsr-nmk,chebi-synth
+CHEBI:190424,inorganic molybdenum salt,,,,,mineral-forge-metal-salt,lxx-tdd-sxm-sxf,chebi-synth
+CHEBI:755204,sodium acid pyrophosphate,,,,,sodium-acid-heat-salt,sws-ndr-wdl-sxf,chebi-synth
+CHEBI:755841,calcium lactate gluconate,,,,,calcium-milk-acid-salt,sck-cvh-ndr-sxf,chebi-synth
+CHEBI:754024,magnesium aluminum silicate,,,,,magnesium-aluminum-silicon-salt,scc-sxr-fdd-sxf,chebi-synth
+CHEBI:758348,ferric gluconate trihydrate,,,,,three-sugar-water-salt,mdb-cvm-szc-sxf,chebi-synth
+CHEBI:32141,Sodium carbonate decahydrate,,,,,sodium-carbon-water-salt,sws-sxs-szc-sxf,chebi-synth
+CHEBI:756260,sodium propionate monohydrate,,,,,sodium-three-water-salt,sws-mdb-szc-sxf,chebi-synth
+CHEBI:756365,magnesium acetate tetrahydrate,,,,,magnesium-wine-water-salt,scc-czz-szc-sxf,chebi-synth
+CHEBI:759919,potassium sodium hydrogen citrate,,,,,ash-metal-sodium-salt,slz-sxm-sws-sxf,chebi-synth

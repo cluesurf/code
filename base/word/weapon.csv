@@ -1,0 +1,461 @@
+name,chinese,russian,arabic,expression,code,source
+sword,刀劍,меч,سيف,sword,bhs,curated
+spear,枪,копьё,رمح,spear,bzd,curated
+bow,弓,лук,قوس,bow,bnv,curated
+arrow,箭,стрела,سهم,arrow,tlw,curated
+club,棍棒,дубинка,هراوة,club,zvt,curated
+shield,盾,щит,ترس,shield,drl,curated
+gun,棍,,,gun,bmb,curated
+rifle,步枪,винтовка,بندقية,rifle,bvw,curated
+bomb,炸弹,бомба,قنبلة,bomb,bhl,curated
+mine,雷,мина,لغم,mine_bomb,bbm,curated
+missile,导弹,ракета,قذيفة موجهة,missile,tbl,curated
+sling,槍背帶,,,sling,blh,curated
+dart,标枪,сулица,,dart,bxh,curated
+foil,花剑,рапира,سيف الشيش,foil,tdn,curated
+lance,长矛,,,long-horse-spear,nnv-fkz-bzd,curated
+dagger,匕首,кинжал,خنجر,short-stab-knife,nfw-clb-bmt,curated
+mace,肉豆蔻衣,мускатный цвет (пряность),مسحوق قشور جوزة الطيب,heavy-metal-head-club,nfm-sxm-sdz-zvt,curated
+pistol,手枪,пистолет,مسدس,one-hand-gun,mdn-sdw-bmb,curated
+cannon,加农炮,пушка,مدفع,heavy-tube-war-gun,nfm-dls-krn-bmb,curated
+grenade,手榴弹,граната,رمانة,hand-throw-bomb,sdw-kxd-bhl,curated
+katana,刀,катана,كاتانا,curve-single-edge-sword,whd-dzf-mkd-bhs,curated
+rapier,护手刺剑,рапира,سيف ذو حدين,thin-thrust-sword,ntc-wkn-bhs,curated
+saber,佩剑,сабля,سيف ضالع,curve-horse-sword,whd-fkz-bhs,curated
+scimitar,阿拉伯彎刀,скимитар,سيف أحدب,deep-curve-blade-sword,ndh-whd-xsv-bhs,curated
+cutlass,弯刀,Абордажная сабля,قطلس,short-sea-curve-sword,nfw-xcl-whd-bhs,curated
+broad sword,阔剑,,,wide-two-edge-sword,nbh-mdd-mkd-bhs,curated
+longsword,长剑,полуторный меч,سيف طويل,two-hand-straight-sword,mdd-sdw-nbw-bhs,curated
+claymore,苏格兰阔刃大剑,клеймор,,giant-two-hand-sword,nzc-mdd-sdw-bhs,curated
+epee,重剑,,,stiff-point-fight-sword,dxt-hfd-kvk-bhs,curated
+stiletto,細刃匕首,Стилет,خنيجر,slim-needle-knife,vxv-xxf-bmt,curated
+dirk,长匕,Дирк,ديرك,long-belt-knife,nnv-brw-bmt,curated
+bayonet,刺刀,штык,حربة,rifle-tip-knife,bvw-zrf-bmt,curated
+halberd,斧枪,алебарда,مطرد,axe-spear-pole-weapon,btl-bzd-bmw-dlm,curated
+pike,狗鱼属鱼类,щуки,سمك الكراكي,tall-foot-spear,nwh-sdc-bzd,curated
+glaive,長柄刀,глефа,حربة عريضة النصل,long-pole-blade-weapon,nnv-bmw-xsv-dlm,curated
+naginata,薙刀,Нагината,ناغيناتا,curve-pole-blade-weapon,whd-bmw-xsv-dlm,curated
+javelin,标枪,метательное копьё,مزراق,light-throw-spear,nmm-kxd-bzd,curated
+harpoon,鱼叉,гарпун,حربون,hook-rope-whale-spear,bvb-bhb-fzf-bzd,curated
+trident,三叉,трезубец,رمح متعدد الرؤوس,three-tooth-sea-spear,mdb-shv-xcl-bzd,curated
+tomahawk,印第安战斧,томагавк,توماهوك,light-throw-war-axe,nmm-kxd-krn-btl,curated
+battleaxe,战斧,,,heavy-war-axe,nfm-krn-btl,curated
+warhammer,战锤,,,spike-shield-crush-hammer,zks-drl-slw-bvn,curated
+flail,连枷,цеп,مدرس,chain-swing-strike-weapon,zhz-cfz-kzr-dlm,curated
+morningstar,流星锤,,,spike-ball-club,zks-dlk-zvt,curated
+quarterstaff,长棍,посох,,long-wood-fight-staff,nnv-sxx-kvk-tkw,curated
+nunchaku,双节棍,нунчаки,ننشاكو,chain-pair-wood-stick,zhz-zsx-sxx-dws,curated
+crossbow,弩,арбалет,قوس إفرنجية,trigger-frame-bow,bfk-drb-bnv,curated
+longbow,長弓,Длинный лук,قوس طويل,tall-wood-war-bow,nwh-sxx-krn-bnv,curated
+recurve bow,反曲弓,олимпийский лук,,twin-curve-tip-bow,dcb-whd-zrf-bnv,curated
+blowgun,吹箭,духовые трубки,بندقية نفخ,breath-dart-tube,kzd-bxh-dls,curated
+slingshot,弹弓,Рогатка,نقافة,fork-elastic-stone-sling,tdb-ddl-szl-blh,curated
+boomerang,飞去来器,бумеранг,بمرنغ,curve-return-throw-stick,whd-twm-kxd-dws,curated
+bola,流星索,,,cord-weight-throw-trap,bsm-vcn-kxd-bft,curated
+trebuchet,重力拋石機,Требушет,منجنيق الثقل المضاد,weight-arm-hurl-weapon,vcn-sbn-ckc-dlm,curated
+ballista,床弩,баллиста,عرادة,giant-bolt-war-bow,nzc-wth-krn-bnv,curated
+battering ram,冲车,Таран,كبش,heavy-log-gate-break,nfm-swr-bfr-zmh,curated
+musket,鸟铳,мушкет,مسكيت,long-smooth-tube-gun,nnv-nhb-dls-bmb,curated
+blunderbuss,雷筒,Мушкетон,بندقية راعدة,wide-mouth-short-gun,nbh-sbm-nfw-bmb,curated
+revolver,左轮手枪,револьвер,مسدس دوار,spin-chamber-hand-gun,zbh-bmf-sdw-bmb,curated
+shotgun,霰弹枪,ружьё,شوزن,scatter-pellet-gun,vcz-whl-bmb,curated
+carbine,卡宾枪,карабин,قربينة,short-barrel-rifle,nfw-bnh-bvw,curated
+submachine gun,冲锋枪,пистолет-пулемёт,رشيشة,fast-hand-war-gun,nnm-sdw-krn-bmb,curated
+machine gun,机枪,пулемёт,رشاش,fast-belt-war-gun,nnm-brw-krn-bmb,curated
+sniper rifle,狙击步枪,снайперская винтовка,بندقية قنص,long-lens-aim-rifle,nnv-tbh-hzn-bvw,curated
+mortar,迫击炮,мортира,هاون,high-arc-bomb-tube,nnx-wbl-bhl-dls,curated
+howitzer,榴弹炮,гаубица,هاوتزر,medium-arc-war-gun,nft-wbl-krn-bmb,curated
+bazooka,巴祖卡火箭筒,Базука,بازوكا,shoulder-rocket-tube,svr-bww-dls,curated
+flamethrower,火焰喷射器,огнемёт,قاذفة لهب,spray-fire-stream-weapon,sxw-zmf-xwm-dlm,curated
+torpedo,鱼雷,торпеда,طربيد,deep-water-self-missile,ndh-szc-mms-tbl,curated
+depth charge,深水炸弹,Глубинная бомба,قذيفة أعماق,sink-sea-water-bomb,tkf-xcl-szc-bhl,curated
+landmine,陆雷,,,bury-ground-mine_bomb,lvw-xcs-bbm,curated
+shuriken,手裏劍,сюрикэн,شوريكين,flat-star-throw-blade,nbd-xcr-kxd-xsv,curated
+caltrop,蒺藜,чеснок,حسك,four-spike-ground-trap,mdt-zks-xcs-bft,curated
+knuckle duster,指虎,,,metal-fist-ring-weapon,sxm-ssm-vzf-dlm,curated
+taser,泰瑟,тазер,تيزر,electric-shock-dart-gun,lxl-cln-bxh-bmb,curated
+combat knife,戰術刀,боевой нож,سكين قتال,war-fight-knife,krn-kvk-bmt,curated
+assault rifle,突击步枪,автомат,بندقية اقتحام,fast-battle-rifle,nnm-kck-bvw,curated
+cruise missile,巡航导弹,крылатая ракета,صاروخ جوال,low-wing-guide-missile,nhc-fbk-fzl-tbl,curated
+ballistic missile,弹道导弹,баллистическая ракета,صاروخ قذفي,high-arc-space-missile,nnx-wbl-lcv-tbl,curated
+nuclear weapon,核武器,ядерное оружие,سلاح نووي,atom-weapon,scd-dlm,wikidata-synth
+aerial bomb,航空炸弹,авиационная бомба,قنبلة جوية,air-bomb,szw-bhl,wikidata-synth
+air gun,气枪,пневматическое оружие со стволом,بندقية ضغط الهواء,air-gun,szw-bmb,wikidata-synth
+air-launched ballistic missile,空射弹道导弹,баллистическая ракета воздушного базирования,صاروخ باليستي يطلق من الجو,air-launch-arc-missile,szw-bcz-wbl-tbl,wikidata-synth
+air-to-air missile,空对空导弹,ракета «воздух — воздух»,صاروخ جو-جو,air-missile,szw-tbl,wikidata-synth
+air-to-surface missile,空对面导弹,ракета «воздух-поверхность»,صاروخ جو-سطح,air-surface-missile,szw-zcx-tbl,wikidata-synth
+anti-ballistic missile,反弹道导弹,противоракета,صواريخ مضادة للصواريخ الباليستية,defend-arc-missile,ktk-wbl-tbl,wikidata-synth
+anti-personnel mine,反步兵地雷,противопехотная мина,لغم مضاد للأفراد,defend-person-mine_bomb,ktk-lcs-bbm,wikidata-synth
+anti-personnel weapon,人員殺傷彈,противопехотное оружие,سلاح مضاد للأفراد,defend-person-weapon,ktk-lcs-dlm,wikidata-synth
+anti-satellite weapon,反衛星武器,противоспутниковое оружие,سلاح مضاد للأقمار الصناعية,defend-satellite-weapon,ktk-xws-dlm,wikidata-synth
+anti-ship missile,反舰导弹,противокорабельная ракета,صاروخ مضاد للسفن,defend-ship-missile,ktk-drs-tbl,wikidata-synth
+automatic rifle,自动步枪,автоматическая винтовка,بندقية آلية,self-rifle,mms-bvw,wikidata-synth
+barrel bomb,桶装炸弹,бочковая бомба,برميل متفجر,barrel-bomb,bnh-bhl,wikidata-synth
+battle rifle,戰鬥步槍,боевая винтовка,بندقية قتالية,battle-rifle,kck-bvw,wikidata-synth
+biological weapon,生物武器,биологическое оружие,سلاح بيولوجي,life-weapon,vdd-dlm,wikidata-synth
+bow and arrow,弓箭,лук со стрелами,قوس وسهم,bow-arrow,bnv-tlw,wikidata-synth
+butterfly sword,蝴蝶雙刀,Меч-бабочка,سيف الفراشة,butterfly-sword,fbf-bhs,wikidata-synth
+car bomb,汽车炸弹,взрывное устройство в машине,سيارة مفخخة,car-bomb,dll-bhl,wikidata-synth
+chemical weapon,化學武器,химическое оружие,سلاح كيميائي,poison-weapon,sxt-dlm,wikidata-synth
+cold weapon,冷兵器,холодное оружие,سلاح أبيض,cold-weapon,nkt-dlm,wikidata-synth
+dart gun,tranquilizer,Оружие для дистанционного обездвиживания,بندقية التخدير,dart-gun,bxh-bmb,wikidata-synth
+deck gun,甲板炮,Артиллерия подводных лодок,مدفع سطح,deck-gun,tnt-bmb,wikidata-synth
+explosive weapon,爆炸性武器,средство поражения взрывного действия,سلاح متفجر,explode-weapon,wcr-dlm,wikidata-synth
+field artillery,野战大炮,полевая артиллерия,مدفعية ميدانية,field-war-gun,zcr-krn-bmb,wikidata-synth
+field gun,野炮,полевая пушка,مدفع ميدان,field-gun,zcr-bmb,wikidata-synth
+flare gun,信号枪,сигнальный пистолет,مسدس إضاءة,flare-gun,whw-bmb,wikidata-synth
+flying bomb,炸彈滑翔機,самолёт-снаряд,قنبلة طائرة,fly-bomb,ckb-bhl,wikidata-synth
+glide bomb,滑翔炸彈,планирующая бомба,قنبلة حوامة,glide-bomb,twl-bhl,wikidata-synth
+gold sword,金剑,Золотой меч,سيف ذهبي,gold-sword,slt-bhs,wikidata-synth
+gravity gun,重力槍,Гравитационная пушка,سلاح الجاذبية,gravity-gun,wkt-bmb,wikidata-synth
+guided bomb,導引炸彈,управляемая авиабомба,قنبلة موجهة,guide-bomb,fzl-bhl,wikidata-synth
+hand cannon,手铳,ручница,مدفع يدوي,hand-heavy-gun,sdw-nfm-bmb,wikidata-synth
+heavy machine gun,重机枪,крупнокалиберный пулемёт,مدفع رشاش ثقيل,heavy-machine-gun,nfm-dlb-bmb,wikidata-synth
+hollow-point bullet,中空弹,экспансивная пуля,رصاصة مجوفة,hollow-point-bullet,nfn-hfd-tmd,wikidata-synth
+hook sword,钩,Шуангоу,شوانغ غو,hook-sword,bvb-bhs,wikidata-synth
+horse artillery,騎砲兵,конная артиллерия,مدفعية الخيالة,horse-war-gun,fkz-krn-bmb,wikidata-synth
+human shield,人体盾牌,живой щит,درع بشري,human-shield,lxv-drl,wikidata-synth
+hunting weapon,狩猎武器,охотничье оружие,سلاح صيد,hunt-weapon,zhx-dlm,wikidata-synth
+intermediate-range ballistic missile,远程弹道导弹,баллистическая ракета средней дальности,صاروخ قذفي وسيط المدى,intermediate-range-arc-missile,lnc-vzr-wbl-tbl,wikidata-synth
+iron sword,铁剑,Железный меч,سيف حديدي,iron-sword,slh-bhs,wikidata-synth
+light machine gun,轻机枪,ручной пулемёт,مدفع رشاش خفيف,light-machine-gun,nmm-dlb-bmb,wikidata-synth
+long gun,長管槍械,длинноствольное оружие,بندقية طويلة,long-gun,nnv-bmb,wikidata-synth
+machine pistol,全自動手槍,автоматический пистолет,مسدس رشاش,machine-hand-gun,dlb-sdw-bmb,wikidata-synth
+medium machine gun,中型机枪,Станковый пулемёт,مدفع رشاش متوسط,medium-machine-gun,nft-dlb-bmb,wikidata-synth
+medium-range ballistic missile,中程弹道导弹,Баллистические ракеты средней дальности,صاروخ قذفي متوسط المدى,medium-range-arc-missile,nft-vzr-wbl-tbl,wikidata-synth
+mountain gun,山地炮,горное орудие,مدفع جبلي,mountain-gun,xln-bmb,wikidata-synth
+multiple rocket launcher,多管火箭炮,реактивная система залпового огня,راجمة صواريخ,multiple-rocket-launch-weapon,dhz-bww-bcz-dlm,wikidata-synth
+naval artillery,舰炮,корабельная артиллерия,مدفعية بحرية,sea-war-gun,xcl-krn-bmb,wikidata-synth
+naval mine,水雷,морская мина,لغم بحري,sea-mine_bomb,xcl-bbm,wikidata-synth
+neutron bomb,中子弹,нейтронное оружие,قنبلة نيوترونية,neutron-bomb,xwt-bhl,wikidata-synth
+nuclear artillery,原子炮,ядерная артиллерия,مدفعية نووية,atom-war-gun,scd-krn-bmb,wikidata-synth
+nuclear bomb,原子弹,атомная бомба,قنبلة نووية,atom-bomb,scd-bhl,wikidata-synth
+nuclear depth bomb,核深水炸彈,глубинная ядерная бомба,قنبلة نووية للأعماق,atom-deep-bomb,scd-ndh-bhl,wikidata-synth
+nuclear torpedo,核魚雷,ядерная торпеда,طوربيد نووي,atom-sea-missile,scd-xcl-tbl,wikidata-synth
+particle beam weapon,粒子束武器,пучковое оружие,سلاح شعاع الجسيمات,particle-beam-weapon,sxz-bmn-dlm,wikidata-synth
+pipe bomb,管状炸弹,трубчатая бомба,قنبلة أنبوبية,pipe-bomb,drh-bhl,wikidata-synth
+pole weapon,長柄武器,древковое оружие,سلاح عصوي,pole-weapon,bmw-dlm,wikidata-synth
+push dagger,推匕首,Тычковый нож,خنجر الدفع,push-small-knife,kxm-nnz-bmt,wikidata-synth
+railway gun,列车炮,железнодорожная артиллерия,مدفع سكة حديدية,rail-gun,bsc-bmb,wikidata-synth
+riot shield,防暴盾,щит для подавления беспорядков,ترس مكافحة الشغب,riot-shield,hhh-drl,wikidata-synth
+rocket artillery,火箭炮,реактивная артиллерия,مدفعية صاروخية,rocket-war-gun,bww-krn-bmb,wikidata-synth
+rocket launcher,火箭发射器,ракетная пусковая установка,قاذفة صواريخ,rocket-launch-weapon,bww-bcz-dlm,wikidata-synth
+rocket-propelled grenade,火箭推进榴弹,ручной противотанковый гранатомёт,قذيفة صاروخية الدفع,rocket-push-throw-bomb,bww-kxm-kxd-bhl,wikidata-synth
+rubber bullet,橡胶子弹,Резиновая пуля,رصاص مطاطي,rubber-bullet,swk-tmd,wikidata-synth
+scout rifle,斥侯步槍,разведывательные винтовки,بندقية الكشفية,inspect-rifle,lzd-bvw,wikidata-synth
+short gun,手枪,короткое оружие,أسلحة يدوية,short-gun,nfw-bmb,wikidata-synth
+short-range ballistic missile,短程弹道导弹,баллистическая ракета малой дальности,صاروخ باليستي قصير المدى,short-range-arc-missile,nfw-vzr-wbl-tbl,wikidata-synth
+smart bullet,聰明子彈,умная пуля,رصاصة ذكية,smart-bullet,nbt-tmd,wikidata-synth
+smoke grenade,烟雾弹,дымовая шашка,رمانة دخان,smoke-throw-bomb,wtr-kxd-bhl,wikidata-synth
+sonic weapon,声波武器,Инфразвуковое оружие,سلاح صوتي,sound-weapon,mhw-dlm,wikidata-synth
+steam cannon,蒸汽大炮,Паровая пушка,مدفع بخاري,steam-heavy-gun,fds-nfm-bmb,wikidata-synth
+strategic nuclear weapon,戰略核武器,стратегическое ядерное оружие,سلاح نووي استراتيجي,war-atom-weapon,krn-scd-dlm,wikidata-synth
+surface-to-air missile,地对空导弹,зенитная управляемая ракета,صاروخ سطح-جو,surface-air-missile,zcx-szw-tbl,wikidata-synth
+surface-to-surface missile,地对地导弹,Ракета «поверхность-поверхность»,صاروخ سطح-سطح,surface-missile,zcx-tbl,wikidata-synth
+tactical ballistic missile,战术弹道导弹,тактическая ракета,صاروخ قذفي تكتيكي,battle-arc-missile,kck-wbl-tbl,wikidata-synth
+tactical nuclear weapon,战术核导弹,тактическое ядерное оружие,سلاح نووي تكتيكي,battle-atom-weapon,kck-scd-dlm,wikidata-synth
+three-section staff,三节棍,Сань-цзе-гунь,سلاح ثلاثي الهراوات,three-section-staff,mdb-lrf-tkw,wikidata-synth
+throwing knife,飛刀,метательный нож,سكين الرماية,throw-knife,kxd-bmt,wikidata-synth
+time bomb,計時炸彈,бомба замедленного действия,قُنْبُلَة مَوْقُوتَة,time-bomb,mtk-bhl,wikidata-synth
+unguided bomb,無誘導炸彈,неуправляемая бомба,قنبلة غير موجهة,free-bomb,mzk-bhl,wikidata-synth
+water cannon,水炮,водяной лафетный ствол,مدفع ماء,water-heavy-gun,szc-nfm-bmb,wikidata-synth
+weapon sling,投石器,праща,مقلاع,weapon-sling,dlm-blh,wikidata-synth
+wooden sword,木剑,Деревянный меч,سيف خشبي,wood-sword,sxx-bhs,wikidata-synth
+air pistol,气手枪,Пневматические пистолеты,,air-hand-gun,szw-sdw-bmb,wikidata-synth
+automatic firearm,自動火器,самострельное оружие,,self-fire-gun,mms-zmf-bmb,wikidata-synth
+automatic shotgun,自動散彈槍,Автоматический дробовик,,self-spray-gun,mms-sxw-bmb,wikidata-synth
+ballistic shield,防彈盾,баллистический щит,,arc-shield,wbl-drl,wikidata-synth
+bat bomb,蝙蝠炸弹,Мышиная бомба,,bat_club-bomb,bns-bhl,wikidata-synth
+bear spear,獵熊矛,Рогатина,,bear-spear,fbd-bzd,wikidata-synth
+biological and chemical weapon,生化武器,биологическое и химическое оружие,,life-poison-weapon,vdd-sxt-dlm,wikidata-synth
+butterfly knife,蝴蝶刀,балисонг,,butterfly-knife,fbf-bmt,wikidata-synth
+captive bolt pistol,紧固螺栓枪,Пневматический пистолет с выдвигающимся ударным стержнем,,captive-bolt_fastener-hand-gun,fxx-bzx-sdw-bmb,wikidata-synth
+ceremonial mace,仪仗,Церемониальная булава,,ritual-metal-club,lch-sxm-zvt,wikidata-synth
+ceremonial weapon,儀式武器,церемониальное оружие,,ritual-weapon,lch-dlm,wikidata-synth
+chain gun,连射枪,Цепная пушка,,chain-gun,zhz-bmb,wikidata-synth
+chain weapon,锁链武器,цепное оружие,,chain-weapon,zhz-dlm,wikidata-synth
+chain whip,九节鞭,Цзебянь,,chain-whip,zhz-thx,wikidata-synth
+chicken gun,鸡炮,Куриная пушка,,chicken-gun,fbv-bmb,wikidata-synth
+combat shotgun,戰鬥散彈槍,Боевой дробовик,,battle-spray-gun,kck-sxw-bmb,wikidata-synth
+doctor blade,刮墨刀,ракель,,doctor-blade,fxm-xsv,wikidata-synth
+fighting knife,格鬥刀,боевой нож,,fight-knife,kvk-bmt,wikidata-synth
+fire lance,火枪,Огненное копьё,,fire-horse-spear,zmf-fkz-bzd,wikidata-synth
+gas pistol,氣手槍,Газовый пистолет,,gas-hand-gun,vds-sdw-bmb,wikidata-synth
+gravity knife,重力刀,Гравитационный нож,,gravity-knife,wkt-bmt,wikidata-synth
+green bullet,绿色子弹,бессвинцовыя пуля,,green-bullet,nzl-tmd,wikidata-synth
+hand mortar,手持迫击炮,Ручная мортирка,,hand-high-gun,sdw-nnx-bmb,wikidata-synth
+infantry gun,步兵炮,Полковое орудие,,soldier-gun,fck-bmb,wikidata-synth
+intermediate cartridge,中间型威力枪弹,Промежуточный патрон,,intermediate-gun-bullet,lnc-bmb-tmd,wikidata-synth
+kite shield,鳶盾,Каплевидный щит,,kite-shield,bdw-drl,wikidata-synth
+nail bomb,钉子炸弹,гвоздевая бомба,,nail_pin-bomb,bbb-bhl,wikidata-synth
+naval ram,冲角,Таран,,sea-strike-log,xcl-kzr-swr,wikidata-synth
+needle gun,针枪,Игольчатое ружьё,,needle-gun,xxf-bmb,wikidata-synth
+nuclear missile,核导弹,ракетно-ядерное оружие,,atom-missile,scd-tbl,wikidata-synth
+paper cartridge,紙製火藥莢,бумажный патрон,,paper-gun-bullet,szr-bmb-tmd,wikidata-synth
+plastic bullet,塑料子弹,Пластиковая пуля,,plastic-bullet,slr-tmd,wikidata-synth
+potato cannon,馬鈴薯砲,Картофельная пушка,,potato-heavy-gun,cct-nfm-bmb,wikidata-synth
+quick-firing gun,速射砲,скорострельное орудие,,quick-fire-gun,vxf-zmf-bmb,wikidata-synth
+rifle grenade,步槍用榴彈,винтовочная граната,,rifle-throw-bomb,bvw-kxd-bhl,wikidata-synth
+rope dart,繩鏢,Шэнбяо,,rope-dart,bhb-bxh,wikidata-synth
+rotary cannon,轉管機炮,Оружие с вращающимся блоком стволов,,spin-heavy-gun,zbh-nfm-bmb,wikidata-synth
+small sword,小型劍,шпага,,small-sword,nnz-bhs,wikidata-synth
+soft-point bullet,半被甲软尖弹,полуоболочная пуля,,soft-point-bullet,ndw-hfd-tmd,wikidata-synth
+space weapon,太空武器,Космическое оружие,,space-weapon,lcv-dlm,wikidata-synth
+sponge grenade,海綿彈,губчатая граната,,sponge-throw-bomb,fdk-kxd-bhl,wikidata-synth
+tectonic weapon,結構武器,Тектоническое оружие,,plate-weapon,drc-dlm,wikidata-synth
+throwing axe,投擲斧頭,метательный топор,,throw-axe,kxd-btl,wikidata-synth
+trench knife,戰壕刀,Траншейный нож,,trench-knife,thk-bmt,wikidata-synth
+underwater firearm,水下槍械,подводное огнестрельное оружие,,deep-fire-gun,ndh-zmf-bmb,wikidata-synth
+air-to-air rocket,空對空火箭,,صاروخ إعتراض جوي,air-war-rocket,szw-krn-bww,wikidata-synth
+anti-ship ballistic missile,反舰弹道导弹,,صاروخ قذفي مضاد للسفن,defend-ship-arc-missile,ktk-drs-wbl-tbl,wikidata-synth
+chase gun,追击炮,,مدفع مطاردة,chase-gun,hnd-bmb,wikidata-synth
+diamond blade,金刚石锯片,,الشفرة الماسية,gem-blade,bxr-xsv,wikidata-synth
+electromagnetic catapult,电磁弹射器,,مجنقة كهرطيسية,magnet-hurl-weapon,bsv-ckc-dlm,wikidata-synth
+human torpedo,人操鱼雷,,طوربيد بشري,human-sea-missile,lxv-xcl-tbl,wikidata-synth
+letter bomb,郵包炸彈,,طرد مفخخ,letter-bomb,tfb-bhl,wikidata-synth
+riot gun,鎮暴槍,,بندقية الشغب,riot-gun,hhh-bmb,wikidata-synth
+sun gun,太陽光束,,بندقية الشمس,sun-gun,xwx-bmb,wikidata-synth
+wire-guided missile,線控導引飛彈,,صاروخ موجه سلكيا,wire-guide-missile,bhx-fzl-tbl,wikidata-synth
+acoustic mine,感音水雷,,,sound-mine_bomb,mhw-bbm,wikidata-synth
+acoustic torpedo,音響追跡魚雷,,,sound-sea-missile,mhw-xcl-tbl,wikidata-synth
+aerial torpedo,空投魚雷,,,air-sea-missile,szw-xcl-tbl,wikidata-synth
+air-to-ship missile,空舰导弹,,,air-ship-missile,szw-drs-tbl,wikidata-synth
+anti-satellite missile,反卫星导弹,,,defend-satellite-missile,ktk-xws-tbl,wikidata-synth
+bamboo spear,竹槍,,,bamboo-spear,xfm-bzd,wikidata-synth
+chlorine bomb,氯氣彈,,,chlorine-bomb,scs-bhl,wikidata-synth
+coal torpedo,煤炭炸彈,,,coal-sea-missile,sww-xcl-tbl,wikidata-synth
+coastal artillery weapon,海岸炮,,,sea-gun-weapon,xcl-bmb-dlm,wikidata-synth
+elephant gun,獵象步槍,,,elephant-gun,ffx-bmb,wikidata-synth
+fire arrow,火箭 (古代),,,fire-arrow,zmf-tlw,wikidata-synth
+hail cannon,冰雹炮,,,hail-heavy-gun,wkk-nfm-bmb,wikidata-synth
+hook shield,鉤鑲,,,hook-shield,bvb-drl,wikidata-synth
+hunting dagger,狩猎匕首,,,hunt-small-knife,zhx-nnz-bmt,wikidata-synth
+light gas gun,輕氣砲,,,light-gas-gun,nmm-vds-bmb,wikidata-synth
+magnetic weapon,磁武器,,,magnet-weapon,bsv-dlm,wikidata-synth
+minimum metal mine,非金屬地雷,,,minimum-metal-mine_bomb,dht-sxm-bbm,wikidata-synth
+pocket pistol,袖珍手槍,,,pocket-hand-gun,bwf-sdw-bmb,wikidata-synth
+police water cannon,防暴水炮,,,police-water-heavy-gun,zxz-szc-nfm-bmb,wikidata-synth
+riot shotgun,鎮暴散彈槍,,,riot-spray-gun,hhh-sxw-bmb,wikidata-synth
+seven star sword,七星剑,,,seven-star-sword,mds-xcr-bhs,wikidata-synth
+ship-to-ship missile,岸舰导弹,,,ship-missile,drs-tbl,wikidata-synth
+slender bronze dagger,细形铜剑,,,thin-bronze-small-knife,ntc-sct-nnz-bmt,wikidata-synth
+space mine,太空雷,,,space-mine_bomb,lcv-bbm,wikidata-synth
+spike bayonet,刺型刺刀,,,spike-rifle-knife,zks-bvw-bmt,wikidata-synth
+steam catapult,蒸汽彈射器,,,steam-hurl-weapon,fds-ckc-dlm,wikidata-synth
+sting-ball grenade,刺痛彈,,,sting-ball-throw-bomb,vhb-dlk-kxd-bhl,wikidata-synth
+sword bayonet,劍型刺刀,,,sword-rifle-knife,bhs-bvw-bmt,wikidata-synth
+wall gun,墙枪,,,wall-gun,drf-bmb,wikidata-synth
+wooden bullet,木质子弹,,,wood-bullet,sxx-tmd,wikidata-synth
+autonomous weapon,,автономное оружие,أسلحة مستقلة,self-weapon,mms-dlm,wikidata-synth
+draft weapon,,тягловое оружие(?),سلاح رمي ميكانيكي,draft-weapon,mfw-dlm,wikidata-synth
+incendiary weapon,,зажигательное оружие,سلاح حارق,fire-weapon,zmf-dlm,wikidata-synth
+magic sword,,волшебный меч,سيف سحري,magic-sword,nth-bhs,wikidata-synth
+rifle cartridge,,винтовочный патрон,خرطوشة بندقية,rifle-gun-bullet,bvw-bmb-tmd,wikidata-synth
+saw blade,,лезвие пилы,نصل المنشار,saw-blade,bsw-xsv,wikidata-synth
+stone bow,,Аркебуз (арбалет),نشابية البندق,stone-bow,szl-bnv,wikidata-synth
+throwing weapon,,метательное оружие,سلاح رمي,throw-weapon,kxd-dlm,wikidata-synth
+war axe,,топор,فأس,war-axe,krn-btl,wikidata-synth
+anti-concrete shell,,бетонобойный снаряд,,defend-concrete-gun-bomb,ktk-dms-bmb-bhl,wikidata-synth
+anti-small boat artillery,,противоминная артиллерия,,defend-small-war-gun,ktk-nnz-krn-bmb,wikidata-synth
+anti-sweep mine,,минный защитник,,defend-sweep-mine_bomb,ktk-hmw-bbm,wikidata-synth
+artillery grenade,,Артиллерийская граната,,gun-throw-bomb,bmb-kxd-bhl,wikidata-synth
+automatic revolver,,Автоматический револьвер,,self-spin-gun,mms-zbh-bmb,wikidata-synth
+bacterial weapon,,бактериальное оружие,,bacteria-weapon,fsw-dlm,wikidata-synth
+black powder cartridge,,дымный патрон,,black-powder-gun-bullet,nsn-sls-bmb-tmd,wikidata-synth
+black powder rifle,,фузея,,black-powder-rifle,nsn-sls-bvw,wikidata-synth
+bolt-action rifle,,винтовка со скользящим затвором,,bolt_fastener-action-rifle,bzx-mnf-bvw,wikidata-synth
+bomb cannon,,Бомбовая пушка,,bomb-heavy-gun,bhl-nfm-bmb,wikidata-synth
+chemical bomb,,химическая бомба,,poison-bomb,sxt-bhl,wikidata-synth
+double rifle,,двуствольная винтовка,,twin-rifle,dcb-bvw,wikidata-synth
+field crossbow,,полевой арбалет,,field-frame-bow,zcr-drb-bnv,wikidata-synth
+ground artillery,,наземная артиллерия,,ground-war-gun,xcs-krn-bmb,wikidata-synth
+hard whip,,кнут,,hard-whip,nnn-thx,wikidata-synth
+heavy artillery,,тяжёлая артиллерия,,heavy-war-gun,nfm-krn-bmb,wikidata-synth
+heavy flamethrower,,Тяжёлый огнемёт,,heavy-flame-weapon,nfm-lzc-dlm,wikidata-synth
+high explosive flamethrower,,Фугасный огнемёт,,high-explode-flame-weapon,nnx-wcr-lzc-dlm,wikidata-synth
+high explosive shell,,Осколочно-фугасный снаряд,,high-explode-gun-bomb,nnx-wcr-bmb-bhl,wikidata-synth
+high power artillery,,артиллерия большой мощности,,high-power-war-gun,nnx-vvx-krn-bmb,wikidata-synth
+high-explosive grenade,,Бризантные снаряды,,high-explode-throw-bomb,nnx-wcr-kxd-bhl,wikidata-synth
+high-trajectory artillery gun,,орудие для навесной стрельбы,,high-trajectory-gun,nnx-wkz-bmb,wikidata-synth
+hook gun,,Гаковница,,hook-gun,bvb-bmb,wikidata-synth
+hunting cartridge,,охотничий патрон,,hunt-gun-bullet,zhx-bmb-tmd,wikidata-synth
+light artillery,,лёгкая артиллерия,,light-war-gun,nmm-krn-bmb,wikidata-synth
+light firearm,,лёгкое оружие,,light-fire-gun,nmm-zmf-bmb,wikidata-synth
+medium artillery,,артиллерия среднего калибра,,medium-war-gun,nft-krn-bmb,wikidata-synth
+miracle weapon,,чудо-оружие,,miracle-weapon,ztz-dlm,wikidata-synth
+motor artillery,,моторизованная артиллерия,,motor-war-gun,ttm-krn-bmb,wikidata-synth
+multiple-barrel firearm,,Многоствольная компоновка,,multiple-barrel-fire-gun,dhz-bnh-zmf-bmb,wikidata-synth
+naval mortar,,Морской миномёт,,sea-high-gun,xcl-nnx-bmb,wikidata-synth
+naval weapon,,корабельное оружие,,sea-weapon,xcl-dlm,wikidata-synth
+needle knife,,Игла,,needle-knife,xxf-bmt,wikidata-synth
+nuclear artillery shell,,ядерный снаряд,,atom-gun-bomb,scd-bmb-bhl,wikidata-synth
+nuclear gravity bomb,,ядерная авиационная бомба,,atom-gravity-bomb,scd-wkt-bhl,wikidata-synth
+on-board weapon,,бортовое вооружение,,board_plank-weapon,bzz-dlm,wikidata-synth
+pack artillery,,горно-вьючная артиллерия,,pack-war-gun,lbb-krn-bmb,wikidata-synth
+pen gun,,Стреляющая ручка,,pen-gun,bvv-bmb,wikidata-synth
+photon torpedo,,фотонная торпеда,,photon-sea-missile,xwk-xcl-tbl,wikidata-synth
+piercing-cutting weapon,,колюще-режущее оружие,,pierce-cut-weapon,lhh-kvd-dlm,wikidata-synth
+pneumatic flamethrower,,Пневматический огнемёт,,air-flame-weapon,szw-lzc-dlm,wikidata-synth
+pneumatic weapon,,пневматическое оружие,,air-weapon,szw-dlm,wikidata-synth
+rifle shotgun,,Бюксфлинт,,rifle-spray-gun,bvw-sxw-bmb,wikidata-synth
+short sword,,короткий меч,,short-sword,nfw-bhs,wikidata-synth
+siege artillery,,осадная артиллерия,,fort-war-gun,tdt-krn-bmb,wikidata-synth
+slashing weapon,,режущее оружие,,cut-weapon,kvd-dlm,wikidata-synth
+stabbing weapon,,колющее оружие,,stab-weapon,clb-dlm,wikidata-synth
+throwing mine,,Метательная мина,,throw-mine_bomb,kxd-bbm,wikidata-synth
+towed howitzer,,буксируемая гаубица,,pull-arc-gun,kzl-wbl-bmb,wikidata-synth
+trench artillery,,Траншейная артиллерия,,trench-war-gun,thk-krn-bmb,wikidata-synth
+war knife,,Нож на ратовище,,war-knife,krn-bmt,wikidata-synth
+war-flail,,кистень,,war-chain-club,krn-zhz-zvt,wikidata-synth
+air-launched missile,,,صاروخ يطلق من الجو,air-launch-missile,szw-bcz-tbl,wikidata-synth
+air-to-ground rocket,,,صاروخ جو-أرض غير موجه,air-ground-war-rocket,szw-xcs-krn-bww,wikidata-synth
+anti-surface missile,,,صاروخ مضاد للأسطح,defend-surface-missile,ktk-zcx-tbl,wikidata-synth
+bamboo cannon,,,مدفع من الخيزران,bamboo-heavy-gun,xfm-nfm-bmb,wikidata-synth
+chemical mine,,,لغم كيميائي,poison-mine_bomb,sxt-bbm,wikidata-synth
+concrete bomb,,,قنبلة خرسانية,concrete-bomb,dms-bhl,wikidata-synth
+net gun,,,سلاح شبكي,net-gun,bkl-bmb,wikidata-synth
+surface-launched missile,,,صاروخ يطلق من الأسطح,surface-launch-missile,zcx-bcz-tbl,wikidata-synth
+surface-to-ship missile,,,صاروخ سطح-سفن,surface-ship-missile,zcx-drs-tbl,wikidata-synth
+tension artillery,,,مدفعية فتلية,tension-war-gun,vtx-krn-bmb,wikidata-synth
+air defense weapon,,,,air-defend-weapon,szw-ktk-dlm,wikidata-synth
+alarm cannon,,,,alarm-heavy-gun,clr-nfm-bmb,wikidata-synth
+antenna sword,,,,antenna-sword,brf-bhs,wikidata-synth
+anti-ballistic weapon,,,,defend-arc-weapon,ktk-wbl-dlm,wikidata-synth
+anti-transport mine,,,,defend-transport-mine_bomb,ktk-chx-bbm,wikidata-synth
+area search torpedo,,,,area-search-sea-missile,zcb-kxn-xcl-tbl,wikidata-synth
+arm dagger,,,,arm-small-knife,sbn-nnz-bmt,wikidata-synth
+armored howitzer,,,,shield-arc-gun,drl-wbl-bmb,wikidata-synth
+arrow trebuchet,,,,arrow-weight-weapon,tlw-vcn-dlm,wikidata-synth
+artillery weapon,,,,gun-weapon,bmb-dlm,wikidata-synth
+balloon defense gun,,,,balloon-defend-gun,brx-ktk-bmb,wikidata-synth
+beam rifle,,,,beam-rifle,bmn-bvw,wikidata-synth
+bearing sword,,,,bearing-sword,mvx-bhs,wikidata-synth
+black powder gun,,,,black-powder-gun,nsn-sls-bmb,wikidata-synth
+blast bomb,,,,blast-bomb,hbr-bhl,wikidata-synth
+body cavity bomb,,,,body-cavity-bomb,sdh-xrw-bhl,wikidata-synth
+bolt-action pistol,,,,bolt_fastener-action-hand-gun,bzx-mnf-sdw-bmb,wikidata-synth
+boss grip shield,,,,boss-grip-shield,fcx-kxf-drl,wikidata-synth
+bottom mine,,,,bottom-mine_bomb,zrb-bbm,wikidata-synth
+bow machine gun,,,,bow-machine-gun,bnv-dlb-bmb,wikidata-synth
+box hand grenade,,,,box-hand-throw-bomb,dwt-sdw-kxd-bhl,wikidata-synth
+bronze sword,,,,bronze-sword,sct-bhs,wikidata-synth
+butterfly mine,,,,butterfly-mine_bomb,fbf-bbm,wikidata-synth
+carp tongue sword,,,,carp-tongue-sword,cxd-skz-bhs,wikidata-synth
+cast bullet,,,,cast-bullet,zhr-tmd,wikidata-synth
+cavalry saber,,,,horse-curve-sword,fkz-whd-bhs,wikidata-synth
+ceremonial axe,,,,ritual-axe,lch-btl,wikidata-synth
+ceremonial firearm,,,,ritual-fire-gun,lch-zmf-bmb,wikidata-synth
+ceremonial spear,,,,ritual-spear,lch-bzd,wikidata-synth
+ceremonial sword,,,,ritual-sword,lch-bhs,wikidata-synth
+cluster bomb,,,,cluster-bomb,zzc-bhl,wikidata-synth
+command-guided missile,,,,command-guide-missile,txc-fzl-tbl,wikidata-synth
+contact mine,,,,contact-mine_bomb,htd-bbm,wikidata-synth
+craft knife blade,,,,craft-knife-blade,kzh-bmt-xsv,wikidata-synth
+cup sword,,,,cup-sword,bkz-bhs,wikidata-synth
+delay-action bomb,,,,delay-action-bomb,wnf-mnf-bhl,wikidata-synth
+direct-fire gun,,,,direct-fire-gun,nzd-zmf-bmb,wikidata-synth
+drag knife,,,,drag-knife,wkd-bmt,wikidata-synth
+drilling gun,,,,drill-gun,tnz-bmb,wikidata-synth
+dry ice bomb,,,,dry-ice-bomb,nzt-slk-bhl,wikidata-synth
+eel spear,,,,eel-spear,cxf-bzd,wikidata-synth
+electron incendiary bomb,,,,electron-fire-bomb,xwd-zmf-bhl,wikidata-synth
+engine gun,,,,engine-gun,bsd-bmb,wikidata-synth
+explosive bomb,,,,explode-bomb,wcr-bhl,wikidata-synth
+fake death gun,,,,fake-death-gun,mfr-zmx-bmb,wikidata-synth
+field gun-howitzer,,,,field-arc-gun,zcr-wbl-bmb,wikidata-synth
+fire crossbow,,,,fire-frame-bow,zmf-drb-bnv,wikidata-synth
+fish bomb,,,,fish-bomb,fbt-bhl,wikidata-synth
+fish spear,,,,fish-spear,fbt-bzd,wikidata-synth
+gas gun,,,,gas-gun,vds-bmb,wikidata-synth
+gas rifle,,,,gas-rifle,vds-bvw,wikidata-synth
+great sword,,,,great-sword,nnc-bhs,wikidata-synth
+grip gun,,,,grip-gun,kxf-bmb,wikidata-synth
+grip-tongue sword,,,,grip-tongue-sword,kxf-skz-bhs,wikidata-synth
+heavy cavalry saber,,,,heavy-horse-curve-sword,nfm-fkz-whd-bhs,wikidata-synth
+hollow-base bullet,,,,hollow-base-bullet,nfn-nmr-tmd,wikidata-synth
+honour saber,,,,honor-curve-sword,tfm-whd-bhs,wikidata-synth
+horn dagger,,,,horn-small-knife,sbd-nnz-bmt,wikidata-synth
+horse pistol,,,,horse-hand-gun,fkz-sdw-bmb,wikidata-synth
+hunting carbine,,,,hunt-short-rifle,zhx-nfw-bvw,wikidata-synth
+hunting gun,,,,hunt-gun,zhx-bmb,wikidata-synth
+hunting saber,,,,hunt-curve-sword,zhx-whd-bhs,wikidata-synth
+hunting sword,,,,hunt-sword,zhx-bhs,wikidata-synth
+incendiary grenade,,,,fire-throw-bomb,zmf-kxd-bhl,wikidata-synth
+infantry rifle,,,,soldier-rifle,fck-bvw,wikidata-synth
+infantry saber,,,,soldier-curve-sword,fck-whd-bhs,wikidata-synth
+infantry sword,,,,soldier-sword,fck-bhs,wikidata-synth
+infantry weapon,,,,soldier-weapon,fck-dlm,wikidata-synth
+jam tin grenade,,,,jam-tin-throw-bomb,czb-fmb-kxd-bhl,wikidata-synth
+key gun,,,,key-gun,drx-bmb,wikidata-synth
+land-attack missile,,,,land-attack-missile,cmw-kzn-tbl,wikidata-synth
+leaf shaped blade sword,,,,leaf-shaped-blade-sword,xsf-mvs-xsv-bhs,wikidata-synth
+lever action shotgun,,,,lever-action-spray-gun,bcx-mnf-sxw-bmb,wikidata-synth
+light cavalry saber,,,,light-horse-curve-sword,nmm-fkz-whd-bhs,wikidata-synth
+light mortar,,,,light-high-gun,nmm-nnx-bmb,wikidata-synth
+light point rifle,,,,light-point-rifle,nmm-hfd-bvw,wikidata-synth
+light weapon,,,,light-weapon,nmm-dlm,wikidata-synth
+long shield,,,,long-shield,nnv-drl,wikidata-synth
+long-range artillery,,,,long-range-war-gun,nnv-vzr-krn-bmb,wikidata-synth
+machine carbine,,,,machine-short-rifle,dlb-nfw-bvw,wikidata-synth
+magnetic bottom mine,,,,magnet-bottom-mine_bomb,bsv-zrb-bbm,wikidata-synth
+magnetic mine,,,,magnet-mine_bomb,bsv-bbm,wikidata-synth
+medicine shield,,,,medicine-shield,hxn-drl,wikidata-synth
+metal blade,,,,metal-blade,sxm-xsv,wikidata-synth
+metal cutting blade,,,,metal-cut-blade,sxm-kvd-xsv,wikidata-synth
+mounted gun,,,,fix-gun,vdz-bmb,wikidata-synth
+naval gun,,,,sea-gun,xcl-bmb,wikidata-synth
+naval target grenade,,,,sea-target-throw-bomb,xcl-mtm-kxd-bhl,wikidata-synth
+needle cartridge,,,,needle-gun-bullet,xxf-bmb-tmd,wikidata-synth
+percussion rifle,,,,strike-rifle,kzr-bvw,wikidata-synth
+plug bayonet,,,,plug-rifle-knife,bhn-bvw-bmt,wikidata-synth
+position artillery,,,,position-war-gun,zcw-krn-bmb,wikidata-synth
+practice hand grenade,,,,practice-hand-throw-bomb,msm-sdw-kxd-bhl,wikidata-synth
+proxy bomb,,,,proxy-bomb,vnh-bhl,wikidata-synth
+pump action shotgun,,,,pump-action-spray-gun,ttv-mnf-sxw-bmb,wikidata-synth
+radio mine,,,,radio-mine_bomb,lck-bbm,wikidata-synth
+rifle gun,,,,rifle-gun,bvw-bmb,wikidata-synth
+ring knob dagger,,,,ring-knob-small-knife,vzf-bvt-nnz-bmt,wikidata-synth
+ring-sword,,,,ring-sword,vzf-bhs,wikidata-synth
+rocket missile,,,,rocket-missile,bww-tbl,wikidata-synth
+secret weapon,,,,secret-weapon,ndt-dlm,wikidata-synth
+ship cannon,,,,ship-heavy-gun,drs-nfm-bmb,wikidata-synth
+ship-launched missile,,,,ship-launch-missile,drs-bcz-tbl,wikidata-synth
+side rifle,,,,side-rifle,zcf-bvw,wikidata-synth
+siege howitzer,,,,fort-arc-gun,tdt-wbl-bmb,wikidata-synth
+siege mortar,,,,fort-high-gun,tdt-nnx-bmb,wikidata-synth
+signal weapon,,,,signal-weapon,twn-dlm,wikidata-synth
+single gun,,,,single-gun,dzf-bmb,wikidata-synth
+single-barrel firearm,,,,single-barrel-fire-gun,dzf-bnh-zmf-bmb,wikidata-synth
+smart bomb,,,,smart-bomb,nbt-bhl,wikidata-synth
+smart gun,,,,smart-gun,nbt-bmb,wikidata-synth
+socket bayonet,,,,socket-rifle-knife,szm-bvw-bmt,wikidata-synth
+sonic bomb,,,,sound-bomb,mhw-bhl,wikidata-synth
+spear bow,,,,spear-bow,bzd-bnv,wikidata-synth
+spring blade dagger,,,,spring_coil-blade-small-knife,btt-xsv-nnz-bmt,wikidata-synth
+spring-gun,,,,spring_coil-gun,btt-bmb,wikidata-synth
+staff dagger,,,,staff-small-knife,tkw-nnz-bmt,wikidata-synth
+star shell,,,,star-gun-bomb,xcr-bmb-bhl,wikidata-synth
+stick incendiary bomb,,,,stick-fire-bomb,dws-zmf-bhl,wikidata-synth
+storm dagger,,,,storm-small-knife,wbv-nnz-bmt,wikidata-synth
+straight-pull bolt,,,,straight-pull-short-arrow,nbw-kzl-nfw-tlw,wikidata-synth
+street weapon,,,,street-weapon,bzt-dlm,wikidata-synth
+surface-surface weapon,,,,surface-weapon,zcx-dlm,wikidata-synth
+sword blade,,,,sword-blade,bhs-xsv,wikidata-synth
+thrust weapon,,,,thrust-weapon,wkn-dlm,wikidata-synth
+tiger tooth dagger,,,,tiger-tooth-small-knife,fkk-shv-nnz-bmt,wikidata-synth
+tin bomb,,,,tin-bomb,fmb-bhl,wikidata-synth
+tongue sword,,,,tongue-sword,skz-bhs,wikidata-synth
+tool blade,,,,tool-blade,mtd-xsv,wikidata-synth
+towed field gun,,,,pull-field-gun,kzl-zcr-bmb,wikidata-synth
+towed mortar,,,,pull-high-gun,kzl-nnx-bmb,wikidata-synth
+tower cannon,,,,tower-heavy-gun,thb-nfm-bmb,wikidata-synth
+training rifle,,,,school-rifle,msx-bvw,wikidata-synth
+twelve-pound cannon,,,,twelve-pound-heavy-gun,mdc-ltz-nfm-bmb,wikidata-synth
+twin gun,,,,twin-gun,dcb-bmb,wikidata-synth
+underwater weapon,,,,deep-weapon,ndh-dlm,wikidata-synth
+vehicle weapon,,,,vehicle-weapon,dwx-dlm,wikidata-synth
+vertical on-board weapon,,,,vertical-board_plank-weapon,dcx-bzz-dlm,wikidata-synth
+video game weapon,,,,video-game-weapon,kfs-msr-dlm,wikidata-synth
+water balloon launcher,,,,water-balloon-launch-weapon,szc-brx-bcz-dlm,wikidata-synth
+wax bullet,,,,wax-bullet,fdc-tmd,wikidata-synth
+wooden cannon,,,,wood-heavy-gun,sxx-nfm-bmb,wikidata-synth

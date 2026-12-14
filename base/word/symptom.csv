@@ -1,0 +1,565 @@
+symp_id,name,chinese,russian,arabic,expression,code,source
+SYMP:0000099,pain,疼痛,боль,ألم,pain,vdk,curated
+,ache,隐痛,,,ache,vtd,curated
+SYMP:0000432,itch,瘙痒,,,itch,vfk,curated
+SYMP:0000614,cough,咳嗽,кашель,سعال,cough,skt,curated
+,sneeze,打喷嚏,,,sneeze,vfc,curated
+SYMP:0000613,fever,发热,повышение температуры,حمى,fever,vsx,curated
+SYMP:0019175,sweat,出汗,,,sweat,shf,curated
+SYMP:0000487,rash,皮疹,,,rash_skin,vkr,curated
+SYMP:0000406,bruise,淤青,,,bruise,vsm,curated
+,spasm,痉挛,,,spasm,stc,curated
+SYMP:0000162,tremor,震颤,тремор,رعاش,tremor,hbf,curated
+SYMP:0000610,dizzy,头晕,,,dizzy,dds,curated
+SYMP:0019145,vomit,呕吐,рвота,تقيؤ,vomit,fmt,curated
+SYMP:0000834,numb,麻木,,,numb,nfs,curated
+SYMP:0000008,blind,盲,слепота,عمى,blind,nvv,curated
+SYMP:0000019,deaf,耳聋,глухота,صمم,deaf,dnv,curated
+,limp,跛行,,,limp,dkw,curated
+,scar,瘢痕,,,scar,vfz,curated
+,lump,肿块,,,lump,zfd,curated
+,wound,伤口,,,wound,szz,curated
+,sore,酸痛,,,sore,nhl,curated
+SYMP:0000420,bloat,腹胀,,,bloat,vhl,curated
+,snore,打鼾,,,snore,skv,curated
+SYMP:0000515,hiccup,呃逆,,,hiccup,ssd,curated
+,drool,流涎,,,drool,kkn,curated
+,choking,窒息,,,throat-air-block-symptom,sbh-szw-dwl-vfr,curated
+,shiver,寒战,,,shiver,skf,curated
+,twitch,抽搐,,,twitch,vkd,curated
+,gasp,喘息,,,gasp,stn,curated
+,weary,倦怠,,,weary,vbl,curated
+SYMP:0000407,faint,晕厥,синкоп,إِغْمَاء,faint,dbz,curated
+SYMP:0000061,inflammation,炎症,воспаление,إلتهاب,inflammation,vft,curated
+SYMP:0019174,chill,发冷,,,cold-body-shiver,nkt-sdh-skf,curated
+SYMP:0000007,bleeding,出血,,,blood-vessel-leak,sbz-sbf-xrm,curated
+,swelling,肿胀,,,fluid-tissue-swell,ndb-sbs-lzf,curated
+SYMP:0000689,cramp,抽筋,,,tight-muscle-spasm,nnb-sdl-stc,curated
+SYMP:0000458,nausea,恶心,,,stomach-vomit-urge,skw-fmt-llw,curated
+SYMP:0019177,fatigue,疲乏,астения,تَعَب,deep-body-tire_weary,ndh-sdh-vbw,curated
+SYMP:0019181,hoarseness,声音嘶哑,,,rough-throat-voice,nct-sbh-vzn,curated
+SYMP:0000510,pallor,苍白,бледность,شُحوب,pale-blood-skin,dsz-sbz-mhr,curated
+SYMP:0000009,blister,水疱,,,skin-fluid-bubble,mhr-ndb-xcx,curated
+SYMP:0000504,headache,头痛,,,head-ache,sdz-vtd,curated
+SYMP:0000006,backache,背痛,,,back-ache,zct-vtd,curated
+SYMP:0000438,toothache,牙痛,,,tooth-ache,shv-vtd,curated
+SYMP:0000437,earache,耳痛,,,ear-ache,sbb-vtd,curated
+,stomachache,胃痛,,,stomach-ache,skw-vtd,curated
+SYMP:0000576,chest pain,胸痛,,,chest-pain,shm-vdk,curated
+SYMP:0000064,joint pain,关节痛,,,joint-pain,nfd-vdk,curated
+SYMP:0000423,heartburn,烧心,,,stomach-acid-chest-burn,skw-ndr-shm-vdc,curated
+SYMP:0000422,indigestion,消化不良,,,poor-stomach-digest,mzm-skw-trw,curated
+SYMP:0019180,constipation,便秘,запор,إِمْسَاك,hard-slow-stool-block,nnn-nhd-blx-dwl,curated
+SYMP:0000570,diarrhea,腹泻,,,water-loose-stool-flow,szc-nxh-blx-zmb,curated
+SYMP:0000539,jaundice,黄疸,желтуха,يرقان,yellow-skin-liver-fluid,nwc-mhr-sks-ndb,curated
+SYMP:0000537,cyanosis,发绀,цианоз,الأزرقاق,blue-oxygen-lack-skin,nvz-scr-mhm-mhr,curated
+SYMP:0000399,vertigo,眩晕,,,spin-balance-dizzy,zbh-mmb-dds,curated
+SYMP:0000393,tinnitus,耳鸣,,,ear-ring_sound-buzz,sbb-wbf-zbv,curated
+SYMP:0000530,palpitation,心悸,,,fast-pound_strike-heart-beat,nnm-hdk-mkb-mmk,curated
+SYMP:0019153,shortness of breath,呼吸困难,,,short-hard-breath,nfw-nnn-kzd,curated
+SYMP:0000604,wheezing,喘鸣,,,whistle-tight-breath,zhd-nnb-kzd,curated
+SYMP:0000600,apnea,呼吸暂停,,,breath-pause-stop,kzd-mbl-zmv,curated
+SYMP:0000290,belching,嗳气,,,stomach-gas-mouth-release,skw-vds-sbm-drw,curated
+SYMP:0000260,dry mouth,口干,,,dry-saliva-lack-mouth,nzt-svw-mhm-sbm,curated
+SYMP:0000505,sore throat,咽痛,,,sore-pain-throat,nhl-vdk-sbh,curated
+SYMP:0000372,runny nose,流涕,,,nose-fluid-drip,shk-ndb-zdk,curated
+SYMP:0000448,nosebleed,鼻出血,носовое кровотечение,رعاف,nose-blood-leak,shk-sbz-xrm,curated
+SYMP:0019164,watery eye,流泪,,,excess-tear_eye-flow,mhn-stw-zmb,curated
+SYMP:0000258,double vision,复视,,,two-split-eye-vision,mdd-kxz-sbr-hxv,curated
+SYMP:0000012,blurred vision,视物模糊,,,blur-dim-eye-vision,hlx-ddb-sbr-hxv,curated
+SYMP:0000210,photophobia,畏光,,,bright-light-eye-pain,ndm-nmm-sbr-vdk,curated
+,hearing loss,听力下降,,,ear-hear-lose-symptom,sbb-lvf-cnf-vfr,curated
+SYMP:0000435,tingling,刺痛感,,,prick-pin-skin-sense,kwr-bsx-mhr-hfx,curated
+SYMP:0000177,weakness,乏力,,,muscle-power-lack,sdl-vvx-mhm,curated
+,stiffness,僵硬,,,rigid-joint-muscle-stiff,dvz-nfd-sdl-dxt,curated
+SYMP:0000124,seizure,癫痫发作,,,sudden-brain-spasm-seize,nvm-skb-stc-lkw,curated
+SYMP:0000605,coma,昏迷,кома,غيبوبة,deep-wake-lack-trance,ndh-vvk-mhm-vvn,curated
+SYMP:0000016,confusion,意识模糊,,,cloud-mind-confuse,wtd-mmz-hzd,curated
+SYMP:0000021,delirium,谵妄,,,acute-fever-mind-frenzy,nlt-vsx-mmz-vsw,curated
+SYMP:0000607,hallucination,幻觉,,,false-sense-mind-illusion,nhz-hfx-mmz-hrl,curated
+SYMP:0000543,memory loss,记忆丧失,,,memory-lose-symptom,hcz-cnf-vfr,curated
+SYMP:0000342,slurred speech,言语含糊,,,blur-slow-word-talk,hlx-nhd-thr-thl,curated
+SYMP:0000571,insomnia,失眠,,,night-sleep-lack-symptom,wmh-vbn-mhm-vfr,curated
+SYMP:0000024,drowsiness,嗜睡,,,heavy-sleep-urge,nfm-vbn-llw,curated
+,nightmare,噩梦,,,fear-terror-sleep-dream,ccv-cll-vbn-hxl,curated
+SYMP:0000337,night sweat,盗汗,,,night-sleep-excess-sweat,wmh-vbn-mhn-shf,curated
+,hot flash,潮热,,,sudden-heat-face-blush,nvm-wdl-sdf-sbx,curated
+SYMP:0000178,weight loss,体重减轻,,,body-weight-drop-symptom,sdh-vcn-wkw-vfr,curated
+SYMP:0000403,weight gain,增重,привес,زيادة الوزن,body-weight-rise-symptom,sdh-vcn-zmr-vfr,curated
+SYMP:0000309,loss of appetite,食欲减退,,,food-appetite-lack,lcz-crn-mhm,curated
+SYMP:0000560,excessive thirst,多饮,,,extreme-water-thirst,nsw-szc-vhk,curated
+SYMP:0000440,hair loss,脱发,,,head-hair-shed_drop,sdz-sds-klt,curated
+,brittle nail,脆甲,,,crack-brittle-nail,zdn-nrc-sht,curated
+SYMP:0000538,edema,水肿,,,fluid-trap-tissue-swell,ndb-bft-sbs-lzf,curated
+SYMP:0000434,hives,荨麻疹,крапивница,الشَّرَى,itch-swell-skin-bump,vfk-lzf-mhr-vbb,curated
+SYMP:0020048,peeling skin,脱皮,,,skin-surface-peel-flake,mhr-zcx-lkt-wkb,curated
+,ulceration,溃疡形成,,,open-erosion-tissue-sore,nms-lxh-sbs-nhl,curated
+SYMP:0000197,abortion,流产,аборт,إجهاض,early-birth-lose,nzh-wmm-cnf,comp-symptom
+SYMP:0000523,anorexia,厌食症,анорексия,فقدان الشهية,appetite-lack,crn-mhm,comp-symptom
+SYMP:0000852,anuria,无尿,анурия,انقطاع البول,absent-urine-symptom,nww-slv-vfr,comp-symptom
+SYMP:0000287,arrhythmia,心律不齐,аритмия,عَدَم انْتِظَام ضربات القَلْب,odd-heart-rhythm,nxr-mkb-tcd,comp-symptom
+SYMP:0019169,arthritis,关节炎,артрит,إلتهاب المفاصل,joint-inflammation,nfd-vft,morph-symptom
+SYMP:0000005,ataxia,共济失调,атаксия,رنح,balance-fault,mmb-krv,comp-symptom
+SYMP:0000324,bronchitis,支气管炎,бронхит,إلتهاب القصبات,lung-branch-inflammation,ssk-zsr-vft,morph-symptom
+SYMP:0000402,cachexia,恶病质,кахексия,الدَنَف,extreme-waste,nsw-mks,comp-symptom
+SYMP:0000235,colic,疝痛,колики,مغص قولوني,gut-spasm-pain,skh-stc-vdk,comp-symptom
+SYMP:0000237,congestion,充血,скопление,حتقان,fluid-block,ndb-dwl,comp-symptom
+SYMP:0000128,conjunctivitis,结膜炎,конъюнктивит,إلتهاب الملتحمة,eye-membrane-inflammation,sbr-tbx-vft,morph-symptom
+SYMP:0000020,dehydration,脱水,обезвоживание,تجفاف,water-lack,szc-mhm,comp-symptom
+SYMP:0000022,depression,洼地,геологическая депрессия,منخفض,depression-symptom,vsk-vfr,comp-symptom
+SYMP:0000651,discharge,分泌物,выделения тела,الإفرازات,fluid-leak,ndb-xrm,comp-symptom
+SYMP:0000023,disorientation,定向障碍,дезориентация,خلل التوجُّه,place-confuse,mtt-hzd,comp-symptom
+SYMP:0000493,dysphagia,吞咽困难,дисфагия,عُسْر البَلْع,swallow-pain,hbd-vdk,comp-symptom
+SYMP:0000485,dysuria,排尿困难,дизурия,عُسْر التَّبَوُّل,pain-urine,vdk-slv,comp-symptom
+SYMP:0000289,eczema,湿疹,экзема,إكريمة,dry-itch-skin,nzt-vfk-mhr,comp-symptom
+SYMP:0000090,encephalitis,脑炎,энцефалит,إالتهاب الدماغ,brain-inflammation-symptom,skb-vft-vfr,morph-symptom
+SYMP:0000262,endocarditis,心内膜炎,эндокардит,إلتهاب الشفاف,heart-inner-inflammation,mkb-zlm-vft,morph-symptom
+SYMP:0000039,enteritis,肠炎,энтерит,إلتهاب الأمعاء,gut-inflammation,skh-vft,morph-symptom
+SYMP:0000263,epididymitis,附睾炎,эпидидимит,إلتهاب البربخ,sperm-coil-inflammation-symptom,szn-bxd-vft-vfr,morph-symptom
+SYMP:0000511,flushing,催情补饲,стимулирующее кормление,التراء,red-blush,ndx-sbx,comp-symptom
+SYMP:0019159,gastroenteritis,胃肠炎,гастроэнтерит,إلتهاب المعدة والأمعاء,stomach-gut-inflammation-symptom,skw-skh-vft-vfr,morph-symptom
+SYMP:0000046,hepatitis,肝炎,гепатит,التهاب الكبد,liver-inflammation-symptom,sks-vft-vfr,morph-symptom
+SYMP:0000409,hyperthermia,体温过高,гипертермия,فرط حراري,high-heat,nnx-wdl,comp-symptom
+SYMP:0000059,hypotension,低血压,гипотония,hypotension,low-blood-press,nhc-sbz-vbx,comp-symptom
+SYMP:0000302,hypothermia,体温过低,гипотермия,هبوط الحرارة,low-heat,nhc-wdl,comp-symptom
+SYMP:0000712,infertility,不育性,бесплодие,عقم,breed-fail-symptom,zfh-wfw-vfr,comp-symptom
+SYMP:0000314,keratitis,角膜炎,кератит,إلتهاب القرنية,cornea-inflammation-symptom,sbl-vft-vfr,morph-symptom
+SYMP:0000068,laryngitis,喉炎,ларингит,اِلْتِهَاب الحَنْجَرَة,larynx-inflammation,svk-vft,morph-symptom
+SYMP:0000069,laryngotracheitis,喉气管炎,ларинготрахеит,إلتهاب حنجري رغامى,larynx-pipe-inflammation-symptom,svk-drh-vft-vfr,morph-symptom
+SYMP:0000075,lethargy,昏睡,летаргия,لخمول,slow-weary,nhd-vbl,comp-symptom
+SYMP:0019155,lymphadenitis,淋巴结炎,лимфаденит,إلتهاب العقد اللمفاوية,lymph-node-inflammation-symptom,stk-wsc-vft-vfr,morph-symptom
+SYMP:0019142,lymphadenopathy,淋巴结病,лимфоаденопатия,تَضَخُّم العُقد اللمفية,lymph-node-disease-symptom,stk-wsc-mhs-vfr,morph-symptom
+SYMP:0000083,lymphangitis,淋巴管炎,лимфангит,التهاب الأوعية اللمفية,lymph-vessel-inflammation-symptom,stk-sbf-vft-vfr,morph-symptom
+SYMP:0000323,melena,黑便,мелена,تَغَوُّط أسود,black-blood-stool,nsn-sbz-blx,comp-symptom
+SYMP:0019173,meningitis,脑膜炎,менингит,إلتهاب السحايا,brain-membrane-inflammation-symptom,skb-tbx-vft-vfr,morph-symptom
+SYMP:0000089,meningoencephalitis,脑膜脑炎,менингоэнцефалит,التهاب السحايا والدماغ,brain-membrane-inflammation-sign,skb-tbx-vft-tsd,morph-symptom
+SYMP:0000095,myocarditis,心肌炎,миокардит,إلتهاب عضلات القلب,heart-muscle-inflammation-symptom,mkb-sdl-vft-vfr,morph-symptom
+SYMP:0000132,necrosis,坏死,некроз,نخر,tissue-death,sbs-zmx,comp-symptom
+SYMP:0000098,nephritis,肾炎,нефрит,إلتهاب الكلى,kidney-inflammation-symptom,svb-vft-vfr,morph-symptom
+SYMP:0000873,otitis,耳炎,отит,إلتهاب الأذن,ear-inflammation,sbb-vft,morph-symptom
+SYMP:0000030,paralysis,瘫痪,паралич,شلل,move-lose,kfx-cnf,comp-symptom
+SYMP:0000102,peritonitis,腹膜炎,перитонит,إلتهاب الصفاق,belly-membrane-inflammation,skd-tbx-vft,morph-symptom
+SYMP:0000760,petechiae,淤点,петехии,حَبَرات,tiny-blood-spot,nwv-sbz-zcs,comp-symptom
+SYMP:0000356,phlebitis,静脉炎,флебит,الالتهاب الوريدي,vein-inflammation,shz-vft,morph-symptom
+SYMP:0000565,polyuria,多尿,полиурия,بُوال,excess-urine,mhn-slv,comp-symptom
+SYMP:0000367,proteinuria,蛋白尿症,протеинурия,بيلة بروتينية,protein-urine-disease-symptom,fnw-slv-mhs-vfr,morph-symptom
+SYMP:0000373,salivation,唾液分泌,слюноотделение,إفراز اللعاب,saliva-flow,svw-zmb,comp-symptom
+SYMP:0000450,shock,休克,шок,صدمة,shock-symptom,cln-vfr,comp-symptom
+SYMP:0000134,sinusitis,窦炎,синусит,الْتِهَاب الْجُيُوب الأَنْفِيَّة,skull-cavity-inflammation,ssv-xrw-vft,morph-symptom
+SYMP:0000646,synovitis,滑膜炎,синовит,التهاب الزليلي,joint-fluid-inflammation-symptom,nfd-ndb-vft-vfr,morph-symptom
+SYMP:0000529,tachycardia,心动过速,тахикардия,تسرع القلب,fast-heart-beat,nnm-mkb-mmk,comp-symptom
+SYMP:0020065,tenderness,嫩度,нежность,طراوة,sore-touch,nhl-zmz,comp-symptom
+SYMP:0000156,thirst,口渴,жажда,عطش,thirst-symptom,vhk-vfr,comp-symptom
+SYMP:0000112,tracheitis,气管炎,трахеит,إلتهاب الرغامى,wind-pipe-inflammation-symptom,wdr-drh-vft-vfr,morph-symptom
+SYMP:0000240,corneal opacity,角膜混浊,помутнение роговицы,عتامة القرنية,cornea-cloud,sbl-wtd,comp-symptom
+SYMP:0000224,leg weakness,腿弱,слабость ног,ضعف الساق,leg-weak,sdx-ntl,comp-symptom
+SYMP:0000492,urinary incontinence,尿失禁,недержание мочи,سلس البول,urine-control-lose,slv-vzm-cnf,comp-symptom
+SYMP:0000672,abscess,,,,infect-sac,std-wht,comp-symptom
+SYMP:0000207,afebrile,,,,fever-absent,vsx-nww,comp-symptom
+SYMP:0020004,ageusia,,,,taste-lose,hvr-cnf,comp-symptom
+SYMP:0000213,agraphia,,,,write-lose-symptom,lfb-cnf-vfr,comp-symptom
+SYMP:0000208,anemia,,,,low-blood,nhc-sbz,comp-symptom
+SYMP:0000253,anisocoria,,,,odd-pupil,nxr-vns,comp-symptom
+SYMP:0000412,anxiety,,,,worry-fear,hvn-ccv,comp-symptom
+SYMP:0000508,aphasia,,,,language-lose,mst-cnf,comp-symptom
+SYMP:0000574,aphonia,,,,voice-lose,vzn-cnf,comp-symptom
+SYMP:0000220,areflexia,,,,reflex-absent,dvh-nww,comp-symptom
+SYMP:0000225,asthenia,,,,weak-symptom,ntl-vfr,comp-symptom
+SYMP:0019160,boil,,,,boil-symptom,vtt-vfr,comp-symptom
+SYMP:0000231,bradycardia,,,,slow-heart-beat,nhd-mkb-mmk,comp-symptom
+SYMP:0000232,bronchiolitis,,,,small-lung-inflammation-symptom,nnz-ssk-vft-vfr,morph-symptom
+SYMP:0020024,bronchospasm,,,,lung-branch-spasm,ssk-zsr-stc,morph-symptom
+SYMP:0000596,convulsion,,,,violent-spasm,vcm-stc,comp-symptom
+SYMP:0000414,dysarthria,,,,talk-fault,thl-krv,comp-symptom
+SYMP:0000264,epididymorchitis,,,,sperm-coil-testicle-inflammation,szn-bxd-ssc-vft,morph-symptom
+SYMP:0000186,exhaustion,,,,extreme-weary,nsw-vbl,comp-symptom
+SYMP:0000509,flatulence,,,,gut-gas,skh-vds,comp-symptom
+SYMP:0000015,giddiness,,,,dizzy-symptom,dds-vfr,comp-symptom
+SYMP:0019147,hematemesis,,,,vomit-blood,fmt-sbz,comp-symptom
+SYMP:0000874,hematoma,,,,blood-pool,sbz-bwv,comp-symptom
+SYMP:0000040,hematuria,,,,blood-urine,sbz-slv,comp-symptom
+SYMP:0000294,hemolysis,,,,blood-break,sbz-zmh,comp-symptom
+SYMP:0000517,hemoptysis,,,,cough-blood,skt-sbz,comp-symptom
+SYMP:0000041,hemorrhage,,,,blood-leak,sbz-xrm,comp-symptom
+SYMP:0000460,hepatomegaly,,,,liver-large-swell,sks-nhx-lzf,morph-symptom
+SYMP:0000047,hepatosplenomegaly,,,,liver-spleen-large-swell,sks-szd-nhx-lzf,morph-symptom
+SYMP:0000299,hyperemia,,,,excess-blood-flow,mhn-sbz-zmb,comp-symptom
+SYMP:0000300,hyperesthesia,,,,excess-touch,mhn-zmz,comp-symptom
+SYMP:0000056,hyperpigmentation,,,,dark-color,nvr-nmt,comp-symptom
+SYMP:0000058,hyperreflexia,,,,excess-reflex,mhn-dvh,comp-symptom
+SYMP:0000303,hypoxemia,,,,low-oxygen-blood,nhc-scr-sbz,comp-symptom
+SYMP:0000209,ischemia,,,,blood-lack-symptom,sbz-mhm-vfr,comp-symptom
+SYMP:0000076,listlessness,,,,weary-symptom,vbl-vfr,comp-symptom
+SYMP:0000084,lymphoblastoma,,,,lymph-early-cancer,stk-nzh-vsn,morph-symptom
+SYMP:0000086,lymphopenia,,,,lymph-low-lack-symptom,stk-nhc-mhm-vfr,morph-symptom
+SYMP:0019176,malaise,,,,sick-weary,nnl-vbl,comp-symptom
+SYMP:0000855,metrorrhagia,,,,womb-blood-leak,ssr-sbz-xrm,morph-symptom
+SYMP:0019144,microangiopathy,,,,tiny-vessel-disease,nwv-sbf-mhs,morph-symptom
+SYMP:0000198,miscarriage,,,,early-birth-lose-symptom,nzh-wmm-cnf-vfr,comp-symptom
+SYMP:0000564,nocturia,,,,night-urine,wmh-slv,comp-symptom
+SYMP:0000338,nystagmus,,,,shake-eye,sxn-sbr,comp-symptom
+SYMP:0000569,oliguria,,,,low-urine,nhc-slv,comp-symptom
+SYMP:0000346,papule,,,,small-bump,nnz-vbb,comp-symptom
+SYMP:0000354,pneumonitis,,,,lung-inflammation,ssk-vft,morph-symptom
+SYMP:0000524,polyphagia,,,,excess-hunger,mhn-vfb,comp-symptom
+SYMP:0000369,ptosis,,,,sag-lid-symptom,wfm-bdl-vfr,comp-symptom
+SYMP:0019167,pustule,,,,fluid-bump,ndb-vbb,comp-symptom
+SYMP:0000531,splenomegaly,,,,spleen-large-swell,szd-nhx-lzf,morph-symptom
+SYMP:0019171,spondylitis,,,,spine-bone-inflammation-symptom,shs-sdv-vft-vfr,morph-symptom
+SYMP:0000431,sputum,,,,lung-fluid,ssk-ndb,comp-symptom
+SYMP:0000513,stridor,,,,harsh-breath,nzr-kzd,comp-symptom
+SYMP:0000389,stupor,,,,daze-symptom,crk-vfr,comp-symptom
+SYMP:0000187,tiredness,,,,tire_weary-symptom,vbw-vfr,comp-symptom
+SYMP:0000153,vasculitis,,,,vessel-inflammation,sbf-vft,morph-symptom
+SYMP:0000401,wobble,,,,wobble-symptom,zhb-vfr,comp-symptom
+SYMP:0000001,abdominal cramp,,,,belly-muscle-spasm,skd-sdl-stc,comp-symptom
+SYMP:0000188,abdominal discomfort,,,,belly-sore,skd-nhl,comp-symptom
+SYMP:0000002,abdominal distention,,,,belly-swell-bloat,skd-lzf-vhl,comp-symptom
+SYMP:0000799,abdominal lump,,,,belly-lump,skd-zfd,comp-symptom
+SYMP:0000798,abdominal mass,,,,belly-lump-symptom,skd-zfd-vfr,comp-symptom
+SYMP:0000457,abdominal pain,,,,belly-pain,skd-vdk,comp-symptom
+SYMP:0000454,abdominal rigidity,,,,belly-rigid,skd-dvz,comp-symptom
+SYMP:0000478,abdominal swelling,,,,belly-swell,skd-lzf,comp-symptom
+SYMP:0000461,abdominal symptom,,,,belly-symptom,skd-vfr,comp-symptom
+SYMP:0000484,abdominal tenderness,,,,belly-sore-touch,skd-nhl-zmz,comp-symptom
+SYMP:0000519,abnormal feces,,,,odd-feces,nxr-fmr,comp-symptom
+SYMP:0000618,abnormal posture,,,,odd-posture,nxr-vrf,comp-symptom
+SYMP:0000452,abnormal sputum,,,,odd-lung-fluid,nxr-ssk-ndb,comp-symptom
+SYMP:0000842,active hyperemia,,,,active-excess-blood-flow,vbv-mhn-sbz-zmb,comp-symptom
+SYMP:0000200,acute arthritis,,,,acute-joint-inflammation,nlt-nfd-vft,morph-symptom
+SYMP:0000675,acute diarrhea,,,,acute-water-stool-symptom,nlt-szc-blx-vfr,comp-symptom
+SYMP:0000679,acute dyspnea,,,,acute-hard-breath,nlt-nnn-kzd,comp-symptom
+SYMP:0000676,acute enteritis,,,,acute-gut-inflammation,nlt-skh-vft,morph-symptom
+SYMP:0000677,acute gastroenteritis,,,,acute-stomach-gut-inflammation,nlt-skw-skh-vft,morph-symptom
+SYMP:0000201,acute meningoencephalitis,,,,acute-brain-membrane-inflammation,nlt-skb-tbx-vft,morph-symptom
+SYMP:0000839,acute pain,,,,acute-pain,nlt-vdk,comp-symptom
+SYMP:0000900,allergic reaction,,,,allergy-respond,vtb-ksb,comp-symptom
+SYMP:0020002,anal abscess,,,,gut-exit-infect-sac,skh-bxz-std-wht,comp-symptom
+SYMP:0000640,ankle rash,,,,ankle-rash_skin,sfm-vkr,comp-symptom
+SYMP:0000223,arm weakness,,,,arm-weak,sbn-ntl,comp-symptom
+SYMP:0000275,atonic seizure,,,,slack-seize,dzx-lkw,comp-symptom
+SYMP:0020045,balance symptom,,,,balance-symptom,mmb-vfr,comp-symptom
+SYMP:0020009,blind spot,,,,blind-spot,nvv-zcs,comp-symptom
+SYMP:0020011,bloody diarrhea,,,,blood-water-stool,sbz-szc-blx,comp-symptom
+SYMP:0000447,bloody sputum,,,,blood-lung-fluid,sbz-ssk-ndb,comp-symptom
+SYMP:0000229,bloody stool,,,,blood-stool,sbz-blx,comp-symptom
+SYMP:0000230,body ache,,,,body-ache,sdh-vtd,comp-symptom
+SYMP:0020023,bone pain,,,,bone-pain,sdv-vdk,comp-symptom
+SYMP:0000685,brain cyst,,,,brain-fluid-sac,skb-ndb-wht,comp-symptom
+SYMP:0000868,breathing problems,,,,breath-problem,kzd-vdx,morph-symptom
+SYMP:0020057,bronchiole inflammation,,,,small-lung-inflammation-sign,nnz-ssk-vft-tsd,comp-symptom
+SYMP:0000898,cardiac fibrillation,,,,heart-flutter-beat,mkb-htr-mmk,comp-symptom
+SYMP:0000866,cervical edema,,,,neck-fluid-swell,svs-ndb-lzf,comp-symptom
+SYMP:0000744,cervical lymphadenopathy,,,,neck-lymph-node-disease,svs-stk-wsc-mhs,morph-symptom
+SYMP:0020031,chest discomfort,,,,chest-sore,shm-nhl,comp-symptom
+SYMP:0000846,chest hyperemia,,,,chest-excess-blood-flow,shm-mhn-sbz-zmb,comp-symptom
+SYMP:0000686,chronic cough,,,,chronic-cough,dmn-skt,comp-symptom
+SYMP:0000822,chronic enteritis,,,,chronic-gut-inflammation,dmn-skh-vft,morph-symptom
+SYMP:0020026,chronic inflammation,,,,chronic-inflammation,dmn-vft,comp-symptom
+SYMP:0000837,chronic pain,,,,chronic-pain,dmn-vdk,comp-symptom
+SYMP:0000273,clonic seizure,,,,shake-seize,sxn-lkw,comp-symptom
+SYMP:0000234,cloudy cornea,,,,cloud-cornea,wtd-sbl,comp-symptom
+SYMP:0000236,colicky pain,,,,spasm-pain,stc-vdk,comp-symptom
+SYMP:0020035,conjunctival congestion,,,,eye-membrane-fluid-block,sbr-tbx-ndb-dwl,comp-symptom
+SYMP:0020036,conjunctival degeneration,,,,eye-membrane-decay-symptom,sbr-tbx-lxm-vfr,comp-symptom
+SYMP:0020038,conjunctival swelling,,,,eye-membrane-swell,sbr-tbx-lzf,comp-symptom
+SYMP:0000625,conscious disturbance,,,,conscious-fault,dmf-krv,comp-symptom
+SYMP:0000194,conscious proprioception,,,,conscious-body-sense,dmf-sdh-hfx,comp-symptom
+SYMP:0000888,continuous fever,,,,continue-fever,wlc-vsx,morph-symptom
+SYMP:0000239,cornea symptom,,,,cornea-symptom,sbl-vfr,comp-symptom
+SYMP:0020042,corneal scarring,,,,cornea-scar,sbl-vfz,comp-symptom
+SYMP:0000241,corneal ulcers,,,,cornea-open-sore-symptom,sbl-nms-nhl-vfr,comp-symptom
+SYMP:0000243,cyclic fever,,,,cycle-fever,mbx-vsx,comp-symptom
+SYMP:0020043,dark urine,,,,dark-urine,nvr-slv,comp-symptom
+SYMP:0000245,decreased appetite,,,,low-appetite,nhc-crn,comp-symptom
+SYMP:0020051,decreased metabolism,,,,low-metabolism,nhc-lxf,comp-symptom
+SYMP:0020050,decreased tearing,,,,low-tear_eye-flow,nhc-stw-zmb,comp-symptom
+SYMP:0000251,dermal abscess,,,,skin-infect-sac,mhr-std-wht,comp-symptom
+SYMP:0000252,diffuse rash,,,,spread-rash_skin,kzt-vkr,comp-symptom
+SYMP:0000254,dilated pupil,,,,wide-pupil,nbh-vns,comp-symptom
+SYMP:0000025,dry cough,,,,dry-cough,nzt-skt,comp-symptom
+SYMP:0000392,ear symptom,,,,ear-symptom,sbb-vfr,comp-symptom
+SYMP:0000441,elbow pain,,,,elbow-pain,sfc-vdk,comp-symptom
+SYMP:0000269,epileptic seizure,,,,seize-symptom,lkw-vfr,comp-symptom
+SYMP:0000277,excess salivation,,,,excess-saliva-flow,mhn-svw-zmb,comp-symptom
+SYMP:0000278,extensive ulcer,,,,wide-open-sore,nbh-nms-nhl,comp-symptom
+SYMP:0000279,extreme exhaustion,,,,extreme-weary-symptom,nsw-vbl-vfr,comp-symptom
+SYMP:0000280,extreme fatigue,,,,extreme-tire_weary,nsw-vbw,comp-symptom
+SYMP:0000281,eye discharge,,,,eye-fluid-leak,sbr-ndb-xrm,comp-symptom
+SYMP:0000212,eye strain,,,,eye-strain,sbr-wkm,comp-symptom
+SYMP:0019163,eye symptom,,,,eye-symptom,sbr-vfr,comp-symptom
+SYMP:0000844,face hyperemia,,,,face-excess-blood-flow,sdf-mhn-sbz-zmb,comp-symptom
+SYMP:0000748,facial edema,,,,face-fluid-swell,sdf-ndb-lzf,comp-symptom
+SYMP:0000283,facial paralysis,,,,face-move-lose-symptom,sdf-kfx-cnf-vfr,comp-symptom
+SYMP:0000863,facial tremor,,,,face-tremor,sdf-hbf,comp-symptom
+SYMP:0000706,facial weakness,,,,face-weak,sdf-ntl,comp-symptom
+SYMP:0000595,febrile convulsion,,,,fever-violent-spasm,vsx-vcm-stc,comp-symptom
+SYMP:0020046,feeding problem,,,,eat-problem,llk-vdx,comp-symptom
+SYMP:0000284,fixed pupil,,,,lock-pupil,bsf-vns,comp-symptom
+SYMP:0000285,flaccid paralysis,,,,slack-move-lose,dzx-kfx-cnf,comp-symptom
+SYMP:0000266,focal seizure,,,,spot-seize,zcs-lkw,comp-symptom
+SYMP:0000843,functional hyperemia,,,,function-excess-blood-flow,lnk-mhn-sbz-zmb,morph-symptom
+SYMP:0000291,gas pain,,,,gas-pain,vds-vdk,comp-symptom
+SYMP:0000867,gastrointestinal bleeding,,,,stomach-gut-blood-leak,skw-skh-sbz-xrm,comp-symptom
+SYMP:0000267,generalized seizure,,,,whole-seize,mkn-lkw,comp-symptom
+SYMP:0000709,granulomatous inflammation,,,,knot-inflammation,zsk-vft,comp-symptom
+SYMP:0000851,gross hematuria,,,,gross-blood-urine,dtf-sbz-slv,comp-symptom
+SYMP:0000742,gum bleeding,,,,gum_mouth-blood-leak,ssn-sbz-xrm,comp-symptom
+SYMP:0020044,hair shedding,,,,hair-shed_drop,sds-klt,comp-symptom
+SYMP:0020040,hair symptom,,,,hair-symptom,sds-vfr,comp-symptom
+SYMP:0020052,hand weakness,,,,hand-weak,sdw-ntl,comp-symptom
+SYMP:0000507,head swelling,,,,head-swell,sdz-lzf,comp-symptom
+SYMP:0000387,head symptom,,,,head-symptom,sdz-vfr,comp-symptom
+SYMP:0000292,heart failure,,,,heart-fail,mkb-wfw,comp-symptom
+SYMP:0000228,hemorrhagic diarrhea,,,,blood-leak-water-stool,sbz-xrm-szc-blx,comp-symptom
+SYMP:0000295,hepatic abscess,,,,liver-infect-sac,sks-std-wht,comp-symptom
+SYMP:0000296,hepatic dysfunction,,,,liver-fault,sks-krv,comp-symptom
+SYMP:0000045,hepatic necrosis,,,,liver-tissue-death,sks-sbs-zmx,comp-symptom
+SYMP:0000882,high fever,,,,high-fever,nnx-vsx,comp-symptom
+SYMP:0000632,hip pain,,,,hip-pain,sfr-vdk,comp-symptom
+SYMP:0000304,impaired coordination,,,,weak-balance,ntl-mmb,comp-symptom
+SYMP:0000246,increased appetite,,,,high-appetite,nnx-crn,comp-symptom
+SYMP:0000411,infant symptom,,,,baby-symptom,fxs-vfr,morph-symptom
+SYMP:0000310,inflamed eyes,,,,inflammation-eye,vft-sbr,morph-symptom
+SYMP:0000753,intense anxiety,,,,intense-worry-fear,dkt-hvn-ccv,comp-symptom
+SYMP:0000063,intestinal hemorrhage,,,,intestine-blood-leak,svd-sbz-xrm,comp-symptom
+SYMP:0000311,intestinal hypermotility,,,,intestine-fast-move,svd-nnm-kfx,comp-symptom
+SYMP:0019188,intracranial hemorrhage,,,,inner-skull-blood-leak,zlm-ssv-sbz-xrm,comp-symptom
+SYMP:0000313,joint inflammation,,,,joint-inflammation-symptom,nfd-vft-vfr,comp-symptom
+SYMP:0000312,joint symptom,,,,joint-symptom,nfd-vfr,comp-symptom
+SYMP:0000442,knee pain,,,,knee-pain,ssb-vdk,comp-symptom
+SYMP:0000316,leg cramp,,,,leg-muscle-spasm,sdx-sdl-stc,comp-symptom
+SYMP:0000717,leg swelling,,,,leg-swell,sdx-lzf,comp-symptom
+SYMP:0000340,limb edema,,,,limb-fluid-swell,sbk-ndb-lzf,comp-symptom
+SYMP:0000222,limb weakness,,,,limb-weak,sbk-ntl,comp-symptom
+SYMP:0000347,lip paralysis,,,,lip-move-lose,shb-kfx-cnf,comp-symptom
+SYMP:0000125,liver inflammation,,,,liver-inflammation-sign,sks-vft-tsd,comp-symptom
+SYMP:0000180,liver symptom,,,,liver-symptom,sks-vfr,comp-symptom
+SYMP:0000879,low-grade fever,,,,low-grade-fever,nhc-zfw-vsx,comp-symptom
+SYMP:0000719,memory impairment,,,,memory-weak,hcz-ntl,comp-symptom
+SYMP:0000325,mild bronchitis,,,,mild-lung-branch-inflammation,dhb-ssk-zsr-vft,morph-symptom
+SYMP:0000757,mild conjunctivitis,,,,mild-eye-membrane-inflammation,dhb-sbr-tbx-vft,morph-symptom
+SYMP:0000091,mild encephalitis,,,,mild-brain-inflammation,dhb-skb-vft,morph-symptom
+SYMP:0000881,mild fever,,,,mild-fever,dhb-vsx,comp-symptom
+SYMP:0000326,mild hypotension,,,,mild-low-blood-press,dhb-nhc-sbz-vbx,comp-symptom
+SYMP:0000721,moderate anemia,,,,medium-low-blood,nft-nhc-sbz,comp-symptom
+SYMP:0000848,motor paralysis,,,,move-lose-symptom,kfx-cnf-vfr,comp-symptom
+SYMP:0000329,motor weakness,,,,move-weak,kfx-ntl,comp-symptom
+SYMP:0000655,mouth bleeding,,,,mouth-blood-leak,sbm-sbz-xrm,comp-symptom
+SYMP:0000330,mouth sore,,,,mouth-sore,sbm-nhl,comp-symptom
+SYMP:0000386,mouth symptom,,,,mouth-symptom,sbm-vfr,comp-symptom
+SYMP:0000331,muscle ache,,,,muscle-ache,sdl-vtd,comp-symptom
+SYMP:0000093,muscle cramp,,,,muscle-spasm,sdl-stc,comp-symptom
+SYMP:0000334,muscle necrosis,,,,muscle-tissue-death,sdl-sbs-zmx,comp-symptom
+SYMP:0019161,muscle pain,,,,muscle-pain,sdl-vdk,comp-symptom
+SYMP:0000183,muscle symptom,,,,muscle-symptom,sdl-vfr,comp-symptom
+SYMP:0000333,muscle tenderness,,,,muscle-sore-touch,sdl-nhl-zmz,comp-symptom
+SYMP:0000394,muscle twitching,,,,muscle-twitch,sdl-vkd,comp-symptom
+SYMP:0000094,muscle weakness,,,,muscle-weak,sdl-ntl,comp-symptom
+SYMP:0000272,myoclonic seizure,,,,muscle-twitch-seize,sdl-vkd-lkw,comp-symptom
+SYMP:0000444,nail discoloration,,,,nail-color-change,sht-nmt-zmd,comp-symptom
+SYMP:0000741,nasal bleeding,,,,nose-blood-leak-symptom,shk-sbz-xrm-vfr,comp-symptom
+SYMP:0000869,nasal congestion,,,,nose-fluid-block,shk-ndb-dwl,comp-symptom
+SYMP:0000701,nasal discharge,,,,nose-fluid-leak,shk-ndb-xrm,comp-symptom
+SYMP:0000829,neck pain,,,,neck-pain,svs-vdk,comp-symptom
+SYMP:0000384,neck symptom,,,,neck-symptom,svs-vfr,comp-symptom
+SYMP:0000335,neck weakness,,,,neck-weak,svs-ntl,comp-symptom
+SYMP:0019178,necrotic lesion,,,,decay-wound,lxm-szz,comp-symptom
+SYMP:0000758,neurological alteration,,,,nerve-change,skc-zmd,comp-symptom
+SYMP:0000336,neurological dysfunction,,,,nerve-fault,skc-krv,comp-symptom
+SYMP:0000388,nose symptom,,,,nose-symptom,shk-vfr,comp-symptom
+SYMP:0019172,ocular lesion,,,,eye-wound,sbr-szz,comp-symptom
+SYMP:0000727,palate weakness,,,,palate-weak,svz-ntl,comp-symptom
+SYMP:0000344,palpebral edema,,,,eye-lid-fluid-swell,sbr-bdl-ndb-lzf,comp-symptom
+SYMP:0000350,parotid abscess,,,,ear-saliva-infect-sac,sbb-svw-std-wht,comp-symptom
+SYMP:0000759,parotid pain,,,,ear-saliva-pain,sbb-svw-vdk,comp-symptom
+SYMP:0020033,paroxysmal cough,,,,sudden-cough,nvm-skt,comp-symptom
+SYMP:0000825,paroxysmal tachycardia,,,,sudden-fast-heart-beat,nvm-nnm-mkb-mmk,comp-symptom
+SYMP:0000773,pelvic lump,,,,pelvis-lump,svx-zfd,comp-symptom
+SYMP:0000772,pelvic mass,,,,pelvis-lump-symptom,svx-zfd-vfr,comp-symptom
+SYMP:0000771,pelvic swelling,,,,pelvis-swell,svx-lzf,comp-symptom
+SYMP:0000770,pelvic symptom,,,,pelvis-symptom,svx-vfr,comp-symptom
+SYMP:0020055,pharynx inflammation,,,,throat-inflammation,sbh-vft,comp-symptom
+SYMP:0000355,poor feeding,,,,weak-eat,ntl-llk,comp-symptom
+SYMP:0000189,postural reaction,,,,posture-respond,vrf-ksb,comp-symptom
+SYMP:0000359,profound weakness,,,,deep-weak,ndh-ntl,comp-symptom
+SYMP:0000363,progressive weakness,,,,grow-weak,wxs-ntl,comp-symptom
+SYMP:0000880,prolonged fever,,,,long-fever,nnv-vsx,comp-symptom
+SYMP:0000247,proprioception symptom,,,,body-sense-symptom,sdh-hfx-vfr,comp-symptom
+SYMP:0000364,prostate symptom,,,,male-gland-symptom,mhz-skk-vfr,comp-symptom
+SYMP:0000365,prostatic abscess,,,,male-gland-infect-sac,mhz-skk-std-wht,comp-symptom
+SYMP:0000366,prostatic infection,,,,male-gland-infect,mhz-skk-std,comp-symptom
+SYMP:0019151,pulmonary edema,,,,lung-fluid-swell-symptom,ssk-ndb-lzf-vfr,comp-symptom
+SYMP:0000417,pupil symptom,,,,pupil-symptom,vns-vfr,comp-symptom
+SYMP:0000249,reflex symptom,,,,reflex-symptom,dvh-vfr,comp-symptom
+SYMP:0000370,renal abscess,,,,kidney-infect-sac,svb-std-wht,comp-symptom
+SYMP:0000763,renal alteration,,,,kidney-change,svb-zmd,comp-symptom
+SYMP:0000494,renal colic,,,,kidney-gut-spasm-pain,svb-skh-stc-vdk,comp-symptom
+SYMP:0000731,renal failure,,,,kidney-fail-symptom,svb-wfw-vfr,comp-symptom
+SYMP:0000643,respiratory failure,,,,breath-fail-symptom,kzd-wfw-vfr,comp-symptom
+SYMP:0000371,respiratory paralysis,,,,breath-move-lose,kzd-kfx-cnf,comp-symptom
+SYMP:0000374,scrotal abscess,,,,testicle-sac-infect,ssc-wht-std,comp-symptom
+SYMP:0000765,sensory disturbance,,,,sense-fault,hfx-krv,comp-symptom
+SYMP:0000129,severe conjunctivitis,,,,severe-eye-membrane-inflammation,dzd-sbr-tbx-vft,morph-symptom
+SYMP:0000376,severe diarrhea,,,,severe-water-stool,dzd-szc-blx,comp-symptom
+SYMP:0000379,severe myalgia,,,,severe-muscle-pain,dzd-sdl-vdk,morph-symptom
+SYMP:0000133,severe necrosis,,,,severe-tissue-death,dzd-sbs-zmx,comp-symptom
+SYMP:0000443,shoulder pain,,,,shoulder-pain,svr-vdk,comp-symptom
+SYMP:0000092,skin lesion,,,,skin-wound,mhr-szz,comp-symptom
+SYMP:0000136,skin ulcer,,,,skin-open-sore,mhr-nms-nhl,comp-symptom
+SYMP:0000581,sleep apnea,,,,sleep-breath-stop-symptom,vbn-kzd-zmv-vfr,comp-symptom
+SYMP:0000566,sleep disturbance,,,,sleep-fault,vbn-krv,comp-symptom
+SYMP:0000766,slow pulse,,,,slow-pulse,nhd-ztw,comp-symptom
+SYMP:0000828,sore eyes,,,,sore-eye,nhl-sbr,morph-symptom
+SYMP:0000847,spastic paralysis,,,,spasm-move-lose,stc-kfx-cnf,comp-symptom
+SYMP:0000381,spleen abscess,,,,spleen-infect-sac-symptom,szd-std-wht-vfr,comp-symptom
+SYMP:0000158,spleen symptom,,,,spleen-symptom,szd-vfr,comp-symptom
+SYMP:0000199,spontaneous abortion,,,,sudden-early-birth-lose,nvm-nzh-wmm-cnf,comp-symptom
+SYMP:0000383,stiff neck,,,,stiff-neck,dxt-svs,comp-symptom
+SYMP:0000853,stress incontinence,,,,stress-control-lose,tvd-vzm-cnf,comp-symptom
+SYMP:0000716,swelling symptom,,,,swell-symptom,lzf-vfr,comp-symptom
+SYMP:0000768,testicular pain,,,,testicle-pain,ssc-vdk,comp-symptom
+SYMP:0000385,throat symptom,,,,throat-symptom,sbh-vfr,comp-symptom
+SYMP:0000157,thymus symptom,,,,chest-gland-symptom,shm-skk-vfr,comp-symptom
+SYMP:0000390,thyroid symptom,,,,neck-gland-symptom,svs-skk-vfr,comp-symptom
+SYMP:0000274,tonic seizure,,,,stiff-seize,dxt-lkw,comp-symptom
+SYMP:0000268,tonic-clonic seizure,,,,stiff-shake-seize,dxt-sxn-lkw,comp-symptom
+SYMP:0000878,transient fever,,,,brief-fever,nbr-vsx,comp-symptom
+SYMP:0000495,urethral discharge,,,,bladder-tube-fluid-leak,sfb-dls-ndb-xrm,comp-symptom
+SYMP:0000532,urge incontinence,,,,urge-control-lose,llw-vzm-cnf,comp-symptom
+SYMP:0000563,urinary frequency,,,,urine-often,slv-xbx,comp-symptom
+SYMP:0000557,urinary retention,,,,urine-fluid-trap,slv-ndb-bft,comp-symptom
+SYMP:0000590,urinary urgency,,,,urine-urgent,slv-dcs,comp-symptom
+SYMP:0000398,vaginal discharge,,,,vagina-fluid-leak-symptom,szh-ndb-xrm-vfr,comp-symptom
+SYMP:0000769,vascular alteration,,,,vessel-change,sbf-zmd,comp-symptom
+SYMP:0000897,ventricular bradycardia,,,,heart-chamber-slow-beat,mkb-bmf-nhd-mmk,comp-symptom
+SYMP:0000827,ventricular tachycardia,,,,heart-chamber-fast-beat,mkb-bmf-nnm-mmk,comp-symptom
+SYMP:0000320,vision symptom,,,,vision-symptom,hxv-vfr,comp-symptom
+SYMP:0000559,voice disturbance,,,,voice-fault,vzn-krv,comp-symptom
+SYMP:0000400,weak cry,,,,weak-cry,ntl-tfs,comp-symptom
+SYMP:0020012,weight symptom,,,,weight-symptom,vcn-vfr,comp-symptom
+SYMP:0020027,wet cough,,,,wet-cough,nhh-skt,comp-symptom
+SYMP:0000652,wound discharge,,,,wound-fluid-leak,szz-ndb-xrm,comp-symptom
+SYMP:0000489,abnormal bowel sound,,,,odd-intestine-sound,nxr-svd-mhw,comp-symptom
+SYMP:0000587,abnormal chest sound,,,,odd-chest-sound,nxr-shm-mhw,comp-symptom
+SYMP:0020020,abnormal scar formation,,,,odd-scar-form,nxr-vfz-thw,comp-symptom
+SYMP:0000436,abnormal vaginal bleeding,,,,odd-vagina-blood-leak,nxr-szh-sbz-xrm,comp-symptom
+SYMP:0000455,abnormal weight gain,,,,odd-weight-gain,nxr-vcn-ldr,comp-symptom
+SYMP:0020013,abnormal weight loss,,,,odd-weight-lose,nxr-vcn-cnf,comp-symptom
+SYMP:0020021,abnormal wound healing,,,,odd-wound-heal,nxr-szz-wxh,comp-symptom
+SYMP:0000257,absent gag reflex,,,,absent-gag-reflex,nww-kkz-dvh,comp-symptom
+SYMP:0000623,acute renal failure,,,,acute-kidney-fail-symptom,nlt-svb-wfw-vfr,comp-symptom
+SYMP:0020016,acute weight gain,,,,acute-weight-gain,nlt-vcn-ldr,comp-symptom
+SYMP:0000680,acute weight loss,,,,acute-weight-lose,nlt-vcn-cnf,comp-symptom
+SYMP:0000244,alteration of appetite,,,,appetite-change,crn-zmd,comp-symptom
+SYMP:0000227,blood vessel infection,,,,blood-vessel-infect,sbz-sbf-std,comp-symptom
+SYMP:0020017,chronic weight gain,,,,chronic-weight-gain,dmn-vcn-ldr,comp-symptom
+SYMP:0020014,chronic weight loss,,,,chronic-weight-lose,dmn-vcn-cnf,comp-symptom
+SYMP:0000271,complex partial seizure,,,,complex-part-seize,nst-mkm-lkw,comp-symptom
+SYMP:0000018,darkening of skin,,,,skin-dark,mhr-nvr,comp-symptom
+SYMP:0000248,decreased conscious proprioception,,,,low-conscious-body-sense,nhc-dmf-sdh-hfx,comp-symptom
+SYMP:0000693,decreased facial sensation,,,,low-face-sense,nhc-sdf-hfx,comp-symptom
+SYMP:0000694,decreased jaw tone,,,,low-jaw-tone,nhc-shd-mmd,comp-symptom
+SYMP:0000697,decreased pharyngeal tone,,,,low-throat-tone,nhc-sbh-mmd,comp-symptom
+SYMP:0000877,decreased tongue tone,,,,low-tongue-tone,nhc-skz-mmd,comp-symptom
+SYMP:0000459,digestive system symptom,,,,digest-symptom,trw-vfr,comp-symptom
+SYMP:0000256,diminished gag reflex,,,,low-gag-reflex,nhc-kkz-dvh,comp-symptom
+SYMP:0000259,dry hacking cough,,,,dry-harsh-cough,nzt-nzr-skt,comp-symptom
+SYMP:0000261,dry mucous membrane,,,,dry-wet-membrane,nzt-nhh-tbx,comp-symptom
+SYMP:0000810,epigastric abdominal lump,,,,upper-belly-lump,zrn-skd-zfd,comp-symptom
+SYMP:0000802,epigastric abdominal mass,,,,upper-belly-lump-symptom,zrn-skd-zfd-vfr,comp-symptom
+SYMP:0000542,epigastric abdominal pain,,,,upper-belly-pain,zrn-skd-vdk,comp-symptom
+SYMP:0000469,epigastric abdominal rigidity,,,,upper-belly-rigid,zrn-skd-dvz,comp-symptom
+SYMP:0000477,epigastric abdominal swelling,,,,upper-belly-swell,zrn-skd-lzf,comp-symptom
+SYMP:0000496,epigastric abdominal tenderness,,,,upper-belly-sore-touch,zrn-skd-nhl-zmz,comp-symptom
+SYMP:0000776,epigastric pelvic lump,,,,upper-belly-pelvis-lump,zrn-skd-svx-zfd,comp-symptom
+SYMP:0000792,epigastric pelvic swelling,,,,upper-belly-pelvis-swell,zrn-skd-svx-lzf,comp-symptom
+SYMP:0000395,facial muscle twitching,,,,face-muscle-twitch,sdf-sdl-vkd,comp-symptom
+SYMP:0000282,fixed dilated pupils,,,,lock-wide-pupil,bsf-nbh-vns,morph-symptom
+SYMP:0000707,flaccid muscle tone,,,,slack-muscle-tone,dzx-sdl-mmd,comp-symptom
+SYMP:0000814,generalized abdominal lump,,,,whole-belly-lump,mkn-skd-zfd,comp-symptom
+SYMP:0000804,generalized abdominal mass,,,,whole-belly-lump-symptom,mkn-skd-zfd-vfr,comp-symptom
+SYMP:0000518,generalized abdominal pain,,,,whole-belly-pain,mkn-skd-vdk,comp-symptom
+SYMP:0000468,generalized abdominal rigidity,,,,whole-belly-rigid,mkn-skd-dvz,comp-symptom
+SYMP:0000549,generalized abdominal swelling,,,,whole-belly-swell,mkn-skd-lzf,comp-symptom
+SYMP:0000498,generalized abdominal tenderness,,,,whole-belly-sore-touch,mkn-skd-nhl-zmz,comp-symptom
+SYMP:0000774,generalized pelvic lump,,,,whole-pelvis-lump,mkn-svx-zfd,comp-symptom
+SYMP:0000786,generalized pelvic mass,,,,whole-pelvis-lump-symptom,mkn-svx-zfd-vfr,comp-symptom
+SYMP:0000791,generalized pelvic swelling,,,,whole-pelvis-swell,mkn-svx-lzf,comp-symptom
+SYMP:0019140,hematopoietic system symptom,,,,blood-marrow-symptom,sbz-svh-vfr,comp-symptom
+SYMP:0019138,immune system symptom,,,,immune-symptom,lcd-vfr,comp-symptom
+SYMP:0000305,impaired gag reflex,,,,weak-gag-reflex,ntl-kkz-dvh,comp-symptom
+SYMP:0000817,inability to concentrate,,,,concentrate-fail-symptom,fmf-wfw-vfr,symp-synth
+SYMP:0000306,inability to feed,,,,eat-fail-symptom,llk-wfw-vfr,symp-synth
+SYMP:0000216,inability to speak,,,,speak-fail-symptom,tss-wfw-vfr,symp-synth
+SYMP:0000308,inability to swallow,,,,swallow-fail-symptom,hbd-wfw-vfr,symp-synth
+SYMP:0000082,lesions in lung,,,,lung-wound,ssk-szz,comp-symptom
+SYMP:0000865,lesions in mouth,,,,mouth-wound,sbm-szz,comp-symptom
+SYMP:0000070,lesions in myocardium,,,,heart-muscle-wound,mkb-sdl-szz,comp-symptom
+SYMP:0000100,lesions in pancreas,,,,digest-gland-wound,trw-skk-szz,comp-symptom
+SYMP:0000556,localized superficial lump,,,,local-superficial-lump,nxk-vxw-zfd,comp-symptom
+SYMP:0000818,localized superficial mass,,,,local-superficial-lump-symptom,nxk-vxw-zfd-vfr,comp-symptom
+SYMP:0000819,localized superficial swelling,,,,local-superficial-swell,nxk-vxw-lzf,comp-symptom
+SYMP:0000318,loss of balance,,,,balance-lose,mmb-cnf,comp-symptom
+SYMP:0000321,loss of vision,,,,vision-lose,hxv-cnf,comp-symptom
+SYMP:0000322,low birth weight,,,,low-birth-weight,nhc-wmm-vcn,comp-symptom
+SYMP:0000516,lump in chest,,,,chest-lump,shm-zfd,comp-symptom
+SYMP:0000736,lymph gland swelling,,,,lymph-gland-swell,stk-skk-lzf,comp-symptom
+SYMP:0019141,lymphatic system symptom,,,,lymph-symptom,stk-vfr,comp-symptom
+SYMP:0000512,male stress incontinence,,,,male-stress-control-lose,mhz-tvd-vzm-cnf,comp-symptom
+SYMP:0020053,mammary gland inflammation,,,,breast-gland-inflammation,sfk-skk-vft,comp-symptom
+SYMP:0000820,mass in chest,,,,chest-lump-symptom,shm-zfd-vfr,comp-symptom
+SYMP:0000087,massive hepatic necrosis,,,,giant-liver-tissue-death,nzc-sks-sbs-zmx,comp-symptom
+SYMP:0000724,multiple organ failure,,,,many-organ-fail,xbs-sdr-wfw,comp-symptom
+SYMP:0000891,musculoskeletal system symptom,,,,muscle-bone-symptom,sdl-sdv-vfr,comp-symptom
+SYMP:0000725,necrosis of jejunum,,,,middle-gut-tissue-death,zrw-skh-sbs-zmx,comp-symptom
+SYMP:0000480,nervous system symptom,,,,nerve-symptom,skc-vfr,comp-symptom
+SYMP:0000553,neurologic neglect syndrome,,,,nerve-neglect-disease,skc-smx-mhs,comp-symptom
+SYMP:0000343,painful lymph glands,,,,pain-lymph-gland,vdk-stk-skk,morph-symptom
+SYMP:0000656,pale mucous membrane,,,,pale-wet-membrane,dsz-nhh-tbx,comp-symptom
+SYMP:0000352,peripheral muscle weakness,,,,outer-muscle-weak,zlk-sdl-ntl,comp-symptom
+SYMP:0000809,periumbilic abdominal lump,,,,navel-belly-lump,stf-skd-zfd,comp-symptom
+SYMP:0000805,periumbilic abdominal mass,,,,navel-belly-lump-symptom,stf-skd-zfd-vfr,comp-symptom
+SYMP:0000611,periumbilic abdominal pain,,,,navel-belly-pain,stf-skd-vdk,comp-symptom
+SYMP:0000612,periumbilic abdominal rigidity,,,,navel-belly-rigid,stf-skd-dvz,comp-symptom
+SYMP:0000541,periumbilic abdominal swelling,,,,navel-belly-swell,stf-skd-lzf,comp-symptom
+SYMP:0000497,periumbilic abdominal tenderness,,,,navel-belly-sore-touch,stf-skd-nhl-zmz,comp-symptom
+SYMP:0000781,periumbilic pelvic lump,,,,navel-belly-pelvis-lump,stf-skd-svx-zfd,comp-symptom
+SYMP:0000795,periumbilic pelvic swelling,,,,navel-belly-pelvis-swell,stf-skd-svx-lzf,comp-symptom
+SYMP:0020028,poor wound healing,,,,weak-wound-heal,ntl-szz-wxh,comp-symptom
+SYMP:0000196,reproductive system symptom,,,,sex-symptom,kxh-vfr,comp-symptom
+SYMP:0000205,salivary gland symptom,,,,saliva-gland-symptom,svw-skk-vfr,comp-symptom
+SYMP:0000375,severe abdominal cramp,,,,severe-belly-muscle-spasm,dzd-skd-sdl-stc,comp-symptom
+SYMP:0020058,severe bronchiole inflammation,,,,severe-small-lung-inflammation,dzd-nnz-ssk-vft,comp-symptom
+SYMP:0000754,severe chest pain,,,,severe-chest-pain,dzd-shm-vdk,comp-symptom
+SYMP:0000131,severe joint pain,,,,severe-joint-pain,dzd-nfd-vdk,comp-symptom
+SYMP:0000270,simple partial seizure,,,,simple-part-seize,ncx-mkm-lkw,comp-symptom
+SYMP:0020062,soft tissue necrosis,,,,soft-tissue-death,ndw-sbs-zmx,comp-symptom
+SYMP:0000821,swelling in chest,,,,chest-swell,shm-lzf,comp-symptom
+SYMP:0000348,throat muscle paralysis,,,,throat-muscle-move-lose,sbh-sdl-kfx-cnf,comp-symptom
+SYMP:0000573,urinary stream symptom,,,,urine-stream-symptom,slv-xwm-vfr,comp-symptom
+SYMP:0000486,urinary system symptom,,,,urine-symptom,slv-vfr,comp-symptom
+SYMP:0020005,acquired color vision deficiency,,,,gain-color-vision-lack,ldr-nmt-hxv-mhm,comp-symptom
+SYMP:0000674,acute cranial nerve dysfunction,,,,acute-skull-nerve-fault,nlt-ssv-skc-krv,comp-symptom
+SYMP:0000202,acute painful vision loss,,,,acute-pain-vision-lose,nlt-vdk-hxv-cnf,comp-symptom
+SYMP:0000745,change in body sensation,,,,body-sense-change,sdh-hfx-zmd,comp-symptom
+SYMP:0000184,change in skin color,,,,skin-color-change,mhr-nmt-zmd,comp-symptom
+SYMP:0000535,change in skin texture,,,,skin-texture-change,mhr-vcl-zmd,comp-symptom
+SYMP:0000536,disturbance of skin sensation,,,,skin-sense-fault,mhr-hfx-krv,comp-symptom
+SYMP:0000845,hyperemia of the neck,,,,neck-excess-blood-flow,svs-mhn-sbz-zmb,comp-symptom
+SYMP:0000215,inability to comprehend speech,,,,understand-talk-fail-symptom,hvf-thl-wfw-vfr,symp-synth
+SYMP:0000217,inability to form words,,,,word-fail-symptom,thr-wfw-vfr,symp-synth
+SYMP:0000713,inability to lie flat,,,,lie_recline-flat-fail-symptom,ckl-nbd-wfw-vfr,symp-synth
+SYMP:0000633,inflammatory low back pain,,,,inflammation-low-back-pain,vft-nhc-zct-vdk,comp-symptom
+SYMP:0000319,loss of tendon reflex,,,,tendon-reflex-lose,ssx-dvh-cnf,comp-symptom
+SYMP:0000808,multiple sites abdominal lump,,,,many-belly-lump,xbs-skd-zfd,comp-symptom
+SYMP:0000803,multiple sites abdominal mass,,,,many-belly-lump-symptom,xbs-skd-zfd-vfr,comp-symptom
+SYMP:0000561,multiple sites abdominal pain,,,,many-belly-pain,xbs-skd-vdk,comp-symptom
+SYMP:0000471,multiple sites abdominal rigidity,,,,many-belly-rigid,xbs-skd-dvz,comp-symptom
+SYMP:0000545,multiple sites abdominal swelling,,,,many-belly-swell,xbs-skd-lzf,comp-symptom
+SYMP:0000490,multiple sites abdominal tenderness,,,,many-belly-sore-touch,xbs-skd-nhl-zmz,comp-symptom
+SYMP:0000780,multiple sites pelvic lump,,,,many-pelvis-lump,xbs-svx-zfd,comp-symptom
+SYMP:0000788,multiple sites pelvic mass,,,,many-pelvis-lump-symptom,xbs-svx-zfd-vfr,comp-symptom
+SYMP:0000790,multiple sites pelvic swelling,,,,many-pelvis-swell,xbs-svx-lzf,comp-symptom
+SYMP:0020054,severe mammary gland inflammation,,,,severe-breast-gland-inflammation,dzd-sfk-skk-vft,comp-symptom
+SYMP:0000544,transient paralysis of limb,,,,limb-brief-move-lose,sbk-nbr-kfx-cnf,comp-symptom

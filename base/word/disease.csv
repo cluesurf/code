@@ -1,0 +1,1775 @@
+doid_id,name,chinese,russian,arabic,expression,code,source
+DOID:162,cancer,癌症,Рак,سرطان,cancer,vsn,curated
+DOID:0051061,stroke,中風,удар (паралич),جطة دماغية,stroke,hhl,curated
+DOID:0060056,allergy,过敏,,,allergy,vtb,curated
+DOID:1596,depression,抑郁症,,,depression,vsk,curated
+,mania,躁狂症,,,mania,llr,curated
+,fracture,骨折,,,fracture,vsc,curated
+,trauma,创伤,,,trauma,vvd,curated
+DOID:14566,tumor,肿瘤,,,tumor,vhs,curated
+DOID:3482,plague,鼠疫,чума,طاعون,flea-rat-bacteria-disease,fbw-fvl-fsw-mhs,curated
+DOID:8469,influenza,流行性感冒,,,season-breath-virus-disease,wmk-kzd-fkr-mhs,curated
+DOID:12365,malaria,疟疾,малярия,البرداء _ الملاريا,mosquito-blood-parasite-disease,fvs-sbz-fvz-mhs,curated
+DOID:1498,cholera,霍乱,холера,الكوليرا,water-gut-bacteria-disease,szc-skh-fsw-mhs,curated
+DOID:11260,rabies,狂犬病,бешенство,داء الكلب,bite-brain-virus-disease,vdr-skb-fkr-mhs,curated
+DOID:1024,leprosy,麻风病,лепра,جُذام,chronic-skin-nerve-bacteria,dmn-mhr-skc-fsw,curated
+DOID:552,pneumonia,肺炎,пневмония,إلتهاب رئوي,lung-air-sac-inflammation,ssk-szw-wht-vft,curated
+DOID:399,tuberculosis,结核病,туберкулез,مرض السل,chronic-lung-bacteria-disease,dmn-ssk-fsw-mhs,curated
+DOID:8622,measles,麻疹,,,red-spot-virus-disease,ndx-zcs-fkr-mhs,curated
+DOID:10264,mumps,流行性腮腺炎,,,jaw-gland-virus-inflammation,shd-skk-fkr-vft,curated
+DOID:8781,rubella,风疹,,,mild-red-rash_skin-virus,dhb-ndx-vkr-fkr,curated
+DOID:8736,smallpox,天花,,,severe-bubble-virus-disease,dzd-xcx-fkr-mhs,curated
+DOID:8659,chickenpox,水痘,,,itch-bubble-virus-disease,vfk-xcx-fkr-mhs,curated
+DOID:8536,shingles,带状疱疹,,,nerve-band-virus-rash_skin,skc-zhv-fkr-vkr,curated
+DOID:8566,herpes,单纯疱疹,,,mouth-bubble-virus-infect,sbm-xcx-fkr-std,curated
+DOID:4953,poliomyelitis,脊髓灰质炎,,,spine-nerve-virus-disease,shs-skc-fkr-mhs,curated
+DOID:11338,tetanus,破伤风,столбняк,كزاز,wound-spasm-bacteria-disease,szz-stc-fsw-mhs,curated
+DOID:11405,diphtheria,白喉,,,throat-coat-bacteria-disease,sbh-dlr-fsw-mhs,curated
+DOID:1116,pertussis,百日咳,,,severe-cough-bacteria-disease,dzd-skt-fsw-mhs,curated
+DOID:13258,typhoid fever,伤寒,,,gut-bacteria-high-fever,skh-fsw-nnx-vsx,curated
+DOID:12384,dysentery,痢疾,дизентерия,زحار,blood-gut-infect-disease,sbz-skh-std-mhs,curated
+DOID:12205,dengue fever,登革热,,,mosquito-bone-pain-virus,fvs-sdv-vdk-fkr,curated
+DOID:9682,yellow fever,黄热病,желтая лихорадка,الحمى الصفراء,mosquito-yellow-liver-virus,fvs-nwc-sks-fkr,curated
+DOID:4325,ebola,埃博拉病毒病,геморрагическая лихорадка Эбола,مرض فيروس الإيبولا,blood-leak-virus-disease,sbz-xrm-fkr-mhs,curated
+DOID:0040085,sepsis,脓毒症,,,whole-blood-bacteria-infect,mkn-sbz-fsw-std,curated
+DOID:9159,gangrene,气性坏疽,газовая гангрена,غنغرينا غازية,death-flesh-decay-disease,zmx-shn-lxm-mhs,curated
+DOID:4166,syphilis,梅毒,,,sex-bacteria-sore-disease,kxh-fsw-nhl-mhs,curated
+DOID:7551,gonorrhea,淋病,,,sex-duct-bacteria-infect,kxh-sfx-fsw-std,curated
+,anthrax,炭疽,,,spore-bacteria-wound-disease,xvb-fsw-szz-mhs,curated
+DOID:11976,botulism,肉毒中毒,ботулизм,تسمم وشيقي,food-poison-nerve-disease,lcz-sxt-skc-mhs,curated
+DOID:8596,scarlet fever,猩红热,,,throat-bacteria-red-rash_skin,sbh-fsw-ndx-vkr,curated
+DOID:1586,rheumatic fever,风湿热,,,immune-heart-joint-fever,lcd-mkb-nfd-vsx,curated
+DOID:11729,lyme disease,莱姆病,,,tick_bug-bacteria-joint-disease,fsv-fsw-nfd-mhs,curated
+DOID:8913,ringworm,体癣,,,ring-skin-fungus-infect,vzf-mhr-xvz-std,curated
+DOID:8295,scabies,疥疮,,,burrow-bug-skin-itch,xrv-fbm-mhr-vfk,curated
+DOID:1508,candidiasis,念珠菌病,кандидамикоз,داء المبيضات,yeast-fungus-infect-disease,fdw-xvz-std-mhs,curated
+DOID:13564,aspergillosis,曲霉病,аспергиллез,داء الَرشّاشيّات,mold-fungus-lung-infect,xvx-xvz-ssk-std,curated
+DOID:9965,toxoplasmosis,弓形虫病,токсоплазмоз,داء المقوسات,cat-parasite-infect-disease,fkv-fvz-std-mhs,curated
+DOID:10718,giardiasis,贾第虫病,гиардиоз,داءُ الجِيارْدِيَّات,water-gut-parasite-infect,szc-skh-fvz-std,curated
+DOID:9784,trichinosis,旋毛虫病,,,meat-worm-muscle-infect,mhl-fsz-sdl-std,curated
+DOID:1395,schistosomiasis,血吸虫病,шистоматоз,داء المنشقات,snail-worm-blood-infect,fzn-fsz-sbz-std,curated
+DOID:2841,asthma,哮喘,астма,ربو,tight-breath-air-disease,nnb-kzd-szw-mhs,curated
+DOID:6132,bronchitis,支气管炎,бронхит,إلتهاب القصبات,lung-branch-tube-inflammation,ssk-zsr-dls-vft,curated
+DOID:9675,emphysema,肺气肿,эмфизема легких,نُفاخ رئوي,burst-lung-air-sac,kxs-ssk-szw-wht,curated
+DOID:0050127,sinusitis,窦炎,синусит,الْتِهَاب الْجُيُوب الأَنْفِيَّة,skull-air-cavity-inflammation,ssv-szw-xrw-vft,curated
+DOID:10456,tonsillitis,扁桃体炎,тонзиллит,إِلْتِهَاب اللَّوْزَتَيْن,throat-immune-node-inflammation,sbh-lcd-wsc-vft,curated
+DOID:3437,laryngitis,喉炎,ларингит,اِلْتِهَاب الحَنْجَرَة,larynx-voice-inflammation,svk-vzn-vft,curated
+DOID:2275,pharyngitis,咽炎,фарингит,التهاب البلعوم,throat-passage-inflammation,sbh-hkw-vft,curated
+DOID:4483,rhinitis,鼻炎,ринит,إلتهاب الأنف,nose-membrane-inflammation,shk-tbx-vft,curated
+DOID:10247,pleurisy,胸膜炎,плеврит,التهاب الجنبة,lung-cover-membrane-inflammation,ssk-mkt-tbx-vft,curated
+DOID:750,ulcer,溃疡,,,inner-wall-open-sore,zlm-drf-nms-nhl,curated
+DOID:2237,hepatitis,肝炎,гепатит,التهاب الكبد,liver-inflammation,sks-vft,curated
+DOID:5082,cirrhosis,肝硬化,цирроз печени,تَشَمُّع الكبد,hard-scar-liver-disease,nnn-vfz-sks-mhs,curated
+DOID:4029,gastritis,胃炎,гастрит,إلتهاب المعدة,stomach-wall-inflammation,skw-drf-vft,curated
+DOID:0060180,colitis,结肠炎,колит,إلتهاب القولون,large-intestine-inflammation,nhx-svd-vft,curated
+DOID:8337,appendicitis,阑尾炎,,,blind-gut-sac-inflammation,nvv-skh-wht-vft,curated
+DOID:4989,pancreatitis,胰腺炎,панкреатит,إلتهاب البنكرياس,digest-gland-inflammation,trw-skk-vft,curated
+DOID:8283,peritonitis,腹膜炎,перитонит,إلتهاب الصفاق,belly-cover-membrane-inflammation,skd-mkt-tbx-vft,curated
+DOID:11963,esophagitis,食管炎,,,food-tube-inflammation,lcz-dls-vft,curated
+DOID:3087,gingivitis,牙龈炎,гингивит,التهاب اللثة,gum_mouth-inflammation,ssn-vft,curated
+DOID:9637,stomatitis,口炎,стоматит,التهاب الفم,mouth-membrane-inflammation,sbm-tbx-vft,curated
+DOID:10211,gallstone,胆结石,,,liver-sac-hard-stone,sks-wht-nnn-szl,curated
+DOID:585,kidney stone,肾结石,,,kidney-hard-mineral-stone,svb-nnn-lxx-szl,curated
+DOID:0060320,hernia,腹股沟疝,паховая грыжа,فَتْق أُرْبِيّ,organ-wall-bulge-rupture,sdr-drf-whh-vfv,curated
+DOID:9746,hemorrhoid,痔疮,,,swell-gut-exit-vein,lzf-skh-bxz-shz,curated
+DOID:10608,celiac disease,乳糜泻,,,wheat-protein-gut-disease,xck-fnw-skh-mhs,curated
+DOID:10952,nephritis,肾炎,нефрит,إلتهاب الكلى,kidney-inflammation,svb-vft,curated
+DOID:1679,cystitis,膀胱炎,цистит,إلتهاب المثانة,bladder-wall-inflammation,sfb-drf-vft,curated
+DOID:14654,prostatitis,前列腺炎,,,male-bladder-gland-inflammation,mhz-sfb-skk-vft,curated
+DOID:10690,mastitis,乳腺炎,мастит,إلتهاب الثدي,milk-breast-gland-inflammation,cvh-sfk-skk-vft,curated
+DOID:289,endometriosis,子宫内膜异位症,,,outer-womb-tissue-disease,zlk-ssr-sbs-mhs,curated
+DOID:848,arthritis,关节炎,артрит,إلتهاب المفاصل,joint-inflammation-disease,nfd-vft-mhs,curated
+DOID:11476,osteoporosis,骨质疏松症,,,hollow-brittle-bone-disease,nfn-nrc-sdv-mhs,curated
+DOID:0060249,scoliosis,脊柱侧凸,,,side-curve-spine-disease,zcf-whd-shs-mhs,curated
+DOID:1019,osteomyelitis,骨髓炎,остеомиелит,إلتهاب العظم والنقي,bone-marrow-bacteria-inflammation,sdv-svh-fsw-vft,curated
+DOID:2965,bursitis,滑囊炎,бурсит,التهاب الجراب,joint-sac-inflammation,nfd-wht-vft,curated
+DOID:971,tendinitis,腱炎,тендиниты,التهاب الوتر,tendon-inflammation,ssx-vft,curated
+DOID:13189,gout,痛风,подагра,نقرس,sharp-crystal-joint-inflammation,nfc-sln-nfd-vft,curated
+DOID:10609,rickets,佝偻病,рахит,كساح,soft-bend-child-bone,ndw-whm-fzc-sdv,curated
+DOID:2355,anemia,贫血,,,low-red-blood-disease,nhc-ndx-sbz-mhs,curated
+DOID:1240,leukemia,白血病,,,white-blood-marrow-cancer,nvb-sbz-svh-vsn,curated
+DOID:0060058,lymphoma,淋巴瘤,лимфома,ورم لمفي,lymph-node-cancer,stk-wsc-vsn,curated
+DOID:1909,melanoma,黑色素瘤,меланома,ورم ملاني,dark-skin-cell_biology-cancer,nvr-mhr-shl-vsn,curated
+DOID:305,carcinoma,癌,карцинома,سرطان غدي,surface-tissue-cancer,zcx-sbs-vsn,curated
+DOID:1115,sarcoma,肉瘤,саркома,ورم لحمي,connect-tissue-bone-cancer,lkm-sbs-sdv-vsn,curated
+DOID:0061030,hemophilia,血友病,,,blood-seal-lack-disease,sbz-bhk-mhm-mhs,curated
+DOID:10923,sickle cell anemia,镰状细胞贫血,,,curve-red-blood-disease,whd-ndx-sbz-mhs,curated
+DOID:9351,diabetes,糖尿病,,,high-blood-sugar-disease,nnx-sbz-cvm-mhs,curated
+DOID:7166,thyroiditis,甲状腺炎,тиреоидит,التهاب الغدة الدرقية,neck-hormone-gland-inflammation,svs-svm-skk-vft,curated
+DOID:12176,goiter,甲状腺肿,,,large-swell-neck-gland,nhx-lzf-svs-skk,curated
+DOID:13724,scurvy,坏血病,,,fruit-lack-blood-disease,xsx-mhm-sbz-mhs,curated
+DOID:13725,beriberi,脚气病,,,grain-lack-nerve-disease,xcw-mhm-skc-mhs,curated
+DOID:9970,obesity,肥胖症,тучность,بدانة,excess-body-fat-disease,mhn-sdh-ndd-mhs,curated
+DOID:8689,anorexia,厌食症,,,extreme-eat-refuse-disease,nsw-llk-hmh-mhs,curated
+DOID:9074,lupus,红斑狼疮,,,self-immune-organ-disease,mms-lcd-sdr-mhs,curated
+DOID:10763,hypertension,高血压,гипертония,ضغط الدم,high-blood-vessel-press,nnx-sbz-sbf-vbx,curated
+,hypotension,低血压,,,low-blood-vessel-press,nhc-sbz-sbf-vbx,curated
+DOID:1936,atherosclerosis,动脉粥样硬化,,,fat-crust-hard-artery,ndd-xlw-nnn-shx,curated
+,arrhythmia,心律失常,,,odd-heart-beat-rhythm,nxr-mkb-mmk-tcd,curated
+,angina,心绞痛,,,tight-heart-blood-pain,nnb-mkb-sbz-vdk,curated
+DOID:0060903,thrombosis,血栓形成,тромбоз,خثار,vessel-blood-lump-block,sbf-sbz-zfd-dwl,curated
+DOID:9477,embolism,栓塞,,,travel-vessel-plug-block,kvx-sbf-bhn-dwl,curated
+DOID:3627,aneurysm,动脉瘤,,,weak-bulge-artery-wall,ntl-whh-shx-drf,curated
+DOID:10314,endocarditis,心内膜炎,эндокардит,إلتهاب الشفاف,heart-inner-wall-inflammation,mkb-zlm-drf-vft,curated
+DOID:820,myocarditis,心肌炎,миокардит,إلتهاب عضلات القلب,heart-muscle-inflammation,mkb-sdl-vft,curated
+DOID:1787,pericarditis,心包炎,перикардит,إلتهاب التامور,heart-cover-sac-inflammation,mkb-mkt-wht-vft,curated
+DOID:865,vasculitis,血管炎,,,blood-vessel-wall-inflammation,sbz-sbf-drf-vft,curated
+DOID:864,phlebitis,静脉炎,флебит,الالتهاب الوريدي,vein-wall-inflammation,shz-drf-vft,curated
+DOID:1826,epilepsy,癫痫,эпилепсия,صرع,repeat-brain-seize-disease,mbc-skb-lkw-mhs,curated
+DOID:6364,migraine,偏头痛,,,severe-pulse-head-disease,dzd-ztw-sdz-mhs,curated
+DOID:9471,meningitis,脑膜炎,менингит,إلتهاب السحايا,brain-cover-membrane-inflammation,skb-mkt-tbx-vft,curated
+DOID:9588,encephalitis,脑炎,энцефалит,إالتهاب الدماغ,brain-tissue-inflammation,skb-sbs-vft,curated
+DOID:1307,dementia,痴呆,,,decline-memory-mind-disease,lxt-hcz-mmz-mhs,curated
+DOID:10652,alzheimer disease,阿尔茨海默病,,,old-memory-decline-disease,dst-hcz-lxt-mhs,curated
+DOID:0080855,parkinsonism,帕金森综合征,,,slow-stiff-tremor-disease,nhd-dxt-hbf-mhs,curated
+,paralysis,瘫痪,,,muscle-move-lose-disease,sdl-kfx-cnf-mhs,curated
+DOID:1969,palsy,麻痹,,,nerve-tremor-weak-disease,skc-hbf-ntl-mhs,curated
+DOID:870,neuropathy,神经病,невропатия,اعتلال عصبي,outer-nerve-damage-disease,zlk-skc-zml-mhs,curated
+DOID:2377,multiple sclerosis,多发性硬化症,,,nerve-sheath-scar-disease,skc-blm-vfz-mhs,curated
+DOID:0050433,insomnia disorder,失眠症,,,chronic-sleep-lack-disease,dmn-vbn-mhm-mhs,curated
+DOID:8986,narcolepsy,发作性睡病,,,sudden-day-sleep-disease,nvm-crr-vbn-mhs,curated
+DOID:2030,anxiety,焦虑症,,,chronic-worry-fear-disease,dmn-hvn-ccv-mhs,curated
+DOID:2468,psychosis,精神病,,,real-sense-break-disease,nnh-hfx-zmh-mhs,curated
+DOID:5419,schizophrenia,精神分裂症,,,split-mind-illusion-disease,kxz-mmz-hrl-mhs,curated
+DOID:0060041,autism,自闭症,,,person-sense-develop-condition,lcs-hfx-lff-vdb,curated
+DOID:599,phobia,恐惧症,,,extreme-fear-avoid-disease,nsw-ccv-tll-mhs,curated
+DOID:10914,amnesia,健忘症,,,memory-lose-mind-condition,hcz-cnf-mmz-vdb,curated
+DOID:0060046,aphasia,失语症,,,language-speak-lose-condition,mst-tss-cnf-vdb,curated
+DOID:4428,dyslexia,阅读障碍,Дислексия,عسر القراءة,word-read-fault-condition,thr-tsr-krv-vdb,curated
+DOID:83,cataract,白内障,катаракта,ساد,cloud-eye-lens-disease,wtd-sbr-tbh-mhs,curated
+DOID:1686,glaucoma,青光眼,глаукома,زرق,high-eye-press-disease,nnx-sbr-vbx-mhs,curated
+DOID:6195,conjunctivitis,结膜炎,конъюнктивит,إلتهاب الملتحمة,red-eye-membrane-inflammation,ndx-sbr-tbx-vft,curated
+DOID:4677,keratitis,角膜炎,кератит,إلتهاب القرنية,cornea-inflammation,sbl-vft,curated
+DOID:3612,retinitis,视网膜炎,,,retina-inflammation,stz-vft,curated
+DOID:13141,uveitis,葡萄膜炎,увеит,التهاب القزحية,inner-eye-coat-inflammation,zlm-sbr-dlr-vft,curated
+DOID:9423,blepharitis,睑缘炎,,,eye-lid-inflammation,sbr-bdl-vft,curated
+DOID:11830,myopia,近视,,,close-clear-far-blur,nmx-nmh-ntn-hlx,curated
+DOID:9834,hyperopia,远视,,,far-clear-close-blur,ntn-nmh-nmx-hlx,curated
+DOID:11782,astigmatism,散光,,,crooked-cornea-curve-blur,dmr-sbl-whd-hlx,curated
+DOID:10754,otitis,中耳炎,,,ear-canal-inflammation,sbb-bnw-vft,curated
+DOID:3310,eczema,湿疹,,,dry-itch-skin-inflammation,nzt-vfk-mhr-vft,curated
+DOID:8893,psoriasis,银屑病,,,silver-scale-skin-disease,fmn-lnh-mhr-mhs,curated
+DOID:2723,dermatitis,皮炎,дерматит,إلتهاب الجلد,skin-inflammation,mhr-vft,curated
+DOID:6543,acne,痤疮,,,oil-pore-skin-bump,sxk-stv-mhr-vbb,curated
+DOID:1555,urticaria,荨麻疹,крапивница,الشَّرَى,allergy-swell-skin-rash_skin,vtb-lzf-mhr-vkr,curated
+DOID:12306,vitiligo,白癜风,,,white-patch-skin-disease,nvb-vwz-mhr-mhs,curated
+,albinism,白化病,,,birth-pale-color-lack,wmm-dsz-nmt-mhm,curated
+DOID:3488,cellulitis,蜂窝织炎,целлюлит,الْتِهاب النَسيجِ الخَلَويِّ,deep-skin-bacteria-inflammation,ndh-mhr-fsw-vft,curated
+,concussion,脑震荡,,,blow-brain-shake-trauma,krs-skb-sxn-vvd,curated
+,sprain,扭伤,,,stretch-tear-joint-band,klv-skl-nfd-zhv,curated
+,dislocation,脱位,,,joint-bone-slip-shift,nfd-sdv-hmf-zmw,curated
+,frostbite,冻伤,,,freeze-cold-flesh-damage,lzw-nkt-shn-zml,curated
+,sunburn,晒伤,,,sun-ray-skin-burn,xwx-wtn-mhr-vdc,curated
+,heatstroke,中暑,,,extreme-heat-body-collapse,nsw-wdl-sdh-vsd,curated
+,hypothermia,低体温症,,,danger-low-body-heat,vth-nhc-sdh-wdl,curated
+,dehydration,脱水,,,body-water-lack-condition,sdh-szc-mhm-vdb,curated
+,poisoning,中毒,,,toxic-substance-body-harm,dcm-lcx-sdh-vdh,curated
+,overdose,药物过量,,,excess-drug-body-poison,mhn-drd-sdh-sxt,curated
+DOID:657,adenoma,腺瘤,аденома,ورم غدي,gland-tumor,skk-vhs,comp-disease
+DOID:987,alopecia,脱发,алопеция,داء الثعلبة,hair-lose,sds-cnf,comp-disease
+DOID:0001816,angiosarcoma,血管肉瘤,ангиосаркома,الساركوما الوعائية,vessel-cancer,sbf-vsn,comp-disease
+DOID:2983,anuria,无尿,анурия,انقطاع البول,absent-urine,nww-slv,comp-disease
+DOID:2349,arteriosclerosis,动脉硬化,артериосклероз,تصلب الشرايين,artery-hard-scar,shx-nnn-vfz,morph-disease
+DOID:13033,balanitis,龟头炎,баланит,التهاب الحشفة,penis-inflammation,ssf-vft,morph-disease
+DOID:1432,blindness,盲,слепота,عمى,blind-disease,nvv-mhs,comp-disease
+DOID:0050700,cardiomyopathy,心肌病,кардиомиопатия,إعتلال عضلة القلب,heart-muscle-disease,mkb-sdl-mhs,morph-disease
+DOID:1949,cholecystitis,胆囊炎,холецистит,التهاب المرارة,liver-sac-inflammation,sks-wht-vft,morph-disease
+DOID:2034,encephalomalacia,脑软化,энцефаломаляция,تلين الدماغ,brain-soft-weak,skb-ndw-ntl,morph-disease
+DOID:1002,endometritis,子宫内膜炎,эндометрит,إلتهاب بطانة الرحم,womb-inner-inflammation,ssr-zlm-vft,morph-disease
+DOID:9402,epididymitis,附睾炎,эпидидимит,إلتهاب البربخ,sperm-coil-inflammation,szn-bxd-vft,morph-disease
+DOID:0050871,fibroma,纤维瘤,фиброма,ورم ليفي,fiber-tumor,sll-vhs,comp-disease
+DOID:2326,gastroenteritis,胃肠炎,гастроэнтерит,إلتهاب المعدة والأمعاء,stomach-gut-inflammation,skw-skh-vft,morph-disease
+DOID:2921,glomerulonephritis,肾小球肾炎,гломерулонефрит,إلتهاب كبيبات الكلى,kidney-filter-inflammation,svb-tnl-vft,morph-disease
+DOID:1456,glossitis,舌炎,глоссит,الْتِهابُ اللِّسان,tongue-inflammation,skz-vft,morph-disease
+DOID:0060189,ileitis,回肠炎,илеит,التهاب المعي اللفائفي,lower-gut-inflammation,zld-skh-vft,morph-disease
+DOID:1875,impotence,阳萎,импотенция,عنة,sex-fail,kxh-wfw,comp-disease
+DOID:5223,infertility,不育性,бесплодие,عقم,breed-fail,zfh-wfw,comp-disease
+DOID:9368,keratoconjunctivitis,角膜结膜炎,кератоконъюнктивит,التهاب القرنية والملتحمة,cornea-eye-membrane-inflammation,sbl-sbr-tbx-vft,morph-disease
+DOID:161,keratosis,角化病,кератоз,تَقرُّن الجلد,cornea-chronic-disease,sbl-dmn-mhs,morph-disease
+DOID:0050148,laryngotracheitis,喉气管炎,ларинготрахеит,إلتهاب حنجري رغامى,larynx-pipe-inflammation,svk-drh-vft,morph-disease
+DOID:3315,lipoma,脂肪瘤,липома,ورم شحمي,fat-tumor,ndd-vhs,comp-disease
+DOID:1602,lymphadenitis,淋巴结炎,лимфаденит,إلتهاب العقد اللمفاوية,lymph-node-inflammation,stk-wsc-vft,morph-disease
+DOID:9317,lymphangitis,淋巴管炎,лимфангит,التهاب الأوعية اللمفية,lymph-vessel-inflammation,stk-sbf-vft,morph-disease
+DOID:10554,meningoencephalitis,脑膜脑炎,менингоэнцефалит,التهاب السحايا والدماغ,brain-membrane-inflammation,skb-tbx-vft,morph-disease
+DOID:11080,myiasis,蝇蛆病,миаз,نغف,muscle-parasite-disease,sdl-fvz-mhs,morph-disease
+DOID:2527,nephrosis,肾病,нефроз,داء كلوي,kidney-chronic-disease,svb-dmn-mhs,morph-disease
+DOID:1803,neuritis,神经炎,неврит,التهاب العصب,nerve-inflammation,skc-vft,morph-disease
+DOID:769,neuroblastoma,成神经细胞瘤,нейробластома,ورم الخلايا البدائية العصبية,nerve-cancer,skc-vsn,comp-disease
+DOID:2518,orchitis,睾丸炎,орхит,إلتهاب الخصية,testicle-inflammation,ssc-vft,morph-disease
+DOID:8398,osteoarthritis,骨关节炎,остеоартрит,الفصال العظمي,bone-joint-inflammation,sdv-nfd-vft,morph-disease
+DOID:10159,osteonecrosis,骨坏死,остеонекроз,نخر العظم,bone-tissue-death,sdv-sbs-zmx,morph-disease
+DOID:2615,papilloma,乳头状瘤,папиллома,ورم حليمي,bump-tumor,vbb-vhs,comp-disease
+DOID:576,proteinuria,蛋白尿症,протеинурия,بيلة بروتينية,protein-urine-disease,fnw-slv-mhs,morph-disease
+DOID:3326,purpura,紫癜,пурпура,فرفرية,purple-blood-spot,dvm-sbz-zcs,comp-disease
+DOID:11400,pyelonephritis,肾盂肾炎,пиелонефрит,التهاب الكلية والحويضة,kidney-inflammation-disease,svb-vft-mhs,morph-disease
+DOID:540,strabismus,斜视,косоглазие,حول,cross-eye,nss-sbr,comp-disease
+DOID:2703,synovitis,滑膜炎,синовит,التهاب الزليلي,joint-fluid-inflammation,nfd-ndb-vft,morph-disease
+DOID:9392,tracheitis,气管炎,трахеит,إلتهاب الرغامى,wind-pipe-inflammation,wdr-drh-vft,morph-disease
+DOID:2170,vaginitis,阴道炎,вагинит,إلتهاب المهبل,vagina-inflammation,szh-vft,morph-disease
+DOID:3901,vulvitis,外阴炎,вульвит,التهاب الفرج,vulva-inflammation,ssl-vft,morph-disease
+DOID:2273,vulvovaginitis,外阴阴道炎,вульвовагинит,التهاب الفرج والمهبل,vulva-vagina-inflammation,ssl-szh-vft,morph-disease
+DOID:13413,hepatic encephalopathy,肝性脑病,печеночная энцефалопатия,اعتلال الدماغ الكبدي,liver-brain-disease,sks-skb-mhs,morph-disease
+DOID:8437,intestinal obstruction,肠梗阻,кишечная непроходимость,انسداد معوي,intestine-block,svd-dwl,comp-disease
+DOID:12336,male infertility,雄性不育性,бесплодие самцов,عقم الذكور,male-breed-fail,mhz-zfh-wfw,comp-disease
+DOID:0050758,metabolic acidosis,代谢性酸中毒,метаболический ацидоз,الحماض الأيضي,metabolism-high-acid-blood,lxf-nnx-ndr-sbz,comp-disease
+DOID:9884,muscular dystrophy,肌营养不良,мышечная дистрофия,حثل العضل,muscle-waste-disease,sdl-mks-mhs,comp-disease
+DOID:8499,night blindness,夜盲症,ночная слепота,عَمَى لَيلِيّ,night-blind,wmh-nvv,comp-disease
+DOID:6432,pulmonary hypertension,肺动脉高压,легочная гипертония,ارتفاع ضغط الدم الرئوي,lung-high-blood-press,ssk-nnx-sbz-vbx,comp-disease
+DOID:9307,rectal prolapse,直肠脱垂,выпадение прямой кишки,هبوط المستقيم,end-gut-drop-slip,zcv-skh-wkw-hmf,comp-disease
+DOID:11285,tick paralysis,蜱瘫痪,клещевой паралич,الشلل القرادي,tick_bug-move-lose,fsv-kfx-cnf,comp-disease
+DOID:0060321,umbilical hernia,脐疝,пупочная грыжа,فتق سري,navel-wall-bulge,stf-drf-whh,comp-disease
+DOID:12577,urethral obstruction,尿道阻塞,обструкция уретры,انسداد مجرى البول,bladder-tube-block,sfb-dls-dwl,comp-disease
+DOID:14115,toxic shock syndrome,中毒休克综合症,синдром токсического шока,متلازمة الصدمة السامة,toxic-shock-disease,dcm-cln-mhs,comp-disease
+DOID:2945,severe acute respiratory syndrome,严重急性呼吸综合征,тяжелый острый респираторный синдром,متلازمة تنفسية حادة و وخيمة,severe-acute-breath-disease,dzd-nlt-kzd-mhs,comp-disease
+DOID:299,adenocarcinoma,,,,gland-cancer,skk-vsn,comp-disease
+DOID:2683,adenofibroma,,,,gland-fiber-tumor,skk-sll-vhs,morph-disease
+DOID:0050145,adenoiditis,,,,nose-node-inflammation,shk-wsc-vft,morph-disease
+DOID:2609,adenomyoma,,,,gland-muscle-tumor,skk-sdl-vhs,morph-disease
+DOID:1974,adenosarcoma,,,,gland-tissue-cancer,skk-sbs-vsn,morph-disease
+DOID:0060223,agraphia,,,,write-lose,lfb-cnf,comp-disease
+DOID:2494,angiodysplasia,,,,vessel-fault-grow,sbf-krv-wxs,morph-disease
+DOID:479,angiokeratoma,,,,vessel-cornea-tumor,sbf-sbl-vhs,morph-disease
+DOID:3616,angiolipoma,,,,vessel-fat-tumor,sbf-ndd-vhs,morph-disease
+DOID:3314,angiomyolipoma,,,,vessel-muscle-fat-tumor,sbf-sdl-ndd-vhs,morph-disease
+DOID:4265,angiomyoma,,,,vessel-muscle-tumor,sbf-sdl-vhs,morph-disease
+DOID:11156,anhidrosis,,,,absent-sweat-chronic-disease,nww-shf-dmn-mhs,morph-disease
+DOID:0051066,arterionephrosclerosis,,,,artery-kidney-hard-scar,shx-svb-nnn-vfz,morph-disease
+DOID:381,arthropathy,,,,joint-disease,nfd-mhs,morph-disease
+DOID:2456,blepharoconjunctivitis,,,,eye-lid-membrane-inflammation,sbr-bdl-tbx-vft,morph-disease
+DOID:529,blepharospasm,,,,eye-lid-spasm,sbr-bdl-stc,morph-disease
+DOID:2942,bronchiolitis,,,,small-lung-inflammation,nnz-ssk-vft,morph-disease
+DOID:602,cancerophobia,,,,cancer-extreme-fear,vsn-nsw-ccv,morph-disease
+DOID:3431,cerebritis,,,,brain-inflammation,skb-vft,morph-disease
+DOID:2568,cervicitis,,,,womb-neck-inflammation,ssr-svs-vft,morph-disease
+DOID:1762,cheilitis,,,,lip-inflammation,shb-vft,morph-disease
+DOID:4947,cholangiocarcinoma,,,,liver-duct-surface-cancer,sks-sfx-zcx-vsn,morph-disease
+DOID:11151,cholecystolithiasis,,,,liver-sac-stone-disease,sks-wht-szl-mhs,morph-disease
+DOID:2649,chondroblastoma,,,,cartilage-early-cancer,sfs-nzh-vsn,morph-disease
+DOID:2602,chondroma,,,,cartilage-tumor,sfs-vhs,comp-disease
+DOID:2557,chondromalacia,,,,cartilage-soft-weak,sfs-ndw-ntl,morph-disease
+DOID:3371,chondrosarcoma,,,,cartilage-cancer,sfs-vsn,comp-disease
+DOID:3111,cystadenocarcinoma,,,,bladder-gland-cancer,sfb-skk-vsn,morph-disease
+DOID:5482,cystadenofibroma,,,,bladder-gland-fiber-tumor,sfb-skk-sll-vhs,morph-disease
+DOID:2634,cystadenoma,,,,bladder-gland-tumor,sfb-skk-vhs,morph-disease
+DOID:950,dacryoadenitis,,,,tear_eye-gland-inflammation,stw-skk-vft,morph-disease
+DOID:9938,dacryocystitis,,,,tear_eye-bladder-inflammation,stw-sfb-vft,morph-disease
+DOID:9939,dacryocystocele,,,,tear_eye-bladder-bulge-sac,stw-sfb-whh-wht,morph-disease
+DOID:1563,dermatomycosis,,,,skin-fungus-infect,mhr-xvz-std,morph-disease
+DOID:13250,diarrhea,,,,water-stool,szc-blx,comp-disease
+DOID:8643,duodenitis,,,,upper-gut-inflammation,zrn-skh-vft,morph-disease
+DOID:12568,dyscalculia,,,,number-fault,vvl-krv,comp-disease
+DOID:640,encephalomyelitis,,,,brain-spine-inflammation,skb-shs-vft,morph-disease
+DOID:5757,endocervicitis,,,,inner-womb-neck-inflammation,zlm-ssr-svs-vft,morph-disease
+DOID:1283,enterocele,,,,gut-bulge-sac,skh-whh-wht,morph-disease
+DOID:9598,fasciitis,,,,muscle-sheet-inflammation,sdl-xcv-vft,morph-disease
+DOID:3355,fibrosarcoma,,,,fiber-tissue-cancer,sll-sbs-vsn,morph-disease
+DOID:5078,ganglioglioma,,,,nerve-knot-tumor,skc-zsk-vhs,morph-disease
+DOID:4163,ganglioneuroblastoma,,,,nerve-knot-early-cancer,skc-zsk-nzh-vsn,morph-disease
+DOID:4817,ganglioneuroma,,,,nerve-knot-tumor-disease,skc-zsk-vhs-mhs,morph-disease
+DOID:8644,gastroduodenitis,,,,stomach-upper-gut-inflammation,skw-zrn-skh-vft,morph-disease
+DOID:11914,gastroparesis,,,,stomach-move-weak,skw-kfx-ntl,morph-disease
+DOID:3068,glioblastoma,,,,brain-cancer,skb-vsn,comp-disease
+DOID:4856,gliofibroma,,,,nerve-fiber-tumor,skc-sll-vhs,morph-disease
+DOID:3071,gliosarcoma,,,,nerve-tissue-cancer,skc-sbs-vsn,morph-disease
+DOID:0050851,glomerulosclerosis,,,,kidney-filter-hard-scar,svb-tnl-nnn-vfz,morph-disease
+DOID:3343,glycoproteinosis,,,,sugar-protein-chronic-disease,cvm-fnw-dmn-mhs,morph-disease
+DOID:5241,hemangioblastoma,,,,blood-vessel-early-cancer,sbz-sbf-nzh-vsn,morph-disease
+DOID:255,hemangioma,,,,blood-vessel-tumor,sbz-sbf-vhs,comp-disease
+DOID:801,hemarthrosis,,,,blood-joint-chronic-disease,sbz-nfd-dmn-mhs,morph-disease
+DOID:687,hepatoblastoma,,,,liver-cancer,sks-vsn,comp-disease
+DOID:2282,hidradenitis,,,,sweat-gland-inflammation,shf-skk-vft,morph-disease
+DOID:3896,hidradenoma,,,,sweat-gland-tumor,shf-skk-vhs,morph-disease
+DOID:3893,hidrocystoma,,,,sweat-bladder-tumor,shf-sfb-vhs,morph-disease
+DOID:11111,hydronephrosis,,,,water-kidney-chronic-disease,szc-svb-dmn-mhs,morph-disease
+DOID:420,hypertrichosis,,,,high-hair-chronic-disease,nnx-sds-dmn-mhs,morph-disease
+DOID:12883,hypochondriasis,,,,low-cartilage-parasite-disease,nhc-sfs-fvz-mhs,morph-disease
+DOID:0080041,hypochondroplasia,,,,low-cartilage-grow-defect,nhc-sfs-wxs-vst,morph-disease
+DOID:11155,hypohidrosis,,,,low-sweat-chronic-disease,nhc-shf-dmn-mhs,morph-disease
+DOID:4535,hypotrichosis,,,,low-hair-chronic-disease,nhc-sds-dmn-mhs,morph-disease
+DOID:0060190,ileocolitis,,,,lower-gut-intestine-inflammation,zld-skh-svd-vft,morph-disease
+DOID:326,ischemia,,,,blood-lack,sbz-mhm,comp-disease
+DOID:0060188,jejunoileitis,,,,middle-gut-lower-inflammation,zrw-skh-zld-vft,morph-disease
+DOID:11267,keratomalacia,,,,cornea-soft-weak,sbl-ndw-ntl,morph-disease
+DOID:2283,keratopathy,,,,cornea-disease,sbl-mhs,morph-disease
+DOID:1468,labyrinthitis,,,,inner-ear-inflammation,zlm-sbb-vft,morph-disease
+DOID:0080833,laryngomalacia,,,,larynx-soft-weak,svk-ndw-ntl,morph-disease
+DOID:11527,laryngostenosis,,,,larynx-narrow-disease,svk-nxx-mhs,morph-disease
+DOID:1967,leiomyosarcoma,,,,smooth-muscle-cancer,nhb-sdl-vsn,comp-disease
+DOID:5398,lipoadenoma,,,,fat-gland-tumor,ndd-skk-vhs,morph-disease
+DOID:811,lipodystrophy,,,,fat-waste-disease,ndd-mks-mhs,morph-disease
+DOID:3153,lipomatosis,,,,fat-many-tumor-disease,ndd-xbs-vhs-mhs,morph-disease
+DOID:3382,liposarcoma,,,,fat-cancer,ndd-vsn,comp-disease
+DOID:1475,lymphangioma,,,,lymph-vessel-tumor,stk-sbf-vhs,comp-disease
+DOID:2689,lymphangiosarcoma,,,,lymph-vessel-tissue-cancer,stk-sbf-sbs-vsn,morph-disease
+DOID:4347,lymphocele,,,,lymph-bulge-sac,stk-whh-wht,morph-disease
+DOID:614,lymphopenia,,,,lymph-low-lack,stk-nhc-mhm,morph-disease
+DOID:350,mastocytosis,,,,breast-excess-cell_biology,sfk-mhn-shl,morph-disease
+DOID:0050902,medulloblastoma,,,,back-brain-cancer,zct-skb-vsn,comp-disease
+DOID:3565,meningioma,,,,brain-membrane-tumor,skb-tbx-vhs,comp-disease
+DOID:1088,meningocele,,,,brain-membrane-bulge-sac,skb-tbx-whh-wht,morph-disease
+DOID:322,myelitis,,,,marrow-inflammation,svh-vft,morph-disease
+DOID:4971,myelofibrosis,,,,marrow-fiber-scar,svh-sll-vfz,morph-disease
+DOID:5039,myoblastoma,,,,muscle-early-cancer,sdl-nzh-vsn,morph-disease
+DOID:4386,myofibroma,,,,muscle-fiber-tumor,sdl-sll-vhs,morph-disease
+DOID:2691,myoma,,,,muscle-tumor,sdl-vhs,comp-disease
+DOID:423,myopathy,,,,muscle-disease,sdl-mhs,morph-disease
+DOID:2154,nephroblastoma,,,,kidney-cancer,svb-vsn,comp-disease
+DOID:0080615,nephroma,,,,kidney-tumor,svb-vhs,morph-disease
+DOID:11664,nephrosclerosis,,,,kidney-hard-scar,svb-nnn-vfz,morph-disease
+DOID:3309,neurodermatitis,,,,nerve-skin-inflammation,skc-mhr-vft,morph-disease
+DOID:962,neurofibroma,,,,nerve-fiber-tumor-disease,skc-sll-vhs-mhs,morph-disease
+DOID:3512,neurofibrosarcoma,,,,nerve-fiber-tissue-cancer,skc-sll-sbs-vsn,morph-disease
+DOID:2001,neuroma,,,,nerve-tumor,skc-vhs,morph-disease
+DOID:10176,neuroretinitis,,,,nerve-retina-inflammation,skc-stz-vft,morph-disease
+DOID:10974,oophoritis,,,,ovary-inflammation,xzk-vft,morph-disease
+DOID:539,ophthalmoplegia,,,,eye-move-lose,sbr-kfx-cnf,morph-disease
+DOID:0060098,osteoblastoma,,,,bone-early-cancer,sdv-nzh-vsn,morph-disease
+DOID:2256,osteochondrodysplasia,,,,bone-cartilage-fault-grow,sdv-sfs-krv-wxs,morph-disease
+DOID:8125,osteochondrosis,,,,bone-cartilage-chronic-disease,sdv-sfs-dmn-mhs,morph-disease
+DOID:10573,osteomalacia,,,,bone-soft-weak,sdv-ndw-ntl,morph-disease
+DOID:3347,osteosarcoma,,,,bone-cancer,sdv-vsn,comp-disease
+DOID:4254,osteosclerosis,,,,bone-hard-scar,sdv-nnn-vfz,morph-disease
+DOID:0050147,otomycosis,,,,ear-fungus-infect,sbb-xvz-std,morph-disease
+DOID:10261,otorrhea,,,,ear-excess-flow,sbb-mhn-zmb,morph-disease
+DOID:2000,otosalpingitis,,,,ear-throat-tube-inflammation,sbb-sbh-dls-vft,morph-disease
+DOID:12185,otosclerosis,,,,ear-hard-scar,sbb-nnn-vfz,morph-disease
+DOID:6823,pancreatoblastoma,,,,digest-gland-early-cancer,trw-skk-nzh-vsn,morph-disease
+DOID:13732,panophthalmitis,,,,whole-eye-inflammation,mkn-sbr-vft,morph-disease
+DOID:12030,panuveitis,,,,whole-inner-eye-inflammation,mkn-zlm-sbr-vft,morph-disease
+DOID:0050773,paraganglioma,,,,side-nerve-knot-tumor,zcf-skc-zsk-vhs,morph-disease
+DOID:1260,parametritis,,,,side-womb-inflammation,zcf-ssr-vft,morph-disease
+DOID:2964,periarthritis,,,,outer-joint-inflammation,zlk-nfd-vft,morph-disease
+DOID:2982,perinephritis,,,,outer-kidney-inflammation,zlk-svb-vft,morph-disease
+DOID:824,periodontitis,,,,outer-tooth-inflammation,zlk-shv-vft,morph-disease
+DOID:9893,periodontosis,,,,outer-tooth-chronic-disease,zlk-shv-dmn-mhs,morph-disease
+DOID:13626,photokeratitis,,,,light-cornea-inflammation,nmm-sbl-vft,morph-disease
+DOID:11339,pneumocystosis,,,,lung-bladder-chronic-disease,ssk-sfb-dmn-mhs,morph-disease
+DOID:8432,polycythemia,,,,excess-blood,mhn-sbz,comp-disease
+DOID:1389,polyneuropathy,,,,many-nerve-disease,xbs-skc-mhs,morph-disease
+DOID:4307,polyradiculopathy,,,,many-nerve-root-disease,xbs-skc-xsc-mhs,morph-disease
+DOID:3127,proctitis,,,,end-gut-inflammation,zcv-skh-vft,morph-disease
+DOID:12355,prostatocystitis,,,,male-gland-bladder-inflammation,mhz-skk-sfb-vft,morph-disease
+DOID:0060260,ptosis,,,,sag-lid,wfm-bdl,comp-disease
+DOID:11121,pulpitis,,,,tooth-core-inflammation,shv-zvk-vft,morph-disease
+DOID:0050862,pyometritis,,,,infect-womb-inflammation,std-ssr-vft,morph-disease
+DOID:4306,radiculopathy,,,,nerve-root-disease,skc-xsc-mhs,morph-disease
+DOID:768,retinoblastoma,,,,retina-cancer,stz-vsn,comp-disease
+DOID:3247,rhabdomyosarcoma,,,,muscle-cancer,sdl-vsn,comp-disease
+DOID:11336,rhinoscleroma,,,,nose-white-eye-tumor,shk-nvb-sbr-vhs,morph-disease
+DOID:5733,salpingitis,,,,egg-tube-inflammation,fkl-dls-vft,morph-disease
+DOID:13452,scleritis,,,,white-eye-inflammation,nvb-sbr-vft,morph-disease
+DOID:10303,sialadenitis,,,,saliva-gland-inflammation,svw-skk-vft,morph-disease
+DOID:12905,sialolithiasis,,,,saliva-stone-disease,svw-szl-mhs,morph-disease
+DOID:3659,sialuria,,,,saliva-urine-disease,svw-slv-mhs,morph-disease
+DOID:6590,spondylitis,,,,spine-bone-inflammation,shs-sdv-vft,morph-disease
+DOID:1123,spondyloarthropathy,,,,spine-bone-joint-disease,shs-sdv-nfd-mhs,morph-disease
+DOID:2300,spondylolysis,,,,spine-bone-break-decay,shs-sdv-zmh-lxm,morph-disease
+DOID:2247,spondylosis,,,,spine-bone-chronic-disease,shs-sdv-dmn-mhs,morph-disease
+DOID:3307,teratoma,,,,blend-tumor,znr-vhs,comp-disease
+DOID:2228,thrombocytosis,,,,blood-lump-excess-cell_biology,sbz-zfd-mhn-shl,morph-disease
+DOID:3875,thrombophlebitis,,,,blood-lump-vein-inflammation,sbz-zfd-shz-vft,morph-disease
+DOID:3275,thymoma,,,,chest-gland-tumor,shm-skk-vhs,morph-disease
+DOID:0060313,tracheomalacia,,,,wind-pipe-soft-weak,wdr-drh-ndw-ntl,morph-disease
+DOID:1214,tympanosclerosis,,,,ear-drum-hard-scar,sbb-bxv-nnn-vfz,morph-disease
+DOID:4022,ureterocele,,,,urine-tube-bulge-sac,slv-dls-whh-wht,morph-disease
+DOID:14146,ureterolithiasis,,,,urine-tube-stone-disease,slv-dls-szl-mhs,morph-disease
+DOID:1343,urethritis,,,,bladder-tube-inflammation,sfb-dls-vft,morph-disease
+DOID:11776,absolute glaucoma,,,,absolute-eye-press,nwl-sbr-vbx,comp-disease
+DOID:12689,acoustic neuroma,,,,sound-nerve-tumor,mhw-skc-vhs,morph-disease
+DOID:492,acquired hemangioma,,,,gain-blood-vessel-tumor,ldr-sbz-sbf-vhs,comp-disease
+DOID:0080834,acquired laryngomalacia,,,,gain-larynx-soft-weak,ldr-svk-ndw-ntl,morph-disease
+DOID:2834,acquired polycythemia,,,,gain-excess-blood,ldr-mhn-sbz,comp-disease
+DOID:0080810,acute asthma,,,,acute-tight-breath,nlt-nnb-kzd,comp-disease
+DOID:10616,acute cervicitis,,,,acute-womb-neck-inflammation,nlt-ssr-svs-vft,morph-disease
+DOID:11184,acute conjunctivitis,,,,acute-eye-membrane-inflammation,nlt-sbr-tbx-vft,morph-disease
+DOID:13148,acute cystitis,,,,acute-bladder-inflammation,nlt-sfb-vft,morph-disease
+DOID:952,acute dacryoadenitis,,,,acute-tear_eye-gland-inflammation,nlt-stw-skk-vft,morph-disease
+DOID:12996,acute dacryocystitis,,,,acute-tear_eye-bladder-inflammation,nlt-stw-sfb-vft,morph-disease
+DOID:0050140,acute diarrhea,,,,acute-water-stool,nlt-szc-blx,comp-disease
+DOID:7528,acute endometritis,,,,acute-womb-inner-inflammation,nlt-ssr-zlm-vft,morph-disease
+DOID:9396,acute laryngitis,,,,acute-larynx-inflammation,nlt-svk-vft,morph-disease
+DOID:11195,acute laryngopharyngitis,,,,acute-larynx-throat-inflammation,nlt-svk-sbh-vft,morph-disease
+DOID:12603,acute leukemia,,,,acute-blood-cancer,nlt-sbz-vsn,comp-disease
+DOID:3951,acute myocarditis,,,,acute-heart-muscle-inflammation,nlt-mkb-sdl-vft,morph-disease
+DOID:2913,acute pancreatitis,,,,acute-digest-gland-inflammation,nlt-trw-skk-vft,morph-disease
+DOID:559,acute pyelonephritis,,,,acute-kidney-inflammation,nlt-svb-vft,morph-disease
+DOID:10973,acute salpingitis,,,,acute-egg-tube-inflammation,nlt-fkl-dls-vft,morph-disease
+DOID:14353,acute thyroiditis,,,,acute-neck-gland-inflammation,nlt-svs-skk-vft,morph-disease
+DOID:13790,acute tympanitis,,,,acute-ear-drum-inflammation,nlt-sbb-bxv-vft,morph-disease
+DOID:656,adrenal adenoma,,,,kidney-gland-tumor,svb-skk-vhs,comp-disease
+DOID:3950,adrenal carcinoma,,,,kidney-gland-surface-cancer,svb-skk-zcx-vsn,comp-disease
+DOID:5718,adrenal neuroblastoma,,,,kidney-gland-nerve-cancer,svb-skk-skc-vsn,comp-disease
+DOID:3516,adult fibrosarcoma,,,,adult-fiber-tissue-cancer,fwt-sll-sbs-vsn,morph-disease
+DOID:5693,adult liposarcoma,,,,adult-fat-cancer,fwt-ndd-vsn,comp-disease
+DOID:5825,adult lymphoma,,,,adult-lymph-cancer,fwt-stk-vsn,comp-disease
+DOID:3864,adult medulloblastoma,,,,adult-back-brain-cancer,fwt-zct-skb-vsn,comp-disease
+DOID:5565,adult teratoma,,,,adult-blend-tumor,fwt-znr-vhs,comp-disease
+DOID:1474,aggressive periodontitis,,,,aggressive-outer-tooth-inflammation,nlf-zlk-shv-vft,morph-disease
+DOID:0050741,alcohol dependence,,,,alcohol-drug-habit,cvn-drd-mbs,comp-disease
+DOID:12935,alcoholic cardiomyopathy,,,,alcohol-heart-muscle-disease,cvn-mkb-sdl-mhs,morph-disease
+DOID:8680,alcoholic gastritis,,,,alcohol-stomach-inflammation,cvn-skw-vft,morph-disease
+DOID:12351,alcoholic hepatitis,,,,alcohol-liver-inflammation,cvn-sks-vft,morph-disease
+DOID:14183,alcoholic neuropathy,,,,alcohol-nerve-disease,cvn-skc-mhs,morph-disease
+DOID:4988,alcoholic pancreatitis,,,,alcohol-digest-gland-inflammation,cvn-trw-skk-vft,morph-disease
+DOID:252,alcoholic psychosis,,,,alcohol-mind-break,cvn-mmz-zmh,comp-disease
+DOID:9415,allergic asthma,,,,allergy-tight-breath,vtb-nnb-kzd,comp-disease
+DOID:11204,allergic conjunctivitis,,,,allergy-eye-membrane-inflammation,vtb-sbr-tbx-vft,morph-disease
+DOID:1205,allergic disease,,,,allergy-disease,vtb-mhs,comp-disease
+DOID:4481,allergic rhinitis,,,,allergy-nose-inflammation,vtb-shk-vft,morph-disease
+DOID:10612,allergic urticaria,,,,allergy-hive,vtb-zxt,comp-disease
+DOID:4908,anal carcinoma,,,,gut-exit-surface-cancer,skh-bxz-zcx-vsn,comp-disease
+DOID:11374,anal spasm,,,,gut-exit-spasm,skh-bxz-stc,comp-disease
+DOID:600,animal phobia,,,,animal-extreme-fear,fdl-nsw-ccv,comp-disease
+DOID:13794,anterior scleritis,,,,front-white-eye-inflammation,zrt-nvb-sbr-vft,morph-disease
+DOID:1407,anterior uveitis,,,,front-inner-eye-inflammation,zrt-zlm-sbr-vft,morph-disease
+DOID:3447,anus adenocarcinoma,,,,gut-exit-gland-cancer,skh-bxz-skk-vsn,comp-disease
+DOID:14110,anus cancer,,,,gut-exit-cancer,skh-bxz-vsn,comp-disease
+DOID:3128,anus disease,,,,gut-exit-disease,skh-bxz-mhs,comp-disease
+DOID:14139,anus lymphoma,,,,gut-exit-lymph-cancer,skh-bxz-stk-vsn,comp-disease
+DOID:4066,anus rhabdomyosarcoma,,,,gut-exit-muscle-cancer,skh-bxz-sdl-vsn,comp-disease
+DOID:4067,anus sarcoma,,,,gut-exit-tissue-cancer,skh-bxz-sbs-vsn,comp-disease
+DOID:4510,aorta angiosarcoma,,,,main-artery-vessel-cancer,nfb-shx-sbf-vsn,comp-disease
+DOID:14037,aorta atresia,,,,main-artery-close-passage,nfb-shx-nmx-hkw,comp-disease
+DOID:520,aortic disease,,,,main-artery-disease,nfb-shx-mhs,comp-disease
+DOID:3895,apocrine adenoma,,,,sweat-gland-tumor-disease,shf-skk-vhs-mhs,comp-disease
+DOID:4933,apocrine carcinoma,,,,sweat-gland-surface-cancer,shf-skk-zcx-vsn,comp-disease
+DOID:0060504,apple allergy,,,,apple-allergy,czx-vtb,comp-disease
+DOID:0050828,artery disease,,,,artery-disease,shx-mhs,comp-disease
+DOID:0060224,atrial fibrillation,,,,heart-chamber-flutter-beat,mkb-bmf-htr-mmk,comp-disease
+DOID:417,autoimmune disease,,,,self-immune-disease,mms-lcd-mhs,comp-disease
+DOID:0040090,autoimmune gastritis,,,,self-immune-stomach-inflammation,mms-lcd-skw-vft,morph-disease
+DOID:2048,autoimmune hepatitis,,,,self-immune-liver-inflammation,mms-lcd-sks-vft,morph-disease
+DOID:0060499,autoimmune neuropathy,,,,self-immune-nerve-disease,mms-lcd-skc-mhs,morph-disease
+DOID:0040097,autoimmune vasculitis,,,,self-immune-vessel-inflammation,mms-lcd-sbf-vft,morph-disease
+DOID:11504,autonomic neuropathy,,,,self-nerve-disease,mms-skc-mhs,morph-disease
+DOID:0080039,axial osteomalacia,,,,axis-bone-soft-weak,hwm-sdv-ndw-ntl,morph-disease
+DOID:9700,bacterial conjunctivitis,,,,bacteria-eye-membrane-inflammation,fsw-sbr-tbx-vft,morph-disease
+DOID:13921,bacterial esophagitis,,,,bacteria-food-tube-inflammation,fsw-lcz-dls-vft,morph-disease
+DOID:4033,bacterial gastritis,,,,bacteria-stomach-inflammation,fsw-skw-vft,morph-disease
+DOID:9470,bacterial meningitis,,,,bacteria-brain-membrane-inflammation,fsw-skb-tbx-vft,morph-disease
+DOID:3385,bacterial vaginosis,,,,bacteria-vagina-chronic-disease,fsw-szh-dmn-mhs,morph-disease
+DOID:11164,band keratopathy,,,,band-cornea-disease,zhv-sbl-mhs,morph-disease
+DOID:10518,beach ear,,,,beach-ear,xrs-sbb,comp-disease
+DOID:4587,benign meningioma,,,,mild-brain-membrane-tumor,dhb-skb-tbx-vhs,comp-disease
+DOID:0060072,benign neoplasm,,,,mild-tumor,dhb-vhs,comp-disease
+DOID:0080602,benign teratoma,,,,mild-blend-tumor,dhb-znr-vhs,comp-disease
+DOID:4650,bilateral retinoblastoma,,,,pair-retina-cancer,zsx-stz-vsn,comp-disease
+DOID:13608,biliary atresia,,,,liver-fluid-close-passage,sks-ndb-nmx-hkw,comp-disease
+DOID:0061214,biliary obstruction,,,,liver-fluid-block,sks-ndb-dwl,comp-disease
+DOID:3711,bladder adenocarcinoma,,,,bladder-gland-cancer-disease,sfb-skk-vsn-mhs,comp-disease
+DOID:11355,bladder calculus,,,,bladder-calculus,sfb-xrz,comp-disease
+DOID:4007,bladder carcinoma,,,,bladder-surface-cancer,sfb-zcx-vsn,comp-disease
+DOID:365,bladder disease,,,,bladder-disease,sfb-mhs,comp-disease
+DOID:11821,bladder lymphoma,,,,bladder-lymph-cancer,sfb-stk-vsn,comp-disease
+DOID:11812,bladder sarcoma,,,,bladder-tissue-cancer,sfb-sbs-vsn,comp-disease
+DOID:184,bone cancer,,,,bone-cancer-disease,sdv-vsn-mhs,comp-disease
+DOID:2762,bone carcinoma,,,,bone-surface-cancer,sdv-zcx-vsn,comp-disease
+DOID:0050897,bone chondrosarcoma,,,,bone-cartilage-cancer,sdv-sfs-vsn,comp-disease
+DOID:0080001,bone disease,,,,bone-disease,sdv-mhs,comp-disease
+DOID:3367,bone leiomyosarcoma,,,,bone-smooth-muscle-cancer,sdv-nhb-sdl-vsn,comp-disease
+DOID:6759,bone lymphoma,,,,bone-lymph-cancer,sdv-stk-vsn,comp-disease
+DOID:3376,bone osteosarcoma,,,,bone-cancer-condition,sdv-vsn-vdb,comp-disease
+DOID:0080639,bone sarcoma,,,,bone-tissue-cancer,sdv-sbs-vsn,comp-disease
+DOID:9779,bowel dysfunction,,,,intestine-fault,svd-krv,comp-disease
+DOID:5393,brain angioma,,,,brain-vessel-tumor,skb-sbf-vhs,comp-disease
+DOID:1319,brain cancer,,,,brain-cancer-disease,skb-vsn-mhs,comp-disease
+DOID:11457,brain compression,,,,brain-press,skb-vbx,comp-disease
+DOID:936,brain disease,,,,brain-disease,skb-mhs,comp-disease
+DOID:4724,brain edema,,,,brain-fluid-swell,skb-ndb-lzf,comp-disease
+DOID:0060108,brain glioma,,,,brain-nerve-tumor,skb-skc-vhs,comp-disease
+DOID:3454,brain infarction,,,,brain-blood-block-death,skb-sbz-dwl-zmx,comp-disease
+DOID:2316,brain ischemia,,,,brain-blood-lack,skb-sbz-mhm,comp-disease
+DOID:0060106,brain meningioma,,,,brain-membrane-tumor-disease,skb-tbx-vhs-mhs,comp-disease
+DOID:2132,brain sarcoma,,,,brain-tissue-cancer,skb-sbs-vsn,comp-disease
+DOID:0060323,breast abscess,,,,breast-infect-sac,sfk-std-wht,comp-disease
+DOID:3458,breast adenocarcinoma,,,,breast-gland-cancer,sfk-skk-vsn,comp-disease
+DOID:1625,breast adenoma,,,,breast-gland-tumor,sfk-skk-vhs,comp-disease
+DOID:4511,breast angiosarcoma,,,,breast-vessel-cancer,sfk-sbf-vsn,comp-disease
+DOID:1612,breast cancer,,,,breast-cancer,sfk-vsn,comp-disease
+DOID:3459,breast carcinoma,,,,breast-surface-cancer,sfk-zcx-vsn,comp-disease
+DOID:10350,breast cyst,,,,breast-fluid-sac,sfk-ndb-wht,comp-disease
+DOID:3463,breast disease,,,,breast-disease,sfk-mhs,comp-disease
+DOID:1618,breast fibroadenoma,,,,breast-fiber-gland-tumor,sfk-sll-skk-vhs,morph-disease
+DOID:6001,breast fibrosarcoma,,,,breast-fiber-tissue-cancer,sfk-sll-sbs-vsn,morph-disease
+DOID:476,breast hemangioma,,,,breast-blood-vessel-tumor,sfk-sbz-sbf-vhs,comp-disease
+DOID:5285,breast leiomyosarcoma,,,,breast-smooth-muscle-cancer,sfk-nhb-sdl-vsn,comp-disease
+DOID:10199,breast lipoma,,,,breast-fat-tumor,sfk-ndd-vhs,comp-disease
+DOID:5701,breast liposarcoma,,,,breast-fat-cancer,sfk-ndd-vsn,comp-disease
+DOID:5826,breast lymphoma,,,,breast-lymph-cancer,sfk-stk-vsn,comp-disease
+DOID:7787,breast osteosarcoma,,,,breast-bone-cancer,sfk-sdv-vsn,comp-disease
+DOID:4060,breast rhabdomyosarcoma,,,,breast-muscle-cancer,sfk-sdl-vsn,comp-disease
+DOID:3017,breast sarcoma,,,,breast-tissue-cancer,sfk-sbs-vsn,comp-disease
+DOID:1176,bronchial disease,,,,lung-branch-disease,ssk-zsr-mhs,comp-disease
+DOID:5391,bronchus adenoma,,,,lung-branch-gland-tumor,ssk-zsr-skk-vhs,comp-disease
+DOID:1325,bronchus cancer,,,,lung-branch-cancer,ssk-zsr-vsn,comp-disease
+DOID:3904,bronchus carcinoma,,,,lung-branch-surface-cancer,ssk-zsr-zcx-vsn,comp-disease
+DOID:1271,capillary disease,,,,fine-vessel-disease,nks-sbf-mhs,comp-disease
+DOID:2725,capillary hemangioma,,,,fine-vessel-blood-tumor,nks-sbf-sbz-vhs,comp-disease
+DOID:2286,capillary lymphangioma,,,,fine-vessel-lymph-tumor,nks-sbf-stk-vhs,comp-disease
+DOID:0060319,cardiac arrest,,,,heart-arrest,mkb-kcb,comp-disease
+DOID:0060516,carp allergy,,,,carp-allergy,cxd-vtb,comp-disease
+DOID:0060102,cartilage cancer,,,,cartilage-cancer-disease,sfs-vsn-mhs,comp-disease
+DOID:1222,cartilage disease,,,,cartilage-disease,sfs-mhs,comp-disease
+DOID:14773,cartilage-hair hypoplasia,,,,cartilage-hair-small-grow,sfs-sds-nnz-wxs,comp-disease
+DOID:12234,cascade stomach,,,,cascade-stomach,xrc-skw,comp-disease
+DOID:11258,cat-scratch disease,,,,cat-scratch-disease,fkv-vkn-mhs,comp-disease
+DOID:1518,cecal disease,,,,start-intestine-disease,mbf-svd-mhs,comp-disease
+DOID:3039,cecum adenocarcinoma,,,,start-intestine-gland-cancer,mbf-svd-skk-vsn,comp-disease
+DOID:0050910,cecum adenoma,,,,start-intestine-gland-tumor,mbf-svd-skk-vhs,comp-disease
+DOID:1521,cecum cancer,,,,start-intestine-cancer,mbf-svd-vsn,comp-disease
+DOID:1519,cecum carcinoma,,,,start-intestine-surface-cancer,mbf-svd-zcx-vsn,comp-disease
+DOID:1522,cecum lymphoma,,,,start-intestine-lymph-cancer,mbf-svd-stk-vsn,comp-disease
+DOID:5152,cellular neurofibroma,,,,cell_biology-nerve-fiber-tumor,shl-skc-sll-vhs,morph-disease
+DOID:0050753,cerebellar ataxia,,,,back-brain-balance-fault,zct-skb-mmb-krv,comp-disease
+DOID:2786,cerebellar disease,,,,back-brain-disease,zct-skb-mhs,comp-disease
+DOID:0070338,cerebellar hypoplasia,,,,back-brain-small-grow,zct-skb-nnz-wxs,comp-disease
+DOID:0060104,cerebellar medulloblastoma,,,,back-brain-cancer-disease,zct-skb-vsn-mhs,comp-disease
+DOID:6621,cerebral angioma,,,,brain-vessel-tumor-disease,skb-sbf-vhs-mhs,comp-disease
+DOID:11390,cerebral arteritis,,,,brain-artery-inflammation,skb-shx-vft,morph-disease
+DOID:1443,cerebral degeneration,,,,brain-decay,skb-lxm,comp-disease
+DOID:10742,cerebral lipidosis,,,,brain-fat-chronic-disease,skb-ndd-dmn-mhs,morph-disease
+DOID:5815,cerebral lymphoma,,,,brain-lymph-cancer,skb-stk-vsn,comp-disease
+DOID:6112,cerebral meningioma,,,,brain-membrane-tumor-condition,skb-tbx-vhs-vdb,comp-disease
+DOID:4164,cerebral neuroblastoma,,,,brain-nerve-cancer,skb-skc-vsn,comp-disease
+DOID:4637,cervical adenitis,,,,neck-gland-inflammation,svs-skk-vft,morph-disease
+DOID:3702,cervical adenocarcinoma,,,,neck-gland-cancer,svs-skk-vsn,comp-disease
+DOID:5476,cervical adenofibroma,,,,neck-gland-fiber-tumor,svs-skk-sll-vhs,morph-disease
+DOID:4995,cervical adenomyoma,,,,neck-gland-muscle-tumor,svs-skk-sdl-vhs,morph-disease
+DOID:4111,cervical adenosarcoma,,,,neck-gland-tissue-cancer,svs-skk-sbs-vsn,morph-disease
+DOID:4362,cervical cancer,,,,neck-cancer,svs-vsn,comp-disease
+DOID:0050935,cervical neuroblastoma,,,,neck-nerve-cancer,svs-skc-vsn,comp-disease
+DOID:0060325,cervical polyp,,,,neck-stalk-bump,svs-xvl-vbb,comp-disease
+DOID:2893,cervix carcinoma,,,,womb-neck-surface-cancer,ssr-svs-zcx-vsn,comp-disease
+DOID:2253,cervix disease,,,,womb-neck-disease,ssr-svs-mhs,comp-disease
+DOID:3456,cervix erosion,,,,womb-neck-erosion,ssr-svs-lxh,comp-disease
+DOID:4413,cervix melanoma,,,,womb-neck-dark-cancer,ssr-svs-nvr-vsn,comp-disease
+DOID:4505,childhood angiosarcoma,,,,child-vessel-cancer,fzc-sbf-vsn,comp-disease
+DOID:3520,childhood fibrosarcoma,,,,child-fiber-tissue-cancer,fzc-sll-sbs-vsn,morph-disease
+DOID:7757,childhood leukemia,,,,child-blood-cancer,fzc-sbz-vsn,comp-disease
+DOID:5695,childhood liposarcoma,,,,child-fat-cancer,fzc-ndd-vsn,comp-disease
+DOID:5823,childhood lymphoma,,,,child-lymph-cancer,fzc-stk-vsn,comp-disease
+DOID:3869,childhood medulloblastoma,,,,child-back-brain-cancer,fzc-zct-skb-vsn,comp-disease
+DOID:4593,childhood meningioma,,,,child-brain-membrane-tumor,fzc-skb-tbx-vhs,comp-disease
+DOID:3361,childhood osteosarcoma,,,,child-bone-cancer,fzc-sdv-vsn,comp-disease
+DOID:0080809,chronic asthma,,,,chronic-tight-breath,dmn-nnb-kzd,comp-disease
+DOID:1513,chronic cervicitis,,,,chronic-womb-neck-inflammation,dmn-ssr-svs-vft,morph-disease
+DOID:2475,chronic conjunctivitis,,,,chronic-eye-membrane-inflammation,dmn-sbr-tbx-vft,morph-disease
+DOID:1680,chronic cystitis,,,,chronic-bladder-inflammation,dmn-sfb-vft,morph-disease
+DOID:949,chronic dacryoadenitis,,,,chronic-tear_eye-gland-inflammation,dmn-stw-skk-vft,morph-disease
+DOID:9937,chronic dacryocystitis,,,,chronic-tear_eye-bladder-inflammation,dmn-stw-sfb-vft,morph-disease
+DOID:11797,chronic laryngitis,,,,chronic-larynx-inflammation,dmn-svk-vft,morph-disease
+DOID:1036,chronic leukemia,,,,chronic-blood-cancer,dmn-sbz-vsn,comp-disease
+DOID:10341,chronic meningitis,,,,chronic-brain-membrane-inflammation,dmn-skb-tbx-vft,morph-disease
+DOID:0051065,chronic pancreatitis,,,,chronic-digest-gland-inflammation,dmn-trw-skk-vft,morph-disease
+DOID:5221,chronic polyneuropathy,,,,chronic-many-nerve-disease,dmn-xbs-skc-mhs,morph-disease
+DOID:1076,chronic pyelonephritis,,,,chronic-kidney-inflammation,dmn-svb-vft,morph-disease
+DOID:8252,chronic rhinitis,,,,chronic-nose-inflammation,dmn-shk-vft,morph-disease
+DOID:5731,chronic salpingitis,,,,chronic-egg-tube-inflammation,dmn-fkl-dls-vft,morph-disease
+DOID:11217,chronic tympanitis,,,,chronic-ear-drum-inflammation,dmn-sbb-bxv-vft,morph-disease
+DOID:0080747,chronic urticaria,,,,chronic-allergy-hive,dmn-vtb-zxt,comp-disease
+DOID:5463,cochlear disease,,,,ear-spiral-disease,sbb-nwm-mhs,comp-disease
+DOID:234,colon adenocarcinoma,,,,intestine-gland-cancer,svd-skk-vsn,comp-disease
+DOID:0050912,colon adenoma,,,,intestine-gland-tumor,svd-skk-vhs,comp-disease
+DOID:219,colon cancer,,,,intestine-cancer,svd-vsn,comp-disease
+DOID:1520,colon carcinoma,,,,intestine-surface-cancer,svd-zcx-vsn,comp-disease
+DOID:5259,colon leiomyosarcoma,,,,intestine-smooth-muscle-cancer,svd-nhb-sdl-vsn,comp-disease
+DOID:1523,colon lymphoma,,,,intestine-lymph-cancer,svd-stk-vsn,comp-disease
+DOID:5260,colon sarcoma,,,,intestine-tissue-cancer,svd-sbs-vsn,comp-disease
+DOID:5353,colonic disease,,,,intestine-disease,svd-mhs,comp-disease
+DOID:10657,colonic lymphangioma,,,,intestine-lymph-vessel-tumor,svd-stk-sbf-vhs,comp-disease
+DOID:13399,color blindness,,,,color-blind,nmt-nvv,comp-disease
+DOID:0050861,colorectal adenocarcinoma,,,,intestine-gland-cancer-disease,svd-skk-vsn-mhs,comp-disease
+DOID:0050860,colorectal adenoma,,,,intestine-gland-tumor-disease,svd-skk-vhs-mhs,comp-disease
+DOID:9256,colorectal cancer,,,,intestine-cancer-disease,svd-vsn-mhs,comp-disease
+DOID:0080199,colorectal carcinoma,,,,intestine-surface-cancer-disease,svd-zcx-vsn-mhs,comp-disease
+DOID:6950,combat disorder,,,,fight-disease,kvk-mhs,morph-disease
+DOID:0111962,combined immunodeficiency,,,,blend-immune-lack,znr-lcd-mhm,comp-disease
+DOID:3281,combined thymoma,,,,blend-chest-gland-tumor,znr-shm-skk-vhs,morph-disease
+DOID:10459,common cold,,,,cold-disease,nkt-mhs,comp-disease
+DOID:626,complement deficiency,,,,complement-lack,kbz-mhm,comp-disease
+DOID:5820,composite lymphoma,,,,composite-lymph-cancer,dmh-stk-vsn,comp-disease
+DOID:12995,conduct disorder,,,,conduct-disease,kcx-mhs,comp-disease
+DOID:0050795,cone dystrophy,,,,cone-waste-disease,tmr-mks-mhs,comp-disease
+DOID:0050572,cone-rod dystrophy,,,,cone-rod-waste-disease,tmr-bbl-mks-mhs,comp-disease
+DOID:0060774,congenital diarrhea,,,,birth-water-stool,wmm-szc-blx,comp-disease
+DOID:8418,congenital fibrosarcoma,,,,birth-fiber-tissue-cancer,wmm-sll-sbs-vsn,morph-disease
+DOID:0081337,congenital myopathy,,,,birth-muscle-disease,wmm-sdl-mhs,morph-disease
+DOID:9649,congenital nystagmus,,,,birth-shake-eye,wmm-sxn-sbr,comp-disease
+DOID:0060261,congenital ptosis,,,,birth-sag-lid,wmm-wfm-bdl,comp-disease
+DOID:5467,conjunctival cancer,,,,eye-membrane-cancer,sbr-tbx-vsn,comp-disease
+DOID:10139,conjunctival degeneration,,,,eye-membrane-decay,sbr-tbx-lxm,comp-disease
+DOID:11653,conjunctival deposit,,,,eye-membrane-deposit,sbr-tbx-kcw,comp-disease
+DOID:4251,conjunctival disease,,,,eye-membrane-disease,sbr-tbx-mhs,comp-disease
+DOID:12304,conjunctival pigmentation,,,,eye-membrane-color,sbr-tbx-nmt,comp-disease
+DOID:2773,contact dermatitis,,,,touch-skin-inflammation,zmz-mhr-vft,morph-disease
+DOID:6199,cornea cancer,,,,cornea-cancer,sbl-vsn,comp-disease
+DOID:11543,corneal abscess,,,,cornea-infect-sac,sbl-std-wht,comp-disease
+DOID:1237,corneal degeneration,,,,cornea-decay,sbl-lxm,comp-disease
+DOID:11547,corneal deposit,,,,cornea-deposit,sbl-kcw,comp-disease
+DOID:2566,corneal dystrophy,,,,cornea-waste-disease,sbl-mks-mhs,comp-disease
+DOID:11030,corneal edema,,,,cornea-fluid-swell,sbl-ndb-lzf,comp-disease
+DOID:8463,corneal ulcer,,,,cornea-open-sore,sbl-nms-nhl,comp-disease
+DOID:3362,coronary aneurysm,,,,heart-artery-bulge,mkb-shx-whh,comp-disease
+DOID:4248,coronary stenosis,,,,heart-narrow,mkb-nxx,comp-disease
+DOID:11847,coronary thrombosis,,,,heart-blood-lump,mkb-sbz-zfd,comp-disease
+DOID:0060526,crab allergy,,,,crab-allergy,fhk-vtb,comp-disease
+DOID:0060524,crustacean allergy,,,,crab-shell-allergy,fhk-drm-vtb,comp-disease
+DOID:2425,cutaneous ganglioneuroma,,,,skin-nerve-knot-tumor,mhr-skc-zsk-vhs,morph-disease
+DOID:5273,cutaneous leiomyosarcoma,,,,skin-smooth-muscle-cancer,mhr-nhb-sdl-vsn,comp-disease
+DOID:5712,cutaneous liposarcoma,,,,skin-fat-cancer,mhr-ndd-vsn,comp-disease
+DOID:3663,cutaneous mastocytosis,,,,skin-breast-excess-cell_biology,mhr-sfk-mhn-shl,morph-disease
+DOID:1485,cystic fibrosis,,,,sac-fiber-scar,wht-sll-vfz,comp-disease
+DOID:3081,cystic lymphangioma,,,,sac-lymph-vessel-tumor,wht-stk-sbf-vhs,comp-disease
+DOID:2660,cystic teratoma,,,,sac-blend-tumor,wht-znr-vhs,comp-disease
+DOID:469,deep angioma,,,,deep-vessel-tumor,ndh-sbf-vhs,comp-disease
+DOID:9858,deep keratitis,,,,deep-cornea-inflammation,ndh-sbl-vft,morph-disease
+DOID:2833,dehydration polycythemia,,,,water-lack-excess-blood,szc-mhm-mhn-sbz,comp-disease
+DOID:0060324,dental abscess,,,,tooth-infect-sac,shv-std-wht,comp-disease
+DOID:9409,diabetes insipidus,,,,sugar-disease-water,cvm-mhs-szc,comp-disease
+DOID:10481,diaphragm disease,,,,breath-muscle-disease,kzd-sdl-mhs,comp-disease
+DOID:4781,diffuse glomerulonephritis,,,,spread-kidney-filter-inflammation,kzt-svb-tnl-vft,morph-disease
+DOID:12930,dilated cardiomyopathy,,,,wide-heart-muscle-disease,nbh-mkb-sdl-mhs,morph-disease
+DOID:11720,distal myopathy,,,,far-muscle-disease,ntn-sdl-mhs,morph-disease
+DOID:0060500,drug allergy,,,,drug-allergy,drd-vtb,comp-disease
+DOID:9974,drug dependence,,,,drug-habit,drd-mbs,comp-disease
+DOID:1742,drug psychosis,,,,drug-mind-break,drd-mmz-zmh,comp-disease
+DOID:0080216,duodenal atresia,,,,upper-gut-close-passage,zrn-skh-nmx-hkw,comp-disease
+DOID:3558,duodenal obstruction,,,,upper-gut-block,zrn-skh-dwl,comp-disease
+DOID:1724,duodenal ulcer,,,,upper-gut-open-sore,zrn-skh-nms-nhl,comp-disease
+DOID:10816,duodenum adenocarcinoma,,,,upper-gut-gland-cancer,zrn-skh-skk-vsn,comp-disease
+DOID:0050927,duodenum adenoma,,,,upper-gut-gland-tumor,zrn-skh-skk-vhs,comp-disease
+DOID:10021,duodenum cancer,,,,upper-gut-cancer,zrn-skh-vsn,comp-disease
+DOID:4072,duodenum disease,,,,upper-gut-disease,zrn-skh-mhs,comp-disease
+DOID:5101,ear cancer,,,,ear-cancer,sbb-vsn,comp-disease
+DOID:4377,egg allergy,,,,egg-allergy,fkl-vtb,comp-disease
+DOID:5877,endocardium cancer,,,,heart-inner-cancer,mkb-zlm-vsn,comp-disease
+DOID:0050825,endocardium disease,,,,heart-inner-disease,mkb-zlm-mhs,comp-disease
+DOID:2870,endometrial adenocarcinoma,,,,womb-inner-gland-cancer,ssr-zlm-skk-vsn,comp-disease
+DOID:1380,endometrial cancer,,,,womb-inner-cancer,ssr-zlm-vsn,comp-disease
+DOID:2871,endometrial carcinoma,,,,womb-inner-surface-cancer,ssr-zlm-zcx-vsn,comp-disease
+DOID:1005,endometrial disease,,,,womb-inner-disease,ssr-zlm-mhs,comp-disease
+DOID:0080365,endometrial hyperplasia,,,,womb-inner-excess-cell_biology,ssr-zlm-mhn-shl,comp-disease
+DOID:10485,esophageal atresia,,,,food-tube-close-passage,lcz-dls-nmx-hkw,comp-disease
+DOID:5041,esophageal cancer,,,,food-tube-cancer,lcz-dls-vsn,comp-disease
+DOID:1107,esophageal carcinoma,,,,food-tube-surface-cancer,lcz-dls-zcx-vsn,comp-disease
+DOID:6050,esophageal disease,,,,food-tube-disease,lcz-dls-mhs,comp-disease
+DOID:10187,esophageal lipoma,,,,food-tube-fat-tumor,lcz-dls-ndd-vhs,comp-disease
+DOID:4914,esophagus adenocarcinoma,,,,food-tube-gland-cancer,lcz-dls-skk-vsn,comp-disease
+DOID:5694,esophagus liposarcoma,,,,food-tube-fat-cancer,lcz-dls-ndd-vsn,comp-disease
+DOID:1106,esophagus lymphoma,,,,food-tube-lymph-cancer,lcz-dls-stk-vsn,comp-disease
+DOID:1108,esophagus melanoma,,,,food-tube-dark-cancer,lcz-dls-nvr-vsn,comp-disease
+DOID:1114,esophagus sarcoma,,,,food-tube-tissue-cancer,lcz-dls-sbs-vsn,comp-disease
+DOID:13757,excessive tearing,,,,excess-tear_eye-flow-disease,mhn-stw-zmb-mhs,comp-disease
+DOID:295,eye carcinoma,,,,eye-surface-cancer,sbr-zcx-vsn,comp-disease
+DOID:5614,eye disease,,,,eye-disease,sbr-mhs,comp-disease
+DOID:6903,eye lymphoma,,,,eye-lymph-cancer,sbr-stk-vsn,comp-disease
+DOID:6425,eyelid carcinoma,,,,eye-lid-surface-cancer,sbr-bdl-zcx-vsn,comp-disease
+DOID:530,eyelid disease,,,,eye-lid-disease,sbr-bdl-mhs,comp-disease
+DOID:3134,facial dermatosis,,,,face-skin-chronic-disease,sdf-mhr-dmn-mhs,morph-disease
+DOID:13865,facial neuralgia,,,,face-nerve-pain,sdf-skc-vdk,morph-disease
+DOID:13934,facial paralysis,,,,face-move-lose,sdf-kfx-cnf,comp-disease
+DOID:6846,familial melanoma,,,,family-dark-cancer,zsz-nvr-vsn,comp-disease
+DOID:4586,familial meningioma,,,,family-brain-membrane-tumor,zsz-skb-tbx-vhs,comp-disease
+DOID:4648,familial retinoblastoma,,,,family-retina-cancer,zsz-stz-vsn,comp-disease
+DOID:5546,femoral cancer,,,,thigh-cancer,szb-vsn,comp-disease
+DOID:4196,femoral neuropathy,,,,thigh-nerve-disease,szb-skc-mhs,morph-disease
+DOID:0080031,fibrous dysplasia,,,,fiber-fault-grow,sll-krv-wxs,comp-disease
+DOID:7211,fibrous meningioma,,,,fiber-brain-membrane-tumor,sll-skb-tbx-vhs,comp-disease
+DOID:0060513,fish allergy,,,,fish-allergy,fbt-vtb,comp-disease
+DOID:13867,focal labyrinthitis,,,,spot-inner-ear-inflammation,zcs-zlm-sbb-vft,morph-disease
+DOID:6204,follicular adenoma,,,,sac-gland-tumor,wht-skk-vhs,comp-disease
+DOID:0050873,follicular lymphoma,,,,sac-lymph-cancer,wht-stk-vsn,comp-disease
+DOID:3044,food allergy,,,,food-allergy,lcz-vtb,comp-disease
+DOID:10791,frontal sinusitis,,,,front-skull-cavity-inflammation,zrt-ssv-xrw-vft,morph-disease
+DOID:0060503,fruit allergy,,,,fruit-allergy,xsx-vtb,comp-disease
+DOID:11371,functional diarrhea,,,,function-water-stool,lnk-szc-blx,morph-disease
+DOID:13147,fungal esophagitis,,,,fungus-food-tube-inflammation,xvz-lcz-dls-vft,morph-disease
+DOID:4034,fungal gastritis,,,,fungus-stomach-inflammation,xvz-skw-vft,morph-disease
+DOID:11608,fungal meningitis,,,,fungus-brain-membrane-inflammation,xvz-skb-tbx-vft,morph-disease
+DOID:3500,gallbladder adenocarcinoma,,,,liver-sac-gland-cancer,sks-wht-skk-vsn,comp-disease
+DOID:0050893,gallbladder adenoma,,,,liver-sac-gland-tumor,sks-wht-skk-vhs,comp-disease
+DOID:4513,gallbladder angiosarcoma,,,,liver-sac-vessel-cancer,sks-wht-sbf-vsn,comp-disease
+DOID:3121,gallbladder cancer,,,,liver-sac-cancer,sks-wht-vsn,comp-disease
+DOID:4948,gallbladder carcinoma,,,,liver-sac-surface-cancer,sks-wht-zcx-vsn,comp-disease
+DOID:0060262,gallbladder disease,,,,liver-sac-disease,sks-wht-mhs,comp-disease
+DOID:10201,gallbladder lipoma,,,,liver-sac-fat-tumor,sks-wht-ndd-vhs,comp-disease
+DOID:8135,gallbladder lymphoma,,,,liver-sac-lymph-cancer,sks-wht-stk-vsn,comp-disease
+DOID:8167,gallbladder melanoma,,,,liver-sac-dark-cancer,sks-wht-nvr-vsn,comp-disease
+DOID:4057,gallbladder rhabdomyosarcoma,,,,liver-sac-muscle-cancer,sks-wht-sdl-vsn,comp-disease
+DOID:4058,gallbladder sarcoma,,,,liver-sac-tissue-cancer,sks-wht-sbs-vsn,comp-disease
+DOID:3717,gastric adenocarcinoma,,,,stomach-gland-cancer,skw-skk-vsn,comp-disease
+DOID:275,gastric hemangioma,,,,stomach-blood-vessel-tumor,skw-sbz-sbf-vhs,comp-disease
+DOID:5280,gastric leiomyosarcoma,,,,stomach-smooth-muscle-cancer,skw-nhb-sdl-vsn,comp-disease
+DOID:5700,gastric liposarcoma,,,,stomach-fat-cancer,skw-ndd-vsn,comp-disease
+DOID:10540,gastric lymphoma,,,,stomach-lymph-cancer,skw-stk-vsn,comp-disease
+DOID:5561,gastric teratoma,,,,stomach-blend-tumor,skw-znr-vhs,comp-disease
+DOID:10808,gastric ulcer,,,,stomach-open-sore,skw-nms-nhl,comp-disease
+DOID:4147,gastrointestinal adenoma,,,,stomach-gut-gland-tumor,skw-skh-skk-vhs,comp-disease
+DOID:0060502,gastrointestinal allergy,,,,stomach-gut-allergy,skw-skh-vtb,comp-disease
+DOID:0050922,gastrointestinal carcinoma,,,,stomach-gut-surface-cancer,skw-skh-zcx-vsn,comp-disease
+DOID:903,gastrointestinal lymphoma,,,,stomach-gut-lymph-cancer,skw-skh-stk-vsn,comp-disease
+DOID:630,genetic disease,,,,gene-disease,sbt-mhs,comp-disease
+DOID:11714,gestational diabetes,,,,pregnant-sugar-disease,ncd-cvm-mhs,comp-disease
+DOID:5774,giant hemangioma,,,,giant-blood-vessel-tumor,nzc-sbz-sbf-vhs,comp-disease
+DOID:1483,gingival disease,,,,gum_mouth-disease,ssn-mhs,comp-disease
+DOID:5338,gingival hypertrophy,,,,gum_mouth-excess-grow,ssn-mhn-wxs,comp-disease
+DOID:2392,glandular cystitis,,,,gland-bladder-inflammation,skk-sfb-vft,morph-disease
+DOID:0081028,glycogen-rich carcinoma,,,,sugar-rich-surface-cancer,cvm-mvr-zcx-vsn,comp-disease
+DOID:2277,gonadal disease,,,,sex-gland-disease,kxh-skk-mhs,comp-disease
+DOID:9697,gonococcal keratitis,,,,sex-bacteria-cornea-inflammation,kxh-fsw-sbl-vft,morph-disease
+DOID:2555,granulomatous angiitis,,,,knot-inflammation-vessel,zsk-vft-sbf,morph-disease
+DOID:4397,granulomatous dermatitis,,,,knot-inflammation-skin,zsk-vft-mhr,morph-disease
+DOID:4561,granulomatous endometritis,,,,knot-inflammation-womb-inner,zsk-vft-ssr-zlm,morph-disease
+DOID:4038,granulomatous gastritis,,,,knot-inflammation-stomach,zsk-vft-skw,morph-disease
+DOID:2239,granulomatous hepatitis,,,,knot-inflammation-liver,zsk-vft-sks,morph-disease
+DOID:3089,granulomatous orchitis,,,,knot-inflammation-testicle,zsk-vft-ssc,morph-disease
+DOID:8602,gum cancer,,,,gum_mouth-cancer,ssn-vsn,comp-disease
+DOID:421,hair disease,,,,hair-disease,sds-mhs,comp-disease
+DOID:3158,hand dermatosis,,,,hand-skin-chronic-disease,sdw-mhr-dmn-mhs,morph-disease
+DOID:0060739,hand-foot-genital syndrome,,,,hand-foot-sex-disease,sdw-sdc-kxh-mhs,comp-disease
+DOID:9768,heart aneurysm,,,,heart-artery-bulge-disease,mkb-shx-whh-mhs,comp-disease
+DOID:117,heart cancer,,,,heart-cancer,mkb-vsn,comp-disease
+DOID:114,heart disease,,,,heart-disease,mkb-mhs,comp-disease
+DOID:6033,heart fibrosarcoma,,,,heart-fiber-tissue-cancer,mkb-sll-sbs-vsn,morph-disease
+DOID:5261,heart leiomyosarcoma,,,,heart-smooth-muscle-cancer,mkb-nhb-sdl-vsn,comp-disease
+DOID:6285,heart lipoma,,,,heart-fat-tumor,mkb-ndd-vhs,comp-disease
+DOID:6547,heart lymphoma,,,,heart-lymph-cancer,mkb-stk-vsn,comp-disease
+DOID:5262,heart sarcoma,,,,heart-tissue-cancer,mkb-sbs-vsn,comp-disease
+DOID:210,heel spur,,,,heel-spur,bcd-kfm,comp-disease
+DOID:2531,hematologic cancer,,,,blood-cancer,sbz-vsn,comp-disease
+DOID:0050859,hemorrhagic cystitis,,,,blood-leak-bladder-inflammation,sbz-xrm-sfb-vft,morph-disease
+DOID:2213,hemorrhagic disease,,,,blood-leak-disease,sbz-xrm-mhs,comp-disease
+DOID:0051063,hemorrhagic stroke,,,,blood-leak-stroke,sbz-xrm-hhl,comp-disease
+DOID:12550,hepatic coma,,,,liver-deep-trance,sks-ndh-vvn,comp-disease
+DOID:0061215,hepatic fibrosis,,,,liver-fiber-scar,sks-sll-vfz,comp-disease
+DOID:13738,hepatic infarction,,,,liver-blood-block-death,sks-sbz-dwl-zmx,comp-disease
+DOID:0050951,hereditary ataxia,,,,inherit-balance-fault,cdz-mmb-krv,comp-disease
+DOID:6102,herpetic gastritis,,,,bubble-virus-stomach-inflammation,xcx-fkr-skw-vft,morph-disease
+DOID:10153,ileum cancer,,,,lower-gut-cancer,zld-skh-vsn,comp-disease
+DOID:0050132,inflammatory diarrhea,,,,inflammation-water-stool,vft-szc-blx,comp-disease
+DOID:5251,inflammatory leiomyosarcoma,,,,inflammation-smooth-muscle-cancer,vft-nhb-sdl-vsn,comp-disease
+DOID:8233,inflammatory liposarcoma,,,,inflammation-fat-cancer,vft-ndd-vsn,comp-disease
+DOID:12105,inflammatory spondylopathy,,,,inflammation-spine-bone-disease,vft-shs-sdv-mhs,morph-disease
+DOID:1059,intellectual disability,,,,mind-fail,mmz-wfw,comp-disease
+DOID:12732,intermediate uveitis,,,,intermediate-inner-eye-inflammation,lnc-zlm-sbr-vft,morph-disease
+DOID:0080812,intermittent asthma,,,,shift-tight-breath,zmw-nnb-kzd,comp-disease
+DOID:10486,intestinal atresia,,,,intestine-close-passage,svd-nmx-hkw,comp-disease
+DOID:10155,intestinal cancer,,,,intestine-cancer-condition,svd-vsn-vdb,comp-disease
+DOID:2074,intestinal perforation,,,,intestine-hole-tear,svd-xch-skl,comp-disease
+DOID:10095,intracranial abscess,,,,inner-skull-infect-sac,zlm-ssv-std-wht,comp-disease
+DOID:10941,intracranial aneurysm,,,,inner-skull-artery-bulge,zlm-ssv-shx-whh,comp-disease
+DOID:7903,intracranial chondrosarcoma,,,,inner-skull-cartilage-cancer,zlm-ssv-sfs-vsn,comp-disease
+DOID:4372,intracranial embolism,,,,inner-skull-vessel-plug,zlm-ssv-sbf-bhn,comp-disease
+DOID:5714,intracranial liposarcoma,,,,inner-skull-fat-cancer,zlm-ssv-ndd-vsn,comp-disease
+DOID:4193,intracranial thrombosis,,,,inner-skull-blood-lump,zlm-ssv-sbz-zfd,comp-disease
+DOID:3179,inverted papilloma,,,,reverse-bump-tumor,cht-vbb-vhs,comp-disease
+DOID:3478,iris cancer,,,,eye-ring-cancer,sbr-vzf-vsn,comp-disease
+DOID:240,iris disease,,,,eye-ring-disease,sbr-vzf-mhs,comp-disease
+DOID:0060181,ischemic colitis,,,,blood-lack-intestine-inflammation,sbz-mhm-svd-vft,morph-disease
+DOID:1195,ischemic neuropathy,,,,blood-lack-nerve-disease,sbz-mhm-skc-mhs,morph-disease
+DOID:0051062,ischemic stroke,,,,blood-lack-stroke,sbz-mhm-hhl,comp-disease
+DOID:1862,jaw cancer,,,,jaw-cancer,shd-vsn,comp-disease
+DOID:0050926,jejunal adenocarcinoma,,,,middle-gut-gland-cancer,zrw-skh-skk-vsn,comp-disease
+DOID:13499,jejunal cancer,,,,middle-gut-cancer,zrw-skh-vsn,comp-disease
+DOID:3218,jejunal neoplasm,,,,middle-gut-tumor,zrw-skh-vhs,comp-disease
+DOID:1068,juvenile glaucoma,,,,young-eye-press,mhv-sbr-vbx,comp-disease
+DOID:263,kidney cancer,,,,kidney-cancer-disease,svb-vsn-mhs,comp-disease
+DOID:557,kidney disease,,,,kidney-disease,svb-mhs,comp-disease
+DOID:1074,kidney failure,,,,kidney-fail,svb-wfw,comp-disease
+DOID:5982,kidney fibrosarcoma,,,,kidney-fiber-tissue-cancer,svb-sll-sbs-vsn,morph-disease
+DOID:9622,kidney hypertrophy,,,,kidney-excess-grow,svb-mhn-wxs,comp-disease
+DOID:5287,kidney leiomyosarcoma,,,,kidney-smooth-muscle-cancer,svb-nhb-sdl-vsn,comp-disease
+DOID:10194,kidney lipoma,,,,kidney-fat-tumor,svb-ndd-vhs,comp-disease
+DOID:5699,kidney liposarcoma,,,,kidney-fat-cancer,svb-ndd-vsn,comp-disease
+DOID:4242,kidney sarcoma,,,,kidney-tissue-cancer,svb-sbs-vsn,comp-disease
+DOID:93,language disorder,,,,language-disease,mst-mhs,comp-disease
+DOID:2600,laryngeal carcinoma,,,,larynx-surface-cancer,svk-zcx-vsn,comp-disease
+DOID:786,laryngeal disease,,,,larynx-disease,svk-mhs,comp-disease
+DOID:2596,larynx cancer,,,,larynx-cancer,svk-vsn,comp-disease
+DOID:5288,larynx leiomyosarcoma,,,,larynx-smooth-muscle-cancer,svk-nhb-sdl-vsn,comp-disease
+DOID:5696,larynx liposarcoma,,,,larynx-fat-cancer,svk-ndd-vsn,comp-disease
+DOID:2877,larynx sarcoma,,,,larynx-tissue-cancer,svk-sbs-vsn,comp-disease
+DOID:14130,lateral cystocele,,,,side-bladder-bulge-sac,zcf-sfb-whh-wht,morph-disease
+DOID:230,lateral sclerosis,,,,side-hard-scar,zcf-nnn-vfz,comp-disease
+DOID:0060532,latex allergy,,,,rubber-allergy,swk-vtb,comp-disease
+DOID:3142,leg dermatosis,,,,leg-skin-chronic-disease,sdx-mhr-dmn-mhs,morph-disease
+DOID:110,lens disease,,,,lens-disease,tbh-mhs,comp-disease
+DOID:9500,leukocyte disease,,,,white-blood-disease,nvb-sbz-mhs,comp-disease
+DOID:8574,lichen disease,,,,lichen-disease,xfz-mhs,comp-disease
+DOID:0050852,limb ischemia,,,,limb-blood-lack,sbk-sbz-mhm,comp-disease
+DOID:8564,lip cancer,,,,lip-cancer,shb-vsn,comp-disease
+DOID:9297,lip disease,,,,lip-disease,shb-mhs,comp-disease
+DOID:5658,lipid-rich carcinoma,,,,fat-rich-surface-cancer,ndd-mvr-zcx-vsn,comp-disease
+DOID:268,liver angiosarcoma,,,,liver-vessel-cancer,sks-sbf-vsn,comp-disease
+DOID:3571,liver cancer,,,,liver-cancer-disease,sks-vsn-mhs,comp-disease
+DOID:686,liver carcinoma,,,,liver-surface-cancer,sks-zcx-vsn,comp-disease
+DOID:409,liver disease,,,,liver-disease,sks-mhs,comp-disease
+DOID:907,liver fibroma,,,,liver-fiber-tumor,sks-sll-vhs,comp-disease
+DOID:8022,liver fibrosarcoma,,,,liver-fiber-tissue-cancer,sks-sll-sbs-vsn,morph-disease
+DOID:5296,liver leiomyosarcoma,,,,liver-smooth-muscle-cancer,sks-nhb-sdl-vsn,comp-disease
+DOID:10190,liver lipoma,,,,liver-fat-tumor,sks-ndd-vhs,comp-disease
+DOID:901,liver lymphoma,,,,liver-lymph-cancer,sks-stk-vsn,comp-disease
+DOID:4047,liver rhabdomyosarcoma,,,,liver-muscle-cancer,sks-sdl-vsn,comp-disease
+DOID:270,liver sarcoma,,,,liver-tissue-cancer,sks-sbs-vsn,comp-disease
+DOID:5862,localized chondrosarcoma,,,,local-cartilage-cancer,nxk-sfs-vsn,comp-disease
+DOID:3356,localized osteosarcoma,,,,local-bone-cancer,nxk-sdv-vsn,comp-disease
+DOID:0060317,lung abscess,,,,lung-infect-sac,ssk-std-wht,comp-disease
+DOID:3910,lung adenocarcinoma,,,,lung-gland-cancer,ssk-skk-vsn,comp-disease
+DOID:5386,lung adenoma,,,,lung-gland-tumor,ssk-skk-vhs,comp-disease
+DOID:1324,lung cancer,,,,lung-cancer,ssk-vsn,comp-disease
+DOID:3905,lung carcinoma,,,,lung-surface-cancer,ssk-zcx-vsn,comp-disease
+DOID:850,lung disease,,,,lung-disease,ssk-mhs,comp-disease
+DOID:5265,lung leiomyosarcoma,,,,lung-smooth-muscle-cancer,ssk-nhb-sdl-vsn,comp-disease
+DOID:6760,lung lymphoma,,,,lung-lymph-cancer,ssk-stk-vsn,comp-disease
+DOID:5764,lung meningioma,,,,lung-brain-membrane-tumor,ssk-skb-tbx-vhs,comp-disease
+DOID:2784,lung sarcoma,,,,lung-tissue-cancer,ssk-sbs-vsn,comp-disease
+DOID:1037,lymphoid leukemia,,,,lymph-blood-cancer,stk-sbz-vsn,comp-disease
+DOID:4422,malignant adenofibroma,,,,severe-gland-fiber-tumor,dzd-skk-sll-vhs,morph-disease
+DOID:0080364,malignant adenoma,,,,severe-gland-tumor,dzd-skk-vhs,comp-disease
+DOID:60004,malignant cystadenoma,,,,severe-bladder-gland-tumor,dzd-sfb-skk-vhs,morph-disease
+DOID:0080189,malignant hemangioma,,,,severe-blood-vessel-tumor,dzd-sbz-sbf-vhs,comp-disease
+DOID:10824,malignant hypertension,,,,severe-high-blood-press,dzd-nnx-sbz-vbx,comp-disease
+DOID:8545,malignant hyperthermia,,,,severe-high-heat,dzd-nnx-wdl,comp-disease
+DOID:5563,malignant teratoma,,,,severe-blend-tumor,dzd-znr-vhs,comp-disease
+DOID:2338,mandibular cancer,,,,lower-jaw-cancer,zld-shd-vsn,comp-disease
+DOID:13717,mature cataract,,,,mature-cloud-lens,nxs-wtd-tbh,comp-disease
+DOID:5566,mature teratoma,,,,mature-blend-tumor,nxs-znr-vhs,comp-disease
+DOID:4618,maxillary cancer,,,,upper-jaw-cancer,zrn-shd-vsn,comp-disease
+DOID:9306,mechanical strabismus,,,,machine-cross-eye,dlb-nss-sbr,morph-disease
+DOID:5559,mediastinal cancer,,,,middle-chest-cancer,zrw-shm-vsn,comp-disease
+DOID:4525,mediastinum angiosarcoma,,,,middle-chest-vessel-cancer,zrw-shm-sbf-vsn,comp-disease
+DOID:5713,mediastinum liposarcoma,,,,middle-chest-fat-cancer,zrw-shm-ndd-vsn,comp-disease
+DOID:10660,mediastinum neuroblastoma,,,,middle-chest-nerve-cancer,zrw-shm-skc-vsn,comp-disease
+DOID:4049,mediastinum rhabdomyosarcoma,,,,middle-chest-muscle-cancer,zrw-shm-sdl-vsn,comp-disease
+DOID:4050,mediastinum sarcoma,,,,middle-chest-tissue-cancer,zrw-shm-sbs-vsn,comp-disease
+DOID:5568,mediastinum teratoma,,,,middle-chest-blend-tumor,zrw-shm-znr-vhs,comp-disease
+DOID:6085,meningeal melanoma,,,,brain-membrane-dark-cancer,skb-tbx-nvr-vsn,comp-disease
+DOID:0080176,meningococcal meningitis,,,,brain-bacteria-membrane-inflammation,skb-fsw-tbx-vft,morph-disease
+DOID:4545,mesenchymal chondrosarcoma,,,,connect-tissue-cartilage-cancer,lkm-sbs-sfs-vsn,comp-disease
+DOID:0060501,metal allergy,,,,metal-allergy,sxm-vtb,comp-disease
+DOID:4376,milk allergy,,,,milk-allergy,cvh-vtb,comp-disease
+DOID:699,mitochondrial myopathy,,,,cell_biology-energy-muscle-disease,shl-wbd-sdl-mhs,morph-disease
+DOID:3324,mood disorder,,,,mood-disease,ccz-mhs,comp-disease
+DOID:0050131,motility-related diarrhea,,,,move-water-stool,kfx-szc-blx,comp-disease
+DOID:403,mouth disease,,,,mouth-disease,sbm-mhs,comp-disease
+DOID:0050929,mucosal melanoma,,,,wet-membrane-dark-cancer,nhh-tbx-nvr-vsn,comp-disease
+DOID:9538,multiple myeloma,,,,many-marrow-cancer,xbs-svh-vsn,comp-disease
+DOID:4045,muscle cancer,,,,muscle-cancer-disease,sdl-vsn-mhs,comp-disease
+DOID:767,muscular atrophy,,,,muscle-shrink-waste,sdl-flt-mks,comp-disease
+DOID:437,myasthenia gravis,,,,muscle-weak-weary-severe,sdl-ntl-vbl-dzd,morph-disease
+DOID:8692,myeloid leukemia,,,,marrow-blood-cancer,svh-sbz-vsn,comp-disease
+DOID:0070004,myeloid neoplasm,,,,marrow-tumor,svh-vhs,comp-disease
+DOID:8683,myeloid sarcoma,,,,marrow-tissue-cancer,svh-sbs-vsn,comp-disease
+DOID:9299,myocardium cancer,,,,heart-muscle-cancer,mkb-sdl-vsn,comp-disease
+DOID:4123,nail disease,,,,nail-disease,sht-mhs,comp-disease
+DOID:9561,nasopharyngeal disease,,,,nose-throat-disease,shk-sbh-mhs,comp-disease
+DOID:11244,neonatal anemia,,,,new-baby-low-blood,nnf-fxs-nhc-sbz,comp-disease
+DOID:2383,neonatal jaundice,,,,new-baby-yellow-skin,nnf-fxs-nwc-mhr,comp-disease
+DOID:7756,neonatal leukemia,,,,new-baby-blood-cancer,nnf-fxs-sbz-vsn,comp-disease
+DOID:6629,nipple carcinoma,,,,nipple-surface-cancer,svf-zcx-vsn,comp-disease
+DOID:2825,nose disease,,,,nose-disease,shk-mhs,comp-disease
+DOID:4379,nut allergy,,,,nut-allergy,xvf-vtb,comp-disease
+DOID:13603,obstructive jaundice,,,,block-yellow-skin,dwl-nwc-mhr,comp-disease
+DOID:0070314,obstructive nephropathy,,,,block-kidney-disease,dwl-svb-mhs,morph-disease
+DOID:0080820,occupational asthma,,,,work-tight-breath,kfc-nnb-kzd,comp-disease
+DOID:4404,occupational dermatitis,,,,work-skin-inflammation,kfc-mhr-vft,morph-disease
+DOID:2174,ocular cancer,,,,eye-cancer,sbr-vsn,comp-disease
+DOID:1248,ocular hyperemia,,,,eye-excess-blood-flow,sbr-mhn-sbz-zmb,comp-disease
+DOID:9282,ocular hypertension,,,,eye-high-blood-press,sbr-nnx-sbz-vbx,comp-disease
+DOID:790,ocular hypotension,,,,eye-low-blood-press,sbr-nhc-sbz-vbx,comp-disease
+DOID:1752,ocular melanoma,,,,eye-dark-cancer,sbr-nvr-vsn,comp-disease
+DOID:369,olfactory neuroblastoma,,,,smell-nerve-cancer,hvx-skc-vsn,comp-disease
+DOID:1067,open-angle glaucoma,,,,open-angle-eye-press,nms-wkx-sbr-vbx,comp-disease
+DOID:5723,optic atrophy,,,,eye-shrink-waste,sbr-flt-mks,comp-disease
+DOID:1210,optic neuritis,,,,eye-nerve-inflammation,sbr-skc-vft,morph-disease
+DOID:0080900,oral rhabdomyosarcoma,,,,mouth-muscle-cancer,sbm-sdl-vsn,comp-disease
+DOID:0060508,orange allergy,,,,orange-allergy,dss-vtb,comp-disease
+DOID:9986,orbit lymphoma,,,,orbit-lymph-cancer,xnx-stk-vsn,comp-disease
+DOID:3259,orbit rhabdomyosarcoma,,,,orbit-muscle-cancer,xnx-sdl-vsn,comp-disease
+DOID:9987,orbit sarcoma,,,,orbit-tissue-cancer,xnx-sbs-vsn,comp-disease
+DOID:4143,orbital cancer,,,,eye-socket-cancer,sbr-szm-vsn,comp-disease
+DOID:14233,orbital cyst,,,,eye-socket-fluid-sac,sbr-szm-ndb-wht,comp-disease
+DOID:930,orbital disease,,,,eye-socket-disease,sbr-szm-mhs,comp-disease
+DOID:9617,orthostatic proteinuria,,,,stand-protein-urine-disease,dwc-fnw-slv-mhs,morph-disease
+DOID:9463,otitis externa,,,,ear-inflammation-outer,sbb-vft-zlk,morph-disease
+DOID:3930,otitis interna,,,,ear-inflammation-inner,sbb-vft-zlm,morph-disease
+DOID:4527,ovarian angiosarcoma,,,,ovary-vessel-cancer,xzk-sbf-vsn,comp-disease
+DOID:2394,ovarian cancer,,,,ovary-cancer,xzk-vsn,comp-disease
+DOID:4001,ovarian carcinoma,,,,ovary-surface-cancer,xzk-zcx-vsn,comp-disease
+DOID:5119,ovarian cyst,,,,ovary-fluid-sac,xzk-ndb-wht,comp-disease
+DOID:3605,ovarian cystadenocarcinoma,,,,ovary-bladder-gland-cancer,xzk-sfb-skk-vsn,morph-disease
+DOID:3269,ovarian cystadenoma,,,,ovary-bladder-gland-tumor,xzk-sfb-skk-vhs,morph-disease
+DOID:1100,ovarian disease,,,,ovary-disease,xzk-mhs,comp-disease
+DOID:1414,ovarian dysfunction,,,,ovary-fault,xzk-krv,comp-disease
+DOID:2150,ovarian lymphoma,,,,ovary-lymph-cancer,xzk-stk-vsn,comp-disease
+DOID:0050928,ovarian melanoma,,,,ovary-dark-cancer,xzk-nvr-vsn,comp-disease
+DOID:3713,ovary adenocarcinoma,,,,ovary-gland-cancer,xzk-skk-vsn,comp-disease
+DOID:5263,ovary leiomyosarcoma,,,,ovary-smooth-muscle-cancer,xzk-nhb-sdl-vsn,comp-disease
+DOID:4059,ovary rhabdomyosarcoma,,,,ovary-muscle-cancer,xzk-sdl-vsn,comp-disease
+DOID:2146,ovary sarcoma,,,,ovary-tissue-cancer,xzk-sbs-vsn,comp-disease
+DOID:0060164,pain disorder,,,,pain-disease,vdk-mhs,comp-disease
+DOID:26,pancreas disease,,,,digest-gland-disease,trw-skk-mhs,comp-disease
+DOID:1792,pancreas lymphoma,,,,digest-gland-lymph-cancer,trw-skk-stk-vsn,comp-disease
+DOID:1796,pancreas sarcoma,,,,digest-gland-tissue-cancer,trw-skk-sbs-vsn,comp-disease
+DOID:4074,pancreatic adenocarcinoma,,,,digest-gland-cancer,trw-skk-vsn,comp-disease
+DOID:0050877,pancreatic agenesis,,,,digest-gland-birth-absent,trw-skk-wmm-nww,comp-disease
+DOID:1793,pancreatic cancer,,,,digest-gland-cancer-disease,trw-skk-vsn-mhs,comp-disease
+DOID:4905,pancreatic carcinoma,,,,digest-gland-surface-cancer,trw-skk-zcx-vsn,comp-disease
+DOID:4073,pancreatic cystadenocarcinoma,,,,digest-gland-bladder-cancer,trw-skk-sfb-vsn,morph-disease
+DOID:3918,pancreatic cystadenoma,,,,digest-gland-bladder-tumor,trw-skk-sfb-vhs,morph-disease
+DOID:3112,papillary adenocarcinoma,,,,bump-gland-cancer,vbb-skk-vsn,comp-disease
+DOID:5479,papillary adenofibroma,,,,bump-gland-fiber-tumor,vbb-skk-sll-vhs,morph-disease
+DOID:3172,papillary adenoma,,,,bump-gland-tumor,vbb-skk-vhs,comp-disease
+DOID:3113,papillary carcinoma,,,,bump-surface-cancer,vbb-zcx-vsn,comp-disease
+DOID:2458,papillary conjunctivitis,,,,bump-eye-membrane-inflammation,vbb-sbr-tbx-vft,morph-disease
+DOID:3110,papillary cystadenocarcinoma,,,,bump-bladder-gland-cancer,vbb-sfb-skk-vsn,morph-disease
+DOID:5439,papillary hidradenoma,,,,bump-sweat-gland-tumor,vbb-shf-skk-vhs,morph-disease
+DOID:13341,parasitic conjunctivitis,,,,parasite-eye-membrane-inflammation,fvz-sbr-tbx-vft,morph-disease
+DOID:7608,parathyroid adenoma,,,,side-neck-gland-tumor,zcf-svs-skk-vhs,comp-disease
+DOID:1540,parathyroid carcinoma,,,,side-neck-surface-cancer,zcf-svs-zcx-vsn,comp-disease
+DOID:10302,parotid disease,,,,ear-saliva-disease,sbb-svw-mhs,comp-disease
+DOID:0080299,partial lipodystrophy,,,,part-fat-waste-disease,mkm-ndd-mks-mhs,morph-disease
+DOID:0060510,peach allergy,,,,peach-allergy,xzh-vtb,comp-disease
+DOID:9742,pelvic varices,,,,pelvis-swell-vein,svx-lzf-shz,comp-disease
+DOID:11615,penile cancer,,,,penis-cancer,ssf-vsn,comp-disease
+DOID:1529,penile disease,,,,penis-disease,ssf-mhs,comp-disease
+DOID:3449,penis carcinoma,,,,penis-surface-cancer,ssf-zcx-vsn,comp-disease
+DOID:11838,penis sarcoma,,,,penis-tissue-cancer,ssf-sbs-vsn,comp-disease
+DOID:116,pericardium cancer,,,,heart-sac-cancer,mkb-wht-vsn,comp-disease
+DOID:0050829,pericardium disease,,,,heart-sac-disease,mkb-wht-mhs,comp-disease
+DOID:3374,peripheral osteosarcoma,,,,outer-bone-cancer,zlk-sdv-vsn,comp-disease
+DOID:9847,peripheral vertigo,,,,outer-spin-dizzy,zlk-zbh-dds,comp-disease
+DOID:1791,peritoneal carcinoma,,,,belly-membrane-surface-cancer,skd-tbx-zcx-vsn,comp-disease
+DOID:1725,peritoneum cancer,,,,belly-membrane-cancer,skd-tbx-vsn,comp-disease
+DOID:0060119,pharynx cancer,,,,throat-cancer,sbh-vsn,comp-disease
+DOID:3818,photoallergic dermatitis,,,,light-allergy-skin-inflammation,nmm-vtb-mhr-vft,morph-disease
+DOID:0080015,physical disorder,,,,body-disease,sdh-mhs,morph-disease
+DOID:0060220,physical urticaria,,,,body-allergy-hive,sdh-vtb-zxt,morph-disease
+DOID:10123,pigmentation disease,,,,color-disease,nmt-mhs,comp-disease
+DOID:3829,pituitary adenoma,,,,brain-gland-tumor,skb-skk-vhs,comp-disease
+DOID:1785,pituitary cancer,,,,brain-gland-cancer,skb-skk-vsn,comp-disease
+DOID:4916,pituitary carcinoma,,,,brain-gland-surface-cancer,skb-skk-zcx-vsn,comp-disease
+DOID:7378,pituitary hypoplasia,,,,brain-gland-small-grow,skb-skk-nnz-wxs,comp-disease
+DOID:3891,placental insufficiency,,,,womb-organ-lack,ssr-sdr-mhm,comp-disease
+DOID:9600,plantar fasciitis,,,,sole-muscle-sheet-inflammation,ssz-sdl-xcv-vft,morph-disease
+DOID:5158,pleural cancer,,,,lung-membrane-cancer,ssk-tbx-vsn,comp-disease
+DOID:1532,pleural disease,,,,lung-membrane-disease,ssk-tbx-mhs,comp-disease
+DOID:10195,pleural lipoma,,,,lung-membrane-fat-tumor,ssk-tbx-ndd-vhs,comp-disease
+DOID:0060497,pollen allergy,,,,pollen-allergy,xvn-vtb,comp-disease
+DOID:9810,polyarteritis nodosa,,,,many-artery-inflammation-knot,xbs-shx-vft-zsk,morph-disease
+DOID:2364,post-thrombotic syndrome,,,,post-blood-lump-disease,zls-sbz-zfd-mhs,comp-disease
+DOID:13676,posterior scleritis,,,,back-white-eye-inflammation,zct-nvb-sbr-vft,morph-disease
+DOID:12574,posterior uveitis,,,,back-inner-eye-inflammation,zct-zlm-sbr-vft,morph-disease
+DOID:9478,postpartum depression,,,,birth-depression,wmm-vsk,comp-disease
+DOID:7539,pregnancy adenoma,,,,pregnant-gland-tumor,ncd-skk-vhs,comp-disease
+DOID:10780,primary polycythemia,,,,main-excess-blood,nfb-mhn-sbz,comp-disease
+DOID:2526,prostate adenocarcinoma,,,,male-gland-cancer,mhz-skk-vsn,comp-disease
+DOID:4524,prostate angiosarcoma,,,,male-gland-vessel-cancer,mhz-skk-sbf-vsn,comp-disease
+DOID:13689,prostate calculus,,,,male-gland-calculus,mhz-skk-xrz,comp-disease
+DOID:10283,prostate cancer,,,,male-gland-cancer-disease,mhz-skk-vsn-mhs,comp-disease
+DOID:10286,prostate carcinoma,,,,male-gland-surface-cancer,mhz-skk-zcx-vsn,comp-disease
+DOID:47,prostate disease,,,,male-gland-disease,mhz-skk-mhs,comp-disease
+DOID:10290,prostate lymphoma,,,,male-gland-lymph-cancer,mhz-skk-stk-vsn,comp-disease
+DOID:3252,prostate rhabdomyosarcoma,,,,male-gland-muscle-cancer,mhz-skk-sdl-vsn,comp-disease
+DOID:4054,prostate sarcoma,,,,male-gland-tissue-cancer,mhz-skk-sbs-vsn,comp-disease
+DOID:2883,prostatic adenoma,,,,male-gland-tumor,mhz-skk-vhs,comp-disease
+DOID:11133,prostatic cyst,,,,male-gland-fluid-sac,mhz-skk-ndb-wht,comp-disease
+DOID:11132,prostatic hypertrophy,,,,male-gland-excess-grow,mhz-skk-mhn-wxs,comp-disease
+DOID:13120,protein-deficiency anemia,,,,protein-lack-low-blood,fnw-mhm-nhc-sbz,comp-disease
+DOID:11801,protein-energy malnutrition,,,,protein-energy-food-lack,fnw-wbd-lcz-mhm,comp-disease
+DOID:11396,pulmonary edema,,,,lung-fluid-swell,ssk-ndb-lzf,comp-disease
+DOID:3770,pulmonary fibrosis,,,,lung-fiber-scar,ssk-sll-vfz,comp-disease
+DOID:11189,pulp degeneration,,,,tooth-core-decay,shv-zvk-lxm,comp-disease
+DOID:14140,pulp erosion,,,,tooth-core-erosion,shv-zvk-lxh,comp-disease
+DOID:238,pupil disease,,,,pupil-disease,vns-mhs,comp-disease
+DOID:12171,radial neuropathy,,,,ray-nerve-disease,wtn-skc-mhs,morph-disease
+DOID:0050915,rectal adenoma,,,,end-gut-gland-tumor,zcv-skh-skk-vhs,comp-disease
+DOID:1285,rectal disease,,,,end-gut-disease,zcv-skh-mhs,comp-disease
+DOID:6459,rectal lipoma,,,,end-gut-fat-tumor,zcv-skh-ndd-vhs,comp-disease
+DOID:1996,rectum adenocarcinoma,,,,end-gut-gland-cancer,zcv-skh-skk-vsn,comp-disease
+DOID:1993,rectum cancer,,,,end-gut-cancer,zcv-skh-vsn,comp-disease
+DOID:1988,rectum lymphoma,,,,end-gut-lymph-cancer,zcv-skh-stk-vsn,comp-disease
+DOID:4053,rectum rhabdomyosarcoma,,,,end-gut-muscle-cancer,zcv-skh-sdl-vsn,comp-disease
+DOID:1995,rectum sarcoma,,,,end-gut-tissue-cancer,zcv-skh-sbs-vsn,comp-disease
+DOID:2697,renal adenoma,,,,kidney-gland-tumor-disease,svb-skk-vhs-mhs,comp-disease
+DOID:14766,renal agenesis,,,,kidney-birth-absent,svb-wmm-nww,comp-disease
+DOID:4451,renal carcinoma,,,,kidney-surface-cancer,svb-zcx-vsn,comp-disease
+DOID:0050855,renal fibrosis,,,,kidney-fiber-scar,svb-sll-vfz,comp-disease
+DOID:1073,renal hypertension,,,,kidney-high-blood-press,svb-nnx-sbz-vbx,comp-disease
+DOID:0080204,renal hypoplasia,,,,kidney-small-grow,svb-nnz-wxs,comp-disease
+DOID:13068,renal osteodystrophy,,,,kidney-bone-waste-disease,svb-sdv-mks-mhs,morph-disease
+DOID:0060496,respiratory allergy,,,,breath-allergy,kzd-vtb,comp-disease
+DOID:11162,respiratory failure,,,,breath-fail,kzd-wfw,comp-disease
+DOID:397,restrictive cardiomyopathy,,,,tight-heart-muscle-disease,nnb-mkb-sdl-mhs,morph-disease
+DOID:0060762,restrictive dermopathy,,,,tight-skin-disease,nnb-mhr-mhs,morph-disease
+DOID:774,retina lymphoma,,,,retina-lymph-cancer,stz-stk-vsn,comp-disease
+DOID:4645,retinal cancer,,,,retina-cancer-disease,stz-vsn-mhs,comp-disease
+DOID:8466,retinal degeneration,,,,retina-decay,stz-lxm,comp-disease
+DOID:5679,retinal disease,,,,retina-disease,stz-mhs,comp-disease
+DOID:6929,retinal edema,,,,retina-fluid-swell,stz-ndb-lzf,comp-disease
+DOID:12510,retinal ischemia,,,,retina-blood-lack,stz-sbz-mhm,comp-disease
+DOID:8427,retinal melanoma,,,,retina-dark-cancer,stz-nvr-vsn,comp-disease
+DOID:12514,retinal perforation,,,,retina-hole-tear,stz-xch-skl,comp-disease
+DOID:11563,retinal vasculitis,,,,retina-vessel-inflammation,stz-sbf-vft,morph-disease
+DOID:10584,retinitis pigmentosa,,,,retina-inflammation-color,stz-vft-nmt,morph-disease
+DOID:11343,scleral disease,,,,white-eye-disease,nvb-sbr-mhs,comp-disease
+DOID:663,scrotal angioma,,,,testicle-sac-vessel-tumor,ssc-wht-sbf-vhs,comp-disease
+DOID:3445,scrotal carcinoma,,,,testicle-sac-surface-cancer,ssc-wht-zcx-vsn,comp-disease
+DOID:13160,scrotum melanoma,,,,testicle-sac-dark-cancer,ssc-wht-nvr-vsn,comp-disease
+DOID:518,scrotum neoplasm,,,,testicle-sac-tumor,ssc-wht-vhs,comp-disease
+DOID:4839,sebaceous adenocarcinoma,,,,oil-gland-cancer,sxk-skk-vsn,comp-disease
+DOID:2648,sebaceous adenoma,,,,oil-gland-tumor,sxk-skk-vhs,comp-disease
+DOID:4840,sebaceous carcinoma,,,,oil-gland-surface-cancer,sxk-skk-zcx-vsn,comp-disease
+DOID:11130,secondary hypertension,,,,second-high-blood-press,wmv-nnx-sbz-vbx,comp-disease
+DOID:2495,senile angioma,,,,old-vessel-tumor,dst-sbf-vhs,comp-disease
+DOID:9669,senile cataract,,,,old-cloud-lens,dst-wtd-tbh,comp-disease
+DOID:0060495,shellfish allergy,,,,shell-fish-allergy,drm-fbt-vtb,comp-disease
+DOID:0040001,shrimp allergy,,,,shrimp-allergy,vnc-vtb,comp-disease
+DOID:4517,skin angiosarcoma,,,,skin-vessel-cancer,mhr-sbf-vsn,comp-disease
+DOID:2733,skin atrophy,,,,skin-shrink-waste,mhr-flt-mks,comp-disease
+DOID:4159,skin cancer,,,,skin-cancer,mhr-vsn,comp-disease
+DOID:3451,skin carcinoma,,,,skin-surface-cancer,mhr-zcx-vsn,comp-disease
+DOID:37,skin disease,,,,skin-disease,mhr-mhs,comp-disease
+DOID:471,skin hemangioma,,,,skin-blood-vessel-tumor,mhr-sbz-sbf-vhs,comp-disease
+DOID:10188,skin lipoma,,,,skin-fat-tumor,mhr-ndd-vhs,comp-disease
+DOID:8923,skin melanoma,,,,skin-dark-cancer,mhr-nvr-vsn,comp-disease
+DOID:8006,skin meningioma,,,,skin-brain-membrane-tumor,mhr-skb-tbx-vhs,comp-disease
+DOID:3178,skin papilloma,,,,skin-bump-tumor,mhr-vbb-vhs,comp-disease
+DOID:2687,skin sarcoma,,,,skin-tissue-cancer,mhr-sbs-vsn,comp-disease
+DOID:6873,skin tag,,,,skin-tag,mhr-twb,comp-disease
+DOID:1863,skull cancer,,,,skull-cancer,ssv-vsn,comp-disease
+DOID:0050847,sleep apnea,,,,sleep-breath-stop,vbn-kzd-zmv,comp-disease
+DOID:535,sleep disorder,,,,sleep-disease,vbn-mhs,comp-disease
+DOID:0060530,snail allergy,,,,snail-allergy,fzn-vtb,comp-disease
+DOID:0050952,spastic ataxia,,,,spasm-balance-fault,stc-mmb-krv,comp-disease
+DOID:92,speech disorder,,,,talk-disease,thl-mhs,comp-disease
+DOID:0111910,spermatogenic failure,,,,sperm-fail,szn-wfw,comp-disease
+DOID:5612,spinal cancer,,,,spine-cancer,shs-vsn,comp-disease
+DOID:0060564,spinal disease,,,,spine-disease,shs-mhs,comp-disease
+DOID:1138,spinal meningioma,,,,spine-brain-membrane-tumor,shs-skb-tbx-vhs,comp-disease
+DOID:6725,spinal stenosis,,,,spine-narrow,shs-nxx,comp-disease
+DOID:265,spleen angiosarcoma,,,,spleen-vessel-cancer,szd-sbf-vsn,comp-disease
+DOID:672,spleen cancer,,,,spleen-cancer,szd-vsn,comp-disease
+DOID:2530,splenic abscess,,,,spleen-infect-sac,szd-std-wht,comp-disease
+DOID:2529,splenic disease,,,,spleen-disease,szd-mhs,comp-disease
+DOID:2533,splenic infarction,,,,spleen-blood-block-death,szd-sbz-dwl-zmx,comp-disease
+DOID:10534,stomach cancer,,,,stomach-cancer,skw-vsn,comp-disease
+DOID:5517,stomach carcinoma,,,,stomach-surface-cancer,skw-zcx-vsn,comp-disease
+DOID:76,stomach disease,,,,stomach-disease,skw-mhs,comp-disease
+DOID:5806,stork bite,,,,stork-bite,fkd-vdr,comp-disease
+DOID:2838,stress polycythemia,,,,stress-excess-blood,tvd-mhn-sbz,comp-disease
+DOID:8645,subacute delirium,,,,mild-acute-fever-frenzy,dhb-nlt-vsx-vsw,comp-disease
+DOID:3264,subacute leukemia,,,,mild-acute-blood-cancer,dhb-nlt-sbz-vsn,comp-disease
+DOID:9973,substance dependence,,,,substance-drug-habit,lcx-drd-mbs,comp-disease
+DOID:303,substance-related disorder,,,,substance-disease,lcx-mhs,comp-disease
+DOID:12196,superficial keratitis,,,,superficial-cornea-inflammation,vxw-sbl-vft,morph-disease
+DOID:8274,synovial angioma,,,,joint-fluid-vessel-tumor,nfd-ndb-sbf-vhs,comp-disease
+DOID:5485,synovial sarcoma,,,,joint-fluid-tissue-cancer,nfd-ndb-sbs-vsn,comp-disease
+DOID:10081,syphilitic encephalitis,,,,sex-bacteria-brain-inflammation,kxh-fsw-skb-vft,morph-disease
+DOID:13375,temporal arteritis,,,,temple_head-artery-inflammation,stl-shx-vft,morph-disease
+DOID:2998,testicular cancer,,,,testicle-cancer,ssc-vsn,comp-disease
+DOID:2519,testicular disease,,,,testicle-disease,ssc-mhs,comp-disease
+DOID:7675,testicular fibroma,,,,testicle-fiber-tumor,ssc-sll-vhs,comp-disease
+DOID:12286,testicular leukemia,,,,testicle-blood-cancer,ssc-sbz-vsn,comp-disease
+DOID:12253,testicular lymphoma,,,,testicle-lymph-cancer,ssc-stk-vsn,comp-disease
+DOID:4061,testis rhabdomyosarcoma,,,,testicle-muscle-cancer,ssc-sdl-vsn,comp-disease
+DOID:4062,testis sarcoma,,,,testicle-tissue-cancer,ssc-sbs-vsn,comp-disease
+DOID:5093,thoracic cancer,,,,chest-cancer,shm-vsn,comp-disease
+DOID:0060118,thoracic disease,,,,chest-disease,shm-mhs,comp-disease
+DOID:3284,thymic carcinoma,,,,chest-gland-surface-cancer,shm-skk-zcx-vsn,comp-disease
+DOID:7350,thymic dysplasia,,,,chest-gland-fault-grow,shm-skk-krv-wxs,comp-disease
+DOID:4923,thymus adenocarcinoma,,,,chest-gland-cancer,shm-skk-vsn,comp-disease
+DOID:3277,thymus cancer,,,,chest-gland-cancer-disease,shm-skk-vsn-mhs,comp-disease
+DOID:1975,thymus lipoma,,,,chest-gland-fat-tumor,shm-skk-ndd-vhs,comp-disease
+DOID:10146,thymus lymphoma,,,,chest-gland-lymph-cancer,shm-skk-stk-vsn,comp-disease
+DOID:2891,thyroid adenoma,,,,neck-gland-tumor,svs-skk-vhs,comp-disease
+DOID:4514,thyroid angiosarcoma,,,,neck-gland-vessel-cancer,svs-skk-sbf-vsn,comp-disease
+DOID:1781,thyroid cancer,,,,neck-gland-cancer-disease,svs-skk-vsn-mhs,comp-disease
+DOID:12837,thyroid crisis,,,,neck-gland-crisis,svs-skk-znt,comp-disease
+DOID:10011,thyroid lymphoma,,,,neck-gland-lymph-cancer,svs-skk-stk-vsn,comp-disease
+DOID:8433,thyroid malformation,,,,neck-gland-shape-defect,svs-skk-vvv-vst,comp-disease
+DOID:1187,tibial neuropathy,,,,shin-nerve-disease,svl-skc-mhs,morph-disease
+DOID:8649,tongue cancer,,,,tongue-cancer,skz-vsn,comp-disease
+DOID:0080641,tongue carcinoma,,,,tongue-surface-cancer,skz-zcx-vsn,comp-disease
+DOID:10944,tongue disease,,,,tongue-disease,skz-mhs,comp-disease
+DOID:0050591,tooth agenesis,,,,tooth-birth-absent,shv-wmm-nww,comp-disease
+DOID:1091,tooth disease,,,,tooth-disease,shv-mhs,comp-disease
+DOID:2498,tooth erosion,,,,tooth-erosion,shv-lxh,comp-disease
+DOID:3602,toxic encephalopathy,,,,toxic-brain-disease,dcm-skb-mhs,morph-disease
+DOID:14081,toxic labyrinthitis,,,,toxic-inner-ear-inflammation,dcm-zlm-sbb-vft,morph-disease
+DOID:9694,toxic myocarditis,,,,toxic-heart-muscle-inflammation,dcm-mkb-sdl-vft,morph-disease
+DOID:551,toxic pneumonitis,,,,toxic-lung-inflammation,dcm-ssk-vft,morph-disease
+DOID:4876,trachea carcinoma,,,,wind-pipe-surface-cancer,wdr-drh-zcx-vsn,comp-disease
+DOID:12002,trachea sarcoma,,,,wind-pipe-tissue-cancer,wdr-drh-sbs-vsn,comp-disease
+DOID:14224,tracheal calcification,,,,wind-pipe-lime-hard,wdr-drh-fnf-nnn,comp-disease
+DOID:11920,tracheal cancer,,,,wind-pipe-cancer,wdr-drh-vsn,comp-disease
+DOID:3225,tracheal disease,,,,wind-pipe-disease,wdr-drh-mhs,comp-disease
+DOID:12001,tracheal lymphoma,,,,wind-pipe-lymph-cancer,wdr-drh-stk-vsn,comp-disease
+DOID:3227,tracheal stenosis,,,,wind-pipe-narrow,wdr-drh-nxx,comp-disease
+DOID:2092,transient arthritis,,,,brief-joint-inflammation,nbr-nfd-vft,morph-disease
+DOID:12084,transient arthropathy,,,,brief-joint-disease,nbr-nfd-mhs,morph-disease
+DOID:13060,traumatic glaucoma,,,,trauma-eye-press,vvd-sbr-vbx,comp-disease
+DOID:11101,trench fever,,,,trench-fever,thk-vsx,comp-disease
+DOID:0080995,tuberculous encephalopathy,,,,lung-bacteria-brain-disease,ssk-fsw-skb-mhs,morph-disease
+DOID:2148,tuberculous oophoritis,,,,lung-bacteria-ovary-inflammation,ssk-fsw-xzk-vft,morph-disease
+DOID:9483,ulcerative blepharitis,,,,sore-eye-lid-inflammation,nhl-sbr-bdl-vft,morph-disease
+DOID:8577,ulcerative colitis,,,,sore-intestine-inflammation,nhl-svd-vft,morph-disease
+DOID:9673,ulcerative stomatitis,,,,sore-mouth-inflammation,nhl-sbm-vft,morph-disease
+DOID:4651,unilateral retinoblastoma,,,,single-side-retina-cancer,dzf-zcf-stz-vsn,comp-disease
+DOID:4938,ureter adenocarcinoma,,,,urine-tube-gland-cancer,slv-dls-skk-vsn,comp-disease
+DOID:11819,ureter cancer,,,,urine-tube-cancer,slv-dls-vsn,comp-disease
+DOID:4939,ureter carcinoma,,,,urine-tube-surface-cancer,slv-dls-zcx-vsn,comp-disease
+DOID:1426,ureteral disease,,,,urine-tube-disease,slv-dls-mhs,comp-disease
+DOID:14489,ureteral lymphoma,,,,urine-tube-lymph-cancer,slv-dls-stk-vsn,comp-disease
+DOID:5199,ureteral obstruction,,,,urine-tube-block,slv-dls-dwl,comp-disease
+DOID:4910,urethra adenocarcinoma,,,,bladder-tube-gland-cancer,sfb-dls-skk-vsn,comp-disease
+DOID:734,urethra cancer,,,,bladder-tube-cancer,sfb-dls-vsn,comp-disease
+DOID:9589,urethral calculus,,,,bladder-tube-calculus,sfb-dls-xrz,comp-disease
+DOID:732,urethral disease,,,,bladder-tube-disease,sfb-dls-mhs,comp-disease
+DOID:1829,urethral stricture,,,,bladder-tube-narrow,sfb-dls-nxx,comp-disease
+DOID:12309,urticaria pigmentosa,,,,allergy-hive-color,vtb-zxt-nmt,comp-disease
+DOID:363,uterine cancer,,,,womb-cancer,ssr-vsn,comp-disease
+DOID:345,uterine disease,,,,womb-disease,ssr-mhs,comp-disease
+DOID:13223,uterine fibroid,,,,womb-fiber-tumor,ssr-sll-vhs,comp-disease
+DOID:5289,uterus leiomyosarcoma,,,,womb-smooth-muscle-cancer,ssr-nhb-sdl-vsn,comp-disease
+DOID:5283,vagina leiomyosarcoma,,,,vagina-smooth-muscle-cancer,szh-nhb-sdl-vsn,comp-disease
+DOID:1901,vagina sarcoma,,,,vagina-tissue-cancer,szh-sbs-vsn,comp-disease
+DOID:5402,vaginal adenoma,,,,vagina-gland-tumor,szh-skk-vhs,comp-disease
+DOID:4117,vaginal adenosarcoma,,,,vagina-gland-tissue-cancer,szh-skk-sbs-vsn,morph-disease
+DOID:119,vaginal cancer,,,,vagina-cancer,szh-vsn,comp-disease
+DOID:0050918,vaginal carcinoma,,,,vagina-surface-cancer,szh-zcx-vsn,comp-disease
+DOID:3767,vaginal discharge,,,,vagina-fluid-leak,szh-ndb-xrm,comp-disease
+DOID:121,vaginal disease,,,,vagina-disease,szh-mhs,comp-disease
+DOID:175,vascular cancer,,,,vessel-cancer-disease,sbf-vsn-mhs,comp-disease
+DOID:8725,vascular dementia,,,,vessel-memory-decline,sbf-hcz-lxt,comp-disease
+DOID:178,vascular disease,,,,vessel-disease,sbf-mhs,comp-disease
+DOID:320,vascular myelopathy,,,,vessel-marrow-disease,sbf-svh-mhs,morph-disease
+DOID:0070334,vegetable allergy,,,,vegetable-allergy,cvf-vtb,comp-disease
+DOID:866,vein disease,,,,vein-disease,shz-mhs,comp-disease
+DOID:467,venous hemangioma,,,,vein-blood-vessel-tumor,shz-sbz-sbf-vhs,comp-disease
+DOID:10128,venous insufficiency,,,,vein-lack,shz-mhm,comp-disease
+DOID:3426,vestibular disease,,,,balance-ear-disease,mmb-sbb-mhs,comp-disease
+DOID:14070,vestibular nystagmus,,,,balance-ear-shake-eye,mmb-sbb-sxn-sbr,comp-disease
+DOID:646,viral encephalitis,,,,virus-brain-inflammation,fkr-skb-vft,morph-disease
+DOID:6297,viral esophagitis,,,,virus-food-tube-inflammation,fkr-lcz-dls-vft,morph-disease
+DOID:2327,viral gastritis,,,,virus-stomach-inflammation,fkr-skw-vft,morph-disease
+DOID:1884,viral hepatitis,,,,virus-liver-inflammation,fkr-sks-vft,morph-disease
+DOID:12357,viral labyrinthitis,,,,virus-inner-ear-inflammation,fkr-zlm-sbb-vft,morph-disease
+DOID:3436,viral laryngitis,,,,virus-larynx-inflammation,fkr-svk-vft,morph-disease
+DOID:10310,viral meningitis,,,,virus-brain-membrane-inflammation,fkr-skb-tbx-vft,morph-disease
+DOID:2098,vulva adenocarcinoma,,,,vulva-gland-cancer,ssl-skk-vsn,comp-disease
+DOID:1245,vulva cancer,,,,vulva-cancer,ssl-vsn,comp-disease
+DOID:1294,vulva carcinoma,,,,vulva-surface-cancer,ssl-zcx-vsn,comp-disease
+DOID:2066,vulvar angiokeratoma,,,,vulva-vessel-cornea-tumor,ssl-sbf-sbl-vhs,morph-disease
+DOID:2059,vulvar disease,,,,vulva-disease,ssl-mhs,comp-disease
+DOID:14292,vulvar dystrophy,,,,vulva-waste-disease,ssl-mks-mhs,comp-disease
+DOID:5286,vulvar leiomyosarcoma,,,,vulva-smooth-muscle-cancer,ssl-nhb-sdl-vsn,comp-disease
+DOID:5711,vulvar liposarcoma,,,,vulva-fat-cancer,ssl-ndd-vsn,comp-disease
+DOID:2093,vulvar melanoma,,,,vulva-dark-cancer,ssl-nvr-vsn,comp-disease
+DOID:2096,vulvar sarcoma,,,,vulva-tissue-cancer,ssl-sbs-vsn,comp-disease
+DOID:3660,wheat allergy,,,,wheat-allergy,xck-vtb,comp-disease
+DOID:0060001,withdrawal disorder,,,,drug-stop-disease,drd-zmv-mhs,comp-disease
+DOID:7693,abdominal aortic aneurysm,,,,belly-main-artery-bulge,skd-nfb-shx-whh,comp-disease
+DOID:13912,acquired color blindness,,,,gain-color-blind,ldr-nmt-nvv,comp-disease
+DOID:635,acquired immunodeficiency syndrome,,,,gain-immune-lack-disease,ldr-lcd-mhm-mhs,comp-disease
+DOID:0060158,acquired metabolic disease,,,,gain-metabolism-disease,ldr-lxf-mhs,comp-disease
+DOID:11491,acquired night blindness,,,,gain-night-blind,ldr-wmh-nvv,comp-disease
+DOID:1584,acute chest syndrome,,,,acute-chest-disease,nlt-shm-mhs,comp-disease
+DOID:14066,acute diffuse nephritis,,,,acute-spread-kidney-inflammation,nlt-kzt-svb-vft,morph-disease
+DOID:0080947,acute flaccid myelitis,,,,acute-slack-marrow-inflammation,nlt-dzx-svh-vft,morph-disease
+DOID:3021,acute kidney failure,,,,acute-kidney-fail,nlt-svb-wfw,comp-disease
+DOID:9119,acute myeloid leukemia,,,,acute-marrow-blood-cancer,nlt-svh-sbz-vsn,comp-disease
+DOID:11230,acute orbital inflammation,,,,acute-eye-socket-inflammation,nlt-sbr-szm-vft,comp-disease
+DOID:6088,acute stress disorder,,,,acute-stress-disease,nlt-tvd-mhs,comp-disease
+DOID:0070864,acute transient encephalopathy,,,,acute-brief-brain-disease,nlt-nbr-skb-mhs,morph-disease
+DOID:11235,adhesive otitis media,,,,adhesive-ear-inflammation-middle,nlk-sbb-vft-zrw,morph-disease
+DOID:3953,adrenal gland cancer,,,,kidney-gland-cancer,svb-skk-vsn,comp-disease
+DOID:9553,adrenal gland disease,,,,kidney-gland-disease,svb-skk-mhs,comp-disease
+DOID:1786,adrenal rest tumor,,,,kidney-gland-rest_remain-tumor,svb-skk-lbz-vhs,comp-disease
+DOID:5056,adult cerebellar neoplasm,,,,adult-back-brain-tumor,fwt-zct-skb-vhs,comp-disease
+DOID:2673,adult cystic nephroma,,,,adult-sac-kidney-tumor,fwt-wht-svb-vhs,morph-disease
+DOID:7079,adult cystic teratoma,,,,adult-sac-blend-tumor,fwt-wht-znr-vhs,comp-disease
+DOID:1574,alcohol use disorder,,,,alcohol-use-disease,cvn-kfl-mhs,comp-disease
+DOID:0070658,alcohol-associated liver disease,,,,alcohol-liver-disease,cvn-sks-mhs,comp-disease
+DOID:0050668,alcohol-related birth defects,,,,alcohol-birth-defect,cvn-wmm-vst,comp-disease
+DOID:0050667,alcohol-related neurodevelopmental disorder,,,,alcohol-nerve-grow-disease,cvn-skc-wxs-mhs,comp-disease
+DOID:3042,allergic contact dermatitis,,,,allergy-touch-skin-inflammation,vtb-zmz-mhr-vft,morph-disease
+DOID:11450,allergic cutaneous vasculitis,,,,allergy-skin-vessel-inflammation,vtb-mhr-sbf-vft,morph-disease
+DOID:0050688,anal canal cancer,,,,gut-exit-canal-cancer,skh-bxz-bnw-vsn,comp-disease
+DOID:4550,anal gland neoplasm,,,,gut-exit-gland-tumor,skh-bxz-skk-vhs,comp-disease
+DOID:10846,angiodysplasia of intestine,,,,intestine-vessel-fault-grow,svd-sbf-krv-wxs,morph-disease
+DOID:12307,anterior corneal pigmentation,,,,front-cornea-color,zrt-sbl-nmt,comp-disease
+DOID:8272,anterior urethra cancer,,,,front-bladder-tube-cancer,zrt-sfb-dls-vsn,comp-disease
+DOID:4551,anus benign neoplasm,,,,gut-exit-mild-tumor,skh-bxz-dhb-vhs,comp-disease
+DOID:8352,aortic malignant tumor,,,,main-artery-severe-tumor,nfb-shx-dzd-vhs,comp-disease
+DOID:62,aortic valve disease,,,,main-artery-valve-disease,nfb-shx-szs-mhs,comp-disease
+DOID:57,aortic valve insufficiency,,,,main-artery-valve-lack,nfb-shx-szs-mhm,comp-disease
+DOID:1712,aortic valve stenosis,,,,main-artery-valve-narrow,nfb-shx-szs-nxx,comp-disease
+DOID:6227,articular cartilage disease,,,,joint-cartilage-disease,nfd-sfs-mhs,comp-disease
+DOID:2301,atrophy of prostate,,,,male-gland-shrink-waste,mhz-skk-flt-mks,comp-disease
+DOID:11994,atrophy of testis,,,,testicle-shrink-waste,ssc-flt-mks,comp-disease
+DOID:833,auditory system cancer,,,,hear-cancer,lvf-vsn,comp-disease
+DOID:2742,auditory system disease,,,,hear-disease,lvf-mhs,comp-disease
+DOID:0060054,autonomic peripheral neuropathy,,,,self-nerve-outer-disease,mms-skc-zlk-mhs,morph-disease
+DOID:104,bacterial infectious disease,,,,bacteria-infect-disease,fsw-std-mhs,comp-disease
+DOID:0111365,benign familial hematuria,,,,mild-family-blood-urine,dhb-zsz-sbz-slv,comp-disease
+DOID:10156,benign ileal neoplasm,,,,mild-lower-gut-tumor,dhb-zld-skh-vhs,comp-disease
+DOID:9504,benign mammary dysplasia,,,,mild-breast-fault-grow,dhb-sfk-krv-wxs,comp-disease
+DOID:60006,benign vascular tumor,,,,mild-vessel-tumor,dhb-sbf-vhs,comp-disease
+DOID:6741,bilateral breast cancer,,,,pair-breast-cancer,zsx-sfk-vsn,comp-disease
+DOID:0080200,bilateral renal aplasia,,,,pair-kidney-grow-absent,zsx-svb-wxs-nww,comp-disease
+DOID:4606,bile duct cancer,,,,liver-fluid-duct-cancer,sks-ndb-sfx-vsn,comp-disease
+DOID:4138,bile duct disease,,,,liver-fluid-duct-disease,sks-ndb-sfx-mhs,comp-disease
+DOID:4607,biliary tract cancer,,,,liver-fluid-cancer,sks-ndb-vsn,comp-disease
+DOID:9741,biliary tract disease,,,,liver-fluid-disease,sks-ndb-mhs,comp-disease
+DOID:0050623,bladder benign neoplasm,,,,bladder-mild-tumor,sfb-dhb-vhs,comp-disease
+DOID:11820,bladder dome cancer,,,,bladder-dome-cancer,sfb-whc-vsn,comp-disease
+DOID:11809,bladder neck cancer,,,,bladder-neck-cancer,sfb-svs-vsn,comp-disease
+DOID:13948,bladder neck obstruction,,,,bladder-neck-block,sfb-svs-dwl,comp-disease
+DOID:10606,blind loop syndrome,,,,blind-loop-disease,nvv-bvk-mhs,comp-disease
+DOID:2218,blood platelet disease,,,,blood-seal-disease,sbz-bhk-mhs,comp-disease
+DOID:620,blood protein disease,,,,blood-protein-disease,sbz-fnw-mhs,comp-disease
+DOID:11661,blue color blindness,,,,blue-color-blind,nvz-nmt-nvv,comp-disease
+DOID:9736,blue drum syndrome,,,,blue-drum-disease,nvz-bxv-mhs,comp-disease
+DOID:14121,blue toe syndrome,,,,blue-toe-disease,nvz-skr-mhs,comp-disease
+DOID:0060094,bone benign neoplasm,,,,bone-mild-tumor,sdv-dhb-vhs,comp-disease
+DOID:3342,bone inflammation disease,,,,bone-inflammation-disease,sdv-vft-mhs,comp-disease
+DOID:4960,bone marrow cancer,,,,bone-marrow-cancer,sdv-svh-vsn,comp-disease
+DOID:4961,bone marrow disease,,,,bone-marrow-disease,sdv-svh-mhs,comp-disease
+DOID:0080010,bone structure disease,,,,bone-structure-disease,sdv-dlt-mhs,comp-disease
+DOID:4203,brain stem cancer,,,,brain-stem-cancer,skb-tck-vsn,comp-disease
+DOID:4202,brain stem glioma,,,,brain-stem-nerve-tumor,skb-tck-skc-vhs,comp-disease
+DOID:0050899,brain stem medulloblastoma,,,,brain-stem-back-cancer,skb-tck-zct-vsn,comp-disease
+DOID:7540,breast apocrine adenoma,,,,breast-sweat-gland-tumor,sfk-shf-skk-vhs,comp-disease
+DOID:0060082,breast benign neoplasm,,,,breast-mild-tumor,sfk-dhb-vhs,comp-disease
+DOID:1626,breast duct papilloma,,,,breast-duct-bump-tumor,sfk-sfx-vbb-vhs,comp-disease
+DOID:5592,breast papillary carcinoma,,,,breast-bump-surface-cancer,sfk-vbb-zcx-vsn,comp-disease
+DOID:3906,bronchial benign neoplasm,,,,lung-branch-mild-tumor,ssk-zsr-dhb-vhs,comp-disease
+DOID:0060525,brown shrimp allergy,,,,brown-shrimp-allergy,nvc-vnc-vtb,comp-disease
+DOID:4331,burning mouth syndrome,,,,burn-mouth-disease,vdc-sbm-mhs,comp-disease
+DOID:10575,calcium metabolism disease,,,,calcium-metabolism-disease,sck-lxf-mhs,comp-disease
+DOID:14400,capillary leak syndrome,,,,fine-vessel-leak-disease,nks-sbf-xrm-mhs,comp-disease
+DOID:1517,cecal benign neoplasm,,,,start-intestine-mild-tumor,mbf-svd-dhb-vhs,comp-disease
+DOID:8224,central breast papilloma,,,,center-breast-bump-tumor,zwm-sfk-vbb-vhs,comp-disease
+DOID:9910,central corneal ulcer,,,,center-cornea-open-sore,zwm-sbl-nms-nhl,comp-disease
+DOID:0081055,central diabetes insipidus,,,,center-sugar-disease-water,zwm-cvm-mhs-szc,comp-disease
+DOID:9220,central sleep apnea,,,,center-sleep-breath-stop,zwm-vbn-kzd-zmv,comp-disease
+DOID:3527,cerebral arterial disease,,,,brain-artery-disease,skb-shx-mhs,comp-disease
+DOID:10127,cerebral artery occlusion,,,,brain-artery-block,skb-shx-dwl,comp-disease
+DOID:0060110,cervical benign neoplasm,,,,neck-mild-tumor,svs-dhb-vhs,comp-disease
+DOID:8702,cheek mucosa cancer,,,,cheek-wet-membrane-cancer,sff-nhh-tbx-vsn,comp-disease
+DOID:10200,chest wall lipoma,,,,chest-wall-fat-tumor,shm-drf-ndd-vhs,comp-disease
+DOID:6758,chest wall lymphoma,,,,chest-wall-lymph-cancer,shm-drf-stk-vsn,comp-disease
+DOID:0060492,chicken egg allergy,,,,chicken-egg-allergy,fbv-fkl-vtb,comp-disease
+DOID:7607,chief cell adenoma,,,,chief-cell_biology-gland-tumor,nhf-shl-skk-vhs,comp-disease
+DOID:5059,childhood cerebellar neoplasm,,,,child-back-brain-tumor,fzc-zct-skb-vhs,comp-disease
+DOID:3675,childhood kidney cancer,,,,child-kidney-cancer,fzc-svb-vsn,comp-disease
+DOID:8544,chronic fatigue syndrome,,,,chronic-tire_weary-disease,dmn-vbw-mhs,comp-disease
+DOID:3265,chronic granulomatous disease,,,,chronic-knot-inflammation-disease,dmn-zsk-vft-mhs,comp-disease
+DOID:784,chronic kidney disease,,,,chronic-kidney-disease,dmn-svb-mhs,comp-disease
+DOID:8552,chronic myeloid leukemia,,,,chronic-marrow-blood-cancer,dmn-svh-sbz-vsn,comp-disease
+DOID:1397,chronic orbital inflammation,,,,chronic-eye-socket-inflammation,dmn-sbr-szm-vft,comp-disease
+DOID:0080749,chronic spontaneous urticaria,,,,chronic-sudden-allergy-hive,dmn-nvm-vtb-zxt,comp-disease
+DOID:0081291,chronic traumatic encephalopathy,,,,chronic-trauma-brain-disease,dmn-vvd-skb-mhs,morph-disease
+DOID:0050853,chronic venous insufficiency,,,,chronic-vein-lack,dmn-shz-mhm,comp-disease
+DOID:4468,clear cell adenocarcinoma,,,,clear-cell_biology-gland-cancer,nmh-shl-skk-vsn,comp-disease
+DOID:5390,clear cell adenoma,,,,clear-cell_biology-gland-tumor,nmh-shl-skk-vhs,comp-disease
+DOID:5867,clear cell chondrosarcoma,,,,clear-cell_biology-cartilage-cancer,nmh-shl-sfs-vsn,comp-disease
+DOID:4233,clear cell sarcoma,,,,clear-cell_biology-tissue-cancer,nmh-shl-sbs-vsn,comp-disease
+DOID:235,colonic benign neoplasm,,,,intestine-mild-tumor,svd-dhb-vhs,comp-disease
+DOID:12177,common variable immunodeficiency,,,,vary-immune-lack,wlm-lcd-mhm,morph-disease
+DOID:0080298,complete generalized lipodystrophy,,,,whole-fat-waste-disease,mkn-ndd-mks-mhs,morph-disease
+DOID:0050546,congenital adrenal insufficiency,,,,birth-kidney-gland-lack,wmm-svb-skk-mhm,comp-disease
+DOID:990,congenital heart block,,,,birth-heart-block,wmm-mkb-dwl,comp-disease
+DOID:1682,congenital heart disease,,,,birth-heart-disease,wmm-mkb-mhs,comp-disease
+DOID:0050557,congenital muscular dystrophy,,,,birth-muscle-waste-disease,wmm-sdl-mks-mhs,comp-disease
+DOID:422,congenital structural myopathy,,,,birth-structure-muscle-disease,wmm-dlt-sdl-mhs,morph-disease
+DOID:10989,conjunctival vascular disease,,,,eye-membrane-vessel-disease,sbr-tbx-sbf-mhs,comp-disease
+DOID:201,connective tissue cancer,,,,connect-tissue-cancer,lkm-sbs-vsn,comp-disease
+DOID:65,connective tissue disease,,,,connect-tissue-disease,lkm-sbs-mhs,comp-disease
+DOID:5112,copper deficiency myelopathy,,,,copper-lack-marrow-disease,fmv-mhm-svh-mhs,morph-disease
+DOID:11843,coronary artery anomaly,,,,heart-artery-anomaly,mkb-shx-vhv,comp-disease
+DOID:3393,coronary artery disease,,,,heart-artery-disease,mkb-shx-mhs,comp-disease
+DOID:0060521,cow milk allergy,,,,cow-milk-allergy,ffh-cvh-vtb,comp-disease
+DOID:5656,cranial nerve disease,,,,skull-nerve-disease,ssv-skc-mhs,comp-disease
+DOID:3817,cranial nerve palsy,,,,skull-nerve-tremor-weak,ssv-skc-hbf-ntl,comp-disease
+DOID:0080103,cylindrical spirals myopathy,,,,cylinder-spiral-muscle-disease,wsh-nwm-sdl-mhs,morph-disease
+DOID:2975,cystic kidney disease,,,,sac-kidney-disease,wht-svb-mhs,comp-disease
+DOID:0111682,cystic renal dysplasia,,,,sac-kidney-fault-grow,wht-svb-krv-wxs,comp-disease
+DOID:0060129,delta chain disease,,,,delta-chain-disease,zwz-zhz-mhs,comp-disease
+DOID:5608,dental pulp calcification,,,,tooth-core-lime-hard,shv-zvk-fnf-nnn,comp-disease
+DOID:5330,dental pulp disease,,,,tooth-core-disease,shv-zvk-mhs,comp-disease
+DOID:11623,dental pulp necrosis,,,,tooth-core-tissue-death,shv-zvk-sbs-zmx,comp-disease
+DOID:9923,developmental coordination disorder,,,,grow-balance-disease,wxs-mmb-mhs,comp-disease
+DOID:0080763,diffuse gastric cancer,,,,spread-stomach-cancer,kzt-skw-vsn,comp-disease
+DOID:5641,diffuse pulmonary fibrosis,,,,spread-lung-fiber-scar,kzt-ssk-sll-vfz,comp-disease
+DOID:0014667,disease of metabolism,,,,metabolism-disease,lxf-mhs,comp-disease
+DOID:10140,dry eye syndrome,,,,dry-eye-disease,nzt-sbr-mhs,comp-disease
+DOID:1737,duodenal benign neoplasm,,,,upper-gut-mild-tumor,zrn-skh-dhb-vhs,comp-disease
+DOID:170,endocrine gland cancer,,,,hormone-gland-cancer,svm-skk-vsn,comp-disease
+DOID:1428,endocrine pancreas disease,,,,hormone-gland-digest-disease,svm-skk-trw-mhs,comp-disease
+DOID:28,endocrine system disease,,,,hormone-gland-disease,svm-skk-mhs,comp-disease
+DOID:2433,epidermal appendage tumor,,,,outer-skin-limb-tumor,zlk-mhr-sbk-vhs,morph-disease
+DOID:13316,exocrine pancreatic insufficiency,,,,duct-gland-digest-lack,sfx-skk-trw-mhm,comp-disease
+DOID:2173,eyelid benign neoplasm,,,,eye-lid-mild-tumor,sbr-bdl-dhb-vhs,comp-disease
+DOID:1756,facial nerve disease,,,,face-nerve-disease,sdf-skc-mhs,comp-disease
+DOID:1760,facial nerve neoplasm,,,,face-nerve-tumor,sdf-skc-vhs,comp-disease
+DOID:3706,fallopian tube adenocarcinoma,,,,egg-tube-gland-cancer,fkl-dls-skk-vsn,comp-disease
+DOID:1964,fallopian tube cancer,,,,egg-tube-cancer,fkl-dls-vsn,comp-disease
+DOID:1963,fallopian tube carcinoma,,,,egg-tube-surface-cancer,fkl-dls-zcx-vsn,comp-disease
+DOID:1962,fallopian tube disease,,,,egg-tube-disease,fkl-dls-mhs,comp-disease
+DOID:5564,fallopian tube teratoma,,,,egg-tube-blend-tumor,fkl-dls-znr-vhs,comp-disease
+DOID:0111366,familial hepatic adenoma,,,,family-liver-gland-tumor,zsz-sks-skk-vhs,comp-disease
+DOID:0050671,female breast cancer,,,,female-breast-cancer,mhx-sfk-vsn,comp-disease
+DOID:7843,female breast carcinoma,,,,female-breast-surface-cancer,mhx-sfk-zcx-vsn,comp-disease
+DOID:724,female stress incontinence,,,,female-stress-control-lose,mhx-tvd-vzm-cnf,comp-disease
+DOID:738,female urethral cancer,,,,female-bladder-tube-cancer,mhx-sfb-dls-vsn,comp-disease
+DOID:3354,fibrosarcoma of bone,,,,bone-fiber-tissue-cancer,sdv-sll-sbs-vsn,morph-disease
+DOID:10353,fibrosclerosis of breast,,,,breast-fiber-hard-scar,sfk-sll-nnn-vfz,morph-disease
+DOID:2120,focal dermal hypoplasia,,,,spot-skin-small-grow,zcs-mhr-nnz-wxs,comp-disease
+DOID:1360,frontal sinus cancer,,,,front-skull-cavity-cancer,zrt-ssv-xrw-vsn,comp-disease
+DOID:3877,functional colonic disease,,,,function-intestine-disease,lnk-svd-mhs,morph-disease
+DOID:1159,functional gastric disease,,,,function-stomach-disease,lnk-skw-mhs,morph-disease
+DOID:1564,fungal infectious disease,,,,fungus-infect-disease,xvz-std-mhs,comp-disease
+DOID:0080640,gallbladder benign neoplasm,,,,liver-sac-mild-tumor,sks-wht-dhb-vhs,comp-disease
+DOID:6705,gastric body carcinoma,,,,stomach-body-surface-cancer,skw-sdh-zcx-vsn,comp-disease
+DOID:6217,gastric diffuse adenocarcinoma,,,,stomach-spread-gland-cancer,skw-kzt-skk-vsn,comp-disease
+DOID:5593,gastric papillary adenocarcinoma,,,,stomach-bump-gland-cancer,skw-vbb-skk-vsn,comp-disease
+DOID:3119,gastrointestinal system cancer,,,,stomach-gut-cancer,skw-skh-vsn,comp-disease
+DOID:77,gastrointestinal system disease,,,,stomach-gut-disease,skw-skh-mhs,comp-disease
+DOID:14320,generalized anxiety disorder,,,,whole-worry-fear-disease,mkn-hvn-ccv-mhs,comp-disease
+DOID:0081031,generalized lymphatic anomaly,,,,whole-lymph-anomaly,mkn-stk-vhv,comp-disease
+DOID:2994,germ cell cancer,,,,germ-cell_biology-cancer,hzk-shl-vsn,comp-disease
+DOID:0081057,gestational diabetes insipidus,,,,pregnant-sugar-disease-water,ncd-cvm-mhs-szc,comp-disease
+DOID:3074,giant cell glioblastoma,,,,giant-cell_biology-brain-cancer,nzc-shl-skb-vsn,comp-disease
+DOID:0050728,glycogen metabolism disorder,,,,sugar-metabolism-disease,cvm-lxf-mhs,comp-disease
+DOID:2747,glycogen storage disease,,,,sugar-store-disease,cvm-drn-mhs,comp-disease
+DOID:0060522,goat milk allergy,,,,goat-milk-allergy,ffw-cvh-vtb,comp-disease
+DOID:0111044,gray platelet syndrome,,,,gray-blood-seal-disease,dts-sbz-bhk-mhs,comp-disease
+DOID:5822,gray zone lymphoma,,,,gray-zone-lymph-cancer,dts-xmm-stk-vsn,comp-disease
+DOID:9149,hard palate cancer,,,,hard-palate-cancer,nnn-svz-vsn,comp-disease
+DOID:4079,heart valve disease,,,,heart-valve-disease,mkb-szs-mhs,comp-disease
+DOID:0060125,heavy chain disease,,,,heavy-chain-disease,nfm-zhz-mhs,comp-disease
+DOID:271,hemangioma of liver,,,,liver-blood-vessel-tumor,sks-sbz-sbf-vhs,comp-disease
+DOID:490,hemangioma of lung,,,,lung-blood-vessel-tumor,ssk-sbz-sbf-vhs,comp-disease
+DOID:14459,hemangioma of orbit,,,,orbit-blood-vessel-tumor,xnx-sbz-sbf-vhs,comp-disease
+DOID:256,hemangioma of spleen,,,,spleen-blood-vessel-tumor,szd-sbz-sbf-vhs,comp-disease
+DOID:74,hematopoietic system disease,,,,blood-marrow-disease,sbz-svh-mhs,comp-disease
+DOID:272,hepatic vascular disease,,,,liver-vessel-disease,sks-sbf-mhs,comp-disease
+DOID:8498,hereditary night blindness,,,,inherit-night-blind,cdz-wmh-nvv,comp-disease
+DOID:6901,hereditary ovarian carcinoma,,,,inherit-ovary-surface-cancer,cdz-xzk-zcx-vsn,comp-disease
+DOID:8500,hereditary retinal dystrophy,,,,inherit-retina-waste-disease,cdz-stz-mks-mhs,comp-disease
+DOID:13214,hole retinal cyst,,,,hole-retina-fluid-sac,xch-stz-ndb-wht,comp-disease
+DOID:10122,hyperpigmentation of eyelid,,,,eye-lid-dark-color,sbr-bdl-nvr-nmt,comp-disease
+DOID:10688,hypertrophy of breast,,,,breast-excess-grow,sfk-mhn-wxs,comp-disease
+DOID:11668,hypopigmentation of eyelid,,,,eye-lid-pale-color,sbr-bdl-dsz-nmt,comp-disease
+DOID:11033,idiopathic corneal edema,,,,mystery-cornea-fluid-swell,hwc-sbl-ndb-lzf,comp-disease
+DOID:0050156,idiopathic pulmonary fibrosis,,,,mystery-lung-fiber-scar,hwc-ssk-sll-vfz,comp-disease
+DOID:0060083,immune system cancer,,,,immune-cancer,lcd-vsn,comp-disease
+DOID:2914,immune system disease,,,,immune-disease,lcd-mhs,comp-disease
+DOID:10937,impulse control disorder,,,,impulse-control-disease,lrn-vzm-mhs,comp-disease
+DOID:0050589,inflammatory bowel disease,,,,inflammation-intestine-disease,vft-svd-mhs,comp-disease
+DOID:6263,inflammatory breast carcinoma,,,,inflammation-breast-surface-cancer,vft-sfk-zcx-vsn,comp-disease
+DOID:655,inherited metabolic disorder,,,,inherit-metabolism-disease,cdz-lxf-mhs,comp-disease
+DOID:5102,inner ear cancer,,,,inner-ear-cancer,zlm-sbb-vsn,comp-disease
+DOID:2952,inner ear disease,,,,inner-ear-disease,zlm-sbb-mhs,comp-disease
+DOID:8805,intermediate coronary syndrome,,,,intermediate-heart-disease,lnc-mkb-mhs,comp-disease
+DOID:7202,intermediate malignant teratoma,,,,intermediate-severe-blend-tumor,lnc-dzd-znr-vhs,comp-disease
+DOID:4610,intestinal benign neoplasm,,,,intestine-mild-tumor-disease,svd-dhb-vhs-mhs,comp-disease
+DOID:100,intestinal infectious disease,,,,intestine-infect-disease,svd-std-mhs,comp-disease
+DOID:13089,intracranial arterial disease,,,,inner-skull-artery-disease,zlm-ssv-shx-mhs,comp-disease
+DOID:11758,iron deficiency anemia,,,,iron-lack-low-blood,slh-mhm-nhc-sbz,comp-disease
+DOID:2351,iron metabolism disease,,,,iron-metabolism-disease,slh-lxf-mhs,comp-disease
+DOID:0080008,ischemic bone disease,,,,blood-lack-bone-disease,sbz-mhm-sdv-mhs,comp-disease
+DOID:3116,kidney benign neoplasm,,,,kidney-mild-tumor,svb-dhb-vhs,comp-disease
+DOID:2981,kidney papillary necrosis,,,,kidney-bump-tissue-death,svb-vbb-sbs-zmx,comp-disease
+DOID:1400,lacrimal apparatus disease,,,,tear_eye-organ-disease,stw-sdr-mhs,comp-disease
+DOID:12756,lacrimal duct cancer,,,,tear_eye-duct-cancer,stw-sfx-vsn,comp-disease
+DOID:13929,lacrimal duct obstruction,,,,tear_eye-duct-block,stw-sfx-dwl,comp-disease
+DOID:298,lacrimal gland adenocarcinoma,,,,tear_eye-gland-cancer,stw-skk-vsn,comp-disease
+DOID:294,lacrimal gland cancer,,,,tear_eye-gland-cancer-disease,stw-skk-vsn-mhs,comp-disease
+DOID:293,lacrimal gland carcinoma,,,,tear_eye-gland-surface-cancer,stw-skk-zcx-vsn,comp-disease
+DOID:292,lacrimal system cancer,,,,tear_eye-cancer,stw-vsn,comp-disease
+DOID:4552,large cell carcinoma,,,,large-cell_biology-surface-cancer,nhx-shl-zcx-vsn,comp-disease
+DOID:0050913,large intestine adenocarcinoma,,,,large-intestine-gland-cancer,nhx-svd-skk-vsn,comp-disease
+DOID:0050914,large intestine adenoma,,,,large-intestine-gland-tumor,nhx-svd-skk-vhs,comp-disease
+DOID:5672,large intestine cancer,,,,large-intestine-cancer,nhx-svd-vsn,comp-disease
+DOID:6460,large intestine lipoma,,,,large-intestine-fat-tumor,nhx-svd-ndd-vhs,comp-disease
+DOID:2598,laryngeal benign neoplasm,,,,larynx-mild-tumor,svk-dhb-vhs,comp-disease
+DOID:13348,laryngeal cartilage cancer,,,,larynx-cartilage-cancer,svk-sfs-vsn,comp-disease
+DOID:0051064,left ventricular failure,,,,left-heart-chamber-fail,xnf-mkb-bmf-wfw,comp-disease
+DOID:3146,lipid metabolism disorder,,,,fat-metabolism-disease,ndd-lxf-mhs,comp-disease
+DOID:9455,lipid storage disease,,,,fat-store-disease,ndd-drn-mhs,comp-disease
+DOID:10655,lipoma of colon,,,,intestine-fat-tumor,svd-ndd-vhs,comp-disease
+DOID:3381,liposarcoma of bone,,,,bone-fat-cancer,sdv-ndd-vsn,comp-disease
+DOID:916,liver benign neoplasm,,,,liver-mild-tumor,sks-dhb-vhs,comp-disease
+DOID:5642,localized pulmonary fibrosis,,,,local-lung-fiber-scar,nxk-ssk-sll-vfz,comp-disease
+DOID:13544,low tension glaucoma,,,,low-tension-eye-press,nhc-vtx-sbr-vbx,comp-disease
+DOID:9125,lower gum cancer,,,,lower-gum_mouth-cancer,zld-ssn-vsn,comp-disease
+DOID:8883,lower lip cancer,,,,lower-lip-cancer,zld-shb-vsn,comp-disease
+DOID:3683,lung benign neoplasm,,,,lung-mild-tumor,ssk-dhb-vhs,comp-disease
+DOID:5588,lung papillary adenocarcinoma,,,,lung-bump-gland-cancer,ssk-vbb-skk-vsn,comp-disease
+DOID:0070804,lung-brain developmental disorder,,,,lung-brain-grow-disease,ssk-skb-wxs-mhs,comp-disease
+DOID:10619,lymph node cancer,,,,lymph-node-cancer-disease,stk-wsc-vsn-mhs,comp-disease
+DOID:0080618,lymph node carcinoma,,,,lymph-node-surface-cancer,stk-wsc-zcx-vsn,comp-disease
+DOID:9942,lymph node disease,,,,lymph-node-disease,stk-wsc-mhs,comp-disease
+DOID:0060073,lymphatic system cancer,,,,lymph-cancer,stk-vsn,comp-disease
+DOID:75,lymphatic system disease,,,,lymph-disease,stk-mhs,comp-disease
+DOID:3924,main bronchus cancer,,,,main-lung-branch-cancer,nfb-ssk-zsr-vsn,comp-disease
+DOID:1614,male breast cancer,,,,male-breast-cancer,mhz-sfk-vsn,comp-disease
+DOID:736,male urethral cancer,,,,male-bladder-tube-cancer,mhz-sfb-dls-vsn,comp-disease
+DOID:4364,malignant breast melanoma,,,,severe-breast-dark-cancer,dzd-sfk-nvr-vsn,comp-disease
+DOID:8400,malignant cornea melanoma,,,,severe-cornea-dark-cancer,dzd-sbl-nvr-vsn,comp-disease
+DOID:7571,malignant cystic nephroma,,,,severe-sac-kidney-tumor,dzd-wht-svb-vhs,morph-disease
+DOID:6948,malignant gastric teratoma,,,,severe-stomach-blend-tumor,dzd-skw-znr-vhs,comp-disease
+DOID:10516,malignant otitis externa,,,,severe-ear-inflammation-outer,dzd-sbb-vft-zlk,morph-disease
+DOID:2145,malignant ovarian cyst,,,,severe-ovary-fluid-sac,dzd-xzk-ndb-wht,comp-disease
+DOID:3664,mast cell neoplasm,,,,swell-guard-cell_biology-tumor,lzf-fxf-shl-vhs,comp-disease
+DOID:8118,mature gastric teratoma,,,,mature-stomach-blend-tumor,nxs-skw-znr-vhs,comp-disease
+DOID:3350,mesenchymal cell neoplasm,,,,connect-tissue-cell_biology-tumor,lkm-sbs-shl-vhs,comp-disease
+DOID:13252,mesenteric vascular occlusion,,,,gut-membrane-vessel-block,skh-tbx-sbf-dwl,comp-disease
+DOID:896,metal metabolism disorder,,,,metal-metabolism-disease,sxm-lxf-mhs,comp-disease
+DOID:4892,middle ear adenocarcinoma,,,,middle-ear-gland-cancer,zrw-sbb-skk-vsn,comp-disease
+DOID:5387,middle ear adenoma,,,,middle-ear-gland-tumor,zrw-sbb-skk-vhs,comp-disease
+DOID:5099,middle ear cancer,,,,middle-ear-cancer,zrw-sbb-vsn,comp-disease
+DOID:4893,middle ear carcinoma,,,,middle-ear-surface-cancer,zrw-sbb-zcx-vsn,comp-disease
+DOID:5100,middle ear disease,,,,middle-ear-disease,zrw-sbb-mhs,comp-disease
+DOID:0050032,mineral metabolism disease,,,,mineral-metabolism-disease,lxx-lxf-mhs,comp-disease
+DOID:700,mitochondrial metabolism disease,,,,cell_biology-energy-metabolism-disease,shl-wbd-lxf-mhs,comp-disease
+DOID:2477,motor peripheral neuropathy,,,,move-outer-nerve-disease,kfx-zlk-skc-mhs,morph-disease
+DOID:14671,multiple intestinal atresia,,,,many-intestine-close-passage,xbs-svd-nmx-hkw,comp-disease
+DOID:4752,multiple system atrophy,,,,many-shrink-waste,xbs-flt-mks,comp-disease
+DOID:461,muscle benign neoplasm,,,,muscle-mild-tumor,sdl-dhb-vhs,comp-disease
+DOID:66,muscle tissue disease,,,,muscle-tissue-disease,sdl-sbs-mhs,comp-disease
+DOID:0060100,musculoskeletal system cancer,,,,muscle-bone-cancer,sdl-sdv-vsn,comp-disease
+DOID:17,musculoskeletal system disease,,,,muscle-bone-disease,sdl-sdv-mhs,comp-disease
+DOID:10440,mycotic corneal ulcer,,,,fungus-cornea-open-sore,xvz-sbl-nms-nhl,comp-disease
+DOID:4930,nasal cavity adenocarcinoma,,,,nose-cavity-gland-cancer,shk-xrw-skk-vsn,comp-disease
+DOID:10811,nasal cavity cancer,,,,nose-cavity-cancer,shk-xrw-vsn,comp-disease
+DOID:4931,nasal cavity carcinoma,,,,nose-cavity-surface-cancer,shk-xrw-zcx-vsn,comp-disease
+DOID:2163,nasal cavity disease,,,,nose-cavity-disease,shk-xrw-mhs,comp-disease
+DOID:10813,nasal cavity lymphoma,,,,nose-cavity-lymph-cancer,shk-xrw-stk-vsn,comp-disease
+DOID:3646,necrosis of pituitary,,,,brain-gland-tissue-death,skb-skk-sbs-zmx,comp-disease
+DOID:11717,neonatal diabetes mellitus,,,,new-baby-sugar-disease,nnf-fxs-cvm-mhs,comp-disease
+DOID:11161,neonatal respiratory failure,,,,new-baby-breath-fail,nnf-fxs-kzd-wfw,comp-disease
+DOID:573,nerve compression syndrome,,,,nerve-press-disease,skc-vbx-mhs,comp-disease
+DOID:4698,nerve root neoplasm,,,,nerve-root-tumor,skc-xsc-vhs,comp-disease
+DOID:3093,nervous system cancer,,,,nerve-cancer-disease,skc-vsn-mhs,comp-disease
+DOID:863,nervous system disease,,,,nerve-disease,skc-mhs,comp-disease
+DOID:0080074,neural tube defect,,,,nerve-tube-defect,skc-dls-vst,comp-disease
+DOID:3003,nipple benign neoplasm,,,,nipple-mild-tumor,svf-dhb-vhs,comp-disease
+DOID:7953,nipple duct carcinoma,,,,nipple-duct-surface-cancer,svf-sfx-zcx-vsn,comp-disease
+DOID:13963,nuclear senile cataract,,,,nucleus-old-cloud-lens,ssh-dst-wtd-tbh,morph-disease
+DOID:5113,nutritional deficiency disease,,,,food-lack-disease,lcz-mhm-mhs,comp-disease
+DOID:1209,nutritional optic neuropathy,,,,food-eye-nerve-disease,lcz-sbr-skc-mhs,morph-disease
+DOID:2320,obstructive lung disease,,,,block-lung-disease,dwl-ssk-mhs,comp-disease
+DOID:0050848,obstructive sleep apnea,,,,block-sleep-breath-stop,dwl-vbn-kzd-zmv,comp-disease
+DOID:0111272,occipital horn syndrome,,,,back-skull-horn-disease,zct-ssv-sbd-mhs,comp-disease
+DOID:9714,occlusion of gallbladder,,,,liver-sac-block,sks-wht-dwl,comp-disease
+DOID:1279,ocular motility disease,,,,eye-move-disease,sbr-kfx-mhs,comp-disease
+DOID:367,olfactory nerve disease,,,,smell-nerve-disease,hvx-skc-mhs,comp-disease
+DOID:8256,olfactory neural tumor,,,,smell-nerve-tumor,hvx-skc-vhs,comp-disease
+DOID:1891,optic nerve disease,,,,eye-nerve-disease,sbr-skc-mhs,comp-disease
+DOID:4992,optic nerve glioma,,,,eye-nerve-tumor,sbr-skc-vhs,comp-disease
+DOID:3419,optic nerve neoplasm,,,,eye-nerve-tumor-disease,sbr-skc-vhs-mhs,comp-disease
+DOID:8618,oral cavity cancer,,,,mouth-cavity-cancer,sbm-xrw-vsn,comp-disease
+DOID:0050686,organ system cancer,,,,organ-cancer,sdr-vsn,comp-disease
+DOID:0060112,ovarian benign neoplasm,,,,ovary-mild-tumor,xzk-dhb-vhs,comp-disease
+DOID:5118,ovarian cystic teratoma,,,,ovary-sac-blend-tumor,xzk-wht-znr-vhs,comp-disease
+DOID:6212,ovarian endometrial cancer,,,,ovary-womb-inner-cancer,xzk-ssr-zlm-vsn,comp-disease
+DOID:6214,ovarian papillary neoplasm,,,,ovary-bump-tumor,xzk-vbb-vhs,comp-disease
+DOID:6315,ovarian solid teratoma,,,,ovary-solid-blend-tumor,xzk-nbx-znr-vhs,comp-disease
+DOID:6407,ovarian surface papilloma,,,,ovary-surface-bump-tumor,xzk-zcx-vbb-vhs,comp-disease
+DOID:2152,ovary epithelial cancer,,,,ovary-surface-tissue-cancer,xzk-zcx-sbs-vsn,comp-disease
+DOID:6408,ovary papillary carcinoma,,,,ovary-bump-surface-cancer,xzk-vbb-zcx-vsn,comp-disease
+DOID:4385,papillary squamous carcinoma,,,,bump-scale-surface-cancer,vbb-lnh-zcx-vsn,comp-disease
+DOID:5595,papillary thymic adenocarcinoma,,,,bump-chest-gland-cancer,vbb-shm-skk-vsn,comp-disease
+DOID:0050619,paranasal sinus cancer,,,,skull-cavity-cancer,ssv-xrw-vsn,comp-disease
+DOID:1352,paranasal sinus disease,,,,skull-cavity-disease,ssv-xrw-mhs,comp-disease
+DOID:1355,paranasal sinus lymphoma,,,,skull-cavity-lymph-cancer,ssv-xrw-stk-vsn,comp-disease
+DOID:1362,paranasal sinus sarcoma,,,,skull-cavity-tissue-cancer,ssv-xrw-sbs-vsn,comp-disease
+DOID:1398,parasitic infectious disease,,,,parasite-infect-disease,fvz-std-mhs,comp-disease
+DOID:11201,parathyroid gland disease,,,,side-neck-gland-disease,zcf-svs-skk-mhs,comp-disease
+DOID:9036,parotid gland cancer,,,,ear-saliva-gland-cancer,sbb-svw-skk-vsn,comp-disease
+DOID:10631,partial optic atrophy,,,,part-eye-shrink-waste,mkm-sbr-flt-mks,comp-disease
+DOID:0060283,peeling skin syndrome,,,,peel-skin-disease,lkt-mhr-mhs,comp-disease
+DOID:1003,pelvic inflammatory disease,,,,pelvis-inflammation-disease,svx-vft-mhs,comp-disease
+DOID:11624,penile benign neoplasm,,,,penis-mild-tumor,ssf-dhb-vhs,comp-disease
+DOID:8223,penile urethral cancer,,,,penis-bladder-tube-cancer,ssf-sfb-dls-vsn,comp-disease
+DOID:8013,penis papillary carcinoma,,,,penis-bump-surface-cancer,ssf-vbb-zcx-vsn,comp-disease
+DOID:0050830,peripheral artery disease,,,,outer-artery-disease,zlk-shx-mhs,comp-disease
+DOID:12161,peripheral retinal degeneration,,,,outer-retina-decay,zlk-stz-lxm,comp-disease
+DOID:341,peripheral vascular disease,,,,outer-vessel-disease,zlk-sbf-mhs,comp-disease
+DOID:0060117,peritoneal benign neoplasm,,,,belly-membrane-mild-tumor,skd-tbx-dhb-vhs,comp-disease
+DOID:0080813,persistent mild asthma,,,,long-mild-tight-breath,nnv-dhb-nnb-kzd,comp-disease
+DOID:0080814,persistent moderate asthma,,,,long-medium-tight-breath,nnv-nft-nnb-kzd,comp-disease
+DOID:0080824,persistent severe asthma,,,,long-severe-tight-breath,nnv-dzd-nnb-kzd,comp-disease
+DOID:2485,phosphorus metabolism disease,,,,phosphorus-metabolism-disease,swn-lxf-mhs,comp-disease
+DOID:5032,pineal gland cancer,,,,sleep-gland-cancer,vbn-skk-vsn,comp-disease
+DOID:6856,pineal region teratoma,,,,sleep-gland-blend-tumor,vbn-skk-znr-vhs,comp-disease
+DOID:53,pituitary gland disease,,,,brain-gland-disease,skb-skk-mhs,comp-disease
+DOID:12524,plantar nerve lesion,,,,sole-nerve-wound,ssz-skc-szz,comp-disease
+DOID:9513,plasma cell leukemia,,,,plasma-cell_biology-blood-cancer,svc-shl-sbz-vsn,comp-disease
+DOID:6536,plasma cell neoplasm,,,,plasma-cell_biology-tumor,svc-shl-vhs,comp-disease
+DOID:11695,portal vein thrombosis,,,,liver-vein-blood-lump,sks-shz-sbz-zfd,comp-disease
+DOID:0070306,post-cardiac arrest syndrome,,,,post-heart-arrest-disease,zls-mkb-kcb-mhs,comp-disease
+DOID:2055,post-traumatic stress disorder,,,,post-trauma-stress-disease,zls-vvd-tvd-mhs,comp-disease
+DOID:13448,posterior corneal pigmentation,,,,back-cornea-color,zct-sbl-nmt,comp-disease
+DOID:436,posterior mediastinum cancer,,,,back-middle-chest-cancer,zct-zrw-shm-vsn,comp-disease
+DOID:0050537,posterior polar cataract,,,,back-pole_axis-cloud-lens,zct-xmf-wtd-tbh,morph-disease
+DOID:7488,posterior urethra cancer,,,,back-bladder-tube-cancer,zct-sfb-dls-vsn,comp-disease
+DOID:9277,primary cerebellar degeneration,,,,main-back-brain-decay,nfb-zct-skb-lxm,comp-disease
+DOID:0050593,primary congenital glaucoma,,,,main-birth-eye-press,nfb-wmm-sbr-vbx,comp-disease
+DOID:612,primary immunodeficiency disease,,,,main-immune-lack-disease,nfb-lcd-mhm-mhs,comp-disease
+DOID:1399,primary lacrimal atrophy,,,,main-tear_eye-shrink-waste,nfb-stw-flt-mks,comp-disease
+DOID:10627,primary optic atrophy,,,,main-eye-shrink-waste,nfb-sbr-flt-mks,comp-disease
+DOID:5426,primary ovarian insufficiency,,,,main-ovary-lack,nfb-xzk-mhm,comp-disease
+DOID:0081388,primary progressive aphasia,,,,main-grow-language-lose,nfb-wxs-mst-cnf,comp-disease
+DOID:318,progressive muscular atrophy,,,,grow-muscle-shrink-waste,wxs-sdl-flt-mks,comp-disease
+DOID:12369,prolapse of urethra,,,,bladder-tube-drop-slip,sfb-dls-wkw-hmf,comp-disease
+DOID:60001,pulmonary artery disease,,,,lung-artery-disease,ssk-shx-mhs,comp-disease
+DOID:5364,pulmonary coin lesion,,,,lung-coin-wound,ssk-cbn-szz,comp-disease
+DOID:5749,pulmonary valve disease,,,,lung-valve-disease,ssk-szs-mhs,comp-disease
+DOID:14265,pulmonary valve insufficiency,,,,lung-valve-lack,ssk-szs-mhm,comp-disease
+DOID:6420,pulmonary valve stenosis,,,,lung-valve-narrow,ssk-szs-nxx,comp-disease
+DOID:12170,radial nerve lesion,,,,ray-nerve-wound,wtn-skc-szz,morph-disease
+DOID:1984,rectal benign neoplasm,,,,end-gut-mild-tumor,zcv-skh-dhb-vhs,comp-disease
+DOID:11541,recurrent corneal erosion,,,,repeat-cornea-erosion,mbc-sbl-lxh,comp-disease
+DOID:13910,red color blindness,,,,red-color-blind,ndx-nmt-nvv,comp-disease
+DOID:13909,red-green color blindness,,,,red-green-color-blind,ndx-nzl-nmt-nvv,comp-disease
+DOID:14092,renal artery atheroma,,,,kidney-artery-fat-tumor,svb-shx-ndd-vhs,morph-disease
+DOID:2388,renal artery disease,,,,kidney-artery-disease,svb-shx-mhs,comp-disease
+DOID:2972,renal artery obstruction,,,,kidney-artery-block,svb-shx-dwl,comp-disease
+DOID:4450,renal cell carcinoma,,,,kidney-cell_biology-surface-cancer,svb-shl-zcx-vsn,comp-disease
+DOID:782,renal infectious disease,,,,kidney-infect-disease,svb-std-mhs,comp-disease
+DOID:4918,renal pelvis adenocarcinoma,,,,kidney-pelvis-gland-cancer,svb-svx-skk-vsn,comp-disease
+DOID:4919,renal pelvis carcinoma,,,,kidney-pelvis-surface-cancer,svb-svx-zcx-vsn,comp-disease
+DOID:193,reproductive organ cancer,,,,sex-organ-cancer,kxh-sdr-vsn,comp-disease
+DOID:15,reproductive system disease,,,,sex-disease,kxh-mhs,comp-disease
+DOID:0050615,respiratory system cancer,,,,breath-cancer,kzd-vsn,comp-disease
+DOID:1579,respiratory system disease,,,,breath-disease,kzd-mhs,comp-disease
+DOID:8483,retinal artery occlusion,,,,retina-artery-block,stz-shx-dwl,comp-disease
+DOID:771,retinal cell cancer,,,,retina-cell_biology-cancer,stz-shl-vsn,comp-disease
+DOID:2462,retinal vascular disease,,,,retina-vessel-disease,stz-sbf-mhs,comp-disease
+DOID:1729,retinal vascular occlusion,,,,retina-vessel-block,stz-sbf-dwl,comp-disease
+DOID:1727,retinal vein occlusion,,,,retina-vein-block,stz-shz-dwl,comp-disease
+DOID:0070620,ring chromosome syndrome,,,,ring-chromosome-disease,vzf-sbc-mhs,comp-disease
+DOID:10444,ring corneal ulcer,,,,ring-cornea-open-sore,vzf-sbl-nms-nhl,comp-disease
+DOID:8850,salivary gland cancer,,,,saliva-gland-cancer,svw-skk-vsn,comp-disease
+DOID:0050904,salivary gland carcinoma,,,,saliva-gland-surface-cancer,svw-skk-zcx-vsn,comp-disease
+DOID:10854,salivary gland disease,,,,saliva-gland-disease,svw-skk-mhs,comp-disease
+DOID:9098,sebaceous gland disease,,,,oil-gland-disease,sxk-skk-mhs,comp-disease
+DOID:5759,sebaceous gland neoplasm,,,,oil-gland-tumor-disease,sxk-skk-vhs-mhs,comp-disease
+DOID:11032,secondary corneal edema,,,,second-cornea-fluid-swell,wmv-sbl-ndb-lzf,comp-disease
+DOID:1822,secondary lacrimal atrophy,,,,second-tear_eye-shrink-waste,wmv-stw-flt-mks,comp-disease
+DOID:2491,sensory peripheral neuropathy,,,,sense-outer-nerve-disease,hfx-zlk-skc-mhs,morph-disease
+DOID:0060116,sensory system cancer,,,,sense-cancer,hfx-vsn,comp-disease
+DOID:0050155,sensory system disease,,,,sense-disease,hfx-mhs,comp-disease
+DOID:11181,serous glue ear,,,,clear-fluid-glue-ear,nmh-ndb-slb-sbb,comp-disease
+DOID:627,severe combined immunodeficiency,,,,severe-blend-immune-lack,dzd-znr-lcd-mhm,comp-disease
+DOID:10605,short bowel syndrome,,,,short-intestine-disease,nfw-svd-mhs,comp-disease
+DOID:13884,sick sinus syndrome,,,,sick-skull-cavity-disease,nnl-ssv-xrw-mhs,comp-disease
+DOID:4043,skeletal muscle cancer,,,,skeleton-muscle-cancer,ltw-sdl-vsn,comp-disease
+DOID:4044,skeletal muscle neoplasm,,,,skeleton-muscle-tumor,ltw-sdl-vhs,comp-disease
+DOID:3165,skin benign neoplasm,,,,skin-mild-tumor,mhr-dhb-vhs,comp-disease
+DOID:3842,skull base cancer,,,,skull-base-cancer,ssv-nmr-vsn,comp-disease
+DOID:0050685,small cell carcinoma,,,,small-cell_biology-surface-cancer,nnz-shl-zcx-vsn,comp-disease
+DOID:3098,small cell sarcoma,,,,small-cell_biology-tissue-cancer,nnz-shl-sbs-vsn,comp-disease
+DOID:0070701,small fiber neuropathy,,,,small-fiber-nerve-disease,nnz-sll-skc-mhs,morph-disease
+DOID:5272,small intestinal sarcoma,,,,small-intestine-tissue-cancer,nnz-svd-sbs-vsn,comp-disease
+DOID:4906,small intestine adenocarcinoma,,,,small-intestine-gland-cancer,nnz-svd-skk-vsn,comp-disease
+DOID:10154,small intestine cancer,,,,small-intestine-cancer,nnz-svd-vsn,comp-disease
+DOID:4907,small intestine carcinoma,,,,small-intestine-surface-cancer,nnz-svd-zcx-vsn,comp-disease
+DOID:13996,small intestine lymphoma,,,,small-intestine-lymph-cancer,nnz-svd-stk-vsn,comp-disease
+DOID:4230,smooth muscle cancer,,,,smooth-muscle-cancer-disease,nhb-sdl-vsn-mhs,comp-disease
+DOID:4310,smooth muscle tumor,,,,smooth-muscle-tumor,nhb-sdl-vhs,comp-disease
+DOID:8578,soft palate cancer,,,,soft-palate-cancer,ndw-svz-vsn,comp-disease
+DOID:3814,soft tissue chondroma,,,,soft-tissue-cartilage-tumor,ndw-sbs-sfs-vhs,comp-disease
+DOID:0070663,soft tissue sarcoma,,,,soft-tissue-cancer,ndw-sbs-vsn,comp-disease
+DOID:0050669,spastic cerebral palsy,,,,spasm-brain-tremor-weak,stc-skb-hbf-ntl,comp-disease
+DOID:0060038,specific developmental disorder,,,,specific-grow-disease,ncr-wxs-mhs,comp-disease
+DOID:0060244,specific language impairment,,,,specific-language-weak,ncr-mst-ntl,comp-disease
+DOID:319,spinal cord disease,,,,spine-cord-disease,shs-bsm-mhs,comp-disease
+DOID:3185,spinal cord glioma,,,,spine-cord-nerve-tumor,shs-bsm-skc-vhs,comp-disease
+DOID:13743,spinal cord lipoma,,,,spine-cord-fat-tumor,shs-bsm-ndd-vhs,comp-disease
+DOID:14150,spinal cord lymphoma,,,,spine-cord-lymph-cancer,shs-bsm-stk-vsn,comp-disease
+DOID:14151,spinal cord melanoma,,,,spine-cord-dark-cancer,shs-bsm-nvr-vsn,comp-disease
+DOID:6871,spinal cord neuroblastoma,,,,spine-cord-nerve-cancer,shs-bsm-skc-vsn,comp-disease
+DOID:14152,spinal cord sarcoma,,,,spine-cord-tissue-cancer,shs-bsm-sbs-vsn,comp-disease
+DOID:12377,spinal muscular atrophy,,,,spine-muscle-shrink-waste,shs-sdl-flt-mks,comp-disease
+DOID:10184,spindle cell lipoma,,,,spindle-cell_biology-fat-tumor,blf-shl-ndd-vhs,comp-disease
+DOID:5705,spindle cell liposarcoma,,,,spindle-cell_biology-fat-cancer,blf-shl-ndd-vsn,comp-disease
+DOID:3260,spindle cell rhabdomyosarcoma,,,,spindle-cell_biology-muscle-cancer,blf-shl-sdl-vsn,comp-disease
+DOID:4235,spindle cell sarcoma,,,,spindle-cell_biology-tissue-cancer,blf-shl-sbs-vsn,comp-disease
+DOID:14006,splenic artery aneurysm,,,,spleen-artery-bulge,szd-shx-whh,comp-disease
+DOID:11771,spontaneous ocular nystagmus,,,,sudden-eye-shake,nvm-sbr-sxn,comp-disease
+DOID:8029,sporadic breast cancer,,,,rare-breast-cancer,dvb-sfk-vsn,comp-disease
+DOID:1749,squamous cell carcinoma,,,,scale-surface-cell_biology-cancer,lnh-zcx-shl-vsn,comp-disease
+DOID:3168,squamous cell neoplasm,,,,scale-surface-cell_biology-tumor,lnh-zcx-shl-vhs,comp-disease
+DOID:0111561,stiff skin syndrome,,,,stiff-skin-disease,dxt-mhr-mhs,comp-disease
+DOID:2095,sweat gland cancer,,,,sweat-gland-cancer,shf-skk-vsn,comp-disease
+DOID:1383,sweat gland disease,,,,sweat-gland-disease,shf-skk-mhs,comp-disease
+DOID:7016,tendon sheath lipoma,,,,tendon-sheath-fat-tumor,ssx-blm-ndd-vhs,comp-disease
+DOID:14004,thoracic aortic aneurysm,,,,chest-main-artery-bulge,shm-nfb-shx-whh,comp-disease
+DOID:0060097,thoracic benign neoplasm,,,,chest-mild-tumor,shm-dhb-vhs,comp-disease
+DOID:533,thymus gland disease,,,,chest-gland-disease,shm-skk-mhs,comp-disease
+DOID:0080524,thyroid gland adenocarcinoma,,,,neck-gland-cancer-condition,svs-skk-vsn-vdb,comp-disease
+DOID:3963,thyroid gland carcinoma,,,,neck-gland-surface-cancer,svs-skk-zcx-vsn,comp-disease
+DOID:50,thyroid gland disease,,,,neck-gland-disease,svs-skk-mhs,comp-disease
+DOID:0111078,tibial muscular dystrophy,,,,shin-muscle-waste-disease,svl-sdl-mks-mhs,comp-disease
+DOID:12529,tibial nerve palsy,,,,shin-nerve-tremor-weak,svl-skc-hbf-ntl,comp-disease
+DOID:13329,toxic optic neuropathy,,,,toxic-eye-nerve-disease,dcm-sbr-skc-mhs,morph-disease
+DOID:224,transient cerebral ischemia,,,,brief-brain-blood-lack,nbr-skb-sbz-mhm,comp-disease
+DOID:13027,transient global amnesia,,,,brief-global-memory-lose,nbr-dth-hcz-cnf,comp-disease
+DOID:0081292,traumatic brain injury,,,,trauma-brain-injure,vvd-skb-skx,comp-disease
+DOID:5782,tympanic membrane disease,,,,ear-drum-membrane-disease,sbb-bxv-tbx-mhs,comp-disease
+DOID:12566,ulceration of vulva,,,,vulva-open-sore,ssl-nms-nhl,comp-disease
+DOID:8601,upper gum cancer,,,,upper-gum_mouth-cancer,zrn-ssn-vsn,comp-disease
+DOID:8630,upper lip cancer,,,,upper-lip-cancer,zrn-shb-vsn,comp-disease
+DOID:11885,ureteral benign neoplasm,,,,urine-tube-mild-tumor,slv-dls-dhb-vhs,comp-disease
+DOID:730,urethral benign neoplasm,,,,bladder-tube-mild-tumor,sfb-dls-dhb-vhs,comp-disease
+DOID:9339,urethral false passage,,,,bladder-tube-false-passage,sfb-dls-nhz-hkw,comp-disease
+DOID:11054,urinary bladder cancer,,,,urine-bladder-cancer,slv-sfb-vsn,comp-disease
+DOID:3996,urinary system cancer,,,,urine-cancer,slv-vsn,comp-disease
+DOID:18,urinary system disease,,,,urine-disease,slv-mhs,comp-disease
+DOID:0080784,urinary tract infection,,,,urine-infect,slv-std,comp-disease
+DOID:5200,urinary tract obstruction,,,,urine-block,slv-dwl,comp-disease
+DOID:0060095,uterine benign neoplasm,,,,womb-mild-tumor,ssr-dhb-vhs,comp-disease
+DOID:13736,uterine inflammatory disease,,,,womb-inflammation-disease,ssr-vft-mhs,comp-disease
+DOID:5727,uterine ligament cancer,,,,womb-bone-band-cancer,ssr-sdv-zhv-vsn,comp-disease
+DOID:0060114,vaginal benign neoplasm,,,,vagina-mild-tumor,szh-dhb-vhs,comp-disease
+DOID:134,vaginal glandular tumor,,,,vagina-gland-tumor-disease,szh-skk-vhs-mhs,comp-disease
+DOID:138,vaginal squamous tumor,,,,vagina-scale-surface-tumor,szh-lnh-zcx-vhs,comp-disease
+DOID:9540,vascular skin disease,,,,vessel-skin-disease,sbf-mhr-mhs,comp-disease
+DOID:13095,vertebral artery insufficiency,,,,spine-bone-artery-lack,shs-sdv-shx-mhm,comp-disease
+DOID:11299,vertebral artery occlusion,,,,spine-bone-artery-block,shs-sdv-shx-dwl,comp-disease
+DOID:934,viral infectious disease,,,,virus-infect-disease,fkr-std-mhs,comp-disease
+DOID:6448,vulvar apocrine adenocarcinoma,,,,vulva-sweat-gland-cancer,ssl-shf-skk-vsn,comp-disease
+DOID:0060109,vulvar benign neoplasm,,,,vulva-mild-tumor,ssl-dhb-vhs,comp-disease
+DOID:2076,vulvar glandular tumor,,,,vulva-gland-tumor,ssl-skk-vhs,comp-disease
+DOID:2072,vulvar squamous tumor,,,,vulva-scale-surface-tumor,ssl-lnh-zcx-vhs,comp-disease
+DOID:0050468,yellow nail syndrome,,,,yellow-nail-disease,nwc-sht-mhs,comp-disease
+DOID:11874,abnormal threshold of rods,,,,rod-odd-threshold,bbl-nxr-wdx,morph-disease
+DOID:13655,acquired tear duct stenosis,,,,gain-tear-duct-narrow,ldr-skl-sfx-nxx,comp-disease
+DOID:8514,acute pulmonary heart disease,,,,acute-lung-heart-disease,nlt-ssk-mkb-mhs,comp-disease
+DOID:9252,amino acid metabolic disorder,,,,amino-acid-metabolism-disease,scn-ndr-lxf-mhs,comp-disease
+DOID:2460,anterior dislocation of lens,,,,lens-front-slip-shift,tbh-zrt-hmf-zmw,comp-disease
+DOID:4873,anterior horn cell disease,,,,front-horn-cell_biology-disease,zrt-sbd-shl-mhs,comp-disease
+DOID:6712,anterior spinal artery syndrome,,,,front-spine-artery-disease,zrt-shs-shx-mhs,comp-disease
+DOID:4934,apocrine sweat gland cancer,,,,sweat-gland-cancer-disease,shf-skk-vsn-mhs,comp-disease
+DOID:5876,apocrine sweat gland neoplasm,,,,sweat-gland-tumor-condition,shf-skk-vhs-vdb,comp-disease
+DOID:0080619,auditory system benign neoplasm,,,,hear-mild-tumor,lvf-dhb-vhs,comp-disease
+DOID:0060050,autoimmune disease of blood,,,,blood-self-immune-disease,sbz-mms-lcd-mhs,comp-disease
+DOID:2621,autonomic nervous system neoplasm,,,,self-nerve-tumor,mms-skc-vhs,comp-disease
+DOID:200,benign giant cell tumor,,,,mild-giant-cell_biology-tumor,dhb-nzc-shl-vhs,comp-disease
+DOID:0050625,biliary tract benign neoplasm,,,,liver-fluid-mild-tumor,sks-ndb-dhb-vhs,comp-disease
+DOID:11593,bladder lateral wall cancer,,,,bladder-side-wall-cancer,sfb-zcf-drf-vsn,comp-disease
+DOID:4305,bone giant cell tumor,,,,bone-giant-cell_biology-tumor,sdv-nzc-shl-vhs,comp-disease
+DOID:0112313,brain small vessel disease,,,,brain-small-vessel-disease,skb-nnz-sbf-mhs,comp-disease
+DOID:13094,branch retinal artery occlusion,,,,branch-retina-artery-block,zsr-stz-shx-dwl,comp-disease
+DOID:4504,central nervous system angiosarcoma,,,,center-nerve-vessel-cancer,zwm-skc-sbf-vsn,comp-disease
+DOID:3620,central nervous system cancer,,,,center-nerve-cancer,zwm-skc-vsn,comp-disease
+DOID:3813,central nervous system chondroma,,,,center-nerve-cartilage-tumor,zwm-skc-sfs-vhs,comp-disease
+DOID:331,central nervous system disease,,,,center-nerve-disease,zwm-skc-mhs,comp-disease
+DOID:12969,central nervous system leukemia,,,,center-nerve-blood-cancer,zwm-skc-sbz-vsn,comp-disease
+DOID:6293,central nervous system lipoma,,,,center-nerve-fat-tumor,zwm-skc-ndd-vhs,comp-disease
+DOID:3234,central nervous system lymphoma,,,,center-nerve-lymph-cancer,zwm-skc-stk-vsn,comp-disease
+DOID:0080905,central nervous system neuroblastoma,,,,center-nerve-cancer-disease,zwm-skc-vsn-mhs,comp-disease
+DOID:7994,central nervous system osteosarcoma,,,,center-nerve-bone-cancer,zwm-skc-sdv-vsn,comp-disease
+DOID:4048,central nervous system rhabdomyosarcoma,,,,center-nerve-muscle-cancer,zwm-skc-sdl-vsn,comp-disease
+DOID:2133,central nervous system sarcoma,,,,center-nerve-tissue-cancer,zwm-skc-sbs-vsn,comp-disease
+DOID:3640,central nervous system teratoma,,,,center-nerve-blend-tumor,zwm-skc-znr-vhs,comp-disease
+DOID:525,central nervous system vasculitis,,,,center-nerve-vessel-inflammation,zwm-skc-sbf-vft,morph-disease
+DOID:13098,central retinal artery occlusion,,,,center-retina-artery-block,zwm-stz-shx-dwl,comp-disease
+DOID:2450,central retinal vein occlusion,,,,center-retina-vein-block,zwm-stz-shz-dwl,comp-disease
+DOID:6579,chest wall bone cancer,,,,chest-wall-bone-cancer,shm-drf-sdv-vsn,comp-disease
+DOID:4206,childhood brain stem neoplasm,,,,child-brain-stem-tumor,fzc-skb-tck-vhs,comp-disease
+DOID:6053,childhood germ cell cancer,,,,child-germ-cell_biology-cancer,fzc-hzk-shl-vsn,comp-disease
+DOID:6576,childhood optic nerve glioma,,,,child-eye-nerve-tumor,fzc-sbr-skc-vhs,comp-disease
+DOID:3637,childhood spinal cord tumor,,,,child-spine-cord-tumor,fzc-shs-bsm-vhs,comp-disease
+DOID:8633,chronic intestinal vascular insufficiency,,,,chronic-intestine-vessel-lack,dmn-svd-sbf-mhm,comp-disease
+DOID:3083,chronic obstructive pulmonary disease,,,,chronic-block-lung-disease,dmn-dwl-ssk-mhs,comp-disease
+DOID:12326,chronic pulmonary heart disease,,,,chronic-lung-heart-disease,dmn-ssk-mkb-mhs,comp-disease
+DOID:8549,chronic ulcer of skin,,,,skin-chronic-open-sore,mhr-dmn-nms-nhl,comp-disease
+DOID:4608,common bile duct neoplasm,,,,liver-fluid-duct-tumor,sks-ndb-sfx-vhs,comp-disease
+DOID:3223,complex regional pain syndrome,,,,complex-region-pain-disease,nst-zrh-vdk-mhs,morph-disease
+DOID:0060123,connective tissue benign neoplasm,,,,connect-tissue-mild-tumor,lkm-sbs-dhb-vhs,comp-disease
+DOID:2815,cranial nerve malignant neoplasm,,,,skull-nerve-severe-tumor,ssv-skc-dzd-vhs,comp-disease
+DOID:0060111,fallopian tube benign neoplasm,,,,egg-tube-mild-tumor,fkl-dls-dhb-vhs,comp-disease
+DOID:10691,fat necrosis of breast,,,,breast-fat-tissue-death,sfk-ndd-sbs-zmx,comp-disease
+DOID:120,female reproductive organ cancer,,,,female-sex-organ-cancer,mhx-kxh-sdr-vsn,comp-disease
+DOID:229,female reproductive system disease,,,,female-sex-disease,mhx-kxh-mhs,comp-disease
+DOID:0050624,gastrointestinal system benign neoplasm,,,,stomach-gut-mild-tumor,skw-skh-dhb-vhs,comp-disease
+DOID:0080601,germ cell benign neoplasm,,,,germ-cell_biology-mild-tumor,hzk-shl-dhb-vhs,comp-disease
+DOID:0080764,hereditary diffuse gastric cancer,,,,inherit-spread-stomach-cancer,cdz-kzt-skw-vsn,comp-disease
+DOID:0080716,infantile liver failure syndrome,,,,baby-liver-fail-disease,fxs-sks-wfw-mhs,comp-disease
+DOID:0060870,isolated growth hormone deficiency,,,,single-grow-hormone-lack,dzf-wxs-svm-mhm,morph-disease
+DOID:5697,liposarcoma of the ovary,,,,ovary-fat-cancer,xzk-ndd-vsn,comp-disease
+DOID:0061271,liver glycogen storage disease,,,,liver-sugar-store-disease,sks-cvm-drn-mhs,comp-disease
+DOID:0050161,lower respiratory tract disease,,,,lower-breath-disease,zld-kzd-mhs,comp-disease
+DOID:9590,lower urinary tract calculus,,,,lower-urine-calculus,zld-slv-xrz,comp-disease
+DOID:0080617,lymph node benign neoplasm,,,,lymph-node-mild-tumor,stk-wsc-dhb-vhs,comp-disease
+DOID:12333,male genital organ stricture,,,,male-sex-organ-narrow,mhz-kxh-sdr-nxx,comp-disease
+DOID:3856,male reproductive organ cancer,,,,male-sex-organ-cancer,mhz-kxh-sdr-vsn,comp-disease
+DOID:48,male reproductive system disease,,,,male-sex-disease,mhz-kxh-mhs,comp-disease
+DOID:2705,malignant giant cell tumor,,,,severe-giant-cell_biology-tumor,dzd-nzc-shl-vhs,comp-disease
+DOID:370,malignant olfactory nerve neoplasm,,,,severe-smell-nerve-tumor,dzd-hvx-skc-vhs,comp-disease
+DOID:0061272,muscle glycogen storage disease,,,,muscle-sugar-store-disease,sdl-cvm-drn-mhs,comp-disease
+DOID:0060099,musculoskeletal system benign neoplasm,,,,muscle-bone-mild-tumor,sdl-sdv-dhb-vhs,comp-disease
+DOID:9310,nasal cavity benign neoplasm,,,,nose-cavity-mild-tumor,shk-xrw-dhb-vhs,comp-disease
+DOID:0060115,nervous system benign neoplasm,,,,nerve-mild-tumor,skc-dhb-vhs,comp-disease
+DOID:9300,neurofibroma of the heart,,,,heart-nerve-fiber-tumor,mkb-skc-sll-vhs,morph-disease
+DOID:0060085,organ system benign neoplasm,,,,organ-mild-tumor,sdr-dhb-vhs,comp-disease
+DOID:2156,ovarian germ cell cancer,,,,ovary-germ-cell_biology-cancer,xzk-hzk-shl-vsn,comp-disease
+DOID:1350,paranasal sinus benign neoplasm,,,,skull-cavity-mild-tumor,ssv-xrw-dhb-vhs,comp-disease
+DOID:0111537,paroxysmal extreme pain disorder,,,,sudden-extreme-pain-disease,nvm-nsw-vdk-mhs,comp-disease
+DOID:14522,partial arterial retinal occlusion,,,,part-artery-retina-block,mkm-shx-stz-dwl,comp-disease
+DOID:14507,peripheral degeneration of cornea,,,,cornea-outer-decay,sbl-zlk-lxm,comp-disease
+DOID:3193,peripheral nerve sheath neoplasm,,,,outer-nerve-sheath-tumor,zlk-skc-blm-vhs,comp-disease
+DOID:574,peripheral nervous system disease,,,,outer-nerve-disease,zlk-skc-mhs,comp-disease
+DOID:1192,peripheral nervous system neoplasm,,,,outer-nerve-tumor,zlk-skc-vhs,comp-disease
+DOID:11283,peripheral scars of retina,,,,retina-outer-scar,stz-zlk-vfz,comp-disease
+DOID:60009,pituitary gland benign neoplasm,,,,brain-gland-mild-tumor,skb-skk-dhb-vhs,comp-disease
+DOID:2345,plasma protein metabolism disease,,,,plasma-protein-metabolism-disease,svc-fnw-lxf-mhs,comp-disease
+DOID:7439,polyp of middle ear,,,,middle-ear-stalk-bump,zrw-sbb-xvl-vbb,comp-disease
+DOID:14199,posterior dislocation of lens,,,,lens-back-slip-shift,tbh-zct-hmf-zmw,comp-disease
+DOID:5048,posterior pituitary gland neoplasm,,,,back-brain-gland-tumor,zct-skb-skk-vhs,comp-disease
+DOID:0050338,primary bacterial infectious disease,,,,main-bacteria-infect-disease,nfb-fsw-std-mhs,comp-disease
+DOID:0111073,progressive familial heart block,,,,grow-family-heart-block,wxs-zsz-mkb-dwl,comp-disease
+DOID:11134,prolapse of lacrimal gland,,,,tear_eye-gland-drop-slip,stw-skk-wkw-hmf,comp-disease
+DOID:5977,renal pelvis benign neoplasm,,,,kidney-pelvis-mild-tumor,svb-svx-dhb-vhs,comp-disease
+DOID:5975,renal pelvis papillary tumor,,,,kidney-pelvis-bump-tumor,svb-svx-vbb-vhs,comp-disease
+DOID:0050622,reproductive organ benign neoplasm,,,,sex-organ-mild-tumor,kxh-sdr-dhb-vhs,comp-disease
+DOID:0050621,respiratory system benign neoplasm,,,,breath-mild-tumor,kzd-dhb-vhs,comp-disease
+DOID:0061157,retinopathy sensory neuropathy syndrome,,,,retina-disease-sense-nerve,stz-mhs-hfx-skc,morph-disease
+DOID:13209,right bundle branch block,,,,right_side-bundle-branch-block,zlv-zfm-zsr-dwl,comp-disease
+DOID:12927,screw worm infectious disease,,,,screw-worm-infect-disease,fwm-fsz-std-mhs,comp-disease
+DOID:14524,senile degeneration of brain,,,,brain-old-decay,skb-dst-lxm,comp-disease
+DOID:0060096,sensory organ benign neoplasm,,,,sense-organ-mild-tumor,hfx-sdr-dhb-vhs,comp-disease
+DOID:7505,small intestine benign neoplasm,,,,small-intestine-mild-tumor,nnz-svd-dhb-vhs,comp-disease
+DOID:10349,solitary cyst of breast,,,,breast-single-fluid-sac,sfk-dzf-ndb-wht,comp-disease
+DOID:13654,stenosis of lacrimal passage,,,,tear_eye-passage-narrow,stw-hkw-nxx,comp-disease
+DOID:3096,stenosis of lacrimal sac,,,,tear_eye-sac-narrow,stw-wht-nxx,comp-disease
+DOID:9007,sudden infant death syndrome,,,,sudden-baby-death-disease,nvm-fxs-zmx-mhs,morph-disease
+DOID:7371,superficial urinary bladder cancer,,,,superficial-urine-bladder-cancer,vxw-slv-sfb-vsn,comp-disease
+DOID:2664,sweat gland benign neoplasm,,,,sweat-gland-mild-tumor,shf-skk-dhb-vhs,comp-disease
+DOID:5557,testicular germ cell cancer,,,,testicle-germ-cell_biology-cancer,ssc-hzk-shl-vsn,comp-disease
+DOID:0080778,transient infantile liver failure,,,,brief-baby-liver-fail,nbr-fxs-sks-wfw,comp-disease
+DOID:8482,transient retinal arterial occlusion,,,,brief-retina-artery-block,nbr-stz-shx-dwl,comp-disease
+DOID:8529,ulcer of lower limbs,,,,lower-limb-open-sore,zld-sbk-nms-nhl,morph-disease
+DOID:974,upper respiratory tract disease,,,,upper-breath-disease,zrn-kzd-mhs,comp-disease
+DOID:731,urinary system benign neoplasm,,,,urine-mild-tumor,slv-dhb-vhs,comp-disease
+DOID:6970,acute inflammation of lacrimal passage,,,,tear_eye-passage-acute-inflammation,stw-hkw-nlt-vft,comp-disease
+DOID:8590,acute vascular insufficiency of intestine,,,,intestine-acute-vessel-lack,svd-nlt-sbf-mhm,comp-disease
+DOID:0080321,autonomic nervous system benign neoplasm,,,,self-nerve-mild-tumor,mms-skc-dhb-vhs,comp-disease
+DOID:0060090,central nervous system benign neoplasm,,,,center-nerve-mild-tumor,zwm-skc-dhb-vhs,comp-disease
+DOID:6230,childhood teratoma of the ovary,,,,ovary-child-blend-tumor,xzk-fzc-znr-vhs,comp-disease
+DOID:9935,chronic inflammation of lacrimal passage,,,,tear_eye-passage-chronic-inflammation,stw-hkw-dmn-vft,comp-disease
+DOID:0060930,developmental dysplasia of the hip,,,,hip-grow-fault,sfr-wxs-krv,comp-disease
+DOID:0060092,immune system organ benign neoplasm,,,,immune-organ-mild-tumor,lcd-sdr-dhb-vhs,comp-disease
+DOID:2814,malignant neoplasm of acoustic nerve,,,,sound-nerve-severe-tumor,mhw-skc-dzd-vhs,comp-disease
+DOID:6231,mature teratoma of the ovary,,,,ovary-mature-blend-tumor,xzk-nxs-znr-vhs,comp-disease
+DOID:1726,partial of retinal vein occlusion,,,,retina-vein-block-part,stz-shz-dwl-mkm,comp-disease
+DOID:0080320,peripheral nervous system benign neoplasm,,,,outer-nerve-mild-tumor,zlk-skc-dhb-vhs,comp-disease
+DOID:438,autoimmune disease of the nervous system,,,,nerve-self-immune-disease,skc-mms-lcd-mhs,comp-disease
+DOID:0081251,papillary tumor of the pineal region,,,,sleep-gland-bump-tumor,vbn-skk-vbb-vhs,comp-disease

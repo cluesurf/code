@@ -1,176 +1,351 @@
-alias        target        code  category      note
------------  ------------  ----  ------------  ------------------------------------------
-acquire      get           hnt   synonym       Latinate doublet of get
-adequate     enough        ndn   synonym       register doublet of enough
-adhere       stick_adhere  kln   synonym       Latinate doublet of stick_adhere
-afraid       fear          cxf   pos_form      feature role of POS-neutral root fear
-aid          help          kfz   synonym       register doublet of help
-alive        life          fvx   pos_form      feature role of POS-neutral root life
-alter        change        vrn   synonym       Latinate doublet of change
-anti         opposite      dst   prefix        bound opposition prefix
-appendage    limb          sdr   synonym       anatomical doublet of limb
-ascend       rise          vrl   synonym       Latinate doublet of rise
-ashamed      shame         ccd   pos_form      feature role of POS-neutral root shame
-assert       claim         mfh   synonym       register doublet of claim
-await        wait          crz   synonym       archaic doublet of wait
-awake        wake          vml   pos_form      feature role of POS-neutral root wake
-basis        base          nmr   synonym       Latinate doublet of base
-bathe        bath          kxl   pos_form      action role of POS-neutral root bath
-believe      belief        msz   pos_form      action role of POS-neutral kind belief
-beverage     drink         csx   synonym       register doublet of drink
-bleed        blood         sbt   pos_form      action role of POS-neutral root blood
-bowel        intestine     sfw   synonym       archaic doublet of intestine
-brag         boast         kdc   synonym       register doublet of boast
-breathe      breath        kvc   pos_form      action role of POS-neutral root breath
-broad        wide          nbh   synonym       register doublet of wide
-cease        stop          vrf   synonym       Latinate doublet of stop
-centre       center        zxr   spelling      British spelling of center
-certain      sure          ndl   synonym       register doublet of sure
-children     child         fdk   inflection    plural of child
-choice       choose        hxs   pos_form      thing role of POS-neutral root choose
-clothes      garment       bff   inflection    plural clothing term
-collect      collection    msk   pos_form      action role of POS-neutral kind collection
-colour       color         nmt   spelling      British spelling of color
-combat       fight         kfr   synonym       Latinate doublet of fight
-compel       force         mhh   synonym       Latinate doublet of force
-confident    sure          ndl   synonym       register doublet of sure
-confound     confuse       hvc   synonym       archaic doublet of confuse
-continuous   continue      wwz   pos_form      feature role of POS-neutral root continue
-convey       carry         kvr   synonym       Latinate doublet of carry
-courage      brave         nsm   pos_form      thing role of POS-neutral root brave
-cranium      skull         ssb   synonym       Latinate doublet of skull
-dad          father        fkb   colloquial    informal father
-dandy        fine          nkk   colloquial    archaic informal fine
-dead         death         vrz   pos_form      feature role of POS-neutral root death
-deity        god           fdr   synonym       Latinate doublet of god
-delight      joy           cxs   synonym       register doublet of joy
-die          death         vrz   pos_form      action role of POS-neutral root death
-different    differ        hzs   pos_form      feature role of POS-neutral root differ
-diminish     reduce        wsc   synonym       Latinate doublet of reduce
-direction    direct        nzm   pos_form      thing role of POS-neutral root direct
-disc         disk          wzl   spelling      variant spelling of disk
-disperse     scatter       vxv   synonym       Latinate doublet of scatter
-dispute      argue         txb   synonym       register doublet of argue
-dual         two           mdd   synonym       Latinate doublet of two
-duplicate    copy          tsf   synonym       Latinate doublet of copy
-electricity  electric      lzc   pos_form      thing role of POS-neutral root electric
-enjoy        joy           cxs   pos_form      action role of POS-neutral root joy
-enormous     big           nds   synonym       emphatic doublet of big
-entice       tempt         knw   synonym       register doublet of tempt
-entire       whole         mkn   synonym       register doublet of whole
-err          error         klw   synonym       verb form of error
-exterior     out           wrf   synonym       Latinate doublet of out
-external     out           wrf   synonym       Latinate doublet of out
-fabric       cloth         dwn   synonym       register doublet of cloth
-fad          trend         zrv   colloquial    brief informal trend
-favour       favor         kxf   spelling      British spelling of favor
-feeble       weak          ntc   synonym       register doublet of weak
-feet         foot          sdh   inflection    plural of foot
-fiddle       violin        bth   synonym       colloquial bowed string violin
-final        last          nbv   synonym       register doublet of last
-flavour      flavor        fzw   spelling      British spelling of flavor
-flop         fail          wtr   colloquial    informal failure
-frail        weak          ntc   synonym       register doublet of weak
-fright       fear          cxf   synonym       register doublet of fear
-geese        goose         fms   inflection    plural of goose
-genesis      origin        zlw   synonym       archaic doublet of origin
-glad         happy         nnk   synonym       register doublet of happy
-grey         gray          dtk   spelling      British spelling of gray
-guy          person        lxk   colloquial    informal person/man
-heed         listen        lfk   synonym       archaic doublet of listen
-hog          pig           slv   synonym       register doublet of pig
-honour       honor         tsz   spelling      British spelling of honor
-hot          heat          wnw   pos_form      feature role of POS-neutral root heat
-huge         big           nds   synonym       emphatic doublet of big
-humour       humor         kmb   spelling      British spelling of humor
-identify     identity      vck   pos_form      action role of POS-neutral root identity
-ill          sick          nnl   synonym       register doublet of sick
-infant       baby          fbm   synonym       register doublet of baby
-inhabit      dwell         hcd   synonym       live in a place
-initial      start         mbf   pos_form      feature role of start
-inquire      ask           tsc   synonym       Latinate doublet of ask
-instruct     teach         tsr   synonym       Latinate doublet of teach
-interior     in            wrx   synonym       Latinate doublet of in
-internal     in            wrx   synonym       Latinate doublet of in
-into         in            wrx   preposition   spatial doublet of in
-jumbo        big           nds   colloquial    informal very large
-junk         waste         mks   colloquial    informal discarded waste
-justice      just          nxn   pos_form      thing role of POS-neutral root just
-kid          child         fdk   colloquial    informal child
-labour       labor         zsl   spelling      British spelling of labor
-lady         woman         fdf   synonym       register doublet of woman
-lice         louse         swt   inflection    plural of louse
-licence      license       kkr   spelling      British spelling of license
-little       small         nnz   synonym       register doublet of small
-live         life          fvx   pos_form      action role of POS-neutral root life
-lone         alone         ntr   synonym       solitary / alone
-manual       hand          sds   pos_form      feature role of POS-neutral root hand
-masculine    male          mhz   synonym       register doublet of male
-me           i             xtt   inflection    object case of i
-men          man           fdb   inflection    plural of man
-merry        happy         nnk   synonym       archaic doublet of happy
-mice         mouse         slh   inflection    plural of mouse
-mom          mother        fts   colloquial    informal mother
-mould        mold          xfz   spelling      British spelling of mold
-mush         pulp          xrk   colloquial    informal soft pulp
-negate       not           xdv   pos_form      action role of POS-neutral root not
-neighbour    neighbor      fbw   spelling      British spelling of neighbor
-non          not           xdv   prefix        bound negation prefix
-normal       norm          mhd   pos_form      feature role of POS-neutral kind norm
-oblige       force         mhh   synonym       Latinate doublet of force
-obstruct     block         dwc   synonym       Latinate doublet of block
-obtain       get           hnt   synonym       Latinate doublet of get
-odor         smell         hvk   synonym       register doublet of smell
-okay         yes           tlb   interjection  informal assent
-onto         on            lmm   preposition   spatial doublet of on
-orb          sphere        fcb   synonym       archaic doublet of sphere
-original     origin        zlw   pos_form      feature role of POS-neutral root origin
-pal          friend        fdh   colloquial    informal friend
-pee          urine         vtd   colloquial    informal urine
-permit       allow         wtz   synonym       Latinate doublet of allow
-physical     body          sdm   pos_form      feature role of POS-neutral root body
-plait        braid         ssl   synonym       dialect doublet of braid
-plenty       abundant      nwr   synonym       register doublet of abundant
-plough       plow          ttm   spelling      British spelling of plow
-polarity     pole          bmx   pos_form      thing role of POS-neutral root pole
-poop         feces         vhf   colloquial    informal feces
-possess      own           xns   synonym       Latinate doublet of own
-practise     practice      msm   spelling      British spelling of practice
-primary      main          nfn   synonym       register doublet of main
-prohibit     forbid        kkm   synonym       Latinate doublet of forbid
-proud        pride         cwh   pos_form      feature role of POS-neutral root pride
-purchase     buy           cmn   synonym       Latinate doublet of buy
-rapid        fast          nnm   synonym       Latinate doublet of fast
-relation     relate        hxc   pos_form      thing role of POS-neutral root relate
-relieve      ease          vcd   synonym       doublet of ease
-remember     memory        hct   pos_form      action role of POS-neutral root memory
-require      need          mft   synonym       Latinate doublet of need
-reside       dwell         hcd   synonym       live permanently in a place
-revoke       cancel        tlw   synonym       formal doublet of cancel
-ridicule     mock          dhh   synonym       Latinate doublet of mock
-riverbank    bank_river    zcf   synonym       sloping edge of a river
-shit         feces         vhf   colloquial    vulgar feces
-slender      thin          ntz   synonym       register doublet of thin
-solo         single        dzh   synonym       musical loan for single
-song         sing          lst   pos_form      thing role of POS-neutral root sing
-specify      specific      ncw   pos_form      action role of POS-neutral root specific
-strive       try           klf   synonym       archaic doublet of try
-success      succeed       whm   pos_form      thing role of POS-neutral root succeed
-sulphur      sulfur        vfn   spelling      British spelling of sulfur
-swift        fast          nnm   synonym       register doublet of fast
-tale         story         mvd   synonym       register doublet of story
-teeth        tooth         shb   inflection    plural of tooth
-though       although      xbf   synonym       short doublet of although
-thus         therefore     xkk   synonym       archaic doublet of therefore
-toil         work          kfh   synonym       archaic doublet of work
-trash        waste         mks   synonym       colloquial doublet of waste
-upon         on            lmm   preposition   spatial doublet of on
-uterus       womb          ssv   synonym       Latinate doublet of womb
-variable     vary          wzd   pos_form      feature role of POS-neutral root vary
-victory      win           zmn   pos_form      thing role of POS-neutral root win
-ware         goods         lln   synonym       archaic doublet of goods
-wed          marry         wkb   synonym       archaic doublet of marry
-weigh        weight        vxm   pos_form      action role of POS-neutral root weight
-wicked       evil          nsz   synonym       archaic doublet of evil
-within       inside        zxw   preposition   spatial doublet of inside
-women        woman         fdf   inflection    plural of woman
+alias            target        code  category      note
+---------------  ------------  ----  ------------  ------------------------------------------------
+acquire          get           hnz   synonym       Latinate doublet of get
+adequate         enough        ndn   synonym       register doublet of enough
+adhere           stick_adhere  kls   synonym       Latinate doublet of stick_adhere
+aerial           air           szw   science       physical adjective for air
+afraid           fear          ccv   pos_form      feature role of POS-neutral root fear
+agricultural     farm          drz   science       adjective for farming
+aid              help          kvm   synonym       register doublet of help
+algal            algae         xsw   science       biological adjective for algae
+alive            life          vdd   pos_form      feature role of POS-neutral root life
+alter            change        zmd   synonym       Latinate doublet of change
+aluminium        aluminum      sxr   spelling      British spelling of aluminum
+anterior         front         zrt   science       anatomical adjective for front or forward end
+anti             opposite      dsh   prefix        bound opposition prefix
+appendage        limb          sbk   synonym       anatomical doublet of limb
+aquatic          water         szc   science       ecological adjective for water
+arboreal         tree          xsz   science       ecological adjective for trees
+arterial         artery        shx   science       anatomical adjective for artery
+articular        joint         nfd   science       anatomical adjective for joint
+ascend           rise          zmr   synonym       Latinate doublet of rise
+ashamed          shame         cwb   pos_form      feature role of POS-neutral root shame
+assert           claim         mfh   synonym       register doublet of claim
+atmospheric      atmosphere    vhx   science       physical adjective for atmosphere
+atomic           atom          scd   science       physical adjective for atom
+auditory         hear          lvf   science       sensory adjective for hearing
+await            wait          wmx   synonym       archaic doublet of wait
+awake            wake          vvk   pos_form      feature role of POS-neutral root wake
+axial            axis          hwm   science       geometric adjective for axis
+bacterial        bacteria      fsw   science       biological adjective for bacteria
+basis            base          nmr   synonym       Latinate doublet of base
+bathe            bath          kct   pos_form      action role of POS-neutral root bath
+begun            begin         wxl   inflection    past participle of begin
+believe          belief        msz   pos_form      action role of POS-neutral kind belief
+bent             bend          whm   inflection    past participle of bend
+beverage         drink         cfc   synonym       register doublet of drink
+bleed            blood         sbz   pos_form      action role of POS-neutral root blood
+blown            blow          krs   inflection    past participle of blow
+botanical        plant         dwf   science       scientific adjective for plants
+bought           buy           cnd   inflection    past participle of buy
+bowel            intestine     svd   synonym       archaic doublet of intestine
+brachial         arm           sbn   science       anatomical adjective for arm
+brag             boast         kbd   synonym       register doublet of boast
+breadth          wide          nbh   pos_form      thing role of wide
+breathe          breath        kzd   pos_form      action role of POS-neutral root breath
+broad            wide          nbh   synonym       register doublet of wide
+brought          bring         ckt   inflection    past participle of bring
+buccal           cheek         sff   science       anatomical adjective for cheek or inner mouth
+built            build         vvw   inflection    past participle of build
+burnt            burn          vdc   inflection    past participle of burn
+cardiac          heart         mkb   science       anatomical adjective for heart
+caudal           tail          fsf   science       anatomical adjective for tail end
+caught           catch         vzs   inflection    past participle of catch
+cease            stop          zmv   synonym       Latinate doublet of stop
+cellular         cell_biology  shl   science       biological adjective for living cell
+centre           center        zwm   spelling      British spelling of center
+certain          sure          ndl   synonym       register doublet of sure
+cervical         neck          svs   science       anatomical adjective for neck
+children         child         fzc   inflection    plural of child
+choice           choose        hxw   pos_form      thing role of POS-neutral root choose
+chosen           choose        hxw   inflection    past participle of choose
+clad             wear          kcn   inflection    past participle of wear/clothe
+clothes          garment       bfl   inflection    plural clothing term
+coastal          coast         xlc   science       geographic adjective for coast
+collect          collection    msk   pos_form      action role of POS-neutral kind collection
+colour           color         nmt   spelling      British spelling of color
+combat           fight         kvk   synonym       Latinate doublet of fight
+commercial       trade         msc   science       economic adjective for trade
+compel           force         mhh   synonym       Latinate doublet of force
+confident        sure          ndl   synonym       register doublet of sure
+confound         confuse       hzd   synonym       archaic doublet of confuse
+conical          cone          tmr   science       geometric adjective for cone
+continuous       continue      wlc   pos_form      feature role of POS-neutral root continue
+convey           carry         kzk   synonym       Latinate doublet of carry
+courage          brave         nsd   pos_form      thing role of POS-neutral root brave
+cranial          skull         ssv   science       anatomical adjective for skull
+cranial_nerve    nerve         skc   science       skull nerve
+cranium          skull         ssv   synonym       Latinate doublet of skull
+crept            creep         frf   inflection    past participle of creep
+crystalline      crystal       sln   science       physical adjective for crystal
+cutaneous        skin          mhr   science       anatomical adjective for skin
+cylindrical      cylinder      wsh   science       geometric adjective for cylinder
+dad              father        fwz   colloquial    informal father
+dandy            fine          nks   colloquial    archaic informal fine
+dead             death         zmx   pos_form      feature role of POS-neutral root death
+dealt            deal          kvr   inflection    past participle of deal
+deity            god           fxh   synonym       Latinate doublet of god
+delight          joy           ccf   synonym       register doublet of joy
+dental           tooth         shv   science       anatomical adjective for tooth
+depth            deep          ndh   pos_form      thing role of deep
+dermal           skin          mhr   science       anatomical adjective for skin
+descent          descend       csl   pos_form      thing role of descend
+die              death         zmx   pos_form      action role of POS-neutral root death
+different        differ        hzw   pos_form      feature role of POS-neutral root differ
+diminish         reduce        wxz   synonym       Latinate doublet of reduce
+direction        direct        nzd   pos_form      thing role of POS-neutral root direct
+disc             disk          whs   spelling      variant spelling of disk
+disperse         scatter       vcz   synonym       Latinate doublet of scatter
+dispute          argue         txv   synonym       register doublet of argue
+distal           far           ntn   science       anatomical adjective for farther from the center
+division         divide        vtl   pos_form      thing role of divide
+done             do            zmk   inflection    past participle of do
+dorsal           back          zct   science       anatomical adjective for back or upper side
+drawn            draw          xcf   inflection    past participle of draw
+driven           drive         kzc   inflection    past participle of drive
+dual             two           mdd   synonym       Latinate doublet of two
+dug              dig           xmh   inflection    past participle of dig
+duplicate        copy          tsl   synonym       Latinate doublet of copy
+eaten            eat           llk   inflection    past participle of eat
+electrical       electric      lxl   science       adjective for electricity
+electricity      electric      lxl   pos_form      thing role of POS-neutral root electric
+embryonic        embryo        xxn   science       developmental adjective for embryo
+endocrine        gland         skk   science       anatomical adjective for hormone glands
+enjoy            joy           ccf   pos_form      action role of POS-neutral root joy
+enormous         big           nds   synonym       emphatic doublet of big
+entice           tempt         kdb   synonym       register doublet of tempt
+entire           whole         mkn   synonym       register doublet of whole
+err              error         krb   synonym       verb form of error
+exterior         out           lmz   synonym       Latinate doublet of out
+external         out           lmz   synonym       Latinate doublet of out
+fabric           cloth         dwb   synonym       register doublet of cloth
+fad              trend         xmz   colloquial    brief informal trend
+fallen           fall          ckd   inflection    past participle of fall
+favour           favor         kxl   spelling      British spelling of favor
+feeble           weak          ntl   synonym       register doublet of weak
+feet             foot          sdc   inflection    plural of foot
+felt             feel          hvb   inflection    past participle of feel
+femoral          thigh         szb   science       anatomical adjective for thigh
+fiddle           violin        btc   synonym       colloquial bowed string violin
+final            last          nbv   synonym       register doublet of last
+flavour          flavor        vbt   spelling      British spelling of flavor
+flight           fly           ckb   pos_form      thing role of fly
+flop             fail          wfw   colloquial    informal failure
+floral           flower        xss   science       botanical adjective for flower
+foliar           leaf          xsf   science       botanical adjective for leaf
+fought           fight         kvk   inflection    past participle of fight
+frail            weak          ntl   synonym       register doublet of weak
+fright           fear          ccv   synonym       register doublet of fear
+frozen           freeze        lzw   inflection    past participle of freeze
+functional       function      lnk   science       adjective for function
+fungal           fungus        xvz   science       biological adjective for fungus
+gastric          stomach       skw   science       anatomical adjective for stomach
+geese            goose         ffl   inflection    plural of goose
+genesis          origin        zrl   synonym       archaic doublet of origin
+genetic          gene          sbt   science       biological adjective for gene
+given            give          mzl   inflection    past participle of give
+glacial          glacier       zwr   science       geographic adjective for glacier
+glad             happy         nnk   synonym       register doublet of happy
+gone             go            ctr   inflection    past participle of go
+grey             gray          dts   spelling      British spelling of gray
+grown            grow          wxs   inflection    past participle of grow
+growth           grow          wxs   pos_form      thing role of grow
+gustatory        taste         hvr   science       sensory adjective for taste
+guy              person        lcs   colloquial    informal person/man
+heed             listen        lvs   synonym       archaic doublet of listen
+held             hold          kfw   inflection    past participle of hold
+hepatic          liver         sks   science       anatomical adjective for liver
+hiccough         hiccup        ssd   spelling      variant spelling of hiccup
+hog              pig           fsm   synonym       register doublet of pig
+honour           honor         tfm   spelling      British spelling of honor
+huge             big           nds   synonym       emphatic doublet of big
+humour           humor         kmv   spelling      British spelling of humor
+hung             hang          hrw   inflection    past participle of hang
+identify         identity      vwh   pos_form      action role of POS-neutral root identity
+ill              sick          nnl   synonym       register doublet of sick
+industrial       industry      zvc   science       economic adjective for industry
+infant           baby          fxs   synonym       register doublet of baby
+inferior         lower         zld   science       anatomical adjective for lower position
+inhabit          dwell         hcf   synonym       live in a place
+initial          start         mbf   pos_form      feature role of start
+inquire          ask           tfd   synonym       Latinate doublet of ask
+instruct         teach         tfk   synonym       Latinate doublet of teach
+interior         in            lmw   synonym       Latinate doublet of in
+internal         in            lmw   synonym       Latinate doublet of in
+intestinal       intestine     svd   science       anatomical adjective for intestine
+into             in            lmw   preposition   spatial doublet of in
+jumbo            big           nds   colloquial    informal very large
+junk             waste         mks   colloquial    informal discarded waste
+justice          just          nxb   pos_form      thing role of POS-neutral root just
+kept             keep          cnb   inflection    past participle of keep
+kid              child         fzc   colloquial    informal child
+knelt            kneel         kwf   inflection    past participle of kneel
+labour           labor         zfr   spelling      British spelling of labor
+lady             woman         fzr   synonym       register doublet of woman
+lent             lend          cbd   inflection    past participle of lend
+lice             louse         fkx   inflection    plural of louse
+licence          license       khk   spelling      British spelling of license
+linear           line          zht   science       geometric adjective for line
+little           small         nnz   synonym       register doublet of small
+live             life          vdd   pos_form      action role of POS-neutral root life
+lone             alone         nkn   synonym       solitary / alone
+loss             lose          cnf   pos_form      thing role of lose
+lumbar           waist         szf   science       anatomical adjective for lower back or waist
+lymphatic        lymph         stk   science       anatomical adjective for lymph
+magnetic         magnet        bsv   science       physical adjective for magnetism
+manual           hand          sdw   pos_form      feature role of POS-neutral root hand
+marine           sea           xcl   science       ecological adjective for sea or ocean
+masculine        male          mhz   synonym       register doublet of male
+me               i             xkk   inflection    object case of i
+meant            mean          nmf   inflection    past participle of mean
+mechanical       machine       dlb   science       adjective for machines or mechanics
+medial           middle        zrw   science       anatomical adjective for midline position
+medical          medicine      hxn   science       adjective for medicine
+men              man           fzz   inflection    plural of man
+merry            happy         nnk   synonym       archaic doublet of happy
+metallic         metal         sxm   science       material adjective for metal
+mice             mouse         fhw   inflection    plural of mouse
+molecular        molecule      src   science       chemical adjective for molecule
+mom              mother        fcl   colloquial    informal mother
+mould            mold          xvx   spelling      British spelling of mold
+muscular         muscle        sdl   science       anatomical adjective for muscle
+musculoskeletal  muscle        sdl   science       broad muscle-skeleton system
+mush             pulp          cmh   colloquial    informal soft pulp
+nasal            nose          shk   science       anatomical adjective for nose
+negate           not           xbz   pos_form      action role of POS-neutral root not
+neighbour        neighbor      fct   spelling      British spelling of neighbor
+neural           nerve         skc   science       anatomical adjective for nerve or nervous system
+non              not           xbz   prefix        bound negation prefix
+normal           norm          mhd   pos_form      feature role of POS-neutral kind norm
+nuclear          nucleus       ssh   science       physical or biological adjective for nucleus
+oblige           force         mhh   synonym       Latinate doublet of force
+obstruct         block         dwl   synonym       Latinate doublet of block
+obtain           get           hnz   synonym       Latinate doublet of get
+ocular           eye           sbr   science       anatomical adjective for eye
+odor             smell         hvx   synonym       register doublet of smell
+okay             yes           tlv   interjection  informal assent
+olfactory        smell         hvx   science       sensory adjective for smell
+onto             on            lnd   preposition   spatial doublet of on
+optic            eye           sbr   science       anatomical adjective for sight or eye
+oral             mouth         sbm   science       anatomical adjective for mouth
+orb              sphere        vtz   synonym       archaic doublet of sphere
+original         origin        zrl   pos_form      feature role of POS-neutral root origin
+osseous          bone          sdv   science       anatomical adjective for bone
+otic             ear           sbb   science       anatomical adjective for ear
+pal              friend        fzw   colloquial    informal friend
+pee              urine         slv   colloquial    informal urine
+permit           allow         wff   synonym       Latinate doublet of allow
+physical         body          sdh   pos_form      feature role of POS-neutral root body
+plait            braid         sft   synonym       dialect doublet of braid
+planar           plane         whv   science       geometric adjective for flat plane
+plenty           abundant      nln   synonym       register doublet of abundant
+plough           plow          tth   spelling      British spelling of plow
+polar            pole_axis     xmf   science       geographic or magnetic pole adjective
+polarity         pole          bmw   pos_form      thing role of POS-neutral root pole
+political        state_polity  zss   science       civic adjective for state politics
+poop             feces         fmr   colloquial    informal feces
+possess          own           xdf   synonym       Latinate doublet of own
+posterior        back          zct   science       anatomical adjective for back or rear end
+practise         practice      msm   spelling      British spelling of practice
+primary          main          nfb   synonym       register doublet of main
+prohibit         forbid        kkh   synonym       Latinate doublet of forbid
+proof            prove         wlf   pos_form      thing role of prove
+propelled        propel        chb   inflection    past participle of propel
+proud            pride         cls   pos_form      feature role of POS-neutral root pride
+proximal         near          ldn   science       anatomical adjective for nearer the center
+pulmonary        lung          ssk   science       anatomical adjective for lung
+purchase         buy           cnd   synonym       Latinate doublet of buy
+radial           ray           wtn   science       geometric adjective for radiating rays
+rapid            fast          nnm   synonym       Latinate doublet of fast
+regional         region        zrh   science       geographic adjective for region
+relation         relate        hcd   pos_form      thing role of POS-neutral root relate
+relieve          ease          vwb   synonym       doublet of ease
+remember         memory        hcz   pos_form      action role of POS-neutral root memory
+renal            kidney        svb   science       anatomical adjective for kidney
+require          need          mft   synonym       Latinate doublet of need
+reside           dwell         hcf   synonym       live permanently in a place
+revoke           cancel        trb   synonym       formal doublet of cancel
+ridden           ride          kxk   inflection    past participle of ride
+ridicule         mock          dhf   synonym       Latinate doublet of mock
+risen            rise          zmr   inflection    past participle of rise
+riverbank        bank_river    zwv   synonym       sloping edge of a river
+rostral          beak          fsl   science       anatomical adjective for snout or beak end
+rotary           rotate        csx   science       mechanical adjective for rotating motion
+rung             ring_sound    wbf   inflection    past participle of ring_sound
+sale             sell          kzf   pos_form      thing role of sell
+seen             see           zcc   inflection    past participle of see
+sent             send          ckn   inflection    past participle of send
+shit             feces         fmr   colloquial    vulgar feces
+shown            show          kvn   inflection    past participle of show
+shrunk           shrink        flt   inflection    past participle of shrink
+skeletal         skeleton      ltw   science       anatomical adjective for skeleton
+slender          thin          ntc   synonym       register doublet of thin
+slept            sleep         vbn   inflection    past participle of sleep
+sold             sell          kzf   inflection    past participle of sell
+solo             single        dzf   synonym       musical loan for single
+song             sing          lfh   pos_form      thing role of POS-neutral root sing
+sought           seek          mxn   inflection    past participle of seek
+specify          specific      ncr   pos_form      action role of POS-neutral root specific
+spent            spend         wlt   inflection    past participle of spend
+spherical        sphere        vtz   science       geometric adjective for sphere
+spoken           speak         tss   inflection    past participle of speak
+sprung           spring        wnk   inflection    past participle of spring
+spun             spin          zbh   inflection    past participle of spin
+stolen           steal         cds   inflection    past participle of steal
+stopped          stop          zmv   inflection    past participle of stop
+strive           try           kll   synonym       archaic doublet of try
+struck           strike        kzr   inflection    past participle of strike
+structural       structure     dlt   science       adjective for structure
+stuck            stick_adhere  kls   inflection    past participle of stick_adhere
+stung            sting         vhb   inflection    past participle of sting
+success          succeed       wvl   pos_form      thing role of POS-neutral root succeed
+sulphur          sulfur        fdf   spelling      British spelling of sulfur
+sung             sing          lfh   inflection    past participle of sing
+sunk             sink          tkf   inflection    past participle of sink
+surgical         surgery       hzz   science       adjective for surgery
+swept            sweep         hmw   inflection    past participle of sweep
+swift            fast          nnm   synonym       register doublet of fast
+sworn            swear         tlt   inflection    past participle of swear
+swum             swim          hsd   inflection    past participle of swim
+swung            swing         cfz   inflection    past participle of swing
+tactile          touch         zmz   science       sensory adjective for touch
+taken            take          mzr   inflection    past participle of take
+tale             story         mvd   synonym       register doublet of story
+taught           teach         tfk   inflection    past participle of teach
+tectonic         plate         drc   science       geological adjective for crustal plates
+teeth            tooth         shv   inflection    plural of tooth
+terrestrial      land          cmw   science       ecological adjective for dry land
+theft            steal         cds   pos_form      thing role of steal
+thermal          heat          wdl   science       physical adjective for heat or temperature
+thoracic         chest         shm   science       anatomical adjective for chest or thorax
+though           although      xtv   synonym       short doublet of although
+thrown           throw         kxd   inflection    past participle of throw
+thus             therefore     xhh   synonym       archaic doublet of therefore
+toil             work          kfc   synonym       archaic doublet of work
+told             tell          tsw   inflection    past participle of tell
+torn             tear          skl   inflection    past participle of tear
+trash            waste         mks   synonym       colloquial doublet of waste
+trial            try           kll   pos_form      thing role of try
+truth            true          ndk   pos_form      thing role of true
+upon             on            lnd   preposition   spatial doublet of on
+uterus           womb          ssr   synonym       Latinate doublet of womb
+variable         vary          wlm   pos_form      feature role of POS-neutral root vary
+vascular         vessel        sbf   science       anatomical adjective for blood or fluid vessel
+venous           vein          shz   science       anatomical adjective for vein
+ventral          belly         skd   science       anatomical adjective for belly or underside
+victory          win           znd   pos_form      thing role of POS-neutral root win
+viral            virus         fkr   science       biological adjective for virus
+volcanic         volcano       xwc   science       geological adjective for volcano
+ware             goods         lrd   synonym       archaic doublet of goods
+warmth           warm          ntw   pos_form      thing role of warm
+wed              marry         wvn   synonym       archaic doublet of marry
+weigh            weight        vcn   pos_form      action role of POS-neutral root weight
+wept             weep          szv   inflection    past participle of weep
+wicked           evil          nsc   synonym       archaic doublet of evil
+within           inside        zcl   preposition   spatial doublet of inside
+women            woman         fzr   inflection    plural of woman
+worn             wear          kcn   inflection    past participle of wear
+woven            weave         mmx   inflection    past participle of weave
+written          write         lfb   inflection    past participle of write
+youth            young         mhv   pos_form      thing role of young
+zoological       animal        fdl   science       scientific adjective for animals

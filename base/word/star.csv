@@ -1,0 +1,460 @@
+name,constellation,bayer,magnitude,spectral,chinese,russian,arabic,expression,code,source
+Sol,,,-26.7,G2 V,太阳,Солнце,الشمس,sun,xwx,curated
+Sirius,CMa,Alp,-1.44,A0m...,天狼星,Сириус,الشعرى اليمانية,bright-dog-star,ndm-fbb-xcr,curated
+Canopus,Car,Alp,-0.62,F0 II,老人星,Канопус,سهيل,bright-hull-star,ndm-xzd-xcr,curated
+Rigil Kentaurus,Cen,Alp-1,-0.01,G2V,南门二,Ригиль Кентаврус,رجل قنطورس,close-yellow-horse-star,nmx-nwc-fkz-xcr,curated
+Arcturus,Boo,Alp,-0.05,K2IIIp,大角星,Арктур,السماك الرامح,bright-orange-herd-star,ndm-dss-zvx-xcr,curated
+Vega,Lyr,Alp,0.03,A0V,织女一,Вега,النسر الواقع,bright-harp-star,ndm-bcn-xcr,curated
+Capella,Aur,Alp,0.08,G0III,五车二,Капелла,العيوق,gold-cart-star,slt-bnr-xcr,curated
+Rigel,Ori,Bet,0.18,B8 Ia,参宿七,Ригель,رجل الجبار,blue-giant-hunt-star,nvz-nzc-zhx-xcr,curated
+Procyon,CMi,Alp,0.4,F5IV-V,南河三,Процион,الشعرى الشامية,bright-small-dog-star,ndm-nnz-fbb-xcr,curated
+Achernar,Eri,Alp,0.45,B3 VP,水委一,Ахернар,آخر النهر,bright-river-end-star,ndm-xlb-zcv-xcr,curated
+Betelgeuse,Ori,Alp,0.45,M2IA,参宿四,Бетельгейзе,منكب الجوزاء,red-giant-hunt-star,ndx-nzc-zhx-xcr,curated
+Hadar,Cen,Bet,0.61,B1 III,马腹一,Хадар,حضار,blue-giant-horse-star,nvz-nzc-fkz-xcr,curated
+Altair,Aql,Alp,0.76,A1N,河鼓二,Альтаир,النسر الطائر,bright-eagle-star,ndm-ffz-xcr,curated
+Acrux,Cru,Alp-1,0.77,B0.5 IV,十字架二,Акрукс,نير الصليب,bright-cross-star,ndm-nss-xcr,curated
+Aldebaran,Tau,Alp,0.87,K5III,毕宿五,Альдебаран,الدبران,orange-eye-bull-star,dss-sbr-fsr-xcr,curated
+Antares,Sco,Alp,1.06,M1.5 IAB,心宿二,Антарес,قلب العقرب,red-heart-scorpion-star,ndx-mkb-fzm-xcr,curated
+Spica,Vir,Alp,0.98,B1 V,角宿一,Спика,السماك الأعزل,blue-wheat-virgin-star,nvz-xck-vnr-xcr,curated
+Pollux,Gem,Bet,1.16,K0III,北河三,Поллукс,رأس التوأم المؤخر,orange-giant-twin-star,dss-nzc-dcb-xcr,curated
+Fomalhaut,PsA,Alp,1.17,A3 V,北落师门,Фомальгаут,فم الحوت,bright-south-fish-star,ndm-xmt-fbt-xcr,curated
+Deneb,Cyg,Alp,1.25,A2I,天津四,Денеб,ذنب الدجاجة,tail-swan-giant-star,fsf-fkb-nzc-xcr,curated
+Mimosa,Cru,Bet,1.25,B0.5 III,十字架三,Мимоза,ميموزا,blue-giant-cross-star,nvz-nzc-nss-xcr,curated
+Regulus,Leo,Alp,1.36,B7V,轩辕十四,Регул,قلب الأسد,heart-lion-star,mkb-fhc-xcr,curated
+Adhara,CMa,Eps,1.5,B2 II,弧矢七,Адара,العذارى,blue-giant-dog-star,nvz-nzc-fbb-xcr,curated
+Shaula,Sco,Lam,1.62,B1.5 IV + B,尾宿八,Шаула,الشولة,sting-scorpion-star,vhb-fzm-xcr,curated
+Castor,Gem,Alp,1.58,A1V,北河二,Кастор,رأس التوأم المقدم,white-twin-star,nvb-dcb-xcr,curated
+Gacrux,Cru,Gam,1.59,M4 III,十字架一,Гакрукс,غاكروكس,red-giant-cross-star,ndx-nzc-nss-xcr,curated
+Bellatrix,Ori,Gam,1.64,B2III,参宿五,Беллатрикс,الناجذ,blue-shoulder-hunt-star,nvz-svr-zhx-xcr,curated
+Elnath,Tau,Bet,1.65,B7III,五车五,Эльнат,النطح,horn-tip-bull-star,sbd-zrf-fsr-xcr,curated
+Miaplacidus,Car,Bet,1.67,A1 III,南船五,Миаплацидус,ميابلاسيدوس,white-giant-hull-star,nvb-nzc-xzd-xcr,curated
+Alnilam,Ori,Eps,1.69,B0 Ia,参宿二,Альнилам,النظام,center-belt-hunt-star,zwm-brw-zhx-xcr,curated
+Alnair,Gru,Alp,1.73,B7 IV,鹤一,Альнаир,النير,bright-crane-star,ndm-tnd-xcr,curated
+Alnitak,Ori,Zet,1.74,O9.5 Ib,参宿一,Альнитак,النطاق,east-belt-hunt-star,xms-brw-zhx-xcr,curated
+Alioth,UMa,Eps,1.76,A0P,玉衡,Алиот,الإلية,bright-tail-bear-star,ndm-fsf-fbd-xcr,curated
+Dubhe,UMa,Alp,1.81,F7V comp,天枢,Дубхе,ظهر الدب الأكبر,rim-bear-star,wsm-fbd-xcr,curated
+Mirfak,Per,Alp,1.79,F5IB,天船三,Мирфак,مرفق الثريا,pale-giant-blade-star,dsz-nzc-xsv-xcr,curated
+Wezen,CMa,Del,1.83,F8Ia,弧矢一,Везен,الوزن,pale-giant-dog-star,dsz-nzc-fbb-xcr,curated
+Sargas,Sco,The,1.86,F0 II,尾宿五,Саргас,سارغاس,pale-tail-scorpion-star,dsz-fsf-fzm-xcr,curated
+Kaus Australis,Sgr,Eps,1.79,B9.5 III,箕宿三,Каус Аустралис,القوس الجنوبي,south-bow-star,xmt-bnv-xcr,curated
+Avior,Car,Eps,1.86,K3: III + B2: V,海石一,Авиор,أفيور,orange-giant-hull-star,dss-nzc-xzd-xcr,curated
+Alkaid,UMa,Eta,1.85,B3V,摇光,Алькаид,القائد,blue-tail-bear-star,nvz-fsf-fbd-xcr,curated
+Menkalinan,Aur,Bet,1.9,A2IV,五车三,Менкалинан,منكب ذي العنان,white-shoulder-cart-star,nvb-svr-bnr-xcr,curated
+Atria,TrA,Alp,1.91,K2 II,三角形三,Атриа,أتريا,orange-south-triangle-star,dss-xmt-wsn-xcr,curated
+Alhena,Gem,Gam,1.93,A0IV,井宿三,Альхена,الهنعة,white-foot-twin-star,nvb-sdc-dcb-xcr,curated
+Peacock,Pav,Alp,1.94,B2.5 V,孔雀十一,Пикок,الطاووس,bright-peacock-star,ndm-ftv-xcr,curated
+Polaris,UMi,Alp,1.97,F7:Ib-IIv SB,勾陈一,Полярная,نجم الشمال,north-pole-star,xnz-bmw-xcr,curated
+Mirzam,CMa,Bet,1.98,B1 II/III,军市一,Мирцам,المرزم,front-blue-dog-star,zrt-nvz-fbb-xcr,curated
+Alphard,Hya,Alp,1.99,K3 II-III,星宿一,Альфард,الفرد,orange-water-snake-star,dss-szc-fkw-xcr,curated
+Hamal,Ari,Alp,2.01,K2III,娄宿三,Хамаль,الحمل,orange-head-sheep-star,dss-sdz-fsb-xcr,curated
+Algieba,Leo,Gam-1,2.01,K0P,轩辕十二,Альгиеба,الجبهة,mane-gold-lion-star,fvk-slt-fhc-xcr,curated
+Diphda,Cet,Bet,2.04,K0III,土司空,Дифда,الضفدع الثاني,tail-whale-star,fsf-fzf-xcr,curated
+Mizar,UMa,Zet,2.23,A2V,开阳,Мицар,المئزر,twin-tail-bear-star,dcb-fsf-fbd-xcr,curated
+Nunki,Sgr,Sig,2.05,B2.5 V,斗宿四,Нунки,نونكي,blue-bow-star,nvz-bnv-xcr,curated
+Menkent,Cen,The,2.06,K0 IIIB,库楼三,Менкент,منكب قنطورس,orange-shoulder-horse-star,dss-svr-fkz-xcr,curated
+Mirach,And,Bet,2.07,M0III,奎宿九,Мирах,المراق,red-belt-chain-star,ndx-brw-zhz-xcr,curated
+Alpheratz,And,Alp,2.07,B8P,壁宿二,Альферац,سرة الفرس,blue-head-chain-star,nvz-sdz-zhz-xcr,curated
+Rasalhague,Oph,Alp,2.08,A5III,候,Рас Альхаге,رأس الحواء,head-staff-star,sdz-tkw-xcr,curated
+Kochab,UMi,Bet,2.07,K4IIIvar,帝星,Кохаб,كوكب,orange-small-bear-star,dss-nnz-fbd-xcr,curated
+Saiph,Ori,Kap,2.07,B0.5 Ia,参宿六,Саиф,سيف الجبار,blue-knee-hunt-star,nvz-ssb-zhx-xcr,curated
+Denebola,Leo,Bet,2.14,A3V,五帝座一,Денебола,ذنب الأسد,tail-lion-star,fsf-fhc-xcr,curated
+Algol,Per,Bet,2.09,B8V,大陵五,Алголь,رأس الغول,blink-demon-star,hnm-frw-xcr,curated
+Phecda,UMa,Gam,2.41,A0V,天玑,Фекда,الفخذ,white-hip-bear-star,nvb-sfr-fbd-xcr,curated
+Merak,UMa,Bet,2.34,A0V,天璇,Мерак,المراق,guide-pole-bear-star,fzl-bmw-fbd-xcr,curated
+Megrez,UMa,Del,3.32,A3Vvar,天权,Мегрец,المغرز,joint-tail-bear-star,nfd-fsf-fbd-xcr,curated
+Alcor,UMa,,3.99,A5V,辅,Алькор,السها,faint-twin-bear-star,dbz-dcb-fbd-xcr,curated
+Proxima Centauri,Cen,,11.01,M5Ve,比邻星,Проксима Центавра,قنطورس الأقرب,close-red-dwarf-star,nmx-ndx-vmm-xcr,curated
+Barnard's Star,Oph,,9.54,sdM4,巴纳德星,Звезда Барнарда,نجم برنارد,fast-red-dwarf-star,nnm-ndx-vmm-xcr,curated
+Mira,Cet,Omi,6.47,M5/6 IIIe,蒭藁增二,Мира,أعجوبة قيطس,pulse-red-whale-star,ztw-ndx-fzf-xcr,curated
+Albireo,Cyg,Bet-1,3.05,K0II+B9V,辇道增七,Альбирео,منقار الدجاجة,gold-blue-swan-star,slt-nvz-fkb-xcr,curated
+Mintaka,Ori,Del,2.25,O9.5 II,参宿三,Минтака,المنطقة,west-belt-hunt-star,zrr-brw-zhx-xcr,curated
+Alcyone,Tau,Eta,2.85,B7III,昴宿六,Альциона,نير الثريا,seven-cluster-bull-star,mds-zzc-fsr-xcr,curated
+Toliman,Cen,Alp-2,1.35,K1V,南门二B,Толиман,الظليمان,close-orange-horse-star,nmx-dss-fkz-xcr,curated
+Polaris Australis,Oct,Sig,5.45,F0 IV,南极星,Южная Полярная,النجم القطبي الجنوبي,south-pole-star,xmt-bmw-xcr,curated
+Wolf 359,Leo,,13.45,,沃尔夫359,Вольф 359,وولف 359,dim-close-lion-star,ddb-nmx-fhc-xcr,curated
+La Superba,CVn,,5.42,N,猎犬座Y,Ла Суперба,لا سوبيربا,red-carbon-pack-star,ndx-sxs-lbb-xcr,curated
+Van Maanen's Star,Psc,,12.37,DG,范马南星,Звезда ван Маанена,نجم فان مانن,close-dense-fish-star,nmx-dnl-fbt-xcr,curated
+Alsephina,Vel,Del,1.93,A0 V,天社三,Альсефина,السفينة,bright-sail-star,ndm-bzm-xcr,curated
+Alphecca,CrB,Alp,2.22,A0V,贯索四,Гемма,الفكة,gem-crown-star,bxr-bdb-xcr,curated
+Schedar,Cas,Alp,2.24,K0II-IIIvar,王良四,Шедар,الصدر,orange-throne-star,dss-btv-xcr,curated
+Caph,Cas,Bet,2.28,F2III-IV,王良一,Каф,الكف الخضيب,pale-throne-star,dsz-btv-xcr,curated
+Eltanin,Dra,Gam,2.24,K5III,天棓四,Этамин,التنين,eye-dragon-star,sbr-frr-xcr,curated
+Sadr,Cyg,Gam,2.23,(F5IAB),天津一,Садр,صدر الدجاجة,chest-swan-star,shm-fkb-xcr,curated
+Enif,Peg,Eps,2.38,K2Ibvar,危宿三,Эниф,الأنف,nose-horse-star,shk-fkz-xcr,curated
+Ankaa,Phe,Alp,2.4,K0 IIIB,火鸟六,Анкаа,العنقاء,bright-fire-bird-star,ndm-zmf-fdr-xcr,curated
+Alderamin,Cep,Alp,2.45,A7IV-V,天钩五,Альдерамин,الذراع الأيمن,white-arm-chief-star,nvb-sbn-nhf-xcr,curated
+Almach,And,Gam-1,2.1,B8V,天大将军一,Аламак,عناق الأرض,foot-chain-star,sdc-zhz-xcr,curated
+Naos,Pup,Zet,2.21,O5 IAF,弧矢增二十二,Наос,الناوس,blaze-blue-stern-star,lzl-nvz-vxx-xcr,curated
+Suhail,Vel,Lam,2.23,K4 III,天记,Сухайль,سهيل المحلف,orange-sail-star,dss-bzm-xcr,curated
+Ross 248,And,,12.29,,罗斯248,Росс 248,روس 248,close-red-chain-star,nmx-ndx-zhz-xcr,curated
+EZ Aqr,Aqr,,12.66,,宝瓶座EZ,EZ Водолея,EZ الدلو,close-red-jar-star,nmx-ndx-bkc-xcr,curated
+Tiaki,Gru,Bet,2.07,M5 III(W),,,,red-big-crane-star,ndx-nds-tnd-xcr,property-synth
+Cih,Cas,Gam,2.15,B0IV:E,,,,blue-wide-throne-star,nvz-nbh-btv-xcr,property-synth
+Aspidiske,Car,Iot,2.21,A8Ib,,,,white-vast-hull-star,nvb-dcz-xzd-xcr,property-synth
+Dschubba,Sco,Del,2.29,B0.2IV,,,,blue-wide-scorpion-star,nvz-nbh-fzm-xcr,property-synth
+Larawag,Sco,Eps,2.29,K2 IIIB,,,,orange-big-scorpion-star,dss-nds-fzm-xcr,property-synth
+Izar,Boo,Eps,2.35,A0,,,,white-clear-herd-star,nvb-nmh-zvx-xcr,property-synth
+Sabik,Oph,Eta,2.43,A2.5Va,,,,white-dwarf-staff-star,nvb-vmm-tkw-xcr,property-synth
+Scheat,Peg,Bet,2.44,M2II-III,,,,red-giant-horse-star,ndx-nzc-fkz-xcr,property-synth
+Aludra,CMa,Eta,2.45,B5 IA,,,,blue-vast-dog-star,nvz-dcz-fbb-xcr,property-synth
+Markeb,Vel,Kap,2.47,B2 IV/V,,,,blue-wide-sail-star,nvz-nbh-bzm-xcr,property-synth
+Aljanah,Cyg,Eps,2.48,K0III,,,,orange-big-swan-star,dss-nds-fkb-xcr,property-synth
+Markab,Peg,Alp,2.49,B9.5III,,,,blue-big-horse-star,nvz-nds-fkz-xcr,property-synth
+Menkar,Cet,Alp,2.54,M2 III,,,,red-big-whale-star,ndx-nds-fzf-xcr,property-synth
+Acrab,Sco,Bet-1,2.56,B0.5V,,,,blue-dwarf-scorpion-star,nvz-vmm-fzm-xcr,property-synth
+Zosma,Leo,Del,2.56,A4V,,,,white-dwarf-lion-star,nvb-vmm-fhc-xcr,property-synth
+Arneb,Lep,Alp,2.58,F0Ib,,,,pale-giant-hare-star,dsz-nzc-fhx-xcr,property-synth
+Gienah,Crv,Gam,2.58,B8III,,,,blue-big-crow-star,nvz-nds-ffs-xcr,property-synth
+Ascella,Sgr,Zet,2.6,A3IV,,,,white-wide-bow-star,nvb-nbh-bnv-xcr,property-synth
+Zubeneschamali,Lib,Bet,2.61,B8V,,,,blue-dwarf-scale-star,nvz-vmm-lnh-xcr,property-synth
+Unukalhai,Ser,Alp,2.63,K2III,,,,orange-big-snake-star,dss-nds-fkw-xcr,property-synth
+Sheratan,Ari,Bet,2.64,A5V...,,,,white-dwarf-sheep-star,nvb-vmm-fsb-xcr,property-synth
+Kraz,Crv,Bet,2.65,G5II,,,,yellow-giant-crow-star,nwc-nzc-ffs-xcr,property-synth
+Mahasim,Aur,The,2.65,A0p Si,,,,white-clear-cart-star,nvb-nmh-bnr-xcr,property-synth
+Phact,Col,Alp,2.65,B7IV,,,,blue-wide-dove-star,nvz-nbh-fff-xcr,property-synth
+Ruchbah,Cas,Del,2.66,A5Vv SB,,,,white-clear-throne-star,nvb-nmh-btv-xcr,property-synth
+Muphrid,Boo,Eta,2.68,G0IV,,,,yellow-wide-herd-star,nwc-nbh-zvx-xcr,property-synth
+Hassaleh,Aur,Iot,2.69,K3II,,,,orange-giant-cart-star,dss-nzc-bnr-xcr,property-synth
+Lesath,Sco,Ups,2.7,B2 IV,,,,blue-clear-scorpion-star,nvz-nmh-fzm-xcr,property-synth
+Kaus Media,Sgr,Del,2.72,K3 III,,,,orange-big-bow-star,dss-nds-bnv-xcr,property-synth
+Tarazed,Aql,Gam,2.72,K3I-II,,,,orange-giant-eagle-star,dss-nzc-ffz-xcr,property-synth
+Athebyne,Dra,Eta,2.73,G8III,,,,yellow-big-dragon-star,nwc-nds-frr-xcr,property-synth
+Yed Prior,Oph,Del,2.73,M1III,,,,front-red-staff-star,zrt-ndx-tkw-xcr,property-synth
+Porrima,Vir,Gam,2.74,F0V+...,,,,pale-dwarf-virgin-star,dsz-vmm-vnr-xcr,property-synth
+Hatysa,Ori,Iot,2.75,O9III,,,,blue-big-hunt-star,nvz-nds-zhx-xcr,property-synth
+Zubenelgenubi,Lib,Alp-2,2.75,A3 III/V,,,,white-big-scale-star,nvb-nds-lnh-xcr,property-synth
+Cebalrai,Oph,Bet,2.76,K2 III,,,,orange-big-staff-star,dss-nds-tkw-xcr,property-synth
+Cursa,Eri,Bet,2.78,A3IIIvar,,,,white-clear-river-star,nvb-nmh-xlb-xcr,property-synth
+Kornephoros,Her,Bet,2.78,G8III,,,,yellow-big-hero-star,nwc-nds-fcn-xcr,property-synth
+Rasalgethi,Her,Alp-1,2.78,M5II,,,,red-giant-hero-star,ndx-nzc-fcn-xcr,property-synth
+Imai,Cru,Del,2.79,B2 IV,,,,blue-wide-cross-star,nvz-nbh-nss-xcr,property-synth
+Rastaban,Dra,Bet,2.79,G2II,,,,yellow-giant-dragon-star,nwc-nzc-frr-xcr,property-synth
+Nihal,Lep,Bet,2.81,G5II,,,,yellow-giant-hare-star,nwc-nzc-fhx-xcr,property-synth
+Kaus Borealis,Sgr,Lam,2.82,K1 IIIB,,,,north-orange-bow-star,xnz-dss-bnv-xcr,property-synth
+Paikauhale,Sco,Tau,2.82,B0 V,,,,blue-small-scorpion-star,nvz-nnz-fzm-xcr,property-synth
+Algenib,Peg,Gam,2.83,B2IV,,,,blue-wide-horse-star,nvz-nbh-fkz-xcr,property-synth
+Tureis,Pup,Rho,2.83,F2mF5IIp,,,,pale-giant-stern-star,dsz-nzc-vxx-xcr,property-synth
+Deneb Algedi,Cap,Del,2.85,A5mF2 (IV),,,,white-wide-goat-star,nvb-nbh-ffw-xcr,property-synth
+Vindemiatrix,Vir,Eps,2.85,G8III,,,,yellow-big-virgin-star,nwc-nds-vnr-xcr,property-synth
+Fawaris,Cyg,Del,2.86,B9.5III,,,,blue-big-swan-star,nvz-nds-fkb-xcr,property-synth
+Tejat,Gem,Mu,2.87,M3IIIvar,,,,red-clear-twin-star,ndx-nmh-dcb-xcr,property-synth
+Acamar,Eri,The-1,2.88,A4III+...,,,,white-big-river-star,nvb-nds-xlb-xcr,property-synth
+Albaldah,Sgr,Pi,2.88,F2II/III,,,,pale-giant-bow-star,dsz-nzc-bnv-xcr,property-synth
+Cor Caroli,CVn,Alp-2,2.89,A0spe...,,,,white-clear-pack-star,nvb-nmh-lbb-xcr,property-synth
+Fang,Sco,Pi,2.89,B1V + B2V,,,,twin-blue-scorpion-star,dcb-nvz-fzm-xcr,property-synth
+Gomeisa,CMi,Bet,2.89,B8Vvar,,,,blue-small-dog-star,nvz-nnz-fbb-xcr,property-synth
+Alniyat,Sco,Sig,2.9,B1 III,,,,blue-big-scorpion-star,nvz-nds-fzm-xcr,property-synth
+Sadalsuud,Aqr,Bet,2.9,G0Ib,,,,yellow-giant-jar-star,nwc-nzc-bkc-xcr,property-synth
+Matar,Peg,Eta,2.93,G2II-III,,,,yellow-giant-horse-star,nwc-nzc-fkz-xcr,property-synth
+Algorab,Crv,Del,2.94,B9.5V,,,,blue-dwarf-crow-star,nvz-vmm-ffs-xcr,property-synth
+Sadalmelik,Aqr,Alp,2.95,G2 Ib,,,,yellow-vast-jar-star,nwc-dcz-bkc-xcr,property-synth
+Ras Elased Australis,Leo,Eps,2.97,G0I-II,,,,south-yellow-lion-star,xmt-nwc-fhc-xcr,property-synth
+Tianguan,Tau,Zet,2.97,B4IIIp,,,,blue-big-bull-star,nvz-nds-fsr-xcr,property-synth
+Zaurak,Eri,Gam,2.97,M1 IIIBCA-1,,,,red-big-river-star,ndx-nds-xlb-xcr,property-synth
+Alnasl,Sgr,Gam-2,2.98,K0 III,,,,orange-clear-bow-star,dss-nmh-bnv-xcr,property-synth
+Okab,Aql,Zet,2.99,A0V,,,,white-dwarf-eagle-star,nvb-vmm-ffz-xcr,property-synth
+Aldhanab,Gru,Gam,3.0,B8 III,,,,blue-big-crane-star,nvz-nds-tnd-xcr,property-synth
+Pherkad,UMi,Gam,3.0,A3II-III,,,,white-small-bear-star,nvb-nnz-fbd-xcr,property-synth
+Xamidimura,Sco,Mu-1,3.0,B1.5IV + B,,,,blue-tall-scorpion-star,nvz-nwh-fzm-xcr,property-synth
+Furud,CMa,Zet,3.02,B2.5V,,,,blue-dwarf-dog-star,nvz-vmm-fbb-xcr,property-synth
+Almaaz,Aur,Eps,3.03,F0Ia,,,,pale-giant-cart-star,dsz-nzc-bnr-xcr,property-synth
+Seginus,Boo,Gam,3.04,A7IIIvar,,,,white-mild-herd-star,nvb-dhb-zvx-xcr,property-synth
+Dabih,Cap,Bet,3.05,K0 :II: + A5:N,,,,orange-giant-goat-star,dss-nzc-ffw-xcr,property-synth
+Mebsuta,Gem,Eps,3.06,G8IB,,,,yellow-giant-twin-star,nwc-nzc-dcb-xcr,property-synth
+Tania Australis,UMa,Mu,3.06,M0III,,,,south-red-bear-star,xmt-ndx-fbd-xcr,property-synth
+Altais,Dra,Del,3.07,G8III,,,,yellow-mild-dragon-star,nwc-dhb-frr-xcr,property-synth
+Sarin,Her,Del,3.12,A3IV,,,,white-wide-hero-star,nvb-nbh-fcn-xcr,property-synth
+Talitha,UMa,Iot,3.12,A7IV,,,,white-wide-bear-star,nvb-nbh-fbd-xcr,property-synth
+Wazn,Col,Bet,3.12,K1.5 III,,,,orange-big-dove-star,dss-nds-fff-xcr,property-synth
+Aldhibah,Dra,Zet,3.17,B6III,,,,blue-big-dragon-star,nvz-nds-frr-xcr,property-synth
+Haedus,Aur,Eta,3.18,B3V,,,,blue-dwarf-cart-star,nvz-vmm-bnr-xcr,property-synth
+Tabit,Ori,Pi-3,3.19,F4V,,,,pale-dwarf-hunt-star,dsz-vmm-zhx-xcr,property-synth
+Errai,Cep,Gam,3.21,K0IV,,,,orange-wide-chief-star,dss-nbh-nhf-xcr,property-synth
+Alfirk,Cep,Bet,3.23,B2IIIv SB,,,,blue-mild-chief-star,nvz-dhb-nhf-xcr,property-synth
+Yed Posterior,Oph,Eps,3.23,G8III,,,,back-yellow-staff-star,zct-nwc-tkw-xcr,property-synth
+Brachium,Lib,Sig,3.25,M3/4 III,,,,red-big-scale-star,ndx-nds-lnh-xcr,property-synth
+Sulafat,Lyr,Gam,3.25,A0P,,,,white-mild-harp-star,nvb-dhb-bcn-xcr,property-synth
+Skat,Aqr,Del,3.27,A3V,,,,white-dwarf-jar-star,nvb-vmm-bkc-xcr,property-synth
+Edasich,Dra,Iot,3.29,K2III,,,,orange-big-dragon-star,dss-nds-frr-xcr,property-synth
+Propus,Gem,Eta,3.31,M3III,,,,red-big-twin-star,ndx-nds-dcb-xcr,property-synth
+Chertan,Leo,The,3.33,A0V,,,,white-mild-lion-star,nvb-dhb-fhc-xcr,property-synth
+Azmidi,Pup,Xi,3.34,G6 IA,,,,yellow-giant-stern-star,nwc-nzc-vxx-xcr,property-synth
+Alzirr,Gem,Xi,3.35,F3IV,,,,pale-wide-twin-star,dsz-nbh-dcb-xcr,property-synth
+Muscida,UMa,Omi,3.35,G4II-III,,,,yellow-giant-bear-star,nwc-nzc-fbd-xcr,property-synth
+Segin,Cas,Eps,3.35,B2pvar,,,,blue-mild-throne-star,nvz-dhb-btv-xcr,property-synth
+Ashlesha,Hya,Eps,3.38,G0III-IV,,,,yellow-water-snake-star,nwc-szc-fkw-xcr,property-synth
+Heze,Vir,Zet,3.38,A3V,,,,white-dwarf-virgin-star,nvb-vmm-vnr-xcr,property-synth
+Meissa,Ori,Lam,3.39,O7.5(II),,,,blue-great-hunt-star,nvz-nnc-zhx-xcr,property-synth
+Minelauva,Vir,Del,3.39,M2 III,,,,red-big-virgin-star,ndx-nds-vnr-xcr,property-synth
+Chamukuy,Tau,The-2,3.4,A7III,,,,white-big-bull-star,nvb-nds-fsr-xcr,property-synth
+Homam,Peg,Zet,3.41,B8.5V,,,,blue-dwarf-horse-star,nvz-vmm-fkz-xcr,property-synth
+Mothallah,Tri,Alp,3.42,F5III,,,,pale-big-triangle-star,dsz-nds-wsn-xcr,property-synth
+Adhafera,Leo,Zet,3.43,F0III,,,,pale-big-lion-star,dsz-nds-fhc-xcr,property-synth
+Tania Borealis,UMa,Lam,3.45,A2IV,,,,north-white-bear-star,xnz-nvb-fbd-xcr,property-synth
+Achird,Cas,Eta,3.46,G0V SB,,,,yellow-dwarf-throne-star,nwc-vmm-btv-xcr,property-synth
+Kaffaljidhma,Cet,Gam,3.47,A3V,,,,white-dwarf-whale-star,nvb-vmm-fzf-xcr,property-synth
+Alula Borealis,UMa,Nu,3.49,K3III,,,,north-orange-bear-star,xnz-dss-fbd-xcr,property-synth
+Nekkar,Boo,Bet,3.49,G8II-III,,,,yellow-giant-herd-star,nwc-nzc-zvx-xcr,property-synth
+Nganurganity,CMa,Sig,3.49,K4 III,,,,orange-big-dog-star,dss-nds-fbb-xcr,property-synth
+Wasat,Gem,Del,3.5,F0IV...,,,,pale-mild-twin-star,dsz-dhb-dcb-xcr,property-synth
+Sadalbari,Peg,Mu,3.51,G8III,,,,yellow-big-horse-star,nwc-nds-fkz-xcr,property-synth
+Biham,Peg,The,3.52,A2V,,,,white-dwarf-horse-star,nvb-vmm-fkz-xcr,property-synth
+Rana,Eri,Del,3.52,K0 IV,,,,orange-wide-river-star,dss-nbh-xlb-xcr,property-synth
+Sheliak,Lyr,Bet,3.52,B7V+A8P,,,,blue-dwarf-harp-star,nvz-vmm-bcn-xcr,property-synth
+Subra,Leo,Omi,3.52,A2+F6II,,,,white-giant-lion-star,nvb-nzc-fhc-xcr,property-synth
+Ain,Tau,Eps,3.53,K0III,,,,orange-big-bull-star,dss-nds-fsr-xcr,property-synth
+Tarf,Cnc,Bet,3.53,K4III,,,,orange-big-crab-star,dss-nds-fhk-xcr,property-synth
+Pipirima,Sco,Mu-2,3.56,B2 IV,,,,blue-mild-scorpion-star,nvz-dhb-fzm-xcr,property-synth
+Alkaphrah,UMa,Kap,3.57,A1Vn,,,,white-dwarf-bear-star,nvb-vmm-fbd-xcr,property-synth
+Algedi,Cap,Alp-2,3.58,G6/G8III,,,,yellow-big-goat-star,nwc-nds-ffw-xcr,property-synth
+Ginan,Cru,Eps,3.59,K3/4 III,,,,orange-big-cross-star,dss-nds-nss-xcr,property-synth
+Zavijava,Vir,Bet,3.59,F9 V,,,,pale-mild-virgin-star,dsz-dhb-vnr-xcr,property-synth
+Alpherg,Psc,Eta,3.62,G5II,,,,yellow-giant-fish-star,nwc-nzc-fbt-xcr,property-synth
+Rotanev,Del,Bet,3.64,F5III,,,,pale-big-dolphin-star,dsz-nds-fbx-xcr,property-synth
+Prima Hyadum,Tau,Gam,3.65,G9III,,,,front-yellow-bull-star,zrt-nwc-fsr-xcr,property-synth
+Nusakan,CrB,Bet,3.66,A8III,,,,white-big-crown-star,nvb-nds-bdb-xcr,property-synth
+Thuban,Dra,Alp,3.67,A0III SB,,,,white-big-dragon-star,nvb-nds-frr-xcr,property-synth
+Fulu,Cas,Zet,3.69,B2IV,,,,blue-tall-throne-star,nvz-nwh-btv-xcr,property-synth
+Nashira,Cap,Gam,3.69,A7III:mp...,,,,white-big-goat-star,nvb-nds-ffw-xcr,property-synth
+Saclateni,Aur,Zet,3.69,K4IB-II,,,,orange-vast-cart-star,dss-dcz-bnr-xcr,property-synth
+Taiyangshou,UMa,Chi,3.69,K0III,,,,orange-big-bear-star,dss-nds-fbd-xcr,property-synth
+Alshain,Aql,Bet,3.71,G8IV,,,,yellow-wide-eagle-star,nwc-nbh-ffz-xcr,property-synth
+Ran,Eri,Eps,3.72,K2 V,,,,orange-dwarf-river-star,dss-vmm-xlb-xcr,property-synth
+Grumium,Dra,Xi,3.73,K2III,,,,orange-mild-dragon-star,dss-dhb-frr-xcr,property-synth
+Baten Kaitos,Cet,Zet,3.74,K0 III,,,,orange-big-whale-star,dss-nds-fzf-xcr,property-synth
+Miram,Per,Eta,3.77,K3IB,,,,orange-giant-blade-star,dss-nzc-xsv-xcr,property-synth
+Secunda Hyadum,Tau,Del-1,3.77,K0III,,,,back-orange-bull-star,zct-dss-fsr-xcr,property-synth
+Sualocin,Del,Alp,3.77,B9V,,,,blue-dwarf-dolphin-star,nvz-vmm-fbx-xcr,property-synth
+Albali,Aqr,Eps,3.78,A1 III,,,,white-big-jar-star,nvb-nds-bkc-xcr,property-synth
+Misam,Per,Kap,3.79,K0III,,,,orange-big-blade-star,dss-nds-xsv-xcr,property-synth
+Dalim,For,Alp,3.8,F8V,,,,pale-dwarf-furnace-star,dsz-vmm-bxc-xcr,property-synth
+Theemin,Eri,Ups-2,3.81,G8 III,,,,yellow-big-river-star,nwc-nds-xlb-xcr,property-synth
+Alrescha,Psc,Alp,3.82,Ap (kA0hA7 SrII),,,,white-mild-fish-star,nvb-dhb-fbt-xcr,property-synth
+Giausar,Dra,Lam,3.82,M0III,,,,red-big-dragon-star,ndx-nds-frr-xcr,property-synth
+Marfik,Oph,Lam,3.82,B9/A0 III,,,,blue-big-staff-star,nvz-nds-tkw-xcr,property-synth
+Atik,Per,Omi,3.84,B1II,,,,blue-giant-blade-star,nvz-nzc-xsv-xcr,property-synth
+Polis,Sgr,Mu,3.84,B2III:,,,,blue-big-bow-star,nvz-nds-bnv-xcr,property-synth
+Sadachbia,Aqr,Gam,3.86,A0V,,,,white-mild-jar-star,nvb-dhb-bkc-xcr,property-synth
+Iklil,Sco,Rho,3.87,B2 IV/V,,,,mild-wide-scorpion-star,dhb-nbh-fzm-xcr,property-synth
+Mesarthim,Ari,Gam-2,3.88,A1p Si,,,,white-mild-sheep-star,nvb-dhb-fsb-xcr,property-synth
+Rasalas,Leo,Mu,3.88,K2III,,,,orange-big-lion-star,dss-nds-fhc-xcr,property-synth
+Azha,Eri,Eta,3.89,K1III-IV,,,,orange-big-river-star,dss-nds-xlb-xcr,property-synth
+Zaniah,Vir,Eta,3.89,A2 IV,,,,white-wide-virgin-star,nvb-nbh-vnr-xcr,property-synth
+Ukdah,Hya,Iot,3.9,K2 III,,,,mild-water-snake-star,dhb-szc-fkw-xcr,property-synth
+Zubenelhakrabi,Lib,Gam,3.91,K0III,,,,orange-big-scale-star,dss-nds-lnh-xcr,property-synth
+Kitalpha,Equ,Alp,3.92,G5 III + A5 V,,,,yellow-small-horse-star,nwc-nnz-fkz-xcr,property-synth
+Asellus Australis,Cnc,Del,3.94,K0III,,,,south-orange-crab-star,xmt-dss-fhk-xcr,property-synth
+Wurren,Phe,Zet,3.94,B7 V,,,,blue-fire-bird-star,nvz-zmf-fdr-xcr,property-synth
+Arkab Prior,Sgr,Bet-1,3.96,B8 V,,,,front-blue-bow-star,zrt-nvz-bnv-xcr,property-synth
+Rukbat,Sgr,Alp,3.96,B8 V,,,,blue-dwarf-bow-star,nvz-vmm-bnv-xcr,property-synth
+Menkib,Per,Xi,3.98,O7,,,,blue-mild-blade-star,nvz-dhb-xsv-xcr,property-synth
+Jabbah,Sco,Nu,4.0,B2IV,,,,keen-blue-scorpion-star,nxt-nvz-fzm-xcr,property-synth
+Mekbuda,Gem,Zet,4.01,F7-G3IB,,,,pale-giant-twin-star,dsz-nzc-dcb-xcr,property-synth
+Alchiba,Crv,Alp,4.02,F0IV/V,,,,pale-wide-crow-star,dsz-nbh-ffs-xcr,property-synth
+Aldulfin,Del,Eps,4.03,B6III,,,,blue-big-dolphin-star,nvz-nds-fbx-xcr,property-synth
+Beid,Eri,Omi-1,4.04,F1 IV,,,,pale-wide-river-star,dsz-nbh-xlb-xcr,property-synth
+Syrma,Vir,Iot,4.07,F7V,,,,pale-small-virgin-star,dsz-nnz-vnr-xcr,property-synth
+Alkes,Crt,Alp,4.08,K1 III,,,,orange-big-cup-star,dss-nds-bkz-xcr,property-synth
+Gudja,Ser,Kap,4.09,M 1- IIIAB,,,,red-big-snake-star,ndx-nds-fkw-xcr,property-synth
+Titawin,And,Ups,4.1,F8V,,,,pale-dwarf-chain-star,dsz-vmm-zhz-xcr,property-synth
+Meridiana,CrA,Alp,4.11,A0/1 V,,,,white-south-crown-star,nvb-xmt-bdb-xcr,property-synth
+Muliphein,CMa,Gam,4.11,B8 II,,,,blue-great-dog-star,nvz-nnc-fbb-xcr,property-synth
+Zhang,Hya,Ups-1,4.11,G6/8 III,,,,warm-water-snake-star,ntw-szc-fkw-xcr,property-synth
+Ancha,Aqr,The,4.17,K0 III,,,,orange-big-jar-star,dss-nds-bkc-xcr,property-synth
+Kang,Vir,Kap,4.18,K2/3 III,,,,orange-big-virgin-star,dss-nds-vnr-xcr,property-synth
+Xuange,Boo,Lam,4.18,A0P,,,,rare-white-herd-star,dvb-nvb-zvx-xcr,property-synth
+Chara,CVn,Bet,4.24,G0V,,,,yellow-dwarf-pack-star,nwc-vmm-lbb-xcr,property-synth
+Acubens,Cnc,Alp,4.26,AM,,,,white-mild-crab-star,nvb-dhb-fhk-xcr,property-synth
+Kurhah,Cep,Xi,4.26,AM,,,,white-mild-chief-star,nvb-dhb-nhf-xcr,property-synth
+Torcular,Psc,Omi,4.26,G8III,,,,yellow-big-fish-star,nwc-nds-fbt-xcr,property-synth
+Arkab Posterior,Sgr,Bet-2,4.27,F2/3 V,,,,back-pale-bow-star,zct-dsz-bnv-xcr,property-synth
+Alkalurops,Boo,Mu-1,4.31,F0V,,,,pale-dwarf-herd-star,dsz-vmm-zvx-xcr,property-synth
+Alterf,Leo,Lam,4.32,K5III,,,,orange-mild-lion-star,dss-dhb-fhc-xcr,property-synth
+Diadem,Com,Alp,4.32,F5V,,,,pale-dwarf-hair-star,dsz-vmm-sds-xcr,property-synth
+Alula Australis,UMa,Xi,4.33,G0V,,,,south-yellow-bear-star,xmt-nwc-fbd-xcr,property-synth
+Botein,Ari,Del,4.35,K2III,,,,orange-big-sheep-star,dss-nds-fsb-xcr,property-synth
+Yildun,UMi,Del,4.35,A1V,,,,mild-small-bear-star,dhb-nnz-fbd-xcr,property-synth
+Sham,Sge,Alp,4.39,G0IB,,,,yellow-giant-arrow-star,nwc-nzc-tlw-xcr,property-synth
+Maasym,Her,Lam,4.41,K3III,,,,orange-big-hero-star,dss-nds-fcn-xcr,property-synth
+Alkarab,Peg,Ups,4.42,F8III,,,,pale-big-horse-star,dsz-nds-fkz-xcr,property-synth
+Aladfar,Lyr,Eta,4.43,B2IV,,,,blue-wide-harp-star,nvz-nbh-bcn-xcr,property-synth
+Keid,Eri,Omi-2,4.43,K1V,,,,orange-mild-river-star,dss-dhb-xlb-xcr,property-synth
+Anser,Vul,Alp,4.44,M0+III,,,,red-big-fox-star,ndx-nds-fhz-xcr,property-synth
+Minchir,Hya,Sig,4.45,K2 III,,,,keen-water-snake-star,nxt-szc-fkw-xcr,property-synth
+Fumalsamakah,Psc,Bet,4.48,B7 IV/V,,,,blue-wide-fish-star,nvz-nbh-fbt-xcr,property-synth
+Khambalia,Vir,Lam,4.52,A1 V,,,,white-dim-virgin-star,nvb-ddb-vnr-xcr,property-synth
+Cujam,Her,Ome,4.57,A0P,,,,white-dim-hero-star,nvb-ddb-fcn-xcr,property-synth
+Dziban,Dra,Psi-1,4.57,F5IV-V,,,,pale-wide-dragon-star,dsz-nbh-frr-xcr,property-synth
+Salm,Peg,Tau,4.58,A5IV,,,,white-wide-horse-star,nvb-nbh-fkz-xcr,property-synth
+Alya,Ser,The-1,4.62,A5 V,,,,white-dwarf-snake-star,nvb-vmm-fkw-xcr,property-synth
+Castula,Cas,Ups-2,4.62,G8III-IV,,,,yellow-big-throne-star,nwc-nds-btv-xcr,property-synth
+Asellus Borealis,Cnc,Gam,4.66,A1V,,,,north-white-crab-star,xnz-nvb-fhk-xcr,property-synth
+Alsafi,Dra,Sig,4.67,K0V,,,,orange-dwarf-dragon-star,dss-vmm-frr-xcr,property-synth
+Tegmine,Cnc,Zet-2,4.67,F8V,,,,pale-dwarf-crab-star,dsz-vmm-fhk-xcr,property-synth
+Bunda,Aqr,Xi,4.68,K0 III,,,,orange-dim-jar-star,dss-ddb-bkc-xcr,property-synth
+Azelfafage,Cyg,Pi-1,4.69,B3V,,,,blue-dwarf-swan-star,nvz-vmm-fkb-xcr,property-synth
+Terebellum,Sgr,Ome,4.7,G3/5 III,,,,yellow-big-bow-star,nwc-nds-bnv-xcr,property-synth
+Libertas,Aql,Xi,4.71,K0III,,,,orange-big-eagle-star,dss-nds-ffz-xcr,property-synth
+Angetenar,Eri,Tau-2,4.76,K0 III,,,,orange-dim-river-star,dss-ddb-xlb-xcr,property-synth
+Alshat,Cap,Nu,4.77,B9 IV,,,,blue-wide-goat-star,nvz-nbh-ffw-xcr,property-synth
+Alula Australis B,UMa,Xi,4.8,G0 Ve,,,,south-dwarf-bear-star,xmt-vmm-fbd-xcr,property-synth
+Zibal,Eri,Zet,4.8,A2 III,,,,white-dim-river-star,nvb-ddb-xlb-xcr,property-synth
+Elgafar,Vir,Phi,4.81,G3 V,,,,yellow-dwarf-virgin-star,nwc-vmm-vnr-xcr,property-synth
+Ainalrami,Sgr,Nu-1,4.86,K1 II,,,,orange-giant-bow-star,dss-nzc-bnv-xcr,property-synth
+Adhil,And,Xi,4.87,K0III-IV,,,,orange-big-chain-star,dss-nds-zhz-xcr,property-synth
+Jishui,Gem,Omi,4.89,F3III,,,,pale-big-twin-star,dsz-nds-dcb-xcr,property-synth
+Acrab B,Sco,Bet-2,4.9,B2V,,,,twin-dwarf-scorpion-star,dcb-vmm-fzm-xcr,property-synth
+Alya B,Ser,The-2,4.98,A5 V,,,,twin-white-snake-star,dcb-nvb-fkw-xcr,property-synth
+Elkurud,Col,The,5.0,B(8) IV,,,,blue-dim-dove-star,nvz-ddb-fff-xcr,property-synth
+Marsic,Her,Kap,5.0,G8III,,,,yellow-dim-hero-star,nwc-ddb-fcn-xcr,property-synth
+Situla,Aqr,Kap,5.04,K1 III,,,,orange-giant-jar-star,dss-nzc-bkc-xcr,property-synth
+Albireo B,Cyg,Bet-2,5.12,B7V,,,,twin-blue-swan-star,dcb-nvz-fkb-xcr,property-synth
+Cervantes,Ara,Mu,5.12,G3 IV/V,,,,yellow-wide-altar-star,nwc-nbh-brh-xcr,property-synth
+Nahn,Cnc,Xi,5.16,K0III,,,,orange-dim-crab-star,dss-ddb-fhk-xcr,property-synth
+Revati,Psc,Zet,5.21,F 0 VN,,,,pale-dwarf-fish-star,dsz-vmm-fbt-xcr,property-synth
+Cor Caroli B,CVn,Alp-1,5.61,F 0 V,,,,twin-pale-pack-star,dcb-dsz-lbb-xcr,property-synth
+Dziban B,Dra,Psi-1,5.81,G0V,,,,twin-yellow-dragon-star,dcb-nwc-frr-xcr,property-synth
+Piautos,Cnc,Lam,5.92,B9V,,,,blue-dwarf-crab-star,nvz-vmm-fhk-xcr,property-synth
+Copernicus,Cnc,Rho-1,5.96,G 8 V,,,,yellow-dwarf-crab-star,nwc-vmm-fhk-xcr,property-synth
+Marsic B,Her,Kap,6.25,K2III,,,,twin-orange-hero-star,dcb-dss-fcn-xcr,property-synth
+Meleph,Cnc,Eps,6.29,A6III,,,,white-big-crab-star,nvb-nds-fhk-xcr,property-synth
+Revati B,Psc,Zet,6.44,F 7 V,,,,twin-pale-fish-star,dcb-dsz-fbt-xcr,property-synth
+Alkalurops B,Boo,Mu-2,6.51,G1V,,,,twin-yellow-herd-star,dcb-nwc-zvx-xcr,property-synth
+Fuyue,Sco,,3.19,K0/1 III,,,,orange-mild-scorpion-star,dss-dhb-fzm-xcr,property-synth
+Nembus,And,,3.59,K3III,,,,orange-mild-chain-star,dss-dhb-zhz-xcr,property-synth
+Bharani,Ari,,3.61,B8V,,,,blue-dwarf-sheep-star,nvz-vmm-fsb-xcr,property-synth
+Atlas,Tau,,3.62,B8III,,,,blue-mild-bull-star,nvz-dhb-fsr-xcr,property-synth
+Electra,Tau,,3.72,B6III,,,,blue-giant-bull-star,nvz-nzc-fsr-xcr,property-synth
+Praecipua,LMi,,3.79,K0III-IV,,,,orange-small-lion-star,dss-nnz-fhc-xcr,property-synth
+Sceptrum,Eri,,3.86,K1 III,,,,orange-giant-river-star,dss-nzc-xlb-xcr,property-synth
+Maia,Tau,,3.87,B7III,,,,mild-big-bull-star,dhb-nds-fsr-xcr,property-synth
+Beemim,Eri,,3.97,K4 III,,,,mild-big-river-star,dhb-nds-xlb-xcr,property-synth
+Merope,Tau,,4.14,B6IV,,,,blue-wide-bull-star,nvz-nbh-fsr-xcr,property-synth
+Alsciaukat,Lyn,,4.25,K5III,,,,orange-big-cat-star,dss-nds-fkv-xcr,property-synth
+82 G. Eri,Eri,,4.26,G8V,,,,yellow-dwarf-river-star,nwc-vmm-xlb-xcr,property-synth
+Taygeta,Tau,,4.3,B6IV,,,,blue-tall-bull-star,nvz-nwh-fsr-xcr,property-synth
+Guniibuu,Oph,,4.33,K2:III:,,,,orange-mild-staff-star,dss-dhb-tkw-xcr,property-synth
+Lilii Borea,Ari,,4.52,K1III,,,,orange-dim-sheep-star,dss-ddb-fsb-xcr,property-synth
+Fafnir,Dra,,4.82,K2III,,,,orange-dim-dragon-star,dss-ddb-frr-xcr,property-synth
+Felis,Hya,,4.94,K5 III,,,,dim-water-snake-star,ddb-szc-fkw-xcr,property-synth
+Chalawan,UMa,,5.03,G0V,,,,yellow-dwarf-bear-star,nwc-vmm-fbd-xcr,property-synth
+Pleione,Tau,,5.05,B7P,,,,blue-dim-bull-star,nvz-ddb-fsr-xcr,property-synth
+Veritate,And,,5.22,G8III,,,,yellow-big-chain-star,nwc-nds-zhz-xcr,property-synth
+Taiyi,Dra,,5.23,F 0 V,,,,pale-dwarf-dragon-star,dsz-vmm-frr-xcr,property-synth
+Intercrus,UMa,,5.4,K 0 III-IV,,,,orange-dim-bear-star,dss-ddb-fbd-xcr,property-synth
+Tianyi,Dra,,5.43,K5,,,,warm-orange-dragon-star,ntw-dss-frr-xcr,property-synth
+Celaeno,Tau,,5.45,B7IV,,,,dim-wide-bull-star,ddb-nbh-fsr-xcr,property-synth
+Helvetios,Peg,,5.45,G0,,,,yellow-dim-horse-star,nwc-ddb-fkz-xcr,property-synth
+Musica,Del,,5.51,K0,,,,orange-dim-dolphin-star,dss-ddb-fbx-xcr,property-synth
+96 G. Psc,Psc,,5.74,K2V,,,,orange-dwarf-fish-star,dss-vmm-fbt-xcr,property-synth
+Alruba,Dra,,5.75,B 9 IV,,,,blue-wide-dragon-star,nvz-nbh-frr-xcr,property-synth
+Asterope,Tau,,5.76,B8V,,,,blue-dwarf-bull-star,nvz-vmm-fsr-xcr,property-synth
+Merga,Boo,,5.76,F 7 IVB W,,,,pale-wide-herd-star,dsz-nbh-zvx-xcr,property-synth
+p Eridani,Eri,,5.76,K0V,,,,orange-small-river-star,dss-nnz-xlb-xcr,property-synth
+Tonatiuh,Cam,,5.78,G9III,,,,yellow-big-neck-star,nwc-nds-svs-xcr,property-synth
+268 G. Cet,Cet,,5.79,K3V,,,,orange-dwarf-whale-star,dss-vmm-fzf-xcr,property-synth
+Xihe,Lyr,,6.04,K0,,,,orange-dim-harp-star,dss-ddb-bcn-xcr,property-synth
+Gumala,Sgr,,6.25,F8 V,,,,pale-dwarf-bow-star,dsz-vmm-bnv-xcr,property-synth
+Citalá,Mon,,6.29,G0 V,,,,yellow-dwarf-horn-star,nwc-vmm-sbd-xcr,property-synth
+Groombridge 1830,UMa,,6.42,G8Vp,,,,yellow-dim-bear-star,nwc-ddb-fbd-xcr,property-synth
+Mago,Cam,,6.43,K1III,,,,orange-big-neck-star,dss-nds-svs-xcr,property-synth
+Chechia,Aql,,6.44,G8 IV,,,,yellow-dim-eagle-star,nwc-ddb-ffz-xcr,property-synth
+Formosa,Leo,,6.45,G9III,,,,yellow-big-lion-star,nwc-nds-fhc-xcr,property-synth
+Kamuy,CrB,,6.57,G9III,,,,yellow-big-crown-star,nwc-nds-bdb-xcr,property-synth
+Inquill,Ara,,6.67,G1 V(W),,,,yellow-dwarf-altar-star,nwc-vmm-brh-xcr,property-synth
+Bubup,Men,,6.69,G0/1 V,,,,yellow-dwarf-table-star,nwc-vmm-zsw-xcr,property-synth
+Lacaille 8760,Mic,,6.69,M1/M2V,,,,red-dwarf-lens-star,ndx-vmm-tbh-xcr,property-synth
+Baekdu,UMi,,6.83,K0,,,,keen-small-bear-star,nxt-nnz-fbd-xcr,property-synth
+Timir,Oph,,6.89,K0 III/IV,,,,orange-faint-staff-star,dss-dbz-tkw-xcr,property-synth
+Tupã,Cru,,6.99,F8/G0V,,,,pale-dwarf-cross-star,dsz-vmm-nss-xcr,property-synth
+Matza,Cen,,7.01,A2 V,,,,white-horse-man-star,nvb-fkz-fzz-xcr,property-synth
+Bélénos,Psc,,7.12,F8,,,,pale-faint-fish-star,dsz-dbz-fbt-xcr,property-synth
+Tupi,Ret,,7.12,F8/G0 V,,,,pale-dwarf-net-star,dsz-vmm-bkl-xcr,property-synth
+Dofida,Cen,,7.17,G2 V,,,,yellow-horse-man-star,nwc-fkz-fzz-xcr,property-synth
+Buna,And,,7.28,G0,,,,yellow-faint-chain-star,nwc-dbz-zhz-xcr,property-synth
+Lacaille 9352,PsA,,7.35,M2/M3V,,,,red-south-fish-star,ndx-xmt-fbt-xcr,property-synth
+Aiolos,Car,,7.36,A8 III,,,,white-big-hull-star,nvb-nds-xzd-xcr,property-synth
+Rapeto,Sco,,7.39,F8 V,,,,pale-dwarf-scorpion-star,dsz-vmm-fzm-xcr,property-synth
+Itonda,Gru,,7.47,G1/3 (V),,,,yellow-dwarf-crane-star,nwc-vmm-tnd-xcr,property-synth
+Uklun,Cen,,7.47,G6 V,,,,faint-horse-man-star,dbz-fkz-fzz-xcr,property-synth
+Lalande 21185,UMa,,7.49,M2V,,,,red-dwarf-bear-star,ndx-vmm-fbd-xcr,property-synth
+Belel,Sgr,,7.55,K0 III,,,,orange-faint-bow-star,dss-dbz-bnv-xcr,property-synth
+Lionrock,Aqr,,7.6,G8 IV,,,,yellow-wide-jar-star,nwc-nbh-bkc-xcr,property-synth
+Illyrian,LMi,,7.62,G0,,,,yellow-small-lion-star,nwc-nnz-fhc-xcr,property-synth
+Nenque,Phe,,7.72,G2/3 V,,,,yellow-fire-bird-star,nwc-zmf-fdr-xcr,property-synth
+Cocibolca,Scl,,7.78,G5 V,,,,yellow-dwarf-carve-star,nwc-vmm-lkz-xcr,property-synth
+Arcalís,Boo,,7.8,K0,,,,orange-faint-herd-star,dss-dbz-zvx-xcr,property-synth
+Ayeyarwady,Eri,,7.81,G8/K0 IV,,,,yellow-wide-river-star,nwc-nbh-xlb-xcr,property-synth
+Poerava,Tuc,,7.82,F7 V,,,,pale-dwarf-beak-star,dsz-vmm-fsl-xcr,property-synth
+Sika,Sgr,,7.84,G1 V,,,,yellow-dwarf-bow-star,nwc-vmm-bnv-xcr,property-synth
+Aniara,UMa,,7.86,K 0 III,,,,orange-faint-bear-star,dss-dbz-fbd-xcr,property-synth
+Nikawiy,Boo,,7.88,G5,,,,yellow-faint-herd-star,nwc-dbz-zvx-xcr,property-synth
+Lucilinburhuc,Aur,,7.89,G5,,,,yellow-faint-cart-star,nwc-dbz-bnr-xcr,property-synth
+Rosalíadecastro,Oph,,7.89,G3 V,,,,yellow-dwarf-staff-star,nwc-vmm-tkw-xcr,property-synth
+Mouhoun,Eri,,7.91,K0 III,,,,orange-faint-river-star,dss-dbz-xlb-xcr,property-synth
+Alasia,Ser,,7.95,G5 V,,,,yellow-dwarf-snake-star,nwc-vmm-fkw-xcr,property-synth
+Kaveh,Ser,,8.02,G6/8 IV,,,,yellow-wide-snake-star,nwc-nbh-fkw-xcr,property-synth
+Stribor,Lyn,,8.03,G0,,,,yellow-faint-cat-star,nwc-dbz-fkv-xcr,property-synth
+Mönch,Vir,,8.04,K0 V,,,,orange-dwarf-virgin-star,dss-vmm-vnr-xcr,property-synth
+Hunahpú,Crt,,8.05,K0 III/IV,,,,orange-faint-cup-star,dss-dbz-bkz-xcr,property-synth
+Liesma,UMa,,8.05,K0,,,,keen-orange-bear-star,nxt-dss-fbd-xcr,property-synth
+Nosaxa,Pup,,8.05,G5 IV/V,,,,yellow-wide-stern-star,nwc-nbh-vxx-xcr,property-synth
+Emiw,Tuc,,8.06,K0 IV/V,,,,orange-wide-beak-star,dss-nbh-fsl-xcr,property-synth
+Flegetonte,Vir,,8.07,K0 V,,,,orange-faint-virgin-star,dss-dbz-vnr-xcr,property-synth
+Groombridge 34,And,,8.09,M1V,,,,red-dwarf-chain-star,ndx-vmm-zhz-xcr,property-synth
+Lusitânia,Mon,,8.1,K5,,,,orange-faint-horn-star,dss-dbz-sbd-xcr,property-synth
+Nervia,Aur,,8.1,G0,,,,keen-yellow-cart-star,nxt-nwc-bnr-xcr,property-synth
+Tapecue,Car,,8.1,G6 IV/V,,,,yellow-wide-hull-star,nwc-nbh-xzd-xcr,property-synth
+Ogma,Her,,8.15,G0,,,,yellow-faint-hero-star,nwc-dbz-fcn-xcr,property-synth
+Nushagak,Cas,,8.17,G5,,,,yellow-faint-throne-star,nwc-dbz-btv-xcr,property-synth
+Násti,UMa,,8.2,G0,,,,yellow-faint-bear-star,nwc-dbz-fbd-xcr,property-synth
+Dingolay,Leo,,8.21,G6 V,,,,yellow-dwarf-lion-star,nwc-vmm-fhc-xcr,property-synth
+Axólotl,Cet,,8.23,G2 V,,,,yellow-dwarf-whale-star,nwc-vmm-fzf-xcr,property-synth
+Gakyid,Cnc,,8.23,G5,,,,yellow-faint-crab-star,nwc-dbz-fhk-xcr,property-synth
+Kalausi,Vel,,8.23,K0/1 V + G (III),,,,orange-dwarf-sail-star,dss-vmm-bzm-xcr,property-synth
+Macondo,Ant,,8.3,K3 V,,,,orange-dwarf-pump-star,dss-vmm-ttv-xcr,property-synth
+Bosona,Aqr,,8.34,K0 III,,,,orange-faint-jar-star,dss-dbz-bkc-xcr,property-synth
+Citadelle,Psc,,8.36,K0,,,,orange-faint-fish-star,dss-dbz-fbt-xcr,property-synth
+Hoggar,Tau,,8.38,G8 IV,,,,yellow-wide-bull-star,nwc-nbh-fsr-xcr,property-synth
+Mahsati,Oph,,8.38,K0,,,,keen-orange-staff-star,nxt-dss-tkw-xcr,property-synth
+Sagarmatha,Leo,,8.42,G8 V,,,,yellow-faint-lion-star,nwc-dbz-fhc-xcr,property-synth
+Natasha,Vel,,8.54,K1 V,,,,orange-faint-sail-star,dss-dbz-bzm-xcr,property-synth
+Sāmaya,PsA,,8.56,F7 V,,,,pale-south-fish-star,dsz-xmt-fbt-xcr,property-synth
+Ebla,Psc,,8.59,K3 V,,,,orange-small-fish-star,dss-nnz-fbt-xcr,property-synth
+Karaka,Aps,,8.71,K0/1 V,,,,orange-dwarf-paradise-star,dss-vmm-xnc-xcr,property-synth
+Hunor,Her,,8.72,F8,,,,pale-faint-hero-star,dsz-dbz-fcn-xcr,property-synth
+Bibhā,Sex,,8.73,G1 V,,,,yellow-six-arc-star,nwc-mdh-wbl-xcr,property-synth
+Funi,Dra,,8.75,G0,,,,yellow-faint-dragon-star,nwc-dbz-frr-xcr,property-synth
+Babcock's star,Lac,,8.83,A0P,,,,white-faint-lizard-star,nvb-dbz-fhm-xcr,property-synth
+Cygnus X-1,Cyg,,8.84,B0IB,,,,blue-giant-swan-star,nvz-nzc-fkb-xcr,property-synth
+Red Rectangle,Mon,,8.85,B9 Ib/II,,,,blue-giant-horn-star,nvz-nzc-sbd-xcr,property-synth
+Kapteyn's Star,Pic,,8.86,M0V,,,,red-dwarf-brush-star,ndx-vmm-zfs-xcr,property-synth
+Struve 2398 A,Dra,,8.94,K5,,,,orange-faint-dragon-star,dss-dbz-frr-xcr,property-synth
+Uruk,Sge,,8.97,F8V,,,,pale-dwarf-arrow-star,dsz-vmm-tlw-xcr,property-synth
+Amadioha,CMa,,8.98,G8/K0 IV/V,,,,yellow-wide-dog-star,nwc-nbh-fbb-xcr,property-synth
+Shama,Leo,,9.1,G8/K0 IV,,,,yellow-wide-lion-star,nwc-nbh-fhc-xcr,property-synth
+Ceibo,Cha,,9.37,K4 V,,,,orange-shift-lizard-star,dss-zmw-fhm-xcr,property-synth
+Kruger 60,Cep,,9.59,M2V,,,,red-dwarf-chief-star,ndx-vmm-nhf-xcr,property-synth
+Felixvarela,Cet,,9.62,K 5 V,,,,orange-far-whale-star,dss-ntn-fzf-xcr,property-synth
+Pincoya,Sgr,,9.62,K1/3,,,,orange-far-bow-star,dss-ntn-bnv-xcr,property-synth
+Struve 2398 B,Dra,,9.7,K5,,,,twin-orange-dragon-star,dcb-dss-frr-xcr,property-synth
+Solaris,Peg,,9.78,K5,,,,orange-far-horse-star,dss-ntn-fkz-xcr,property-synth
+Uúba,Scl,,9.79,G8,,,,yellow-far-carve-star,nwc-ntn-lkz-xcr,property-synth
+Luyten's Star,CMi,,9.84,M5,,,,red-small-dog-star,ndx-nnz-fbb-xcr,property-synth
+Intan,For,,9.92,K3/4 III/V,,,,orange-big-furnace-star,dss-nds-bxc-xcr,property-synth
+Campbell's Hydrogen Star,Cyg,,10.0,WC8,,,,blue-far-swan-star,nvz-ntn-fkb-xcr,property-synth
+Wolf 1061,Oph,,10.1,M4,,,,red-far-staff-star,ndx-ntn-tkw-xcr,property-synth
+Añañuca,Vel,,10.22,M1:,,,,red-far-sail-star,ndx-ntn-bzm-xcr,property-synth
+Koeia,Eri,,10.25,M0,,,,red-far-river-star,ndx-ntn-xlb-xcr,property-synth
+Ross 154,Sgr,,10.37,M3.5Ve,,,,red-dwarf-bow-star,ndx-vmm-bnv-xcr,property-synth
+Noquisi,Leo,,10.67,M3,,,,red-far-lion-star,ndx-ntn-fhc-xcr,property-synth
+Danfeng,Tuc,,11.03,M2,,,,red-far-beak-star,ndx-ntn-fsl-xcr,property-synth
+Ross 128,Vir,,11.12,M4.5V,,,,red-dwarf-virgin-star,ndx-vmm-vnr-xcr,property-synth
+Ross 614,Mon,,11.12,M4.5Ve,,,,red-dwarf-horn-star,ndx-vmm-sbd-xcr,property-synth
+Sharjah,Sco,,11.34,,沙迦,Шарджа,الشارقة,far-deep-scorpion-star,ntn-ndh-fzm-xcr,property-synth
+Gar,Vir,,11.39,M4,,,,red-far-virgin-star,ndx-ntn-vnr-xcr,property-synth
+Kaewkosin,Cnc,,12.33,,,,,far-deep-crab-star,ntn-ndh-fhk-xcr,property-synth
+Ross 687,Hya,,12.37,M4,,,,red-water-snake-star,ndx-szc-fkw-xcr,property-synth
+Ross 686,Hya,,12.68,,,,,far-water-snake-star,ntn-szc-fkw-xcr,property-synth
+Maru,Vol,,13.92,,,,,far-glide-fish-star,ntn-twl-fbt-xcr,property-synth
+Onkaria,Oph,,14.67,,,,,far-deep-staff-star,ntn-ndh-tkw-xcr,property-synth

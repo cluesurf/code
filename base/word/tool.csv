@@ -1,0 +1,850 @@
+name,chinese,russian,arabic,expression,code,source
+hammer,槌,молоток,مطرقة,hammer,bvn,curated
+axe,斧,топор,فأس,axe,btl,curated
+saw,锯,пила,منشار,saw,bsw,curated
+knife,小刀,нож,سكين,knife,bmt,curated
+drill,钻,,,drill,tnz,curated
+shovel,鏟子,лопата,مجرفة,shovel,bhh,curated
+spade,圓鍬,заступ,جاروف,spade,bls,curated
+rake,耙,,,rake,bwx,curated
+hoe,锄,,,hoe,bcb,curated
+plow,犁,,,plow,tth,curated
+broom,帚,метла,مكنسة,broom,bkh,curated
+brush,电刷,щётка электродвигателя,مِسفَرة,brush,zfs,curated
+comb,梳篦,расчёска,مشط,comb,bxt,curated
+needle,针,,,needle,xxf,curated
+pin,大头针,булавка,دبوس,pin,bsx,curated
+nail,钉子,гвоздь,مسمار,nail_pin,bbb,curated
+screw,螺丝,винт,برغي,screw,fwm,curated
+bolt,螺栓,Болт,محزاق,bolt_fastener,bzx,curated
+hook,钩子,крюк,خطاف,hook,bvb,curated
+clamp,自動式夾子,струбцина,قامطة,clamp,tmc,curated
+file,锉刀,напильник,مبرد,file_rasp,bdh,curated
+chisel,鑿,зубило,إزميل,chisel,tmv,curated
+wedge,楔體,Клин,إسفين,wedge,wfs,curated
+lever,杠杆,,,lever,bcx,curated
+rope,绳,,,rope,bhb,curated
+chain,链,,,chain,zhz,curated
+net,网,сеть,شبكة,net,bkl,curated
+trap,陷阱,ловушка,فخ,trap,bft,curated
+key,钥匙,ключ,مفتاح,key,drx,curated
+lock,锁,Арретир,,lock,bsf,curated
+scale,秤,,,scale_measure,bbr,curated
+compass,圆规,циркуль,فرجار,compass,tmw,curated
+clock,时钟,часы,ساعة,clock,bkv,curated
+watch,手表,наручные или карманные часы,ساعة اليد,watch_clock,btw,curated
+lens,兵豆属,Lens,عدس,lens,tbh,curated
+prism,棱镜,призма,موشور,prism,wsl,curated
+magnet,磁鐵,магнит,مغناطيس,magnet,bsv,curated
+pen,硬笔,ручка,قلم,pen,bvv,curated
+chalk,粉笔,,,chalk,fms,curated
+fork,餐叉,вилка,شوكة,fork,tdb,curated
+spoon,匙,ложка,ملعقة,spoon,bzb,curated
+whip,鞭,плеть,سوط,whip,thx,curated
+anvil,铁砧,наковальня,سندان,anvil,bnk,curated
+adze,锛,,,adze,bzf,curated
+spindle,纺锤,веретено,مغزل,spindle,blf,curated
+sieve,筲箕,сито,غربال,sieve,btn,curated
+funnel,漏斗,воронка,قمع,funnel,wsv,curated
+ladder,梯,,,ladder,tbb,curated
+lamp,灯,,,lamp,tbt,curated
+lantern,灯笼,,,lantern,bcf,curated
+candle,蜡烛,,,candle,bzw,curated
+match,火柴,спичка,عود ثقاب,match_flame,bdr,curated
+mortar,研钵,ступа,هاون,mortar,bwm,curated
+wrench,扳手,гаечный ключ,مفتاح ربط,turn-bolt_fastener-tool,wkc-bzx-mtd,curated
+vise,万力,тиски,ملزمة,bench-clamp-tool,bkd-tmc-mtd,curated
+pulley,滑轮,,,rope-lift-wheel,bhb-kxt-bmm,curated
+ruler,尺子,линейка,مسطرة,straight-measure-bar,nbw-mtv-bmk,curated
+pencil,鉛筆,карандаш,قلم رصاص,carbon-wood-pen,sxs-sxx-bvv,curated
+scissors,剪刀,ножницы,مقص,twin-blade-cut-tool,dcb-xsv-kvd-mtd,curated
+ladle,汤勺,,,deep-scoop-spoon,ndh-ltn-bzb,curated
+mallet,大头锤,киянка,ميتدة,wood-head-hammer,sxx-sdz-bvn,curated
+sledgehammer,工具槌,кувалда,إرزبة,heavy-long-hammer,nfm-nnv-bvn,curated
+hatchet,短柄小斧,топорик,خصين,short-hand-axe,nfw-sdw-btl,curated
+pickaxe,鹤嘴锄,кайло,معول,point-dig-axe,hfd-xmh-btl,curated
+crowbar,鐵撬,гвоздодёр,عتلة,iron-pry-bar,slh-ttf-bmk,curated
+pliers,鉗,Щипцы,زردية,pinch-grip-tool,vkw-kxf-mtd,curated
+pincers,拔钉钳,Клещи,كماشة,pull-nail_pin-tool,kzl-bbb-mtd,curated
+tweezers,镊子,пинцет,ملقاط,tiny-pinch-tool,nwv-vkw-mtd,curated
+shears,剪切机,ножницы,مقاص,large-cut-tool,nhx-kvd-mtd,curated
+sickle,镰刀,,,curve-grain-knife,whd-xcw-bmt,curated
+scythe,大镰,коса,محش,long-grass-blade,nnv-xfs-xsv,curated
+trowel,灰匙,кельма,مالج,small-flat-shovel,nnz-nbd-bhh,curated
+mattock,鹤嘴锄,киркомотыга,قزمة,dig-chop-hoe,xmh-hmb-bcb,curated
+auger,螺丝钻,Бур,بريمة,spiral-wood-drill,nwm-sxx-tnz,curated
+awl,縫錐,шило,إشفى (أداة),sharp-punch-needle,nfc-hdf-xxf,curated
+gimlet,手摇钻,Буравчик,بريمة صغيرة,small-twist-drill,nnz-znn-tnz,curated
+plane,刨,рубанок,مسحج,wood-shave-tool,sxx-klb-mtd,curated
+rasp,粗銼刀,рашпиль,,coarse-tooth-file_rasp,dmt-shv-bdh,curated
+sandpaper,砂纸,наждачная бумага,ورق الصنفرة,sand-coat-paper,fdm-dlr-szr,curated
+whetstone,磨刀石,,,blade-smooth-stone,xsv-nhb-szl,curated
+tongs,夾,клещи,ملقط طعام,long-grip-clamp,nnv-kxf-tmc,curated
+bellows,风箱,мехи,كير,air-blow-bag,szw-krs-dww,curated
+distaff,纺线杆,палка для кудели,عرناس (غزل),hold-fiber-staff,kfw-sll-tkw,curated
+shuttle,梭子,челнок,مكوك نسيج,weave-thread-boat,mmx-dln-drv,curated
+thimble,顶针,напёрсток,كشتبان,finger-sew-cap,sfw-lkf-bms,curated
+crochet hook,钩针,Крючок для вязания,إبرة تعقيف,hook-yarn-needle,bvb-bhc-xxf,curated
+plumb bob,铅垂,,,drop-weight-line,wkw-vcn-zht,curated
+spirit level,水准管,жидкостный уровень,ميزان ماء,bubble-flat-gauge,xcx-nbd-bkx,curated
+caliper,卡尺,штангенинструмент,مسماك,jaw-wide-gauge,shd-nbh-bkx,curated
+micrometer,千分尺,микрометр гладкий,ميكرومتر,tiny-screw-gauge,nwv-fwm-bkx,curated
+protractor,量角器,транспортир,منقلة,arc-angle-gauge,wbl-wkx-bkx,curated
+abacus,算盘,абак,معداد,bead-frame-count-tool,bzv-drb-ldl-mtd,curated
+astrolabe,星盘,астролябия,أسطرلاب,star-angle-disk,xcr-wkx-whs,curated
+sextant,六分仪,секстант,سدس,sea-star-angle-tool,xcl-xcr-wkx-mtd,curated
+sundial,日晷,солнечные часы,مزولة,sun-shade-clock,xwx-vdl-bkv,curated
+hourglass,沙漏,песочные часы,ساعة رملية,sand-flow-clock,fdm-zmb-bkv,curated
+barometer,气压表,барометр,مقياس ضغط جوي,air-weight-gauge,szw-vcn-bkx,curated
+thermometer,温度计,термометр,مقياس الحرارة,heat-degree-gauge,wdl-mkc-bkx,curated
+stethoscope,听诊器,,,heart-sound-tube,mkb-mhw-dls,curated
+scalpel,手术刀,скальпель,مبضع,fine-cut-blade,nks-kvd-xsv,curated
+syringe,注射器,Шприц,محقنة,needle-fluid-pump,xxf-ndb-ttv,curated
+forceps,钳子,щипцы,ملقط,doctor-pinch-clamp,fxm-vkw-tmc,curated
+spatula,抹刀,шпатель,ملوق,flat-turn-blade,nbd-wkc-xsv,curated
+whisk,搅拌器,венчик,مخفقة,wire-loop-mix-tool,bhx-bvk-cfl-mtd,curated
+grater,礤,тёрка,مبشرة,tooth-scrape-plate,shv-zkb-drc,curated
+peeler,削皮刀,овощечистка,مقشرة,skin-shave-knife,mhr-klb-bmt,curated
+corkscrew,开塞钻,штопор,بريمة سدادات,spiral-plug-pull-tool,nwm-bhn-kzl-mtd,curated
+can opener,開罐器,консервный нож,فتاحة,can_container-open-tool,bnc-nms-mtd,curated
+nutcracker,胡桃夹子,Щипцы для орехов,كسارة الجوز,nut-crush-lever,xvf-slw-bcx,curated
+rolling pin,擀面杖,скалка,شوبك,roll-dough-cylinder,zdd-czm-wsh,curated
+pestle,杵,пест,مدقة,grind-crush-rod,vms-slw-bbl,curated
+cleaver,剁刀,секач,ساطور,heavy-meat-knife,nfm-mhl-bmt,curated
+machete,開山刀,мачете,منجل ماشيتي,long-bush-knife,nnv-xvv-bmt,curated
+pitchfork,草叉,вилы,مذراة,long-hay-fork,nnv-cxx-tdb,curated
+wheelbarrow,独轮车,тачка,عربة يدوية صغيرة,one-wheel-hand-cart,mdn-bmm-sdw-bnr,curated
+scaffolding,脚手架,,,build-frame-platform,vvw-drb-bbx,curated
+flashlight,手电筒,,,hand-beam-lamp,sdw-bmn-tbt,curated
+torch,火把,,,flame-carry-stick,lzc-kzk-dws,curated
+lighter,打火機,зажигалка,قداحة,pocket-spark-flame,bwf-zdc-lzc,curated
+screwdriver,螺丝起子,отвёртка,مفك براغي,turn-screw-tool,wkc-fwm-mtd,curated
+hacksaw,鋼鋸,Ножовка по металлу,مفراض,metal-cut-saw,sxm-kvd-bsw,curated
+handsaw,手锯,,,hand-wood-saw,sdw-sxx-bsw,curated
+tape measure,卷尺,рулетка,شريط قياس,roll-measure-tape,zdd-mtv-bfn,curated
+strainer,滤网,,,mesh-drain-bowl,ltm-hnt-bkk,curated
+chopsticks,筷子,палочки для еды,عودا الأكل,pair-eat-stick,zsx-llk-dws,curated
+magnifying glass,放大镜,,,hand-big-lens,sdw-nds-tbh,curated
+paintbrush,油画刷,кисть,فرشاة الرسم,paint-hair-brush,bkr-sds-zfs,curated
+mop,拖把,шабра,ممسحة,wet-floor-broom,nhh-bmz-bkh,curated
+plunger,皮搋子,Вантуз,مخاضة,suck-pipe-cup,hmx-drh-bkz,curated
+stapler,订书机,степлер,دباسة,metal-clip-press,sxm-bxn-vbx,curated
+soldering iron,烙铁,паяльник,كاوية لحام,heat-melt-metal-rod,wdl-lxn-sxm-bbl,curated
+blowtorch,喷灯,паяльная лампа,موقد اللحام,gas-jet-flame-tool,vds-bss-lzc-mtd,curated
+sewing needle,针,швейная игла,إبرة الخياطة,sew-needle,lkf-xxf,wikidata-synth
+active filter,有源滤波器,активный фильтр,Active filter,active-filter,vbv-tnl,wikidata-synth
+adjustable wrench,活動扳手,разводной ключ,مفتاح ربط ضبوط,adjust-turn-tool,wcd-wkc-mtd,wikidata-synth
+air brake,空气制动器,аэродинамический тормоз,مكبح هوائي,air-brake,szw-brl,wikidata-synth
+air filter,空气滤清器,воздушный фильтр,مصفاة هواء,air-filter,szw-tnl,wikidata-synth
+airspeed indicator,空速表,указатель скорости,عداد سرعة جوية,speed-signal-gauge,wmb-twn-bkx,wikidata-synth
+alcohol thermometer,酒精溫度計,спиртовой термометр,مقياس الحرارة الكحولي,alcohol-heat-gauge,cvn-wdl-bkx,wikidata-synth
+animal trap,狩獵陷阱,ловушка для животного,فخ,animal-trap,fdl-bft,wikidata-synth
+attitude indicator,姿態儀,авиагоризонт,مبين الوضع,attitude-signal-gauge,hxc-twn-bkx,wikidata-synth
+ball and chain,鐵鍊球,Шар на цепи (кандалы),كرة مسلسلة,ball-chain,dlk-zhz,wikidata-synth
+band-pass filter,带通滤波器,полосовой фильтр,مرشح تمرير النطاق,band-pass-filter,zhv-ckm-tnl,wikidata-synth
+band-stop filter,带阻滤波器,полосно-заграждающий фильтр,مرشح إيقاف النطاق,band-stop-filter,zhv-zmv-tnl,wikidata-synth
+beam balance,天平,балансировочный брус,ميزان قباني,beam-scale_measure,bmn-bbr,wikidata-synth
+bone tool,骨器,кость,أداة عظم,bone-tool,sdv-mtd,wikidata-synth
+bottle opener,开瓶器,открывалка,فتاحة القنينة,bottle-open-tool,bkt-nms-mtd,wikidata-synth
+bow drill,弓鑽,лучковая дрель,مثقاب قوسي,bow-drill,bnv-tnz,wikidata-synth
+bronze mirror,铜镜,бронзовое зеркало,مرآة برنز,bronze-mirror,sct-tbw,wikidata-synth
+butter knife,奶油刀,Нож для масла,سكين الزبدة,butter-knife,cxm-bmt,wikidata-synth
+butterfly net,捕虫网,энтомологический сачок,لقافة,butterfly-net,fbf-bkl,wikidata-synth
+ceramic knife,陶瓷刀,керамический нож,سكين خزفية,ceramic-knife,lxc-bmt,wikidata-synth
+claw hammer,羊角錘,молоток-гвоздодёр,مطرقة مخلبية,claw-hammer,fft-bvn,wikidata-synth
+cleaning tool,清洁工具,инструмент для очистки,أداة تنظيف,clean-tool,nnt-mtd,wikidata-synth
+clinical thermometer,医疗温度计,медицинский термометр,ميزان حرارة طبي,hospital-heat-gauge,tdw-wdl-bkx,wikidata-synth
+coffee filter,咖啡滤纸,Фильтр для кофе,مرشح القهوة,coffee-filter,cvl-tnl,wikidata-synth
+contact lens,隐形眼镜,контактная линза,عدسات لاصقة,contact-lens,htd-tbh,wikidata-synth
+crystal detector,礦石檢波器,Кристаллический детектор,مكشاف بلوري,crystal-detect-device,sln-lzm-dwz,wikidata-synth
+curved mirror,曲面镜,Сферическое зеркало,المرايا الكروية,curve-mirror,whd-tbw,wikidata-synth
+cutting tool,切削工具,режущий инструмент,أداة قطع,cut-tool,kvd-mtd,wikidata-synth
+dental drill,牙鑽,стоматологическая бормашина,قبضة سنية,tooth-drill,shv-tnz,wikidata-synth
+depth gauge,深度记录仪,глубиномер,مقياس العمق,deep-gauge,ndh-bkx,wikidata-synth
+diagonal pliers,斜口鉗,Кусачки,مقراض الأسلاك,diagonal-pinch-tool,dnr-vkw-mtd,wikidata-synth
+digital filter,数字滤波器,цифровой фильтр,مرشح رقمي,code-filter,tsz-tnl,wikidata-synth
+digital pen,數位筆,цифровая ручка,قلم رقمي,code-pen,tsz-bvv,wikidata-synth
+disc brake,制动盘,дисковый тормоз,مكبح قرصي,disk-brake,whs-brl,wikidata-synth
+electricity meter,电度表,счётчик электроэнергии,عداد كهرباء,electric-measure-gauge,lxl-mtv-bkx,wikidata-synth
+electron capture detector,電子捕獲檢測器,детектор электронного захвата,كاشف التقاط الإلكترون,electron-capture-detect-device,xwd-kxc-lzm-dwz,wikidata-synth
+electronic filter,电子滤波器,электронный фильтр,مرشح إلكتروني,electric-filter,lxl-tnl,wikidata-synth
+fish trap,梁 (渔具),садок рыболовный,قرقور,fish-trap,fbt-bft,wikidata-synth
+fishing hook,鱼钩,крючок,خطاف صيد السمك,fish-hook,fbt-bvb,wikidata-synth
+fishing net,渔网,рыболовная сеть,شبكة صيد السمك,fish-net,fbt-bkl,wikidata-synth
+flame detector,火焰检测器,Пожарный извещатель пламени,كاشف ألسنة اللهب,flame-detect-device,lzc-lzm-dwz,wikidata-synth
+flow meter,流測量,расходомер,مقياس تدفق,flow-measure-gauge,zmb-mtv-bkx,wikidata-synth
+fly-whisk,拂尘,мухобойка,مذبة,fly-mix-tool,ckb-cfl-mtd,wikidata-synth
+fountain pen,钢笔,перьевая ручка,قلم حبر سائل,fountain-pen,tdk-bvv,wikidata-synth
+fuel filter,燃油滤清器,Топливный фильтр,مرشح وقود,fuel-filter,sxc-tnl,wikidata-synth
+garden tool,園林工具,садовый инструмент,أداة بستنة,garden-tool,xmd-mtd,wikidata-synth
+gas detector,气敏传感器,Датчик загазованности,كاشف الغاز,gas-detect-device,vds-lzm-dwz,wikidata-synth
+hand axe,手斧,рубило,فأس حجري,hand-axe,sdw-btl,wikidata-synth
+hand tool,手工具,ручной инструмент,أداة يدوية,hand-tool,sdw-mtd,wikidata-synth
+high-pass filter,高通滤波器,фильтр верхних частот,مرشح ترددات عالية,high-pass-filter,nnx-ckm-tnl,wikidata-synth
+hose clamp,软管夹,хомут,مشبك الخرطوم,hose-clamp,bdz-tmc,wikidata-synth
+hunting knife,猎刀,охотничий нож,سكين الصيد,hunt-knife,zhx-bmt,wikidata-synth
+ice axe,冰镐,ледоруб,فأس جليد,ice-axe,slk-btl,wikidata-synth
+image sensor,图像传感器,матрица,مستشعر الصورة,image-detect-device,mvn-lzm-dwz,wikidata-synth
+kitchen knife,廚刀,кухонный нож,سكين مطبخ,kitchen-knife,bdc-bmt,wikidata-synth
+kitchen utensil,廚房用具,кухонный предмет обихода,أداة مطبخ,kitchen-tool,bdc-mtd,wikidata-synth
+knitting needle,棒针,вязальная спица,إبرة حبك,knit-needle,tbd-xxf,wikidata-synth
+lava lamp,熔岩灯,лавовая лампа,مصباح الحمم,lava-lamp,fns-tbt,wikidata-synth
+lifting hook,吊钩,грузовой крюк,خطاف رفع,lift-hook,kxt-bvb,wikidata-synth
+light pen,光笔,световое перо,قلم ضوئي,light-pen,nmm-bvv,wikidata-synth
+lightning detector,闪电探测器,Грозоотметчик,كشف عن البرق,lightning-detect-device,wks-lzm-dwz,wikidata-synth
+low-pass filter,低通滤波器,фильтр нижних частот,مرشح ترددات منخفضة,low-pass-filter,nhc-ckm-tnl,wikidata-synth
+magnetic anomaly detector,磁異偵測器,Детектор магнитных аномалий,كاشف الشذوذ المغناطيسي,magnet-anomaly-detect-device,bsv-vhv-lzm-dwz,wikidata-synth
+magnetic detector,磁探测器,магнитный датчик,مكشاف كهربائي ذهبي الوريقات,magnet-detect-device,bsv-lzm-dwz,wikidata-synth
+mechanical filter,機械式濾波器,Электромеханический фильтр,مرشح ميكانيكي,gear-filter,bdf-tnl,wikidata-synth
+mechanical pencil,自动铅笔,Механический карандаш,قلم رصاص ميكانيكي,gear-carbon-pen,bdf-sxs-bvv,wikidata-synth
+mercury-in-glass thermometer,水银温度计,ртутный термометр,مقياس حرارة زئبقي,mercury-glass-heat-gauge,scw-sxv-wdl-bkx,wikidata-synth
+metal detector,金属探测器,металлоискатель,كاشف المعادن,metal-detect-device,sxm-lzm-dwz,wikidata-synth
+milling cutter,銑刀,фреза,مقطع تفريز,grind-cut-tool,vms-kvd-mtd,wikidata-synth
+mosquito net,蚊帐,москитная сетка,ناموسية,mosquito-net,fvs-bkl,wikidata-synth
+muzzle brake,炮口制动器,Дульный тормоз,الفرامل كمامة,muzzle-brake,ttd-brl,wikidata-synth
+oil filter,油滤器,Масляный фильтр,مرشح الزيت,oil-filter,sxk-tnl,wikidata-synth
+optical filter,滤光器,светофильтр,مرشح ضوئي,light-filter,nmm-tnl,wikidata-synth
+optical tweezers,光镊,оптический пинцет,الملاقط الضوئية,light-tiny-clamp,nmm-nwv-tmc,wikidata-synth
+particle detector,粒子探测器,детектор частиц,مكشاف جسيمات,particle-detect-device,sxz-lzm-dwz,wikidata-synth
+physical tool,工具,физический инструмент,أداة,body-tool,sdh-mtd,wikidata-synth
+pipe wrench,管扳钳,трубный ключ,مفتاح أنابيب,pipe-turn-tool,drh-wkc-mtd,wikidata-synth
+pocket knife,折叠刀,складной нож,سكين جيب,pocket-knife,bwf-bmt,wikidata-synth
+pressure sensor,压力传感器,датчик давления,مستشعر ضغط,press-detect-device,vbx-lzm-dwz,wikidata-synth
+railway brake,制動器,железнодорожный тормоз,مكبح القطار,rail-brake,bsc-brl,wikidata-synth
+rain gauge,雨量计,осадкомер,ممطار,rain-gauge,wbb-bkx,wikidata-synth
+safety net,安全網,защитно-улавливающая сетка,شبكة الأمان,protect-net,lwl-bkl,wikidata-synth
+safety pin,安全别针,Английская булавка,دبوس مشبك,protect-pin,lwl-bsx,wikidata-synth
+smart meter,智慧型电表,Интеллектуальный счётчик,عداد ذكي,smart-measure-gauge,nbt-mtv-bkx,wikidata-synth
+smoke detector,烟雾探测器,Пожарный извещатель,كاشف الدخان,smoke-detect-device,wtr-lzm-dwz,wikidata-synth
+socket wrench,套筒扳手,торцевой ключ,مفتاح السقاطة,socket-turn-tool,szm-wkc-mtd,wikidata-synth
+split pin,開口銷,Шплинт,المشظة,split-pin,kxz-bsx,wikidata-synth
+spring scale,弹簧秤,Ручные пружинные весы,دينامومتر,spring_coil-scale_measure,btt-bbr,wikidata-synth
+stone tool,石器,каменные инструменты,أدوات حجرية,stone-tool,szl-mtd,wikidata-synth
+surgical scissors,手术剪,ножницы,مقصات جراحية,doctor-twin-blade,fxm-dcb-xsv,wikidata-synth
+table knife,餐刀,столовый нож,سكين المائدة,table-knife,zsw-bmt,wikidata-synth
+thrust lever,推力杆,рычаг управления двигателем,مقبض الدفع,thrust-lever,wkn-bcx,wikidata-synth
+toilet brush,廁刷,туалетный ёршик,فرشاة المرحاض,toilet-brush,bfb-zfs,wikidata-synth
+utility knife,多用途刀,универсальный нож,مشرط,work-knife,kfc-bmt,wikidata-synth
+water filter,水过滤器,Фильтр для воды,مرشح مياه,water-filter,szc-tnl,wikidata-synth
+water meter,水表,счётчик воды,عداد مياه,water-measure-gauge,szc-mtv-bkx,wikidata-synth
+wheel clamp,轮夹,Колёсный зажим,مشبك العجلة,wheel-clamp,bmm-tmc,wikidata-synth
+wire rope,我们,трос,سلك حديدي,wire-rope,bhx-bhb,wikidata-synth
+witch broom,飛天掃帚,летающая метла,مكنسة الساحرة,witch-broom,vdn-bkh,wikidata-synth
+active pen,平板電腦手寫筆,Активное перо,,active-pen,vbv-bvv,wikidata-synth
+ballistic knife,弹道战术刀,баллистический нож,,arc-knife,wbl-bmt,wikidata-synth
+bar tool,調酒用具,Барный инвентарь и оборудование,,bar-tool,bmk-mtd,wikidata-synth
+boat hook,钩头篙,Отпорный крюк,,boat-hook,drv-bvb,wikidata-synth
+bolt cutter,断线钳,Болторез,,bolt_fastener-cut-tool,bzx-kvd-mtd,wikidata-synth
+bush hammer,凿饰槌,Бучарда,,bush-hammer,xvv-bvn,wikidata-synth
+currency detector,驗鈔機,купюроприёмник,,currency-detect-device,cbr-lzm-dwz,wikidata-synth
+cylindrical lens,圓柱透鏡,цилиндрическая линза,,cylinder-lens,wsh-tbh,wikidata-synth
+dead-blow hammer,死锤,Безреактивный молоток,,death-blow-hammer,zmx-krs-bvn,wikidata-synth
+folding ladder,摺梯,складная лестница,,fold-ladder,wkr-tbb,wikidata-synth
+fuel gauge,油表,Топливомéр,,fuel-gauge,sxc-bkx,wikidata-synth
+gas meter,瓦斯表,Счётчик газа,,gas-measure-gauge,vds-mtv-bkx,wikidata-synth
+gas pedal,加速踏板,акселератор,,gas-foot-lever,vds-sdc-bcx,wikidata-synth
+gas thermometer,气体温度计,газовый термометр,,gas-heat-gauge,vds-wdl-bkx,wikidata-synth
+glass cutter,玻璃刀,Стеклорез,,glass-cut-tool,sxv-kvd-mtd,wikidata-synth
+hand brake,手制动器,ручной тормоз,,hand-brake,sdw-brl,wikidata-synth
+hand net,抄网,сачок,,hand-net,sdw-bkl,wikidata-synth
+hole saw,孔鋸,кольцевая пила,,hole-saw,xch-bsw,wikidata-synth
+ice tool,短冰镐,ледовый молоток,,ice-tool,slk-mtd,wikidata-synth
+level sensor,液位计,уровнемер,,level-detect-device,nmz-lzm-dwz,wikidata-synth
+mass flow sensor,空气流量传感器,Датчик массового расхода воздуха,,mass-flow-detect-device,lbn-zmb-lzm-dwz,wikidata-synth
+needle-nose pliers,尖嘴鉗,длинногубцы,,needle-nose-pinch-tool,xxf-shk-vkw-mtd,wikidata-synth
+notch filter,陷波濾波器,фильтр-пробка,,notch-filter,wsw-tnl,wikidata-synth
+one-way mirror,單向玻璃,Зеркало Гизелла,,one-way-mirror,mdn-vvf-tbw,wikidata-synth
+painting knife,画刀,Мастихин,,paint-knife,bkr-bmt,wikidata-synth
+piano pedal,鋼琴踏板,педаль фортепиано,,piano-foot-lever,bbz-sdc-bcx,wikidata-synth
+plan position indicator,平面位置指示器,Индикаторная электронно-лучевая трубка,,plan-position-signal-gauge,hfs-zcw-twn-bkx,wikidata-synth
+radar detector,驾驶安全预警仪,Радар-детектор,,radar-detect-device,ttx-lzm-dwz,wikidata-synth
+railway air brake,空气制动,Воздушный тормоз Вестингауза,,rail-air-brake,bsc-szw-brl,wikidata-synth
+rope ladder,繩梯,Верёвочная лестница,,rope-ladder,bhb-tbb,wikidata-synth
+saw chain,鋸鏈,Цепь цепной пилы,,saw-chain,bsw-zhz,wikidata-synth
+steam hammer,蒸汽锤,Паровой молот,,steam-hammer,fds-bvn,wikidata-synth
+time-of-flight detector,時間差偵測器,Времяпролётный счётчик,,time-fly-detect-device,mtk-ckb-lzm-dwz,wikidata-synth
+wing mirror,左右后视镜,автомобильное боковое зеркало заднего вида,,wing-mirror,fbk-tbw,wikidata-synth
+astronomical filter,濾光器 (天文學),,المرشح الفلكي,star-filter,xcr-tnl,wikidata-synth
+atomic line filter,原子线滤波器,,أتوميك لاين فلتر,atom-line-filter,scd-zht-tnl,wikidata-synth
+cast net,投网,,شبكة صيد سالية,cast-net,zhr-bkl,wikidata-synth
+circle contact lens,瞳片,,العدسات اللاصقة الدائرية,circle-contact-lens,whn-htd-tbh,wikidata-synth
+cold chisel,冷凿,,إزميل بارد,cold-chisel,nkt-tmv,wikidata-synth
+earth auger,挖坑机,,بريمة حفر الأرض,earth-spiral-drill,xcc-nwm-tnz,wikidata-synth
+filter funnel,过滤漏斗,,قمع ترشيح,filter-funnel,tnl-wsv,wikidata-synth
+flake tool,石片工具,,أداة التقشير,flake-tool,wkb-mtd,wikidata-synth
+flat-panel detector,平板X射線探測器,,مكشاف اللوحة المسطحة,flat-panel-detect-device,nbd-bbs-lzm-dwz,wikidata-synth
+force gauge,推拉力計,,معاير قوة,force-gauge,mhh-bkx,wikidata-synth
+frequency comb,频率梳,,مشط التردد,frequency-comb,wnz-bxt,wikidata-synth
+ghost net,散落渔网,,شبكة تائهة,ghost-net,hwx-bkl,wikidata-synth
+head mirror,頭鏡,,المرآة الرأسية,head-mirror,sdz-tbw,wikidata-synth
+hydraulic brake,液壓制動器,,مكبح هيدروليكي,water-brake,szc-brl,wikidata-synth
+insect trap,捕虫器,,مصائد الحشرات,insect-trap,fbn-bft,wikidata-synth
+lobster trap,捕龙虾器,,مصيدة الكركند,lobster-trap,ccn-bft,wikidata-synth
+meat hook,掛肉鉤,,معلاق لحم,meat-hook,mhl-bvb,wikidata-synth
+monkey wrench,猴子扳手,,مفتاح إنجليزي,monkey-turn-tool,fvh-wkc-mtd,wikidata-synth
+net cutter,网锯,,قاطع شبكي (غواصة),net-cut-tool,bkl-kvd-mtd,wikidata-synth
+neutron probe,中子探测器,,المسبار النيوتروني,neutron-check-rod,xwt-kvc-bbl,wikidata-synth
+paper cutter,切紙機,,آلة قطع ورق,paper-cut-tool,szr-kvd-mtd,wikidata-synth
+paper knife,開信刀,,قطاعة الورق,paper-knife,szr-bmt,wikidata-synth
+position sensor,位置感測器,,حساس الموضع,position-detect-device,zcw-lzm-dwz,wikidata-synth
+rat trap,捕鼠夹,,مصيدة جرذان,rat-trap,fvl-bft,wikidata-synth
+reflex hammer,叩诊锤,,مطرقة المنعكسات,reflex-hammer,dvh-bvn,wikidata-synth
+scale ruler,比例尺,,مسطرة المقياس,scale_measure-measure-bar,bbr-mtv-bmk,wikidata-synth
+shock detector,衝擊指示器,,كاشف الصدمات,shock-detect-device,cln-lzm-dwz,wikidata-synth
+slip joint pliers,鯉魚鉗,,زردية مفصل منزلق,slip-joint-pinch-tool,hmf-nfd-vkw-mtd,wikidata-synth
+sun sensor,太陽感測器,,sun sensor,sun-detect-device,xwx-lzm-dwz,wikidata-synth
+test probe,测试探针,,المجسات,test-check-rod,hvm-kvc-bbl,wikidata-synth
+thin lens,薄透鏡,,عدسة رقيقة,thin-lens,ntc-tbh,wikidata-synth
+wire saw,綫鋸,,منشار سلكي,wire-saw,bhx-bsw,wikidata-synth
+adjustable curve ruler,可调曲尺,,,adjust-curve-measure-bar,wcd-whd-mtv-bmk,wikidata-synth
+bamboo pen,日本竹笔,,,bamboo-pen,xfm-bvv,wikidata-synth
+band clamp,带夹钳,,,band-clamp,zhv-tmc,wikidata-synth
+blue pencil,藍鉛筆,,,blue-carbon-pen,nvz-sxs-bvv,wikidata-synth
+butcher knife,屠刀,,,butcher-knife,frn-bmt,wikidata-synth
+car key,汽车钥匙,,,car-key,dll-drx,wikidata-synth
+charcoal pencil,炭精棒,,,charcoal-carbon-pen,sch-sxs-bvv,wikidata-synth
+chisel brush,凿形画笔,,,chisel-brush,tmv-zfs,wikidata-synth
+circle hook,圆钩,,,circle-hook,whn-bvb,wikidata-synth
+computer case screw,电脑机箱螺丝,,,computer-case-screw,bhr-zms-fwm,wikidata-synth
+current meter,流速计,,,current-measure-gauge,wnn-mtv-bkx,wikidata-synth
+desk lamp,台灯,,,desk-lamp,tnk-tbt,wikidata-synth
+dive brake,俯衝減速板,,,dive-brake,bfc-brl,wikidata-synth
+electric knife,電動雕刻刀,,,electric-knife,lxl-bmt,wikidata-synth
+electronic scale,电子秤,,,electric-scale_measure,lxl-bbr,wikidata-synth
+fan brush,扇形画笔,,,fan-brush,bsb-zfs,wikidata-synth
+flesh-hook,肉鉤,,,flesh-hook,shn-bvb,wikidata-synth
+flying probe,飛針測試,,,fly-check-rod,ckb-kvc-bbl,wikidata-synth
+flying shuttle,飞梭,,,fly-weave-tool,ckb-mmx-mtd,wikidata-synth
+glass break detector,玻璃破碎探测器,,,glass-break-detect-device,sxv-zmh-lzm-dwz,wikidata-synth
+glass pen,玻璃筆,,,glass-pen,sxv-bvv,wikidata-synth
+hand mirror,手鏡,,,hand-mirror,sdw-tbw,wikidata-synth
+hand vise,手夹,,,hand-bench-clamp,sdw-bkd-tmc,wikidata-synth
+ink brush,毛笔,,,ink-brush,fnh-zfs,wikidata-synth
+map pin,地图钉,,,map-pin,bmc-bsx,wikidata-synth
+mist net,雾网,,,mist-net,wbh-bkl,wikidata-synth
+perfect ruler,完美尺,,,perfect-measure-bar,dsl-mtv-bmk,wikidata-synth
+pipe clamp,管夹钳,,,pipe-clamp,drh-tmc,wikidata-synth
+quantum compass,量子惯性导航,,,quantum-compass,snb-tmw,wikidata-synth
+rotary vacuum-drum filter,奥氏真空吸滤机,,,spin-suck-drum-filter,zbh-hmx-bxv-tnl,wikidata-synth
+sex bolt,套筒螺母,,,sex-bolt_fastener,kxh-bzx,wikidata-synth
+skeleton key,万能钥匙,,,skeleton-key,ltw-drx,wikidata-synth
+smart key,智慧型鑰匙,,,smart-key,nbt-drx,wikidata-synth
+soft pedal,柔音踏板,,,soft-foot-lever,ndw-sdc-bcx,wikidata-synth
+sparse ruler,稀疏尺,,,sparse-measure-bar,vxz-mtv-bmk,wikidata-synth
+spring pin,弹簧销,,,spring_coil-pin,btt-bsx,wikidata-synth
+star drill,星形钻,,,star-drill,xcr-tnz,wikidata-synth
+table saw,锯床,,,table-saw,zsw-bsw,wikidata-synth
+tactile sensor,觸覺感測器,,,touch-detect-device,zmz-lzm-dwz,wikidata-synth
+test tube brush,试管刷,,,test-tube-brush,hvm-dls-zfs,wikidata-synth
+thick lens,厚透鏡,,,thick-lens,nwf-tbh,wikidata-synth
+trip hammer,夹板锤,,,trip-hammer,kxx-bvn,wikidata-synth
+wall scraper,墙刮刀,,,wall-scrape-tool,drf-zkb-mtd,wikidata-synth
+anchor bolt,,Анкерный болт,محزاق تثبيت,anchor-bolt_fastener,brs-bzx,wikidata-synth
+bread knife,,хлебный нож,سكين الخبز,bread-knife,cvd-bmt,wikidata-synth
+candle clock,,свечные часы,ساعة شمعية,candle-clock,bzw-bkv,wikidata-synth
+cheese knife,,Сырный нож,مبرشة الجبن,cheese-knife,cxb-bmt,wikidata-synth
+hand drill,,ручная дрель,مثقب يدوي,hand-drill,sdw-tnz,wikidata-synth
+ice scraper,,скребок для льда,مكشطة الجليد,ice-scrape-tool,slk-zkb-mtd,wikidata-synth
+impact tool,,ударный инструмент,أداة نقر,impact-tool,zds-mtd,wikidata-synth
+minimum thermometer,,минимальный термометр,ميزان الحرارة الصغرى,minimum-heat-gauge,dht-wdl-bkx,wikidata-synth
+nail file,,маникюрная пилочка,مبرد أظافر,nail_pin-file_rasp,bbb-bdh,wikidata-synth
+phase sequence meter,,Фазоуказатель,كاشف التسلسل,phase-sequence-measure-gauge,wnt-zvm-mtv-bkx,wikidata-synth
+power hammer,,Молот,مطرقة قدرة,power-hammer,vvx-bvn,wikidata-synth
+rotary hammer,,перфоратор,مطرقة دوارة,spin-hammer,zbh-bvn,wikidata-synth
+sand filter,,песчаный фильтр,تاريخ تنقية المياه,sand-filter,fdm-tnl,wikidata-synth
+sewing tool,,швейный инструмент,أداة خياطة,sew-tool,lkf-mtd,wikidata-synth
+sound level meter,,шумомер,مقياس حدة السمع,sound-level-measure-gauge,mhw-nmz-mtv-bkx,wikidata-synth
+sugar tongs,,Щипчики для сахара,ملقطة سكر,sugar-grip-clamp,cvm-kxf-tmc,wikidata-synth
+tea strainer,,Чайное ситечко,مصفاة الشاي,tea-mesh-sieve,czf-ltm-btn,wikidata-synth
+turn and slip indicator,,Указатель поворота и скольжения,مؤشر الانعطاف,turn-slip-signal-gauge,wkc-hmf-twn-bkx,wikidata-synth
+wood screw,,шуруп,دسرة,wood-screw,sxx-fwm,wikidata-synth
+abrasive saw,,Абразивная пила,,rough-saw,nct-bsw,wikidata-synth
+apple peeler,,очиститель яблок,,apple-peel-knife,czx-lkt-bmt,wikidata-synth
+baby scale,,детские весы,,baby-scale_measure,fxs-bbr,wikidata-synth
+beam compass,,штанговый циркуль,,beam-compass,bmn-tmw,wikidata-synth
+bleed screw,,Кран Маевского,,blood-screw,sbz-fwm,wikidata-synth
+bone screw,,костный винт,,bone-screw,sdv-fwm,wikidata-synth
+bottle brush,,ёршик,,bottle-brush,bkt-zfs,wikidata-synth
+brake pedal,,педаль тормоза,,brake-foot-lever,brl-sdc-bcx,wikidata-synth
+cable cutter,,Кабелерез,,rope-cut-tool,bhb-kvd-mtd,wikidata-synth
+car mirror,,Автомобильное зеркало,,car-mirror,dll-tbw,wikidata-synth
+carbon brake,,гоночный тормоз,,carbon-brake,sxs-brl,wikidata-synth
+center punch,,Кернер,,center-punch-tool,zwm-hdf-mtd,wikidata-synth
+chain tool,,выжимка цепи,,chain-tool,zhz-mtd,wikidata-synth
+cheese grater,,Тёрка для сыра,,cheese-scrape-plate,cxb-zkb-drc,wikidata-synth
+crab trap,,крабовая ловушка,,crab-trap,fhk-bft,wikidata-synth
+diamond tool,,Алмазный инструмент,,gem-tool,bxr-mtd,wikidata-synth
+diesel pile hammer,,свайный молот,,oil-pile-hammer,sxk-zhl-bvn,wikidata-synth
+diving knife,,Подводный нож,,dive-knife,bfc-bmt,wikidata-synth
+electric pliers,,пассатижи,,electric-pinch-tool,lxl-vkw-mtd,wikidata-synth
+fish fork,,рыбная вилка,,fish-fork,fbt-tdb,wikidata-synth
+fish knife,,рыбный нож,,fish-knife,fbt-bmt,wikidata-synth
+folding knife,,складной нож,,fold-knife,wkr-bmt,wikidata-synth
+frequency meter,,частотомер,,frequency-measure-gauge,wnz-mtv-bkx,wikidata-synth
+gel pen,,Ручка-роллер,,gel-pen,srv-bvv,wikidata-synth
+grinding tool,,шлифовальный инструмент,,grind-tool,vms-mtd,wikidata-synth
+hand scraper,,Шабер,,hand-scrape-tool,sdw-zkb-mtd,wikidata-synth
+heat detector,,датчик тепла,,heat-detect-device,wdl-lzm-dwz,wikidata-synth
+hollow needle,,полая игла,,hollow-needle,nfn-xxf,wikidata-synth
+hollow punch,,бородок,,hollow-punch-tool,nfn-hdf-mtd,wikidata-synth
+horn comb,,роговая расческа,,horn-comb,sbd-bxt,wikidata-synth
+hot box detector,,прибор обнаружения нагретых букс,,hot-box-detect-device,ntt-dwt-lzm-dwz,wikidata-synth
+hot wire foam cutter,,Терморезак,,hot-wire-cut-tool,ntt-bhx-kvd-mtd,wikidata-synth
+hydrogen thermometer,,водородный термометр,,hydrogen-heat-gauge,fnk-wdl-bkx,wikidata-synth
+ice auger,,рыболовный ледобур,,ice-spiral-drill,slk-nwm-tnz,wikidata-synth
+ice detector,,Сигнализатор обледенения,,ice-detect-device,slk-lzm-dwz,wikidata-synth
+left lens,,левый хрусталик,,left-lens,xnf-tbh,wikidata-synth
+leg-hold trap,,Капкан,,leg-hold-trap,sdx-kfw-bft,wikidata-synth
+lemon fork,,Лимонная вилочка,,lemon-fork,cxl-tdb,wikidata-synth
+letter scale,,буквенная шкала,,letter-scale_measure,tfb-bbr,wikidata-synth
+liquid compass,,жидкостный компас,,water-compass,szc-tmw,wikidata-synth
+liquid thermometer,,жидкостный термометр,,water-heat-gauge,szc-wdl-bkx,wikidata-synth
+loose wheel nut indicator,,Индикатор ослабленной гайки колеса,,loose-wheel-signal-gauge,nxh-bmm-twn-bkx,wikidata-synth
+master key,,ключ-вездеход,,master-key,fcc-drx,wikidata-synth
+maximum thermometer,,максимальный термометр,,maximum-heat-gauge,dhn-wdl-bkx,wikidata-synth
+mechanical brake,,механический тормоз,,gear-brake,bdf-brl,wikidata-synth
+medical needle,,медицинская игла,,doctor-needle,fxm-xxf,wikidata-synth
+metal-cutting tool,,металлорежущий инструмент,,metal-cut-tool,sxm-kvd-mtd,wikidata-synth
+mushroom knife,,Грибной нож,,mushroom-knife,xfc-bmt,wikidata-synth
+musical instrument pedal,,педаль музыкального инструмента,,music-instrument-foot-lever,tzb-bmx-sdc-bcx,wikidata-synth
+nail scissors,,ножницы для ногтей,,nail_pin-twin-blade,bbb-dcb-xsv,wikidata-synth
+open-end wrench,,гаечный ключ с открытым зёвом,,open-end-turn-tool,nms-zcv-wkc-mtd,wikidata-synth
+outside thermometer,,уличный термометр,,outside-heat-gauge,zlh-wdl-bkx,wikidata-synth
+oven fork,,ухват,,oven-fork,bwt-tdb,wikidata-synth
+pedal wrench,,педальный ключ,,pedal-turn-tool,lct-wkc-mtd,wikidata-synth
+pipe organ pedal,,педаль духового органа,,pipe-organ_music-foot-lever,drh-bbh-sdc-bcx,wikidata-synth
+potato peeler,,картофелечистка,,potato-peel-knife,cct-lkt-bmt,wikidata-synth
+right lens,,правый хрусталик,,right-lens,mfm-tbh,wikidata-synth
+ring wrench,,накидной гаечный ключ,,ring-turn-tool,vzf-wkc-mtd,wikidata-synth
+rocket wrench,,ракетный ключ,,rocket-turn-tool,bww-wkc-mtd,wikidata-synth
+room thermometer,,комнатный термометр,,room-heat-gauge,dwh-wdl-bkx,wikidata-synth
+saddle clamp,,Клеммовое соединение,,saddle-clamp,bvr-tmc,wikidata-synth
+scrub plane,,Шерхебель,,scrub-shave-tool,hhf-klb-mtd,wikidata-synth
+sewing machine needle,,Машинные швейные иглы,,sew-machine-needle,lkf-dlb-xxf,wikidata-synth
+shoe knife,,сапожный нож,,shoe-knife,bld-bmt,wikidata-synth
+shoulder plane,,Зензубель,,shoulder-shave-tool,svr-klb-mtd,wikidata-synth
+snail fork,,вилка для улиток,,snail-fork,fzn-tdb,wikidata-synth
+snare trap,,силок,,snare-trap,snz-bft,wikidata-synth
+spoke wrench,,спицной ключ,,spoke-turn-tool,bfm-wkc-mtd,wikidata-synth
+stone axe,,Каменный топор,,stone-axe,szl-btl,wikidata-synth
+table lamp,,настольная лампа,,table-lamp,zsw-tbt,wikidata-synth
+tap wrench,,Вороток,,tap_valve-turn-tool,btf-wkc-mtd,wikidata-synth
+thermal mass flow meter,,Тепловой расходомер,,heat-mass-measure-gauge,wdl-lbn-mtv-bkx,wikidata-synth
+tongue-and-groove pliers,,Клещи для водяных насосов,,tongue-groove-pinch-tool,skz-wsz-vkw-mtd,wikidata-synth
+track chain,,гусеничная лента,,track-chain,xwf-zhz,wikidata-synth
+traffic mirror,,дорожное зеркало,,road-mirror,dlc-tbw,wikidata-synth
+tree caliper,,вилка мерная,,tree-wide-gauge,xsz-nbh-bkx,wikidata-synth
+two-man saw,,Двуручная пила,,two-man-saw,mdd-fzz-bsw,wikidata-synth
+ultrasonic flow meter,,ультразвуковой расходомер,,high-flow-measure-gauge,nnx-zmb-mtv-bkx,wikidata-synth
+vacuum gauge,,вакуумметр,,suck-gauge,hmx-bkx,wikidata-synth
+vehicle brake,,велосипедный тормоз,,vehicle-brake,dwx-brl,wikidata-synth
+absolute pressure sensor,,,مستشعر ضغط مطلق,absolute-press-detect-device,nwl-vbx-lzm-dwz,wikidata-synth
+air hammer,,,مطرقة هوائية,air-hammer,szw-bvn,wikidata-synth
+block plane,,,مسيحجة,block-shave-tool,dwl-klb-mtd,wikidata-synth
+bone cutter,,,قاطع العظم,bone-cut-tool,sdv-kvd-mtd,wikidata-synth
+bow saw,,,منشار قوسي,bow-saw,bnv-bsw,wikidata-synth
+citrus reamer,,,مقورة الحمضيات,citrus-hole-tool,cxk-xch-mtd,wikidata-synth
+compass saw,,,منشار منحنيات,compass-saw,tmw-bsw,wikidata-synth
+crab fork,,,شوكة السلطعون,crab-fork,fhk-tdb,wikidata-synth
+cranial drill,,,مثقاب جمجمي,skull-drill,ssv-tnz,wikidata-synth
+disc filter,,,مرشح الاقراص,disk-filter,whs-tnl,wikidata-synth
+dough hook,,,خطاف العجن,dough-hook,czm-bvb,wikidata-synth
+grass shears,,,مقص العشب,grass-cut-tool,xfs-kvd-mtd,wikidata-synth
+hair-cutting shears,,,مقص حلاقة,hair-cut-tool,sds-kvd-mtd,wikidata-synth
+magnetic chip detector,,,كاشف الشرائح المغناطيسية,magnet-chip-detect-device,bsv-xwl-lzm-dwz,wikidata-synth
+molecular sensor,,,مستشعر جزيئي,molecule-detect-device,src-lzm-dwz,wikidata-synth
+pipe tool,,,اداة الغليون,pipe-tool,drh-mtd,wikidata-synth
+plane mirror,,,مرآة مستوية,plane_aircraft-mirror,bws-tbw,wikidata-synth
+portable ladder,,,سلم نقال,carry-ladder,kzk-tbb,wikidata-synth
+quantum sensor,,,المستشعر الكمومي,quantum-detect-device,snb-lzm-dwz,wikidata-synth
+rubber mallet,,,دقماق مطاطي,rubber-wood-hammer,swk-sxx-bvn,wikidata-synth
+sheath knife,,,سكين غمد,sheath-knife,blm-bmt,wikidata-synth
+sheep shears,,,جَلَم,sheep-cut-tool,fsb-kvd-mtd,wikidata-synth
+solar lamp,,,مصباح شمسي,sun-lamp,xwx-tbt,wikidata-synth
+solar mirror,,,مرايا شمسية,sun-mirror,xwx-tbw,wikidata-synth
+spring clamp,,,قامطة نابضية,spring_coil-clamp,btt-tmc,wikidata-synth
+telescopic fork,,,الشوكة المتمددة,stretch-fork,klv-tdb,wikidata-synth
+ultrasonic sensor,,,hc-sr05,high-detect-device,nnx-lzm-dwz,wikidata-synth
+wire brush,,,فرشاة سلكية,wire-brush,bhx-zfs,wikidata-synth
+acoustic sensor,,,,sound-detect-device,mhw-lzm-dwz,wikidata-synth
+adze hammer,,,,adze-hammer,bzf-bvn,wikidata-synth
+air current sensor,,,,air-current-detect-device,szw-wnn-lzm-dwz,wikidata-synth
+air quality sensor,,,,air-quality-detect-device,szw-nmd-lzm-dwz,wikidata-synth
+air-cushion hammer,,,,air-cushion-hammer,szw-bdt-bvn,wikidata-synth
+airborne lightning detector,,,,air-lightning-detect-device,szw-wks-lzm-dwz,wikidata-synth
+anchor chain,,,,anchor-chain,brs-zhz,wikidata-synth
+angle of attack probe,,,,angle-attack-check-rod,wkx-kzn-kvc-bbl,wikidata-synth
+art brush,,,,art-brush,msv-zfs,wikidata-synth
+art pencil,,,,art-carbon-pen,msv-sxs-bvv,wikidata-synth
+automatic center punch,,,,self-center-punch-tool,mms-zwm-hdf-mtd,wikidata-synth
+axe hammer,,,,axe-hammer,btl-bvn,wikidata-synth
+bamboo knife,,,,bamboo-knife,xfm-bmt,wikidata-synth
+bamboo ladder,,,,bamboo-ladder,xfm-tbb,wikidata-synth
+band saw,,,,band-saw,zhv-bsw,wikidata-synth
+bass drum pedal,,,,bass-drum-foot-lever,nrs-bxv-sdc-bcx,wikidata-synth
+bat detector,,,,bat_club-detect-device,bns-lzm-dwz,wikidata-synth
+bath brush,,,,bath-brush,kct-zfs,wikidata-synth
+battery indicator,,,,battery-signal-gauge,zzs-twn-bkx,wikidata-synth
+beard comb,,,,beard-comb,sfn-bxt,wikidata-synth
+beaver trap,,,,beaver-trap,fbh-bft,wikidata-synth
+bell hammer,,,,bell-hammer,bhw-bvn,wikidata-synth
+bench hook,,,,bench-hook,bkd-bvb,wikidata-synth
+bench plane,,,,bench-shave-tool,bkd-klb-mtd,wikidata-synth
+bench scale,,,,bench-scale_measure,bkd-bbr,wikidata-synth
+bird trap,,,,bird-trap,fdr-bft,wikidata-synth
+boat ladder,,,,boat-ladder,drv-tbb,wikidata-synth
+boat shuttle,,,,boat-weave-tool,drv-mmx-mtd,wikidata-synth
+bone clamp,,,,bone-clamp,sdv-tmc,wikidata-synth
+bone nail,,,,bone-nail_pin,sdv-bbb,wikidata-synth
+bone needle,,,,bone-needle,sdv-xxf,wikidata-synth
+bone saw,,,,bone-saw,sdv-bsw,wikidata-synth
+boring cutter,,,,drill-cut-tool,tnz-kvd-mtd,wikidata-synth
+bottle scraper,,,,bottle-scrape-tool,bkt-zkb-mtd,wikidata-synth
+bow saw blade,,,,bow-saw-blade,bnv-bsw-xsv,wikidata-synth
+brake caliper,,,,brake-wide-gauge,brl-nbh-bkx,wikidata-synth
+brick chisel,,,,brick-chisel,bzc-tmv,wikidata-synth
+brick tool,,,,brick-tool,bzc-mtd,wikidata-synth
+bridge pin,,,,bridge-pin,brr-bsx,wikidata-synth
+bump key,,,,bump-key,vbb-drx,wikidata-synth
+cage trap,,,,cage-trap,tmt-bft,wikidata-synth
+cap hook,,,,cap-hook,bms-bvb,wikidata-synth
+capacity gauge,,,,capacity-gauge,vlt-bkx,wikidata-synth
+car wash brush,,,,car-wash-brush,dll-hmm-zfs,wikidata-synth
+car window net,,,,car-window-net,dll-brb-bkl,wikidata-synth
+case knife,,,,case-knife,zms-bmt,wikidata-synth
+centrifugal brake,,,,spin-brake,zbh-brl,wikidata-synth
+chain gauge,,,,chain-gauge,zhz-bkx,wikidata-synth
+chain wear gauge,,,,chain-wear-gauge,zhz-kcn-bkx,wikidata-synth
+channel knife,,,,channel-knife,tch-bmt,wikidata-synth
+chip fork,,,,chip-fork,xwl-tdb,wikidata-synth
+chocolate temper meter,,,,sweet-temper-measure-gauge,nbl-clw-mtv-bkx,wikidata-synth
+chop saw,,,,chop-saw,hmb-bsw,wikidata-synth
+church key,,,,temple-key,bhf-drx,wikidata-synth
+circle cutter,,,,circle-cut-tool,whn-kvd-mtd,wikidata-synth
+clasp knife,,,,clasp-knife,bxm-bmt,wikidata-synth
+clothes brush,,,,garment-brush,bfl-zfs,wikidata-synth
+cloud mirror,,,,cloud-mirror,wtd-tbw,wikidata-synth
+coin die,,,,coin-shape-tool,cbn-vvv-mtd,wikidata-synth
+coin scale,,,,coin-scale_measure,cbn-bbr,wikidata-synth
+cold air syringe,,,,cold-air-needle-pump,nkt-szw-xxf-ttv,wikidata-synth
+color filter,,,,color-filter,nmt-tnl,wikidata-synth
+color mixing tool,,,,color-mix-tool,nmt-cfl-mtd,wikidata-synth
+color thermometer,,,,color-heat-gauge,nmt-wdl-bkx,wikidata-synth
+compass plane,,,,compass-shave-tool,tmw-klb-mtd,wikidata-synth
+concrete broom,,,,concrete-broom,dms-bkh,wikidata-synth
+concrete rake,,,,concrete-rake,dms-bwx,wikidata-synth
+concrete saw,,,,concrete-saw,dms-bsw,wikidata-synth
+concrete screw,,,,concrete-screw,dms-fwm,wikidata-synth
+cone wrench,,,,cone-turn-tool,tmr-wkc-mtd,wikidata-synth
+construction site ladder,,,,build-site-ladder,vvw-zrs-tbb,wikidata-synth
+construction tool,,,,build-tool,vvw-mtd,wikidata-synth
+contact thermometer,,,,contact-heat-gauge,htd-wdl-bkx,wikidata-synth
+cooking torch,,,,cook-flame-lamp,fxd-lzc-tbt,wikidata-synth
+corner chisel,,,,corner-chisel,zwd-tmv,wikidata-synth
+cotton clinical clamp,,,,cotton-hospital-clamp,fmx-tdw-tmc,wikidata-synth
+counting scale,,,,count-scale_measure,ldl-bbr,wikidata-synth
+crab hammer,,,,crab-hammer,fhk-bvn,wikidata-synth
+craft knife,,,,craft-knife,kzh-bmt,wikidata-synth
+crooked knife,,,,crooked-knife,dmr-bmt,wikidata-synth
+crown compass,,,,crown-compass,bdb-tmw,wikidata-synth
+culinary brush,,,,cook-brush,fxd-zfs,wikidata-synth
+culinary meter,,,,cook-measure-gauge,fxd-mtv-bkx,wikidata-synth
+cup hook,,,,cup-hook,bkz-bvb,wikidata-synth
+current clock,,,,current-clock,wnn-bkv,wikidata-synth
+cutting blade,,,,cut-blade,kvd-xsv,wikidata-synth
+cutting gauge,,,,cut-gauge,kvd-bkx,wikidata-synth
+decimal scale,,,,decimal-scale_measure,dnz-bbr,wikidata-synth
+deck prism,,,,deck-prism,tnt-wsl,wikidata-synth
+defect detector,,,,defect-detect-device,vst-lzm-dwz,wikidata-synth
+dental mirror,,,,tooth-mirror,shv-tbw,wikidata-synth
+dental tool,,,,tooth-tool,shv-mtd,wikidata-synth
+dessert knife,,,,dessert-knife,cvr-bmt,wikidata-synth
+dew-point meter,,,,dew-point-measure-gauge,fmc-hfd-mtv-bkx,wikidata-synth
+diamond file,,,,gem-file_rasp,bxr-bdh,wikidata-synth
+diamond knife,,,,gem-knife,bxr-bmt,wikidata-synth
+digital side-view mirror,,,,code-side-view-mirror,tsz-zcf-hft-tbw,wikidata-synth
+digital tool,,,,code-tool,tsz-mtd,wikidata-synth
+dive ladder,,,,dive-ladder,bfc-tbb,wikidata-synth
+door bolt,,,,door-bolt_fastener,bxf-bzx,wikidata-synth
+double hammer,,,,twin-hammer,dcb-bvn,wikidata-synth
+double pedal,,,,twin-foot-lever,dcb-sdc-bcx,wikidata-synth
+double pointed needle,,,,twin-point-needle,dcb-hfd-xxf,wikidata-synth
+dough scraper,,,,dough-scrape-tool,czm-zkb-mtd,wikidata-synth
+draft scale,,,,draft-scale_measure,mfw-bbr,wikidata-synth
+draw-knife,,,,draw-knife,xcf-bmt,wikidata-synth
+drawing pen,,,,draw-pen,xcf-bvv,wikidata-synth
+dress hook,,,,dress-hook,bmv-bvb,wikidata-synth
+drift net,,,,drift-net,wtc-bkl,wikidata-synth
+drift pin,,,,drift-pin,wtc-bsx,wikidata-synth
+drill brush,,,,drill-brush,tnz-zfs,wikidata-synth
+drop hammer,,,,drop-hammer,wkw-bvn,wikidata-synth
+drum brake,,,,drum-brake,bxv-brl,wikidata-synth
+drum pedal,,,,drum-foot-lever,bxv-sdc-bcx,wikidata-synth
+effect filter,,,,effect-filter,wbm-tnl,wikidata-synth
+electric hydrometer,,,,electric-fluid-gauge,lxl-ndb-bkx,wikidata-synth
+electric lamp,,,,electric-lamp,lxl-tbt,wikidata-synth
+electric scalpel,,,,electric-fine-knife,lxl-nks-bmt,wikidata-synth
+electric water level probe,,,,electric-water-check-rod,lxl-szc-kvc-bbl,wikidata-synth
+electrical testing tool,,,,electric-test-tool,lxl-hvm-mtd,wikidata-synth
+electronic compass,,,,electric-compass,lxl-tmw,wikidata-synth
+end scraper,,,,end-scrape-tool,zcv-zkb-mtd,wikidata-synth
+energy meter,,,,energy-measure-gauge,wbd-mtv-bkx,wikidata-synth
+engine air filter,,,,engine-air-filter,bsd-szw-tnl,wikidata-synth
+escape ladder,,,,escape-ladder,hnh-tbb,wikidata-synth
+explosive gas leak detector,,,,explode-gas-detect-device,wcr-vds-lzm-dwz,wikidata-synth
+fabric scissors,,,,cloth-twin-blade,dwb-dcb-xsv,wikidata-synth
+fiber-optical thermometer,,,,fiber-light-heat-gauge,sll-nmm-wdl-bkx,wikidata-synth
+fiddle key nail,,,,violin-key-nail_pin,btc-drx-bbb,wikidata-synth
+field lens,,,,field-lens,zcr-tbh,wikidata-synth
+finger plane,,,,finger-shave-tool,sfw-klb-mtd,wikidata-synth
+fire axe,,,,fire-axe,zmf-btl,wikidata-synth
+fire engine rescue ladder,,,,fire-engine-rescue-ladder,zmf-bsd-hhb-tbb,wikidata-synth
+fire hatchet,,,,fire-hand-axe,zmf-sdw-btl,wikidata-synth
+flame jet drill,,,,flame-jet-drill,lzc-bss-tnz,wikidata-synth
+flare tool,,,,flare-tool,whw-mtd,wikidata-synth
+flat axe,,,,flat-axe,nbd-btl,wikidata-synth
+flat head screw,,,,flat-head-screw,nbd-sdz-fwm,wikidata-synth
+flat nose pliers,,,,flat-nose-pinch-tool,nbd-shk-vkw-mtd,wikidata-synth
+floor lamp,,,,floor-lamp,bmz-tbt,wikidata-synth
+floor mirror,,,,floor-mirror,bmz-tbw,wikidata-synth
+foil cutter,,,,foil-cut-tool,tdn-kvd-mtd,wikidata-synth
+folding ruler,,,,fold-measure-bar,wkr-mtv-bmk,wikidata-synth
+foot file,,,,foot-file_rasp,sdc-bdh,wikidata-synth
+foot-powered hammer,,,,foot-power-hammer,sdc-vvx-bvn,wikidata-synth
+frame saw,,,,frame-saw,drb-bsw,wikidata-synth
+fruit knife,,,,fruit-knife,xsx-bmt,wikidata-synth
+full-frame sensor,,,,full-frame-detect-device,mvc-drb-lzm-dwz,wikidata-synth
+fur skin hammer,,,,fur-skin-hammer,srf-mhr-bvn,wikidata-synth
+furniture screw,,,,furniture-screw,bxw-fwm,wikidata-synth
+game mirror,,,,game-mirror,msr-tbw,wikidata-synth
+glass knife,,,,glass-knife,sxv-bmt,wikidata-synth
+glue trap,,,,glue-trap,slb-bft,wikidata-synth
+grid compass,,,,grid-compass,hrc-tmw,wikidata-synth
+grid-leak detector,,,,grid-leak-detect-device,hrc-xrm-lzm-dwz,wikidata-synth
+grill scraper,,,,grill-scrape-tool,tdv-zkb-mtd,wikidata-synth
+guest knife,,,,guest-knife,fcf-bmt,wikidata-synth
+guided filter,,,,guide-filter,fzl-tnl,wikidata-synth
+hair hygrometer,,,,hair-wet-gauge,sds-nhh-bkx,wikidata-synth
+hair tweezers,,,,hair-tiny-clamp,sds-nwv-tmc,wikidata-synth
+half-horn knife,,,,half-horn-knife,lbs-sbd-bmt,wikidata-synth
+hammer drill,,,,hammer-drill,bvn-tnz,wikidata-synth
+hand spindle,,,,hand-spindle,sdw-blf,wikidata-synth
+hand syringe,,,,hand-needle-pump,sdw-xxf-ttv,wikidata-synth
+handheld power drill,,,,hand-power-drill,sdw-vvx-tnz,wikidata-synth
+harp pedal,,,,harp-foot-lever,bcn-sdc-bcx,wikidata-synth
+hat brush,,,,hat-brush,bvd-zfs,wikidata-synth
+hay knife,,,,hay-knife,cxx-bmt,wikidata-synth
+heat cutter,,,,heat-cut-tool,wdl-kvd-mtd,wikidata-synth
+herb scissors,,,,herb-twin-blade,xxt-dcb-xsv,wikidata-synth
+hinge-joint ladder,,,,hinge-joint-ladder,tdc-nfd-tbb,wikidata-synth
+hook ladder,,,,hook-ladder,bvb-tbb,wikidata-synth
+hot air syringe,,,,hot-air-needle-pump,ntt-szw-xxf-ttv,wikidata-synth
+hour meter,,,,hour-measure-gauge,wnx-mtv-bkx,wikidata-synth
+hub brake,,,,hub-brake,bdx-brl,wikidata-synth
+ice saw,,,,ice-saw,slk-bsw,wikidata-synth
+ice tongs,,,,ice-grip-clamp,slk-kxf-tmc,wikidata-synth
+image filter,,,,image-filter,mvn-tnl,wikidata-synth
+incense tongs,,,,incense-grip-clamp,swl-kxf-tmc,wikidata-synth
+iris scissors,,,,iris-twin-blade,xxk-dcb-xsv,wikidata-synth
+jack plane,,,,jack-shave-tool,ltf-klb-mtd,wikidata-synth
+jam thermometer,,,,jam-heat-gauge,czb-wdl-bkx,wikidata-synth
+kitchen scissors,,,,kitchen-twin-blade,bdc-dcb-xsv,wikidata-synth
+kitchen shears,,,,kitchen-cut-tool,bdc-kvd-mtd,wikidata-synth
+laboratory funnel,,,,science-funnel,hfh-wsv,wikidata-synth
+lag screw,,,,lag-screw,hkf-fwm,wikidata-synth
+lamp hook,,,,lamp-hook,tbt-bvb,wikidata-synth
+lantern clock,,,,lantern-clock,bcf-bkv,wikidata-synth
+large flower mirror,,,,large-flower-mirror,nhx-xss-tbw,wikidata-synth
+leather awl,,,,leather-punch-needle,srx-hdf-xxf,wikidata-synth
+leather knife,,,,leather-knife,srx-bmt,wikidata-synth
+leather punch,,,,leather-punch-tool,srx-hdf-mtd,wikidata-synth
+left drill,,,,left-drill,xnf-tnz,wikidata-synth
+letter opener,,,,letter-open-tool,tfb-nms-mtd,wikidata-synth
+level indicator,,,,level-signal-gauge,nmz-twn-bkx,wikidata-synth
+lift key,,,,lift-key,kxt-drx,wikidata-synth
+light meter,,,,light-measure-gauge,nmm-mtv-bkx,wikidata-synth
+light trap,,,,light-trap,nmm-bft,wikidata-synth
+lime spatula,,,,lime-flat-blade,fnf-nbd-xsv,wikidata-synth
+line sensor,,,,line-detect-device,zht-lzm-dwz,wikidata-synth
+line wrench,,,,line-turn-tool,zht-wkc-mtd,wikidata-synth
+liquid lens,,,,water-lens,szc-tbh,wikidata-synth
+live capture trap,,,,life-capture-trap,vdd-kxc-bft,wikidata-synth
+loop filter,,,,loop-filter,bvk-tnl,wikidata-synth
+lump hammer,,,,lump-hammer,zfd-bvn,wikidata-synth
+machine screw,,,,machine-screw,dlb-fwm,wikidata-synth
+magnetic compass,,,,magnet-compass,bsv-tmw,wikidata-synth
+magnetic nail,,,,magnet-nail_pin,bsv-bbb,wikidata-synth
+magnetic scale,,,,magnet-scale_measure,bsv-bbr,wikidata-synth
+magnetic tweezers,,,,magnet-tiny-clamp,bsv-nwv-tmc,wikidata-synth
+manual hammer,,,,hand-hammer,sdw-bvn,wikidata-synth
+marine ruler,,,,sea-measure-bar,xcl-mtv-bmk,wikidata-synth
+mast ladder,,,,mast-ladder,bcl-tbb,wikidata-synth
+master link pliers,,,,master-link-pinch-tool,fcc-mmc-vkw-mtd,wikidata-synth
+measuring chain,,,,measure-chain,mtv-zhz,wikidata-synth
+measuring probe,,,,measure-check-rod,mtv-kvc-bbl,wikidata-synth
+meat fork,,,,meat-fork,mhl-tdb,wikidata-synth
+meat knife,,,,meat-knife,mhl-bmt,wikidata-synth
+meat thermometer,,,,meat-heat-gauge,mhl-wdl-bkx,wikidata-synth
+medical hammer,,,,doctor-hammer,fxm-bvn,wikidata-synth
+medical syringe,,,,doctor-needle-pump,fxm-xxf-ttv,wikidata-synth
+mercury barometer,,,,mercury-air-gauge,scw-szw-bkx,wikidata-synth
+mercury probe,,,,mercury-check-rod,scw-kvc-bbl,wikidata-synth
+metal mirror,,,,metal-mirror,sxm-tbw,wikidata-synth
+metal punch,,,,metal-punch-tool,sxm-hdf-mtd,wikidata-synth
+mobile compass,,,,mobile-compass,dhs-tmw,wikidata-synth
+mosquito forceps,,,,mosquito-doctor-clamp,fvs-fxm-tmc,wikidata-synth
+moth trap,,,,moth-trap,fvf-bft,wikidata-synth
+mother compass,,,,mother-compass,fcl-tmw,wikidata-synth
+motor vehicle cargo net,,,,motor-vehicle-load-net,ttm-dwx-dld-bkl,wikidata-synth
+motor vehicle mirror,,,,motor-vehicle-mirror,ttm-dwx-tbw,wikidata-synth
+motor wrench,,,,motor-turn-tool,ttm-wkc-mtd,wikidata-synth
+mouse sensor,,,,mouse-detect-device,fhw-lzm-dwz,wikidata-synth
+mouth opener,,,,mouth-open-tool,sbm-nms-mtd,wikidata-synth
+nail brush,,,,nail_pin-brush,bbb-zfs,wikidata-synth
+nail drill,,,,nail_pin-drill,bbb-tnz,wikidata-synth
+nail hammer,,,,nail_pin-hammer,bbb-bvn,wikidata-synth
+nail tool,,,,nail_pin-tool,bbb-mtd,wikidata-synth
+neck knife,,,,neck-knife,svs-bmt,wikidata-synth
+nipple wrench,,,,nipple-turn-tool,svf-wkc-mtd,wikidata-synth
+nose filter,,,,nose-filter,shk-tnl,wikidata-synth
+octopus trap,,,,octopus-trap,ccd-bft,wikidata-synth
+oil strainer,,,,oil-mesh-sieve,sxk-ltm-btn,wikidata-synth
+oil-filter wrench,,,,oil-filter-turn-tool,sxk-tnl-wkc-mtd,wikidata-synth
+olive fork,,,,olive-fork,xfl-tdb,wikidata-synth
+optical beam smoke detector,,,,light-beam-detect-device,nmm-bmn-lzm-dwz,wikidata-synth
+optical heart rate sensor,,,,light-heart-detect-device,nmm-mkb-lzm-dwz,wikidata-synth
+optical smoke detector,,,,light-smoke-detect-device,nmm-wtr-lzm-dwz,wikidata-synth
+outside caliper,,,,outside-wide-gauge,zlh-nbh-bkx,wikidata-synth
+paint can key,,,,paint-can_container-key,bkr-bnc-drx,wikidata-synth
+paint scraper,,,,paint-scrape-tool,bkr-zkb-mtd,wikidata-synth
+paint strainer,,,,paint-mesh-sieve,bkr-ltm-btn,wikidata-synth
+paint tool,,,,paint-tool,bkr-mtd,wikidata-synth
+pan trap,,,,pan-trap,bvf-bft,wikidata-synth
+panel gauge,,,,panel-gauge,bbs-bkx,wikidata-synth
+paper scissors,,,,paper-twin-blade,szr-dcb-xsv,wikidata-synth
+peg awl,,,,peg-punch-needle,ttt-hdf-xxf,wikidata-synth
+penalty hammer,,,,penalty-hammer,hdt-bvn,wikidata-synth
+pest control trap,,,,pest-control-trap,vkc-vzm-bft,wikidata-synth
+pet thermometer,,,,pet-heat-gauge,fhr-wdl-bkx,wikidata-synth
+photon scale,,,,photon-scale_measure,xwk-bbr,wikidata-synth
+pick hammer,,,,pick-hammer,hxd-bvn,wikidata-synth
+picture nail,,,,picture-nail_pin,dwk-bbb,wikidata-synth
+pipe cutter,,,,pipe-cut-tool,drh-kvd-mtd,wikidata-synth
+place fork,,,,place-fork,mtt-tdb,wikidata-synth
+plate scraper,,,,plate-scrape-tool,drc-zkb-mtd,wikidata-synth
+platform ladder,,,,platform-ladder,bbx-tbb,wikidata-synth
+pneumatic drill,,,,air-drill,szw-tnz,wikidata-synth
+pocket filter,,,,pocket-filter,bwf-tnl,wikidata-synth
+pod auger,,,,pod-spiral-drill,xzs-nwm-tnz,wikidata-synth
+potato grater,,,,potato-scrape-plate,cct-zkb-drc,wikidata-synth
+power factor meter,,,,power-factor-measure-gauge,vvx-zdh-mtv-bkx,wikidata-synth
+produce knife,,,,produce-knife,czk-bmt,wikidata-synth
+punch pliers,,,,punch-pinch-tool,hdf-vkw-mtd,wikidata-synth
+push drill,,,,push-drill,kxm-tnz,wikidata-synth
+quantum cascade detector,,,,quantum-cascade-detect-device,snb-xrc-lzm-dwz,wikidata-synth
+race knife,,,,race-knife,znm-bmt,wikidata-synth
+radial arm saw,,,,spoke-arm-saw,bfm-sbn-bsw,wikidata-synth
+radio magnetic indicator,,,,radio-magnet-signal-gauge,lck-bsv-twn-bkx,wikidata-synth
+rail bolt,,,,rail-bolt_fastener,bsc-bzx,wikidata-synth
+railway switch lever,,,,rail-switch-lever,bsc-thm-bcx,wikidata-synth
+rat-tail file,,,,rat-tail-file_rasp,fvl-fsf-bdh,wikidata-synth
+ratio detector,,,,ratio-detect-device,ldc-lzm-dwz,wikidata-synth
+reed hook,,,,reed-hook,xxl-bvb,wikidata-synth
+rescue ladder,,,,rescue-ladder,hhb-tbb,wikidata-synth
+ring saw,,,,ring-saw,vzf-bsw,wikidata-synth
+rocket net,,,,rocket-net,bww-bkl,wikidata-synth
+rope clamp,,,,rope-clamp,bhb-tmc,wikidata-synth
+rotary key,,,,spin-key,zbh-drx,wikidata-synth
+round file,,,,round-file_rasp,ndf-bdh,wikidata-synth
+rung ladder,,,,ring_sound-ladder,wbf-tbb,wikidata-synth
+rung straight ladder,,,,ring_sound-straight-ladder,wbf-nbw-tbb,wikidata-synth
+salad fork,,,,salad-fork,czs-tdb,wikidata-synth
+salt lamp,,,,salt-lamp,sxf-tbt,wikidata-synth
+sap flow meter,,,,sap-flow-measure-gauge,fdn-zmb-mtv-bkx,wikidata-synth
+satellite compass,,,,satellite-compass,xws-tmw,wikidata-synth
+saw gauge,,,,saw-gauge,bsw-bkx,wikidata-synth
+scoop thermometer,,,,scoop-heat-gauge,ltn-wdl-bkx,wikidata-synth
+screen filter,,,,screen-filter,bht-tnl,wikidata-synth
+sewing pin,,,,sew-pin,lkf-bsx,wikidata-synth
+sharp spoon,,,,sharp-spoon,nfc-bzb,wikidata-synth
+shelf ladder,,,,shelf-ladder,bln-tbb,wikidata-synth
+shoe brush,,,,shoe-brush,bld-zfs,wikidata-synth
+shrimp net,,,,shrimp-net,vnc-bkl,wikidata-synth
+side scraper,,,,side-scrape-tool,zcf-zkb-mtd,wikidata-synth
+single-photon detector,,,,single-photon-detect-device,dzf-xwk-lzm-dwz,wikidata-synth
+skeleton knife,,,,skeleton-knife,ltw-bmt,wikidata-synth
+skin care tool,,,,skin-care-tool,mhr-kvb-mtd,wikidata-synth
+slide hammer,,,,slide-hammer,drr-bvn,wikidata-synth
+slide key,,,,slide-key,drr-drx,wikidata-synth
+slide pin,,,,slide-pin,drr-bsx,wikidata-synth
+sliding knife,,,,slide-knife,drr-bmt,wikidata-synth
+smart scale,,,,smart-scale_measure,nbt-bbr,wikidata-synth
+snail trap,,,,snail-trap,fzn-bft,wikidata-synth
+snap hook,,,,snap-hook,hhx-bvb,wikidata-synth
+snow depth sensor,,,,snow-deep-detect-device,wbw-ndh-lzm-dwz,wikidata-synth
+snow gauge,,,,snow-gauge,wbw-bkx,wikidata-synth
+snow knife,,,,snow-knife,wbw-bmt,wikidata-synth
+snow saw,,,,snow-saw,wbw-bsw,wikidata-synth
+soldering lamp,,,,melt-lamp,lxn-tbt,wikidata-synth
+spade auger,,,,spade-spiral-drill,bls-nwm-tnz,wikidata-synth
+speed sensor,,,,speed-detect-device,wmb-lzm-dwz,wikidata-synth
+spherical lens,,,,sphere-lens,vtz-tbh,wikidata-synth
+spoon auger,,,,spoon-spiral-drill,bzb-nwm-tnz,wikidata-synth
+spring hook,,,,spring_coil-hook,btt-bvb,wikidata-synth
+spring snap hook,,,,spring_coil-snap-hook,btt-hhx-bvb,wikidata-synth
+spring trap,,,,spring_coil-trap,btt-bft,wikidata-synth
+square punch,,,,square-punch-tool,nwn-hdf-mtd,wikidata-synth
+squirrel trap,,,,squirrel-trap,fkn-bft,wikidata-synth
+staff gauge,,,,staff-gauge,tkw-bkx,wikidata-synth
+star key,,,,star-key,xcr-drx,wikidata-synth
+step straight ladder,,,,step-straight-ladder,kvf-nbw-tbb,wikidata-synth
+step wedge,,,,step-wedge,kvf-wfs,wikidata-synth
+stick shuttle,,,,stick-weave-tool,dws-mmx-mtd,wikidata-synth
+stock knife,,,,stock-knife,nwb-bmt,wikidata-synth
+stone chisel,,,,stone-chisel,szl-tmv,wikidata-synth
+stone drill,,,,stone-drill,szl-tnz,wikidata-synth
+stone saw,,,,stone-saw,szl-bsw,wikidata-synth
+straight ladder,,,,straight-ladder,nbw-tbb,wikidata-synth
+straight pin,,,,straight-pin,nbw-bsx,wikidata-synth
+strap wrench,,,,strap-turn-tool,bnn-wkc-mtd,wikidata-synth
+surgical tweezers,,,,doctor-tiny-clamp,fxm-nwv-tmc,wikidata-synth
+sweep net,,,,sweep-net,hmw-bkl,wikidata-synth
+sweet fork,,,,sweet-fork,nbl-tdb,wikidata-synth
+table mirror,,,,table-mirror,zsw-tbw,wikidata-synth
+tail comb,,,,tail-comb,fsf-bxt,wikidata-synth
+tail hammer,,,,tail-hammer,fsf-bvn,wikidata-synth
+tap key,,,,tap_valve-key,btf-drx,wikidata-synth
+telescopic ladder,,,,stretch-ladder,klv-tbb,wikidata-synth
+thumb compass,,,,thumb-compass,szt-tmw,wikidata-synth
+thumb gauge,,,,thumb-gauge,szt-bkx,wikidata-synth
+thumb nail scraper,,,,thumb-nail_pin-scrape-tool,szt-bbb-zkb-mtd,wikidata-synth
+tilt detector,,,,tilt-detect-device,zkr-lzm-dwz,wikidata-synth
+timber hammer,,,,timber-hammer,fdz-bvn,wikidata-synth
+tool file,,,,tool-file_rasp,mtd-bdh,wikidata-synth
+tool key,,,,tool-key,mtd-drx,wikidata-synth
+tool knife,,,,tool-knife,mtd-bmt,wikidata-synth
+tooth chisel,,,,tooth-chisel,shv-tmv,wikidata-synth
+top-hammer drill,,,,top-hammer-drill,zcz-bvn-tnz,wikidata-synth
+towing mirror,,,,pull-mirror,kzl-tbw,wikidata-synth
+track detector,,,,track-detect-device,xwf-lzm-dwz,wikidata-synth
+track saw,,,,track-saw,xwf-bsw,wikidata-synth
+trauma shears,,,,trauma-cut-tool,vvd-kvd-mtd,wikidata-synth
+trip meter,,,,trip-measure-gauge,kxx-mtv-bkx,wikidata-synth
+tube spanner,,,,tube-turn-tool,dls-wkc-mtd,wikidata-synth
+twist drill,,,,twist-drill,znn-tnz,wikidata-synth
+utility clamp,,,,work-clamp,kfc-tmc,wikidata-synth
+vehicle hitch lock,,,,vehicle-hitch-lock,dwx-wdh-bsf,wikidata-synth
+vehicle magnet,,,,vehicle-magnet,dwx-bsv,wikidata-synth
+video filter,,,,video-filter,kfs-tnl,wikidata-synth
+vine knife,,,,vine-knife,xcb-bmt,wikidata-synth
+watch-key,,,,watch_clock-key,btw-drx,wikidata-synth
+weaving comb,,,,weave-comb,mmx-bxt,wikidata-synth
+wheel lock,,,,wheel-lock,bmm-bsf,wikidata-synth
+wind-tunnel balance,,,,wind-tunnel-scale_measure,wdr-ths-bbr,wikidata-synth
+window detector,,,,window-detect-device,brb-lzm-dwz,wikidata-synth
+window lamp,,,,window-lamp,brb-tbt,wikidata-synth
+wolf trap,,,,wolf-trap,fzv-bft,wikidata-synth
+wood saw,,,,wood-saw,sxx-bsw,wikidata-synth
+wooden knife,,,,wood-knife,sxx-bmt,wikidata-synth
+wooden pencil,,,,wood-carbon-pen,sxx-sxs-bvv,wikidata-synth
+wooden scissors,,,,wood-twin-blade,sxx-dcb-xsv,wikidata-synth

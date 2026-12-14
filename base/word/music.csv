@@ -1,0 +1,457 @@
+name,chinese,russian,arabic,expression,code,source
+drum,鼓,,,drum,bxv,curated
+bell,铃,колокол,جرس,bell,bhw,curated
+horn,圆号,валторна,بوق فرنسي,horn_music,bct,curated
+flute,笛,флейта,فلوت,flute,tdm,curated
+pipe,風管笛,дудка,,pipe,drh,curated
+harp,豎琴,арфа,جنك,harp,bcn,curated
+violin,小提琴,скрипка,كمان,violin,btc,curated
+organ,風琴,орган,أرغن,organ_music,bbh,curated
+gong,锣,гонг,جونج,gong,tds,curated
+whistle,哨子,свисток,الصّافرة,whistle,zhd,curated
+rattle,摇铃,,,rattle,ztr,curated
+chime,编钟,,,chime,tmf,curated
+trumpet,小号,труба,نفير,trumpet,thh,curated
+guitar,吉他,гитара,قيثارة,guitar,bdv,curated
+piano,钢琴,фортепиано,بيانو,piano,bbz,curated
+viola,堇菜属,Viola,بنفسج,medium-bow-violin,nft-bnv-btc,curated
+cello,大提琴,виолончель,كمان جهير,floor-deep-violin,bmz-ndh-btc,curated
+double bass,低音提琴,контрабас,كمان أجهر,giant-bass-violin,nzc-nrs-btc,curated
+lute,鲁特琴,лютня,عوديات,round-back-pluck-string,ndf-zct-kwl-drt,curated
+mandolin,曼陀林,мандолина,مندولين,small-pair-string-box,nnz-zsx-drt-dwt,curated
+banjo,班卓琴,банджо,بانجو,drum-body-pluck-string,bxv-sdh-kwl-drt,curated
+ukulele,烏克麗麗,укулеле,أكلال,small-four-string-box,nnz-mdt-drt-dwt,curated
+sitar,锡塔琴,ситар,سيتار,long-neck-echo-string,nnv-svs-vwt-drt,curated
+veena,维纳,вина,,twin-gourd-pluck-string,dcb-tdf-kwl-drt,curated
+sarod,沙樂琴,сарод,,skin-face-smooth-string,mhr-sdf-nhb-drt,curated
+erhu,二胡,эрху,أرهو,two-string-bow-violin,mdd-drt-bnv-btc,curated
+pipa,中国琵琶,пипа,,pear-body-pluck-string,xvm-sdh-kwl-drt,curated
+guzheng,古筝,Гучжэн,,long-bridge-pluck-string,nnv-brr-kwl-drt,curated
+guqin,古琴,цисяньцинь,قوتشين,seven-string-flat-box,mds-drt-nbd-dwt,curated
+koto,日本箏,кото,كوتو,long-floor-silk-string,nnv-bmz-blt-drt,curated
+shamisen,三味线,сямисэн,الشاميسن,three-string-skin-box,mdb-drt-mhr-dwt,curated
+oud,乌德琴,уд,عود,short-neck-round-string,nfw-svs-ndf-drt,curated
+balalaika,巴拉莱卡琴,балалайка,بلاليكا,three-corner-pluck-string,mdb-zwd-kwl-drt,curated
+zither,齐特尔琴,цитра,قانون,flat-box-pluck-string,nbd-dwt-kwl-drt,curated
+dulcimer,德西馬琴,дульцимер,دلسيمر,hammer-strike-string-box,bvn-kzr-drt-dwt,curated
+lyre,里拉琴,лира,كنّارة,horn-frame-hand-harp,sbd-drb-sdw-bcn,curated
+harpsichord,大鍵琴,клавесин,هاربسكورد,key-pluck-string-box,drx-kwl-drt-dwt,curated
+clavichord,翼琴,клавикорд,موترة المفاتيح,soft-key-tangent-string,ndw-drx-wfk-drt,curated
+accordion,手风琴,аккордеоны,أكورديون,fold-air-key-reed,wkr-szw-drx-xxl,curated
+concertina,六角手风琴,концертина,المطوية,six-side-button-reed,mdh-zcf-bff-xxl,curated
+harmonica,口琴,губная гармоника,هرمونيكا,mouth-metal-reed-plate,sbm-sxm-xxl-drc,curated
+melodica,口風琴,мелодическая гармоника,الميلوديكا,blow-tube-key-reed,krs-dls-drx-xxl,curated
+bagpipe,风笛,волынка,مزمار القربة,air-bag-hum-pipe,szw-dww-vkv-drh,curated
+recorder,直笛,блокфлейта,ريكوردر,end-blow-wood-flute,zcv-krs-sxx-tdm,curated
+piccolo,短笛,флейта-пикколо,سرناي,tiny-high-flute,nwv-nnx-tdm,curated
+fife,管笛,фифы,صفارة,small-march-side-flute,nnz-krc-zcf-tdm,curated
+pan flute,排簫,флейта Пана,مصفار,row-tube-blow-flute,zft-dls-krs-tdm,curated
+ocarina,陶笛,окарина,أكرينة,hollow-clay-vessel-flute,nfn-srd-sbf-tdm,curated
+shakuhachi,尺八,Сякухати,,end-blow-bamboo-flute,zcv-krs-xfm-tdm,curated
+dizi,笛子,ди,دي تسي,membrane-side-bamboo-flute,tbx-zcf-xfm-tdm,curated
+oboe,雙簧管,гобой,أوبوا,twin-reed-wood-pipe,dcb-xxl-sxx-drh,curated
+clarinet,单簧管,кларнет,يَراعة,single-reed-straight-pipe,dzf-xxl-nbw-drh,curated
+bassoon,低音管,фагот,زمخر,long-bass-twin-reed,nnv-nrs-dcb-xxl,curated
+saxophone,薩克斯風,саксофон,ساكسفون,curve-metal-reed-horn_music,whd-sxm-xxl-bct,curated
+didgeridoo,迪吉里杜管,диджериду,ديدجيريدو,long-hollow-wood-hum,nnv-nfn-sxx-vkv,curated
+cornet,短号,корнет,شياع,short-valve-trumpet,nfw-szs-thh,curated
+bugle,軍號 (樂器),горн,بوجل,plain-war-horn_music,dfn-krn-bct,curated
+french horn,圆号,,,coil-bell-copper-horn_music,bxd-bhw-fmv-bct,curated
+trombone,长号,тромбон,مترددة,slide-tube-horn_music,drr-dls-bct,curated
+tuba,大号,туба,توبا,giant-bass-horn_music,nzc-nrs-bct,curated
+euphonium,粗管上低音号,эуфониум,إيوفونيوم,medium-bass-valve-horn_music,nft-nrs-szs-bct,curated
+shophar,羊角号,,,animal-horn-ritual-trumpet,fdl-sbd-lch-thh,curated
+vuvuzela,呜呜祖拉,вувузела,فوفوزيلا,long-plastic-crowd-horn_music,nnv-slr-zhf-bct,curated
+xylophone,木琴,ксилофон,خشبية,wood-bar-strike-music,sxx-bmk-kzr-tzb,curated
+marimba,马林巴,маримба,ماريمبا,deep-wood-bar-chime,ndh-sxx-bmk-tmf,curated
+vibraphone,颤音琴,,,metal-bar-motor-chime,sxm-bmk-ttm-tmf,curated
+glockenspiel,钟琴,колокольчики,معزف الأجراس,bright-iron-bar-bell,ndm-slh-bmk-bhw,curated
+celesta,钢片琴,челеста,سماوية,key-metal-plate-bell,drx-sxm-drc-bhw,curated
+kalimba,拇指琴,Маримбула,,thumb-metal-strip-box,szt-sxm-xwn-dwt,curated
+steelpan,钢鼓,стальной барабан,طبل نحاسي,dent-metal-drum-melody,wtz-sxm-bxv-knn,curated
+timpani,定音鼓,литавры,دفية,copper-bowl-pitch-drum,fmv-bkk-vrh-bxv,curated
+snare drum,小鼓,малый барабан,طبل جانبي,wire-buzz-flat-drum,bhx-zbv-nbd-bxv,curated
+bass drum,大鼓,,,large-deep-boom-drum,nhx-ndh-zbf-bxv,curated
+bongo,邦哥鼓,бонго,طبلة بونجو,pair-small-hand-drum,zsx-nnz-sdw-bxv,curated
+conga,康加鼓,Конга,كونغا,tall-narrow-hand-drum,nwh-nxx-sdw-bxv,curated
+djembe,金贝鼓,джембе,,cup-rope-hand-drum,bkz-bhb-sdw-bxv,curated
+tabla,塔布拉鼓,табла,طبلة,pair-tune-hand-drum,zsx-tvb-sdw-bxv,curated
+taiko,太鼓,Тайко,تايكو,giant-stick-barrel-drum,nzc-dws-bnh-bxv,curated
+bodhran,爱尔兰框架鼓,,,frame-skin-stick-drum,drb-mhr-dws-bxv,curated
+tambourine,铃鼓,бубен,دف صغير,frame-ring-hand-drum,drb-vzf-sdw-bxv,curated
+cymbal,铜钹,тарелка,صنج,thin-metal-clash-disk,ntc-sxm-zdm-whs,curated
+triangle,三角铁,треугольник,مثلث,three-side-metal-bell,mdb-zcf-sxm-bhw,curated
+castanet,响板,,,pair-click-wood-shell,zsx-zdw-sxx-drm,curated
+maraca,沙锤,маракас,شخشيخة,seed-fill-gourd-rattle,xsh-mmn-tdf-ztr,curated
+claves,击木,Клаве,,pair-strike-wood-stick,zsx-kzr-sxx-dws,curated
+cowbell,牛鈴,ковбелл,,metal-box-strike-bell,sxm-dwt-kzr-bhw,curated
+theremin,泰勒明,терменвокс,ثيرمين,hand-wave-antenna-music,sdw-zmc-brf-tzb,curated
+synthesizer,合成器,синтезатор,مُركِّب,electric-wave-tone-machine,lxl-zmc-mmd-dlb,curated
+turntable,唱盘,проигрыватель пластинок,مشغل تسجيلات,spin-disk-music-machine,zbh-whs-tzb-dlb,curated
+musical instrument,乐器,музыкальный инструмент,آلة موسيقية,music-instrument,tzb-bmx,wikidata-synth
+percussion instrument,打击乐器,ударный музыкальный инструмент,آلة إيقاعية,strike-instrument,kzr-bmx,wikidata-synth
+wind instrument,管乐器,духовой музыкальный инструмент,آلة نفخ,wind-instrument,wdr-bmx,wikidata-synth
+acoustic bass guitar,原声低音吉他,акустическая бас-гитара,غيتار البيس الصوتي,sound-bass-pluck-string,mhw-nrs-kwl-drt,wikidata-synth
+acoustic guitar,木吉他,акустическая гитара,قيثارة صوتية,sound-pluck-string,mhw-kwl-drt,wikidata-synth
+air horn,空气喇叭,воздушный рожок,بوق هوائي,air-horn_music,szw-bct,wikidata-synth
+barrel organ,手搖管風琴,шарманка,أرغن يدوي,barrel-organ_music,bnh-bbh,wikidata-synth
+bass clarinet,低音單簧管,бас-кларнет,يراعة جهيرة,bass-reed-pipe,nrs-xxl-drh,wikidata-synth
+bass guitar,貝斯,бас-гитара,قيثارة جهيرة,bass-pluck-string,nrs-kwl-drt,wikidata-synth
+bowed string instrument,弓弦乐器,смычковый струнный музыкальный инструмент,آلة وترية ذات قوس,bow-string-instrument,bnv-drt-bmx,wikidata-synth
+brass instrument,铜管乐器,медные духовые музыкальные инструменты,آلة نفخ نحاسية,copper-instrument,fmv-bmx,wikidata-synth
+church bell,教堂钟,церковный колокол,ناقوس,temple-bell,bhf-bhw,wikidata-synth
+electric bass guitar,電貝斯,электрическая бас-гитара,غيتار البيس الكهربائي,electric-bass-pluck-string,lxl-nrs-kwl-drt,wikidata-synth
+electric guitar,电吉他,электрогитара,قيثارة كهربائية,electric-pluck-string,lxl-kwl-drt,wikidata-synth
+electric piano,电钢琴,электрическое фортепиано,بيانو كهربي,electric-key-string,lxl-drx-drt,wikidata-synth
+electronic drum,电子鼓,электронный ударный музыкальный инструмент,طبل إلكتروني,electric-drum,lxl-bxv,wikidata-synth
+electronic keyboard,电子琴,электронная клавиатура,أورغ كهربائي,electric-key-instrument,lxl-drx-bmx,wikidata-synth
+electronic musical instrument,電子樂器,электронный музыкальный инструмент,آلة موسيقية إلكترونية,electric-music-instrument,lxl-tzb-bmx,wikidata-synth
+electronic organ,電風琴,электронный орган,أرغن إلكتروني,electric-organ_music,lxl-bbh,wikidata-synth
+free reed,自由簧片组,гармоника,مجموعة قصبات حرة,free-reed-instrument,mzk-xxl-bmx,wikidata-synth
+free reed aerophone,自由簧,язычковый музыкальный инструмент,آلة هوائية ذات لسان حر,free-reed-air-instrument,mzk-xxl-szw-bmx,wikidata-synth
+hammered dulcimer,德西马琴,цимбалы,دلسيمر المطرقة,hammer-strike-string,bvn-kzr-drt,wikidata-synth
+kick drum,大鼓,большой барабан,الطبل الكبير,kick-drum,hks-bxv,wikidata-synth
+mouth organ,口风琴,губной орган,شفوية,mouth-organ_music,sbm-bbh,wikidata-synth
+musical keyboard,键盘,музыкальная клавиатура,لوحة مفاتيح موسيقية,music-key-instrument,tzb-drx-bmx,wikidata-synth
+pedal keyboard,腳踏鍵盤,ножная клавиатура,آلة مفاتيح الدواسات,pedal-key-instrument,lct-drx-bmx,wikidata-synth
+pipe organ,管风琴,трубный орган,أرغن ذو أنابيب,pipe-organ_music,drh-bbh,wikidata-synth
+plucked string instrument,撥弦樂器,щипковый струнный музыкальный инструмент,آلة وترية إنباضية,pluck-string-instrument,kwl-drt-bmx,wikidata-synth
+reed aerophone,簧振气鸣乐器,язычковый аэрофон,آلة هوائية لسانية,reed-air-instrument,xxl-szw-bmx,wikidata-synth
+reed organ,簧风琴,язычковый орган,القدمية,reed-organ_music,xxl-bbh,wikidata-synth
+school bell,學校鐘聲,школьный звонок,جرس,school-bell,msx-bhw,wikidata-synth
+steel-string acoustic guitar,民谣吉他,акустическая гитара со стальными струнами,قيثارة صوتية ذات أوتار فولاذية,iron-sound-pluck-string,slh-mhw-kwl-drt,wikidata-synth
+string instrument,弦乐器,струнный музыкальный инструмент,آلة وترية,string-instrument,drt-bmx,wikidata-synth
+struck membranophone,打击膜鸣乐器,ударный мембранофон,آلة جلدية دقية,strike-skin-drum,kzr-mhr-bxv,wikidata-synth
+tin whistle,锡哨,вистл,صفارة القصدير,tin-whistle,fmb-zhd,wikidata-synth
+wind chime,风铃,Музыкальная подвеска,جرس الرياح,wind-chime,wdr-tmf,wikidata-synth
+woodwind instrument,木管乐器,деревянный духовой музыкальный инструмент,آلة نفخ خشبية,wood-instrument,sxx-bmx,wikidata-synth
+acoustic-electric guitar,电木吉他,электроакустическая гитара,,sound-electric-pluck-string,mhw-lxl-kwl-drt,wikidata-synth
+bass instrument,低音樂器,бас,,bass-instrument,nrs-bmx,wikidata-synth
+bass oboe,低音雙簧管,гобой-бас,,bass-twin-pipe,nrs-dcb-drh,wikidata-synth
+bass trombone,低音長號,бас-тромбон,,bass-slide-horn_music,nrs-drr-bct,wikidata-synth
+blowing horn,角 (乐器),рог,,blow-horn_music,krs-bct,wikidata-synth
+button accordion,键钮式手风琴,кнопочный аккордеон,,button-fold-reed,bff-wkr-xxl,wikidata-synth
+cat organ,猫琴,кошачье фортепиано,,cat-organ_music,fkv-bbh,wikidata-synth
+ceremonial drum,仪式鼓,церемониальный барабан,,ritual-drum,lch-bxv,wikidata-synth
+chord organ,和弦風琴,аккордовый органчик,,chord-organ_music,wsb-bbh,wikidata-synth
+contrabass clarinet,加倍低音單簧管,кларнет-контрабас,,deep-reed-pipe,ndh-xxl-drh,wikidata-synth
+contrabass flute,倍低音笛,флейта-контрабас,,deep-flute,ndh-tdm,wikidata-synth
+crash cymbal,碎音鈸,Крэш,,crash-metal-disk,zdl-sxm-whs,wikidata-synth
+digital piano,数位钢琴,цифровое фортепиано,,code-key-string,tsz-drx-drt,wikidata-synth
+digital synthesizer,数字合成器,цифровой синтезатор,,code-wave-instrument,tsz-zmc-bmx,wikidata-synth
+dog whistle,狗哨子,ультразвуковой свисток для дрессировки собак,,dog-whistle,fbb-zhd,wikidata-synth
+electric sitar,電西塔琴,электрический ситар,,electric-long-string,lxl-nnv-drt,wikidata-synth
+electric violin,电小提琴,Электроскрипка,,electric-violin,lxl-btc,wikidata-synth
+friction drum,擦奏鼓,Фрикционный барабан,,friction-drum,vsr-bxv,wikidata-synth
+glass harmonica,玻璃琴,стеклянная гармоника,,glass-mouth-reed,sxv-sbm-xxl,wikidata-synth
+guitar synthesizer,吉他合成器,синтезаторная гитара,,guitar-wave-instrument,bdv-zmc-bmx,wikidata-synth
+hammered chordophone,擊弦樂器,чеканный хордофон,,hammer-string-instrument,bvn-drt-bmx,wikidata-synth
+nail violin,釘子提琴,гвоздевая скрипка,,nail_pin-violin,bbb-btc,wikidata-synth
+party horn,吹捲笛,бумажная дуделка,,party-horn_music,zsc-bct,wikidata-synth
+pedal steel guitar,踏板电吉他,Педальная стил-гитара,,pedal-iron-pluck-string,lct-slh-kwl-drt,wikidata-synth
+piano accordion,鍵盤式手風琴,аккордеон,,piano-fold-reed,bbz-wkr-xxl,wikidata-synth
+piccolo trumpet,高音小號,труба-пикколо,,tiny-trumpet,nwv-thh,wikidata-synth
+ride cymbal,曡音鈸,Райд,,ride-metal-disk,kxk-sxm-whs,wikidata-synth
+seven-string guitar,七弦吉他,семиструнная гитара,,seven-pluck-string,mds-kwl-drt,wikidata-synth
+single-reed instrument,單簧樂器,одноязычковый музыкальный инструмент,,single-reed-instrument,dzf-xxl-bmx,wikidata-synth
+slit drum,木鼓,Щелевой барабан,,slit-drum,tkx-bxv,wikidata-synth
+splash cymbal,銅鈸,Сплэш,,splash-metal-disk,zkf-sxm-whs,wikidata-synth
+steel guitar,鐵弦吉他,стил-гитара,,iron-pluck-string,slh-kwl-drt,wikidata-synth
+willow flute,柳笛,ивовая флейта,,willow-flute,xvt-tdm,wikidata-synth
+slide whistle,滑哨,,صافرة انزلاق,slide-whistle,drr-zhd,wikidata-synth
+bass flute,低音長笛,,,bass-flute,nrs-tdm,wikidata-synth
+bass saxophone,低音薩克斯風,,,bass-metal-horn_music,nrs-sxm-bct,wikidata-synth
+bass trumpet,低音小號,,,bass-trumpet,nrs-thh,wikidata-synth
+bass violin,低音小提琴,,,bass-violin,nrs-btc,wikidata-synth
+bone flute,舊石器時代笛,,,bone-flute,sdv-tdm,wikidata-synth
+bowl lyre,碗竖琴,,,bowl-hand-harp,bkk-sdw-bcn,wikidata-synth
+bronze drum,铜鼓,,,bronze-drum,sct-bxv,wikidata-synth
+contrabass trombone,倍低音長號,,,deep-slide-horn_music,ndh-drr-bct,wikidata-synth
+digital organ,数码管风琴,,,code-organ_music,tsz-bbh,wikidata-synth
+double clarinet,祖馬拿管,,,twin-reed-pipe,dcb-xxl-drh,wikidata-synth
+eight-string guitar,八弦吉他,,,eight-pluck-string,mdf-kwl-drt,wikidata-synth
+electric double bass,NS電子低音提琴,,,electric-twin-bass-violin,lxl-dcb-nrs-btc,wikidata-synth
+end-blown flute,端吹笛,,,end-blow-flute,zcv-krs-tdm,wikidata-synth
+glass harp,樂杯,,,glass-harp,sxv-bcn,wikidata-synth
+gourd mouth organ,葫芦笙,,,gourd-mouth-organ_music,tdf-sbm-bbh,wikidata-synth
+hand drum,手鼓,,,hand-drum,sdw-bxv,wikidata-synth
+harp guitar,竖琴吉他,,,harp-pluck-string,bcn-kwl-drt,wikidata-synth
+harp lute,鲁特竖琴,,,harp-round-string,bcn-ndf-drt,wikidata-synth
+heavy metal guitar,重金屬吉他,,,heavy-metal-pluck-string,nfm-sxm-kwl-drt,wikidata-synth
+marching percussion instrument,鼓浪青春,,,step-strike-instrument,kvf-kzr-bmx,wikidata-synth
+military drum,戰鼓,,,military-drum,lxr-bxv,wikidata-synth
+nine-string guitar,九弦吉他,,,nine-pluck-string,mdv-kwl-drt,wikidata-synth
+nose flute,鼻笛,,,nose-flute,shk-tdm,wikidata-synth
+nose whistle,鼻笛-口腔驅動型,,,nose-whistle,shk-zhd,wikidata-synth
+pellet drum,波浪鼓,,,pellet-drum,whl-bxv,wikidata-synth
+piccolo bass,高音貝斯,,,tiny-bass-violin,nwv-nrs-btc,wikidata-synth
+pitch pipe,調音笛,,,pitch-pipe,vrh-drh,wikidata-synth
+station bell,車站鈴,,,station-bell,bth-bhw,wikidata-synth
+steam whistle,汽笛,,,steam-whistle,fds-zhd,wikidata-synth
+street organ,街头风琴,,,street-organ_music,bzt-bbh,wikidata-synth
+street piano,公共鋼琴,,,street-key-string,bzt-drx-drt,wikidata-synth
+string synthesizer,弦樂合成器,,,string-wave-instrument,drt-zmc-bmx,wikidata-synth
+toy piano,儿童钢琴,,,toy-key-string,bzs-drx-drt,wikidata-synth
+valve trombone,按鍵長號,,,valve-slide-horn_music,szs-drr-bct,wikidata-synth
+acoustic musical instrument,,акустический музыкальный инструмент,موسيقى ميكانيكية,sound-music-instrument,mhw-tzb-bmx,wikidata-synth
+double reed instrument,,двухъязычковый музыкальный инструмент,آلة مزدوجة القصبات,twin-reed-instrument,dcb-xxl-bmx,wikidata-synth
+electric bell,,электрический звонок,جرس كهربائي,electric-bell,lxl-bhw,wikidata-synth
+electric instrument,,электрический музыкальный инструмент,آلات كهربائية,electric-instrument,lxl-bmx,wikidata-synth
+handle lute,,черенковые лютни,عود مقبضي,handle-round-string,dlz-ndf-drt,wikidata-synth
+hunting horn,,охотничий рог,بوق صيد,hunt-horn_music,zhx-bct,wikidata-synth
+pedal harp,,педальная арфа,قيثار الدواسة,pedal-harp,lct-bcn,wikidata-synth
+reed instrument,,язычковые музыкальные инструменты,آلة لسانية,reed-instrument,xxl-bmx,wikidata-synth
+struck string instrument,,ударный струнный инструмент,آلة وترية نقرية,strike-string-instrument,kzr-drt-bmx,wikidata-synth
+triple harp,,тройная арфа,هارب ثلاثي,three-harp,mdb-bcn,wikidata-synth
+acoustic instrument,,акустический инструмент,,sound-instrument,mhw-bmx,wikidata-synth
+bamboo flute,,бамбуковая флейта,,bamboo-flute,xfm-tdm,wikidata-synth
+bamboo musical instrument,,музыкальный инструмент из бамбука,,bamboo-music-instrument,xfm-tzb-bmx,wikidata-synth
+bass harmonica,,басовая гармоника,,bass-mouth-reed,nrs-sbm-xxl,wikidata-synth
+bowed instrument,,смычковый музыкальный инструмент,,bow-instrument,bnv-bmx,wikidata-synth
+box zither,,коробочная цитра,,box-flat-string,dwt-nbd-drt,wikidata-synth
+character bass,,характерный бас,,character-bass-violin,fxk-nrs-btc,wikidata-synth
+church organ,,церковный орган,,temple-organ_music,bhf-bbh,wikidata-synth
+continuous-pitch instrument,,музыкальный инструмент с непрерывным спектром,,continue-pitch-instrument,wlc-vrh-bmx,wikidata-synth
+contrabass oboe,,гобой-контрабас,,deep-twin-pipe,ndh-dcb-drh,wikidata-synth
+double flute,,двойная флейта,,twin-flute,dcb-tdm,wikidata-synth
+electric harp,,электрическая арфа,,electric-harp,lxl-bcn,wikidata-synth
+electric viola,,электрическая скрипка,,electric-medium-violin,lxl-nft-btc,wikidata-synth
+factory whistle,,Заводской гудок,,factory-whistle,bdk-zhd,wikidata-synth
+five-string violin,,Пятиструнная скрипка,,five-string-violin,mdk-drt-btc,wikidata-synth
+friction idiophone,,фрикционный идиофон,,friction-strike-instrument,vsr-kzr-bmx,wikidata-synth
+friction instrument,,фрикционный музыкальный инструмент,,friction-instrument,vsr-bmx,wikidata-synth
+high bass,,высокий бас,,high-bass-violin,nnx-nrs-btc,wikidata-synth
+individual bell,,отдельные колокольчики,,individual-bell,nnw-bhw,wikidata-synth
+mechanical musical instrument,,механический музыкальный инструмент,,gear-music-instrument,bdf-tzb-bmx,wikidata-synth
+noise instrument,,шумовой инструмент,,noise-instrument,zmt-bmx,wikidata-synth
+pea whistle,,свисток,,pea-whistle,ccb-zhd,wikidata-synth
+peace bell,,Колокол мира,,peace-bell,vbm-bhw,wikidata-synth
+pedal piano,,педальное фортепиано,,pedal-key-string,lct-drx-drt,wikidata-synth
+plucked idiophone,,щипковый идиофон,,pluck-strike-instrument,kwl-kzr-bmx,wikidata-synth
+police whistle,,полицейский свисток,,police-whistle,zxz-zhd,wikidata-synth
+positive organ,,Позитив (музыкальный инструмент),,positive-organ_music,dft-bbh,wikidata-synth
+steel tongue drum,,Глюкофон,,iron-tongue-drum,slh-skz-bxv,wikidata-synth
+stick rattle,,трещотки с рукоятью,,stick-rattle,dws-ztr,wikidata-synth
+tangent piano,,Тангентенфлюгель,,tangent-key-string,wfk-drx-drt,wikidata-synth
+toy instrument,,игрушечный музыкальный инструмент,,toy-instrument,bzs-bmx,wikidata-synth
+toy rattle,,Погремушка,,toy-rattle,bzs-ztr,wikidata-synth
+train horn,,тифон,,train-horn_music,bhz-bct,wikidata-synth
+water organ,,гидравлос,,water-organ_music,szc-bbh,wikidata-synth
+wind instrument with keyboard,,клавишные духовые музыкальные инструменты,,wind-key-instrument,wdr-drx-bmx,wikidata-synth
+blown idiophone,,,إيديوفون منفوخ,blow-strike-instrument,krs-kzr-bmx,wikidata-synth
+bow harp,,,أدونغو,bow-harp,bnv-bcn,wikidata-synth
+box lyre,,,كنارة صندوقية,box-hand-harp,dwt-sdw-bcn,wikidata-synth
+free aerophone,,,آلة هوائية حرة,free-air-instrument,mzk-szw-bmx,wikidata-synth
+signal instrument,,,آلة إشارة,signal-instrument,twn-bmx,wikidata-synth
+valve trumpet,,,نفير ذو أصمة,valve-trumpet,szs-thh,wikidata-synth
+altar bell,,,,altar-bell,brh-bhw,wikidata-synth
+bar zither,,,,bar-flat-string,bmk-nbd-drt,wikidata-synth
+barrel drum,,,,barrel-drum,bnh-bxv,wikidata-synth
+barrel-shaped drum,,,,barrel-shaped-drum,bnh-mvs-bxv,wikidata-synth
+barrel-shaped rattle drum,,,,barrel-shaped-rattle-drum,bnh-mvs-ztr-bxv,wikidata-synth
+bass banjo,,,,bass-drum-string,nrs-bxv-drt,wikidata-synth
+bass recorder,,,,bass-wood-flute,nrs-sxx-tdm,wikidata-synth
+bass ukulele,,,,bass-tiny-string,nrs-nwv-drt,wikidata-synth
+bell harp,,,,bell-harp,bhw-bcn,wikidata-synth
+bell-lyre,,,,bell-hand-harp,bhw-sdw-bcn,wikidata-synth
+big drum,,,,big-drum,nds-bxv,wikidata-synth
+bladder fiddle,,,,bladder-violin,sfb-btc,wikidata-synth
+bladder pipe,,,,bladder-pipe,sfb-drh,wikidata-synth
+board zither,,,,board_plank-flat-string,bzz-nbd-drt,wikidata-synth
+bowed lute,,,,bow-round-string,bnv-ndf-drt,wikidata-synth
+bowed lyre,,,,bow-hand-harp,bnv-sdw-bcn,wikidata-synth
+bronze bell,,,,bronze-bell,sct-bhw,wikidata-synth
+cabinet piano,,,,cabinet-key-string,bnx-drx-drt,wikidata-synth
+call bell,,,,call-bell,tsc-bhw,wikidata-synth
+cast-iron bell,,,,cast-iron-bell,zhr-slh-bhw,wikidata-synth
+cavalry trombone,,,,horse-slide-horn_music,fkz-drr-bct,wikidata-synth
+ceramic bell,,,,ceramic-bell,lxc-bhw,wikidata-synth
+chest organ,,,,chest_box-organ_music,bdn-bbh,wikidata-synth
+clay drum,,,,clay-drum,srd-bxv,wikidata-synth
+clock bell,,,,clock-bell,bkv-bhw,wikidata-synth
+conical drum,,,,cone-drum,tmr-bxv,wikidata-synth
+console steel guitar,,,,console-iron-pluck-string,tvz-slh-kwl-drt,wikidata-synth
+contrabass bugle,,,,deep-war-horn_music,ndh-krn-bct,wikidata-synth
+contrabass recorder,,,,deep-wood-flute,ndh-sxx-tdm,wikidata-synth
+contrabass saxophone,,,,deep-metal-horn_music,ndh-sxm-bct,wikidata-synth
+contrabass trumpet,,,,deep-trumpet,ndh-thh,wikidata-synth
+cup chime,,,,cup-chime,bkz-tmf,wikidata-synth
+cylinder-back mandolin,,,,cylinder-back-small-string,wsh-zct-nnz-drt,wikidata-synth
+cylindrical drum,,,,cylinder-drum,wsh-bxv,wikidata-synth
+cylindrical rattle drum,,,,cylinder-rattle-drum,wsh-ztr-bxv,wikidata-synth
+dance organ,,,,dance-organ_music,tcs-bbh,wikidata-synth
+dead bell,,,,death-bell,zmx-bhw,wikidata-synth
+desk bell,,,,desk-bell,tnk-bhw,wikidata-synth
+digital accordion,,,,code-fold-reed,tsz-wkr-xxl,wikidata-synth
+double contrabass flute,,,,twin-deep-flute,dcb-ndh-tdm,wikidata-synth
+double violin,,,,twin-violin,dcb-btc,wikidata-synth
+double-conical drum,,,,twin-cone-drum,dcb-tmr-bxv,wikidata-synth
+double-manual keyboard,,,,twin-hand-key-instrument,dcb-sdw-drx-bmx,wikidata-synth
+double-neck guitar,,,,twin-neck-pluck-string,dcb-svs-kwl-drt,wikidata-synth
+double-skin barrel drum,,,,twin-skin-barrel-drum,dcb-mhr-bnh-bxv,wikidata-synth
+double-skin conical drum,,,,twin-skin-cone-drum,dcb-mhr-tmr-bxv,wikidata-synth
+double-skin cylindrical drum,,,,twin-skin-cylinder-drum,dcb-mhr-wsh-bxv,wikidata-synth
+double-skin frame rattle drum,,,,twin-skin-frame-drum,dcb-mhr-drb-bxv,wikidata-synth
+duct flute,,,,duct-flute,sfx-tdm,wikidata-synth
+eagle bone whistle,,,,eagle-bone-whistle,ffz-sdv-zhd,wikidata-synth
+edge instrument,,,,edge-instrument,mkd-bmx,wikidata-synth
+electric accordion,,,,electric-fold-reed,lxl-wkr-xxl,wikidata-synth
+electric mandolin,,,,electric-small-string,lxl-nnz-drt,wikidata-synth
+end-blown horn,,,,end-blow-horn_music,zcv-krs-bct,wikidata-synth
+end-blown straight trumpet,,,,end-blow-straight-trumpet,zcv-krs-nbw-thh,wikidata-synth
+end-blown trumpet,,,,end-blow-trumpet,zcv-krs-thh,wikidata-synth
+explosive aerophone,,,,explode-air-instrument,wcr-szw-bmx,wikidata-synth
+five-row button accordion,,,,five-row-fold-reed,mdk-zft-wkr-xxl,wikidata-synth
+flat mandolin,,,,flat-small-string,nbd-nnz-drt,wikidata-synth
+flat ride cymbal,,,,flat-ride-metal-disk,nbd-kxk-sxm-whs,wikidata-synth
+flower drum,,,,flower-drum,xss-bxv,wikidata-synth
+fog bell,,,,fog-bell,wbc-bhw,wikidata-synth
+folding harpsichord,,,,fold-pluck-key,wkr-kwl-drx,wikidata-synth
+foot bass,,,,foot-bass-violin,sdc-nrs-btc,wikidata-synth
+foot drum,,,,foot-drum,sdc-bxv,wikidata-synth
+four-row button accordion,,,,four-row-fold-reed,mdt-zft-wkr-xxl,wikidata-synth
+frame drum,,,,frame-drum,drb-bxv,wikidata-synth
+frame harp,,,,frame-harp,drb-bcn,wikidata-synth
+frame rattle,,,,frame-rattle,drb-ztr,wikidata-synth
+frame rattle drum,,,,frame-rattle-drum,drb-ztr-bxv,wikidata-synth
+frame zither,,,,frame-flat-string,drb-nbd-drt,wikidata-synth
+free bass accordion,,,,free-bass-fold-reed,mzk-nrs-wkr-xxl,wikidata-synth
+free membrane reed,,,,free-membrane-reed-instrument,mzk-tbx-xxl-bmx,wikidata-synth
+glass bell,,,,glass-bell,sxv-bhw,wikidata-synth
+glass flute,,,,glass-flute,sxv-tdm,wikidata-synth
+glass marimba,,,,glass-deep-chime,sxv-ndh-tmf,wikidata-synth
+gong bass drum,,,,gong-bass-drum,tds-nrs-bxv,wikidata-synth
+gong chime,,,,gong-chime,tds-tmf,wikidata-synth
+grass whistle,,,,grass-whistle,xfs-zhd,wikidata-synth
+great bass recorder,,,,great-bass-wood-flute,nnc-nrs-sxx-tdm,wikidata-synth
+great organ,,,,great-organ_music,nnc-bbh,wikidata-synth
+ground zither,,,,ground-flat-string,xcs-nbd-drt,wikidata-synth
+guided blown vessel flute,,,,guide-blow-vessel-flute,fzl-krs-sbf-tdm,wikidata-synth
+guitar zither,,,,guitar-flat-string,bdv-nbd-drt,wikidata-synth
+half-spike bowl lute,,,,half-spike-round-string,lbs-zks-ndf-drt,wikidata-synth
+half-tube zither,,,,half-tube-flat-string,lbs-dls-nbd-drt,wikidata-synth
+hand cymbal,,,,hand-metal-disk,sdw-sxm-whs,wikidata-synth
+hand friction drum,,,,hand-friction-drum,sdw-vsr-bxv,wikidata-synth
+harp zither,,,,harp-flat-string,bcn-nbd-drt,wikidata-synth
+hawk bell,,,,hawk-bell,fbr-bhw,wikidata-synth
+individual barrel-shaped rattle drum,,,,individual-barrel-shaped-drum,nnw-bnh-mvs-bxv,wikidata-synth
+individual closed single-skin cylindrical drum,,,,individual-shut-single-drum,nnw-klh-dzf-bxv,wikidata-synth
+individual cylindrical rattle drum,,,,individual-cylinder-rattle-drum,nnw-wsh-ztr-bxv,wikidata-synth
+individual double-conical rattle drum,,,,individual-twin-cone-drum,nnw-dcb-tmr-bxv,wikidata-synth
+individual double-skin barrel drum,,,,individual-twin-skin-drum,nnw-dcb-mhr-bxv,wikidata-synth
+individual free reed,,,,individual-free-reed-instrument,nnw-mzk-xxl-bmx,wikidata-synth
+individual gong,,,,individual-gong,nnw-tds,wikidata-synth
+individual open single-skin cylindrical drum,,,,individual-open-single-drum,nnw-nms-dzf-bxv,wikidata-synth
+individual single-skin barrel drum,,,,individual-single-skin-drum,nnw-dzf-mhr-bxv,wikidata-synth
+key bugle,,,,key-war-horn_music,drx-krn-bct,wikidata-synth
+keyed guitar,,,,key-pluck-string,drx-kwl-drt,wikidata-synth
+keyed trumpet,,,,key-trumpet,drx-thh,wikidata-synth
+lap harp,,,,lap-harp,svt-bcn,wikidata-synth
+lap steel guitar,,,,lap-iron-pluck-string,svt-slh-kwl-drt,wikidata-synth
+lap steel ukulele,,,,lap-iron-tiny-string,svt-slh-nwv-drt,wikidata-synth
+low whistle,,,,low-whistle,nhc-zhd,wikidata-synth
+marching brass instrument,,,,step-copper-instrument,kvf-fmv-bmx,wikidata-synth
+marching instrument,,,,step-instrument,kvf-bmx,wikidata-synth
+mechanical organ,,,,gear-organ_music,bdf-bbh,wikidata-synth
+meta-instrument,,,,meta-instrument,smv-bmx,wikidata-synth
+metal clarinet,,,,metal-reed-pipe,sxm-xxl-drh,wikidata-synth
+musical pipe,,,,music-pipe,tzb-drh,wikidata-synth
+mute violin,,,,mute-violin,nkx-btc,wikidata-synth
+notch flute,,,,notch-flute,wsw-tdm,wikidata-synth
+one-row button accordion,,,,one-row-fold-reed,mdn-zft-wkr-xxl,wikidata-synth
+open harp,,,,open-harp,nms-bcn,wikidata-synth
+open single end-blown flute,,,,open-single-end-flute,nms-dzf-zcv-tdm,wikidata-synth
+open single notch flute,,,,open-single-notch-flute,nms-dzf-wsw-tdm,wikidata-synth
+partly-stopped single end-blown flute,,,,partly-stop-single-flute,mvh-zmv-dzf-tdm,wikidata-synth
+pedal clavichord,,,,pedal-soft-key,lct-ndw-drx,wikidata-synth
+pedal electronic organ,,,,pedal-electric-organ_music,lct-lxl-bbh,wikidata-synth
+pedal harpsichord,,,,pedal-pluck-key,lct-kwl-drx,wikidata-synth
+percussion reed,,,,strike-reed-instrument,kzr-xxl-bmx,wikidata-synth
+period instrument,,,,period-instrument,mss-bmx,wikidata-synth
+piano organ,,,,piano-organ_music,bbz-bbh,wikidata-synth
+piccolo banjo,,,,tiny-drum-string,nwv-bxv-drt,wikidata-synth
+piccolo oboe,,,,tiny-twin-pipe,nwv-dcb-drh,wikidata-synth
+piccolo trombone,,,,tiny-slide-horn_music,nwv-drr-bct,wikidata-synth
+plucked membranophone,,,,pluck-skin-drum,kwl-mhr-bxv,wikidata-synth
+pocket trumpet,,,,pocket-trumpet,bwf-thh,wikidata-synth
+practice instrument,,,,practice-instrument,msm-bmx,wikidata-synth
+practice of drum,,,,practice-drum,msm-bxv,wikidata-synth
+raft zither,,,,raft-flat-string,ttc-nbd-drt,wikidata-synth
+raven rattle,,,,raven-rattle,ftw-ztr,wikidata-synth
+rotary-valve trumpet,,,,spin-valve-trumpet,zbh-szs-thh,wikidata-synth
+rotating aerophone,,,,spin-air-instrument,zbh-szw-bmx,wikidata-synth
+rotating friction drum,,,,spin-friction-drum,zbh-vsr-bxv,wikidata-synth
+serious bass,,,,serious-bass-violin,ncv-nrs-btc,wikidata-synth
+ship horn,,,,ship-horn_music,drs-bct,wikidata-synth
+side-blown flute,,,,side-blow-flute,zcf-krs-tdm,wikidata-synth
+side-blown horn,,,,side-blow-horn_music,zcf-krs-bct,wikidata-synth
+side-blown straight trumpet,,,,side-blow-straight-trumpet,zcf-krs-nbw-thh,wikidata-synth
+side-blown trumpet,,,,side-blow-trumpet,zcf-krs-thh,wikidata-synth
+signal bell,,,,signal-bell,twn-bhw,wikidata-synth
+silent piano,,,,silent-key-string,dzk-drx-drt,wikidata-synth
+single end-blown flute,,,,single-end-blow-flute,dzf-zcv-krs-tdm,wikidata-synth
+single notch flute,,,,single-notch-flute,dzf-wsw-tdm,wikidata-synth
+single open side-blown flute,,,,single-open-side-flute,dzf-nms-zcf-tdm,wikidata-synth
+single pedal harp,,,,single-pedal-harp,dzf-lct-bcn,wikidata-synth
+single side-blown flute,,,,single-side-blow-flute,dzf-zcf-krs-tdm,wikidata-synth
+single-skin barrel drum,,,,single-skin-barrel-drum,dzf-mhr-bnh-bxv,wikidata-synth
+single-skin conical drum,,,,single-skin-cone-drum,dzf-mhr-tmr-bxv,wikidata-synth
+single-skin cylindrical drum,,,,single-skin-cylinder-drum,dzf-mhr-wsh-bxv,wikidata-synth
+single-skin double-conical drum,,,,single-skin-twin-drum,dzf-mhr-dcb-bxv,wikidata-synth
+single-skin frame rattle drum,,,,single-skin-frame-drum,dzf-mhr-drb-bxv,wikidata-synth
+six-row button accordion,,,,six-row-fold-reed,mdh-zft-wkr-xxl,wikidata-synth
+slide saxophone,,,,slide-metal-horn_music,drr-sxm-bct,wikidata-synth
+slide trumpet,,,,slide-trumpet,drr-thh,wikidata-synth
+sliding rattle,,,,slide-rattle,drr-ztr,wikidata-synth
+solid body guitar,,,,solid-body-pluck-string,nbx-sdh-kwl-drt,wikidata-synth
+spike bowl lute,,,,spike-bowl-round-string,zks-bkk-ndf-drt,wikidata-synth
+spike fiddle,,,,spike-violin,zks-btc,wikidata-synth
+spike lute,,,,spike-round-string,zks-ndf-drt,wikidata-synth
+spike tube lute,,,,spike-tube-round-string,zks-dls-ndf-drt,wikidata-synth
+split idiophone,,,,split-strike-instrument,kxz-kzr-bmx,wikidata-synth
+square piano,,,,square-key-string,nwn-drx-drt,wikidata-synth
+steel bell,,,,iron-bell,slh-bhw,wikidata-synth
+stick zither,,,,stick-flat-string,dws-nbd-drt,wikidata-synth
+stone harp,,,,stone-harp,szl-bcn,wikidata-synth
+stone marimba,,,,stone-deep-chime,szl-ndh-tmf,wikidata-synth
+stopped single end-blown flute,,,,stop-single-end-flute,zmv-dzf-zcv-tdm,wikidata-synth
+stopped single notch flute,,,,stop-single-notch-flute,zmv-dzf-wsw-tdm,wikidata-synth
+stopped single side-blown flute,,,,stop-single-side-flute,zmv-dzf-zcf-tdm,wikidata-synth
+straw fiddle,,,,straw-violin,fmd-btc,wikidata-synth
+ten-string guitar,,,,ten-pluck-string,mdz-kwl-drt,wikidata-synth
+three-hole pipe,,,,three-hole-pipe,mdb-xch-drh,wikidata-synth
+three-row button accordion,,,,three-row-fold-reed,mdb-zft-wkr-xxl,wikidata-synth
+tide organ,,,,tide-organ_music,zkl-bbh,wikidata-synth
+tin drum,,,,tin-drum,fmb-bxv,wikidata-synth
+tone wheel instrument,,,,tone-wheel-instrument,mmd-bmm-bmx,wikidata-synth
+train whistle,,,,train-whistle,bhz-zhd,wikidata-synth
+travel guitar,,,,travel-pluck-string,kvx-kwl-drt,wikidata-synth
+treble flute,,,,high-flute,nnx-tdm,wikidata-synth
+triple-manual keyboard,,,,three-hand-key-instrument,mdb-sdw-drx-bmx,wikidata-synth
+trough zither,,,,trough-flat-string,brm-nbd-drt,wikidata-synth
+true board zither,,,,true-board_plank-flat-string,ndk-bzz-nbd-drt,wikidata-synth
+true stick zither,,,,true-stick-flat-string,ndk-dws-nbd-drt,wikidata-synth
+tube fiddle,,,,tube-violin,dls-btc,wikidata-synth
+tube trumpet,,,,tube-trumpet,dls-thh,wikidata-synth
+tube zither,,,,tube-flat-string,dls-nbd-drt,wikidata-synth
+two-row button accordion,,,,two-row-fold-reed,mdd-zft-wkr-xxl,wikidata-synth
+valve bugle,,,,valve-war-horn_music,szs-krn-bct,wikidata-synth
+valve horn,,,,valve-horn_music,szs-bct,wikidata-synth
+variable tension chordophone,,,,vary-tension-string-instrument,wlm-vtx-drt-bmx,wikidata-synth
+vertical viola,,,,vertical-medium-violin,dcx-nft-btc,wikidata-synth
+vessel drum,,,,vessel-drum,sbf-bxv,wikidata-synth
+vessel flute,,,,vessel-flute,sbf-tdm,wikidata-synth
+vessel rattle,,,,vessel-rattle,sbf-ztr,wikidata-synth
+vessel rattle drum,,,,vessel-rattle-drum,sbf-ztr-bxv,wikidata-synth
+vessel trumpet,,,,vessel-trumpet,sbf-thh,wikidata-synth
+video synthesizer,,,,video-wave-instrument,kfs-zmc-bmx,wikidata-synth
+voice flute,,,,voice-flute,vzn-tdm,wikidata-synth
+water drum,,,,water-drum,szc-bxv,wikidata-synth
+whole-tube zither,,,,whole-tube-flat-string,mkn-dls-nbd-drt,wikidata-synth
+willow whistle,,,,willow-whistle,xvt-zhd,wikidata-synth
+wind organ,,,,wind-organ_music,wdr-bbh,wikidata-synth
+wind-cap instrument,,,,wind-cap-instrument,wdr-bms-bmx,wikidata-synth
+wobble bass,,,,wobble-bass-violin,zhb-nrs-btc,wikidata-synth
+wooden bell,,,,wood-bell,sxx-bhw,wikidata-synth
+wooden horn,,,,wood-horn_music,sxx-bct,wikidata-synth
+wooden jaw harp,,,,wood-jaw-harp,sxx-shd-bcn,wikidata-synth

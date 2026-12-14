@@ -1,0 +1,604 @@
+name,chinese,russian,arabic,expression,code,source
+mountain,山,гора,جبل,mountain,xln,base-atom
+hill,丘陵,холм,تل,hill,xwz,base-atom
+valley,山谷,долина,وادٍ,valley,xlz,base-atom
+cliff,悬崖,утёс,جرف,cliff,xrl,base-atom
+cave,洞穴,пещера,كهف,cave,xlx,base-atom
+plain,平原,равнина,سهل,plain,dfn,base-atom
+desert,沙漠,пустыня,صحراء,desert,xml,base-atom
+forest,森林,лес,غابة,forest,zfc,base-atom
+jungle,丛林,джунгли,أدغال,jungle,xns,base-atom
+meadow,草甸,луг,مرج,meadow,xnv,base-atom
+marsh,沼泽,марш,سبخة,marsh,cmn,base-atom
+swamp,湿地沼泽,болото,مستنقع,swamp,cmz,base-atom
+bog,泥炭沼,торфяник,مستنقع خث,bog,xrf,base-atom
+island,岛屿,остров,جزيرة,island,xlm,base-atom
+reef,礁,риф,شعاب,reef,zlf,base-atom
+coast,海岸,побережье,ساحل,coast,xlc,base-atom
+shore,岸边,берег,شاطئ,shore,xrb,base-atom
+beach,海滩,пляж,شاطئ رملي,beach,xrs,base-atom
+bay,海湾,залив,خليج,bay,xmn,base-atom
+river,河流,река,نهر,river,xlb,base-atom
+stream,溪流,ручей,جدول,stream,xwm,base-atom
+lake,湖泊,озеро,بحيرة,lake,xlr,base-atom
+pond,池塘,пруд,بركة,pond,cmk,base-atom
+sea,海,море,بحر,sea,xcl,base-atom
+ocean,大洋,океан,محيط,ocean,xlh,base-atom
+spring,泉,родник,ينبوع,spring_water,zlc,base-atom
+glacier,冰川,ледник,نهر جليدي,glacier,zwr,base-atom
+volcano,火山,вулкан,بركان,volcano,xwc,base-atom
+crater,火山口,кратер,فوهة,crater,xrr,base-atom
+dune,沙丘,дюна,كثيب,dune,zwx,base-atom
+ridge,山脊,хребет,سلسلة جبلية,ridge,cms,base-atom
+peak,山峰,пик,قمة,peak,lbt,base-atom
+slope,斜坡,склон,منحدر,slope,xlf,base-atom
+basin,盆地,бассейн,حوض,basin,brc,base-atom
+canyon,峡谷,каньон,وادي عميق,canyon,xrx,base-atom
+delta,三角洲,дельта,دلتا,delta,zwz,base-atom
+creek,小溪,речка,جدول صغير,creek,cmm,base-atom
+pool,水潭,омут,بركة ماء,pool,bwv,base-atom
+well,水井,колодец,بئر,well,nnr,base-atom
+channel,水道,проток,قناة مائية,channel,tch,base-atom
+strait,海峡,пролив,مضيق,strait,zll,base-atom
+tundra,苔原,тундра,تندرا,tundra,zrm,base-atom
+savanna,热带草原,саванна,سافانا,savanna,zlz,base-atom
+wetland,湿地,водно-болотное угодье,أرض رطبة,wetland,zrd,base-atom
+lagoon,潟湖,лагуна,بحيرة شاطئية,lagoon,zln,base-atom
+estuary,河口湾,эстуарий,مصب نهر,estuary,zwc,base-atom
+geyser,间歇泉,гейзер,نبع حار فوار,geyser,zwl,base-atom
+cascade,叠瀑,каскад,شلال متدرج,cascade,xrc,base-atom
+oasis,绿洲,оазис,واحة,oasis,zlt,base-atom
+abyss,深渊,бездна,هاوية,abyss,xrh,base-atom
+trench,海沟,жёлоб,خندق بحري,trench,thk,base-atom
+riverbank,河岸,берег реки,ضفة نهر,bank_river,zwv,base-atom
+bluff,陡岸,обрыв,جرف عالٍ,bluff,nrz,base-atom
+mound,土丘,курган,رابية,mound,bbd,base-atom
+saddle,鞍部,седловина,سرج جبلي,saddle,bvr,base-atom
+summit,顶峰,вершина,ذروة,summit,vfl,base-atom
+crest,脊顶,гребень,عرف,crest,xmw,base-atom
+rift,裂谷,рифт,صدع,rift,cmf,base-atom
+fault,断层,разлом,فالق,fault,krv,base-atom
+ledge,岩架,уступ,حافة صخرية,ledge,xlk,base-atom
+shelf,陆架,шельф,رف قاري,shelf,bln,base-atom
+hollow,洼地,ложбина,منخفض,hollow,nfn,base-atom
+trough,海槽,котловина,منخفض طولي,trough,brm,base-atom
+mountain pass,山口,перевал,ممر جبلي,pass,ckm,base-atom
+gap,豁口,проход,ثغرة,gap,vzc,base-atom
+spit,沙嘴,коса,لسان رملي,spit,cmv,base-atom
+gulf,海湾,залив,خليج كبير,wide-sea-bay,nbh-xcl-xmn,curated
+cape,海角,мыс,رأس بحري,point-coast-land,hfd-xlc-cmw,curated
+waterfall,瀑布,водопад,شلال,cliff-fall-water,xrl-ckd-szc,curated
+gorge,深峡,ущелье,مضيق جبلي,deep-narrow-canyon,ndh-nxx-xrx,curated
+fjord,峡湾,фьорд,فيورد,steep-glacier-bay,dxb-zwr-xmn,curated
+atoll,环礁,атолл,جزيرة مرجانية حلقية,ring-coral-island,vzf-fmz-xlm,curated
+mesa,方山,столовая гора,هضبة مائدة,flat-top-mountain,nbd-zcz-xln,curated
+butte,孤丘,останец,تل مسطح القمة,steep-flat-hill,dxb-nbd-xwz,curated
+plateau,高原,плато,هضبة,high-flat-plain,nnx-nbd-dfn,curated
+steppe,草原,степь,سهوب,dry-flat-grass-plain,nzt-nbd-xfs-dfn,curated
+taiga,泰加林,тайга,تايغا,cold-pine-forest,nkt-xxc-zfc,curated
+prairie,大草原,прерия,براري,wide-grass-plain,nbh-xfs-dfn,curated
+pampa,潘帕斯草原,пампа,بامبا,south-grass-plain,xmt-xfs-dfn,curated
+archipelago,群岛,архипелаг,أرخبيل,sea-island-chain,xcl-xlm-zhz,curated
+peninsula,半岛,полуостров,شبه جزيرة,long-sea-land,nnv-xcl-cmw,curated
+isthmus,地峡,перешеек,برزخ,narrow-land-neck,nxx-cmw-svs,curated
+sound,海峡湾,пролив-залив,بوغاز,wide-sea-channel,nbh-xcl-tch,curated
+inlet,小海湾,бухта,خور,narrow-sea-bay,nxx-xcl-xmn,curated
+cove,小湾,маленькая бухта,جون,small-shelter-bay,nnz-bml-xmn,curated
+shoal,浅滩,отмель,مخاضة,shallow-sand-shelf,dzb-fdm-bln,curated
+sandbar,沙洲,песчаная отмель,حاجز رملي,water-sand-ridge,szc-fdm-cms,curated
+headland,岬角,высокий мыс,رأس ساحلي,high-coast-point,nnx-xlc-hfd,curated
+promontory,海岬,выступ,نتوء ساحلي,steep-sea-ridge,dxb-xcl-cms,curated
+escarpment,陡崖,эскарп,جرف صخري طويل,long-steep-cliff,nnv-dxb-xrl,curated
+scarp,断崖,уступ разлома,منحدر فالق,sharp-fault-cliff,nfc-krv-xrl,curated
+terrace,阶地,терраса,مدرج طبيعي,flat-step-slope,nbd-kvf-xlf,curated
+alluvial fan,冲积扇,конус выноса,مروحة طميية,river-sand-fan,xlb-fdm-bsb,curated
+floodplain,冲积平原,пойма,سهل فيضي,flat-flood-valley,nbd-wtb-xlz,curated
+meander,河曲,меандр,تعرج نهري,wide-river-bend,nbh-xlb-whm,curated
+oxbow lake,牛轭湖,старица,بحيرة هلالية,bend-cut-lake,whm-kvd-xlr,curated
+rapids,急流,пороги,منحدرات نهرية,fast-rock-stream,nnm-xcz-xwm,curated
+cataract,大瀑布,катаракта,شلال عظيم,big-cliff-cascade,nds-xrl-xrc,curated
+hot spring,温泉,горячий источник,نبع حار,warm-earth-spring_water,ntw-xcc-zlc,curated
+fumarole,喷气孔,фумарола,فوهة بخارية,volcano-steam-vent,xwc-fds-thv,curated
+caldera,破火山口,кальдера,كالديرا,wide-volcano-crater,nbh-xwc-xrr,curated
+lava tube,熔岩管,лавовая трубка,أنبوب حمم,hollow-lava-tunnel,nfn-fns-ths,curated
+moraine,冰碛,морена,ركام جليدي,glacier-rock-ridge,zwr-xcz-cms,curated
+cirque,冰斗,кар,حلبة جليدية,bowl-glacier-valley,bkk-zwr-xlz,curated
+arete,刃脊,арет,حافة جليدية حادة,sharp-glacier-ridge,nfc-zwr-cms,curated
+crevasse,冰裂缝,ледниковая трещина,شق جليدي,deep-glacier-crack,ndh-zwr-zdn,curated
+iceberg,冰山,айсберг,جبل جليدي,float-sea-ice,cfb-xcl-slk,curated
+ice shelf,冰架,шельфовый ледник,رف جليدي,coast-ice-sheet,xlc-slk-xcv,curated
+wadi,干谷,вади,وادي جاف,dry-desert-valley,nzt-xml-xlz,curated
+arroyo,干溪沟,сухое русло,مجرى جاف,dry-flash-creek,nzt-wbr-cmm,curated
+playa,干盐湖,плайя,قاع بحيرة جافة,flat-dry-lake,nbd-nzt-xlr,curated
+salt flat,盐沼平地,солончак,سبخة ملحية,flat-salt-plain,nbd-sxf-dfn,curated
+badlands,恶地,бедленд,أراضٍ وعرة,dry-carve-hill,nzt-lkz-xwz,curated
+karst,喀斯特地貌,карст,كارست,lime-cave-land,fnf-xlx-cmw,curated
+sinkhole,天坑,карстовая воронка,بالوعة أرضية,deep-round-pit,ndh-ndf-xld,curated
+cenote,溶洞水坑,сенот,سينوتي,water-cave-pit,szc-xlx-xld,curated
+cavern,大洞穴,большая пещера,مغارة كبرى,big-deep-cave,nds-ndh-xlx,curated
+grotto,石窟,грот,مغارة صغيرة,small-coast-cave,nnz-xlc-xlx,curated
+stalactite,钟乳石,сталактит,هابطة كهفية,hang-cave-stone,hrw-xlx-szl,curated
+stalagmite,石笋,сталагмит,صاعدة كهفية,rise-cave-stone,zmr-xlx-szl,curated
+abyssal plain,深海平原,абиссальная равнина,سهل سحيق,deep-ocean-plain,ndh-xlh-dfn,curated
+seamount,海山,подводная гора,جبل بحري,deep-sea-mountain,ndh-xcl-xln,curated
+guyot,平顶海山,гайот,جبل بحري مسطح,flat-sea-mountain,nbd-xcl-xln,curated
+hydrothermal vent,海底热液口,гидротермальный источник,فوهة حرارية بحرية,heat-sea-vent,wdl-xcl-thv,curated
+mangrove,红树林,мангры,أيكة ساحلية,salt-coast-forest,sxf-xlc-zfc,curated
+rainforest,雨林,тропический лес,غابة مطيرة,wet-dense-forest,nhh-dnl-zfc,curated
+cloud forest,云雾林,облачный лес,غابة سحابية,mist-mountain-forest,wbh-xln-zfc,curated
+chaparral,常绿灌木林,чапараль,أدغال ساحلية,dry-coast-bush-land,nzt-xlc-xvv-cmw,curated
+heath,荒原灌木地,верещатник,أرض خلنجية,wild-low-bush-plain,nhr-nhc-xvv-dfn,curated
+moor,沼泽荒原,болотистая пустошь,مرج رطب,wet-high-moss-plain,nhh-nnx-xxs-dfn,curated
+fen,碱沼,низинное болото,سبخة عشبية,lime-grass-marsh,fnf-xfs-cmn,curated
+watershed,流域,водосборный бассейн,مستجمع مائي,river-drain-basin,xlb-hnt-brc,curated
+continental shelf,大陆架,континентальный шельф,رف قاري ساحلي,shallow-coast-shelf,dzb-xlc-bln,curated
+rift valley,大裂谷,рифтовая долина,وادي متصدع,deep-fault-valley,ndh-krv-xlz,curated
+fault scarp,断层崖,сбросовый уступ,جرف صدعي,steep-crack-slope,dxb-zdn-xlf,curated
+brook,小溪流,ручеёк,ساقية,small-clear-stream,nnz-nmh-xwm,curated
+ravine,沟壑,овраг,أخدود,steep-cut-valley,dxb-kvd-xlz,curated
+gulch,冲沟,расщелина,شعب ضيق,narrow-wash-valley,nxx-hmm-xlz,curated
+chasm,深壑,пропасть,هوة صخرية,deep-rock-gap,ndh-xcz-vzc,curated
+knoll,圆丘,пригорок,أكمة,small-round-hill,nnz-ndf-xwz,curated
+crag,峭壁,скала,صخرة شاهقة,rough-steep-cliff,nct-dxb-xrl,curated
+talus,岩堆,осыпь,حطام منحدر,loose-slope-rock,nxh-xlf-xcz,curated
+scree,碎石坡,каменная осыпь,حصى منحدر,fine-slope-stone,nks-xlf-szl,curated
+drumlin,鼓丘,друмлин,تل جليدي بيضاوي,oval-glacier-hill,dsv-zwr-xwz,curated
+esker,蛇形丘,оз,حيد جليدي,long-glacier-ridge,nnv-zwr-cms,curated
+kettle lake,冰砾湖,ледниковое озеро,بحيرة جليدية,ice-melt-pond,slk-lxn-cmk,curated
+tarn,冰斗湖,горное озеро,بحيرة جبلية صغيرة,high-bowl-lake,nnx-bkk-xlr,curated
+bayou,缓流河口,байу,مجرى مستنقعي,slow-marsh-stream,nhd-cmn-xwm,curated
+slough,泥沼,топь,وحل مستنقعي,mud-wet-hollow,srw-nhh-nfn,curated
+salt marsh,盐沼,солёный марш,مستنقع ملحي,tide-salt-marsh,zkl-sxf-cmn,curated
+mudflat,泥滩,илистая отмель,مسطح طيني,flat-tide-mud,nbd-zkl-srw,curated
+tidal flat,潮滩,приливная отмель,سهل مدي,coast-tide-plain,xlc-zkl-dfn,curated
+barrier island,障壁岛,барьерный остров,جزيرة حاجزة,long-coast-sand-island,nnv-xlc-fdm-xlm,curated
+barrier reef,堡礁,барьерный риф,حاجز مرجاني,long-coast-coral-reef,nnv-xlc-fmz-zlf,curated
+coral reef,珊瑚礁,коралловый риф,شعاب مرجانية,warm-sea-coral-reef,ntw-xcl-fmz-zlf,curated
+sea stack,海蚀柱,кекур,مسلة بحرية,tall-coast-rock-pillar,nwh-xlc-xcz-sml,curated
+sea arch,海蚀拱门,морская арка,قوس بحري,coast-wave-rock-arch,xlc-zmc-xcz-nvk,curated
+sea cave,海蚀洞,морская пещера,كهف بحري,coast-wave-cave,xlc-zmc-xlx,curated
+tombolo,连岛沙洲,томболо,لسان رابط,sand-island-bridge,fdm-xlm-brr,curated
+erg,沙海,эрг,عرق رملي,great-sand-dune-desert,nnc-fdm-zwx-xml,curated
+hamada,岩漠,хамада,حمادة صخرية,bare-rock-desert,nsm-xcz-xml,curated
+yardang,雅丹地貌,ярданг,ياردانغ,wind-carve-rock-ridge,wdr-lkz-xcz-cms,curated
+shield volcano,盾状火山,щитовой вулкан,بركان درعي,wide-low-volcano,nbh-nhc-xwc,curated
+stratovolcano,层状火山,стратовулкан,بركان طبقي,tall-layer-volcano,nwh-tbk-xwc,curated
+cinder cone,火山渣锥,шлаковый конус,مخروط رماد,steep-ash-volcano,dxb-slz-xwc,curated
+lava dome,熔岩穹丘,лавовый купол,قبة حمم,thick-lava-mound,nwf-fns-bbd,curated
+mud volcano,泥火山,грязевой вулкан,بركان طيني,warm-mud-vent,ntw-srw-thv,curated
+oceanic trench,大洋海沟,океанический жёлоб,خندق محيطي,deep-ocean-trench,ndh-xlh-thk,curated
+continental slope,大陆坡,континентальный склон,منحدر قاري,steep-ocean-slope,dxb-xlh-xlf,curated
+kelp forest,海藻林,лес ламинарии,غابة عشب بحري,cold-sea-kelp-forest,nkt-xcl-xfv-zfc,curated
+grassland,草地,лугопастбище,أرض عشبية,open-grass-plain,nms-xfs-dfn,curated
+shrubland,灌丛,кустарниковая степь,أرض شجيرية,dry-bush-land,nzt-xvv-cmw,curated
+woodland,林地,редколесье,أرض مشجرة,open-tree-forest,nms-xsz-zfc,curated
+boreal forest,北方针叶林,бореальный лес,غابة شمالية,north-cold-forest,xnz-nkt-zfc,curated
+temperate forest,温带森林,умеренный лес,غابة معتدلة,mild-season-forest,dhb-wmk-zfc,curated
+alpine meadow,高山草甸,альпийский луг,مرج ألبي,high-mountain-meadow,nnx-xln-xnv,curated
+alpine tundra,高山苔原,горная тундра,تندرا ألبية,high-mountain-tundra,nnx-xln-zrm,curated
+arctic tundra,北极苔原,арктическая тундра,تندرا قطبية,north-freeze-tundra,xnz-lzw-zrm,curated
+bamboo forest,竹林,бамбуковый лес,غابة خيزران,dense-bamboo-forest,dnl-xfm-zfc,curated
+aquifer,含水层,водоносный горизонт,خزان جوفي,deep-rock-water-layer,ndh-xcz-szc-tbk,curated
+ice cap,冰帽,ледяная шапка,قلنسوة جليدية,dome-mountain-ice,whc-xln-slk,curated
+ice sheet,冰盖,ледниковый щит,غطاء جليدي,great-land-ice,nnc-cmw-slk,curated
+snowfield,雪原,снежник,حقل ثلجي,wide-high-snow-plain,nbh-nnx-wbw-dfn,curated
+nunatak,冰原岛峰,нунатак,نوناتاك,ice-peak-rock,slk-lbt-xcz,curated
+intertidal zone,潮间带,литораль,منطقة المد والجزر,coast-tide-shore,xlc-zkl-xrb,curated
+pelagic zone,远洋带,пелагиаль,منطقة البحر المفتوح,open-deep-ocean,nms-ndh-xlh,curated
+benthic zone,底栖带,бенталь,منطقة القاع,deep-ocean-floor,ndh-xlh-bmz,curated
+active volcano,活火山,активный вулкан,بركان نشط,active-volcano,vbv-xwc,wikidata-landform
+aeolian landform,風成地貌,эоловые формы рельефа,تضاريس بالهواء,wind-land-form,wdr-cmw-thw,wikidata-landform
+alluvial plain,冲积平原,Аллювиальная равнина,سهل رسوبي,river-plain,xlb-dfn,wikidata-landform
+blue hole,蓝洞,голубая дыра,ثقب أزرق,blue-hole,nvz-xch,wikidata-landform
+continental margin,大陸邊緣,Подводная окраина материка,هامش قاري,land-edge,cmw-mkd,wikidata-landform
+coral island,珊瑚岛,коралловый остров,جزيرة مرجانية,coral-island,fmz-xlm,wikidata-landform
+dormant volcano,休眠火山,Дремлющие вулканы,بركان هادئ,sleep-volcano,vbn-xwc,wikidata-landform
+drainage basin,流域,водосборный бассейн,مستجمع مائي,drain-basin,hnt-brc,wikidata-landform
+dry lake,干湖,бессточная западина,بحيرة جافة,dry-lake,nzt-xlr,wikidata-landform
+extinct volcano,死火山,потухший вулкан,بركان خامد,quiet-volcano,nbb-xwc,wikidata-landform
+fast ice,岸冰,Припай,الجليد السريع,fast-ice,nnm-slk,wikidata-landform
+fissure vent,裂縫噴發口,Трещинный вулкан,بركان تصدعي,crack-vent,zdn-thv,wikidata-landform
+fluvial terrace,河阶,речная терраса,أنهار سطحية,river-step-slope,xlb-kvf-xlf,wikidata-landform
+glacial cirque,冰斗冰川,ледниковый цирк,حلبة جليدية,glacier-valley,zwr-xlz,wikidata-landform
+glacial lake,冰川湖,ледниковое озеро,بحيرة جليدية,glacier-lake,zwr-xlr,wikidata-landform
+glacial landform,冰河地形,ледниковая форма рельефа,تضاريس جليدية,glacier-land-form,zwr-cmw-thw,wikidata-landform
+glacier cave,冰河洞穴,Ледниковая пещера,كهف جليدي,glacier-cave,zwr-xlx,wikidata-landform
+hypersaline lake,高鹽湖泊,сверхсолёное озеро,بحيرة مفرطة الملوحة,salt-lake,sxf-xlr,wikidata-landform
+impact crater,撞擊坑,ударный кратер,فوهة صدمية,impact-crater,zds-xrr,wikidata-landform
+intermittent lake,时令湖,сезонное озеро,بحيرة متقطعة,shift-lake,zmw-xlr,wikidata-landform
+lake island,湖岛,озёрный остров,جزر البحيرات,lake-island,xlr-xlm,wikidata-landform
+lava lake,熔岩湖,Лавовое озеро,بحيرة الحمم البركانية,lava-lake,fns-xlr,wikidata-landform
+low island,低岛,Поднятый атолл,جزيرة منخفضة,low-island,nhc-xlm,wikidata-landform
+mountain ridge,山脊,кряж,حيد,mountain-ridge,xln-cms,wikidata-landform
+ocean bank,暗沙,Подводная банка,مرتفع محيطي,ocean-bank_river,xlh-zwv,wikidata-landform
+oceanic basin,海盆,подводная котловина,حوض محيطي,ocean-basin,xlh-brc,wikidata-landform
+oceanic plateau,海底高原,Океаническое плато,هضبة محيطية,ocean-high-plain,xlh-nnx-dfn,wikidata-landform
+raised bog,高位沼澤,верховое болото,مغيض خثي مرفوع,rise-bog,zmr-xrf,wikidata-landform
+river delta,三角洲,дельта реки,دلتا,river-delta,xlb-zwz,wikidata-landform
+river island,河岛,речной остров,جزيرة نهرية,river-island,xlb-xlm,wikidata-landform
+salt dome,鹽丘,Соляной купол,قباب ملحية,salt-lava-dome,sxf-fns-whc,wikidata-landform
+sea ice,海冰,морской лед,جليد بحري,sea-ice,xcl-slk,wikidata-landform
+sedimentary basin,沉積盆地,бассейн полезного ископаемого,حوض رسوبي,layer-basin,tbk-brc,wikidata-landform
+structural basin,沉積盆地,котловина,منشآت أحواض,frame-basin,drb-brc,wikidata-landform
+subglacial volcano,冰原下火山,Подлёдный вулкан,بركان تحت جليدي,glacier-volcano,zwr-xwc,wikidata-landform
+submarine canyon,海底峡谷,Подводный каньон,أخدود غائص,sea-canyon,xcl-xrx,wikidata-landform
+submarine volcano,海底火山,подводный вулкан,بركان غائص,sea-volcano,xcl-xwc,wikidata-landform
+tidal island,潮汐島,приливный остров,جزيرة مدية,tide-island,zkl-xlm,wikidata-landform
+underground lake,地下湖,подземное озеро,بحيرة جوفية,deep-lake,ndh-xlr,wikidata-landform
+volcanic cone,火山碎屑錐,вулканический конус,مخروط بركاني,volcano-cone,xwc-tmr,wikidata-landform
+volcanic crater,火山口,вулканический кратер,فوهة بركانية,volcano-crater,xwc-xrr,wikidata-landform
+volcanic crater lake,火山口湖,вулканическое озеро,بحيرة بركانية,volcano-crater-lake,xwc-xrr-xlr,wikidata-landform
+volcanic island,火山岛,вулканический остров,جزيرة بركانية,volcano-island,xwc-xlm,wikidata-landform
+volcanic plateau,熔岩台地,лавовое плато,هضبة بركانية,volcano-high-plain,xwc-nnx-dfn,wikidata-landform
+water gap,水口,речные ворота,فجوة مائية,water-gap,szc-vzc,wikidata-landform
+abyssal channel,深海水道,Абиссальный канал,,deep-channel,ndh-tch,wikidata-landform
+beach ridge,滩脊,береговой вал,,beach-ridge,xrs-cms,wikidata-landform
+continental island,大陆岛,континентальный остров,,land-island,cmw-xlm,wikidata-landform
+dry valley,干谷,сухая долина,,dry-valley,nzt-xlz,wikidata-landform
+fluvial landform,河流地貌,флювиальная форма рельефа,,river-land-form,xlb-cmw-thw,wikidata-landform
+freshwater lake,淡水湖,пресноводное озеро,,fresh-lake,nsr-xlr,wikidata-landform
+ice cave,冰洞,Ледяная пещера,,ice-cave,slk-xlx,wikidata-landform
+impact crater lake,撞擊坑湖,метеоритное озеро,,impact-crater-lake,zds-xrr-xlr,wikidata-landform
+karst lake,岩溶湖,карстовое озеро,,lime-lake,fnf-xlr,wikidata-landform
+mountain saddle,鞍部,седловина,,mountain-saddle,xln-bvr,wikidata-landform
+raised coral atoll,上升珊瑚环礁,Поднятый атолл,,rise-coral-island,zmr-fmz-xlm,wikidata-landform
+rift lake,裂谷湖,рифтовое озеро,,rift-lake,cmf-xlr,wikidata-landform
+river valley,河谷,речная долина,,river-valley,xlb-xlz,wikidata-landform
+slot canyon,狹縫型峽谷,теснина,,slot-canyon,ksl-xrx,wikidata-landform
+stream bank,溪岸,берег ручья,,stream-bank_river,xwm-zwv,wikidata-landform
+subterranean waterfall,地下瀑布,подземный водопад,,deep-fall-water,ndh-ckd-szc,wikidata-landform
+tectonic lake,构造湖,тектоническое озеро,,fault-lake,krv-xlr,wikidata-landform
+volcanic landform,火山地貌,вулканическая форма рельефа,,volcano-land-form,xwc-cmw-thw,wikidata-landform
+alpine lake,高山湖泊,,برك ألبية,mountain-lake,xln-xlr,wikidata-landform
+coastal plain,沿岸平原,,سهل ساحلي,coast-plain,xlc-dfn,wikidata-landform
+hanging valley,悬谷,,تلعة,hang-valley,hrw-xlz,wikidata-landform
+ice stream,冰流,,تيار الجليد,ice-stream,slk-xwm,wikidata-landform
+lava cave,熔岩洞穴,,كهوف الحمم,lava-cave,fns-xlx,wikidata-landform
+polar desert,極漠,,صحراء قطبية,ice-desert,slk-xml,wikidata-landform
+rocky shore,岩岸,,شواطئ بحرية صخرية,rock-shore,xcz-xrb,wikidata-landform
+sand volcano,砂沸,,غليان الرمل,sand-volcano,fdm-xwc,wikidata-landform
+wind gap,风口,,فجوة رياح,wind-gap,wdr-vzc,wikidata-landform
+abyssal fan,海底扇,,,deep-sand-fan,ndh-fdm-bsb,wikidata-landform
+ancient lake,古代湖,,,ancient-lake,nlw-xlr,wikidata-landform
+bird cliff,鳥崖,,,bird-cliff,fdr-xrl,wikidata-landform
+clay pit,泥坑,,,clay-pit,srd-xld,wikidata-landform
+equatorial ridge,赤道脊,,,tropical-ridge,dcd-cms,wikidata-landform
+erosional valley,侵蝕谷,,,wear-valley,kcn-xlz,wikidata-landform
+estuarine lagoon,潟湖,,,estuary-lagoon,zwc-zln,wikidata-landform
+hanging glacier,悬冰川,,,hang-glacier,hrw-zwr,wikidata-landform
+lacustrine plain,湖积平原,,,lake-plain,xlr-dfn,wikidata-landform
+longitudinal valley,縱谷,,,long-valley,nnv-xlz,wikidata-landform
+marine lake,海水湖,,,sea-lake,xcl-xlr,wikidata-landform
+marine terrace,海洋階地,,,sea-step-slope,xcl-kvf-xlf,wikidata-landform
+periglacial landform,周冰河地形,,,frost-land-form,srs-cmw-thw,wikidata-landform
+rock glacier,岩石冰河,,,rock-glacier,xcz-zwr,wikidata-landform
+sand island,沙岛,,,sand-island,fdm-xlm,wikidata-landform
+soda lake,碱湖,,,alkali-lake,sxl-xlr,wikidata-landform
+subaqueous volcano,水下火山,,,water-volcano,szc-xwc,wikidata-landform
+terminal moraine,终碛,,,end-glacier-ridge,zcv-zwr-cms,wikidata-landform
+tropical desert,熱帶沙漠,,,tropical-desert,dcd-xml,wikidata-landform
+coastal waterfall,,прибрежный водопад,شلال ساحلي,coast-fall-water,xlc-ckd-szc,wikidata-landform
+crater lake,,Кратерное озеро,بحيرة فوهية,crater-lake,xrr-xlr,wikidata-landform
+high mountains,,горные хребты,afrika,high-mountain-chain,nnx-xln-zhz,wikidata-landform
+natural lake,,естественное озеро,بحيرة طبيعية,wild-lake,nhr-xlr,wikidata-landform
+abrasion terrace,,абразионная терраса,,wear-step-slope,kcn-kvf-xlf,wikidata-landform
+alpine landform,,горная форма рельефа,,mountain-land-form,xln-cmw-thw,wikidata-landform
+artesian basin,,артезианский бассейн,,press-basin,vbx-brc,wikidata-landform
+bog island,,минеральный внутриболотный остров,,bog-island,xrf-xlm,wikidata-landform
+coastal landform,,прибрежная форма рельефа,,coast-land-form,xlc-cmw-thw,wikidata-landform
+ground moraine,,основная морена,,ground-glacier-ridge,xcs-zwr-cms,wikidata-landform
+hot lake,,термальное озеро,,heat-lake,wdl-xlr,wikidata-landform
+intermittent salt lake,,сезонное солёное озеро,,shift-salt-lake,zmw-sxf-xlr,wikidata-landform
+oceanic island,,океанический остров,,ocean-island,xlh-xlm,wikidata-landform
+reef island,,рифовый остров,,reef-island,zlf-xlm,wikidata-landform
+spring lake,,родниковое озеро,,spring_water-lake,zlc-xlr,wikidata-landform
+stream channel,,речное русло,,stream-channel,xwm-tch,wikidata-landform
+summer river bed,,летнее русло,,summer-river-bed,wnr-xlb-dlh,wikidata-landform
+winter river bed,,зимнее русло,,winter-river-bed,wnm-xlb-dlh,wikidata-landform
+coastal lake,,,بحيرة ساحلية,coast-lake,xlc-xlr,wikidata-landform
+coral reef lagoon,,,بحيرة الشعاب المرجانية الشاطئة,coral-reef-lagoon,fmz-zlf-zln,wikidata-landform
+side valley,,,واد جانبي,side-valley,zcf-xlz,wikidata-landform
+tidal strait,,,مضيق المد والجزر,tide-strait,zkl-zll,wikidata-landform
+acidic lake,,,,acid-lake,ndr-xlr,wikidata-landform
+active raised bog,,,,active-rise-bog,vbv-zmr-xrf,wikidata-landform
+aeolian lake,,,,wind-lake,wdr-xlr,wikidata-landform
+alpine glacier,,,,mountain-glacier,xln-zwr,wikidata-landform
+ancient river valley,,,,ancient-river-valley,nlw-xlb-xlz,wikidata-landform
+arctic sea ice,,,,cold-sea-ice,nkt-xcl-slk,wikidata-landform
+ash cone,,,,ash-volcano-cone,slz-xwc-tmr,wikidata-landform
+asymmetric valley,,,,slant-valley,snv-xlz,wikidata-landform
+back channel,,,,back-channel,zct-tch,wikidata-landform
+baymouth bar,,,,bay-sand-ridge,xmn-fdm-cms,wikidata-landform
+black sand beach,,,,black-sand-beach,nsn-fdm-xrs,wikidata-landform
+boreal lake,,,,north-lake,xnz-xlr,wikidata-landform
+box canyon,,,,box-canyon,dwt-xrx,wikidata-landform
+coastal cave,,,,coast-cave,xlc-xlx,wikidata-landform
+coastal desert,,,,coast-desert,xlc-xml,wikidata-landform
+coastal dune,,,,coast-dune,xlc-zwx,wikidata-landform
+coastal spit,,,,coast-spit,xlc-cmv,wikidata-landform
+continental rift,,,,land-rift,cmw-cmf,wikidata-landform
+crater ridge,,,,crater-ridge,xrr-cms,wikidata-landform
+depositional plain,,,,layer-plain,tbk-dfn,wikidata-landform
+dry stream bed,,,,dry-stream-bed,nzt-xwm-dlh,wikidata-landform
+ephemeral acid saline lake,,,,brief-acid-salt-lake,nbr-ndr-sxf-xlr,wikidata-landform
+estuarine island,,,,estuary-island,zwc-xlm,wikidata-landform
+fish reef,,,,fish-reef,fbt-zlf,wikidata-landform
+fluvial lake,,,,river-lake,xlb-xlr,wikidata-landform
+grass mountain,,,,grass-mountain,xfs-xln,wikidata-landform
+ground water lake,,,,ground-water-lake,xcs-szc-xlr,wikidata-landform
+high valley,,,,high-valley,nnx-xlz,wikidata-landform
+highland pond,,,,high-pond,nnx-cmk,wikidata-landform
+hypersaline lagoon,,,,salt-lagoon,sxf-zln,wikidata-landform
+ice dome,,,,ice-lava-dome,slk-fns-whc,wikidata-landform
+inland delta,,,,land-delta,cmw-zwz,wikidata-landform
+inland dune,,,,land-dune,cmw-zwx,wikidata-landform
+intermittent oxbow lake,,,,shift-bend-lake,zmw-whm-xlr,wikidata-landform
+intertidal reef,,,,tide-reef,zkl-zlf,wikidata-landform
+karst plateau,,,,lime-high-plain,fnf-nnx-dfn,wikidata-landform
+lake archipelago,,,,lake-island-chain,xlr-xlm-zhz,wikidata-landform
+lake channel,,,,lake-channel,xlr-tch,wikidata-landform
+lateral moraine,,,,side-glacier-ridge,zcf-zwr-cms,wikidata-landform
+lateral volcano,,,,side-volcano,zcf-xwc,wikidata-landform
+limestone island,,,,lime-island,fnf-xlm,wikidata-landform
+littoral cone,,,,shore-volcano-cone,xrb-xwc-tmr,wikidata-landform
+longitudinal dune,,,,long-dune,nnv-zwx,wikidata-landform
+low mountain,,,,low-mountain,nhc-xln,wikidata-landform
+mangrove island,,,,coast-island,xlc-xlm,wikidata-landform
+marine cave,,,,sea-cave,xcl-xlx,wikidata-landform
+medial moraine,,,,middle-glacier-ridge,zrw-zwr-cms,wikidata-landform
+nearshore bar,,,,shore-sand-ridge,xrb-fdm-cms,wikidata-landform
+parabolic dune,,,,arc-dune,wbl-zwx,wikidata-landform
+peat island,,,,moss-island,xxs-xlm,wikidata-landform
+periglacial lake,,,,frost-lake,srs-xlr,wikidata-landform
+prairie lake,,,,grass-lake,xfs-xlr,wikidata-landform
+push moraine,,,,push-glacier-ridge,kxm-zwr-cms,wikidata-landform
+reef pass,,,,reef-pass,zlf-ckm,wikidata-landform
+rift cave,,,,rift-cave,cmf-xlx,wikidata-landform
+river dune,,,,river-dune,xlb-zwx,wikidata-landform
+rocky desert,,,,rock-desert,xcz-xml,wikidata-landform
+salt cave,,,,salt-cave,sxf-xlx,wikidata-landform
+sand ridge,,,,sand-ridge,fdm-cms,wikidata-landform
+sandy desert,,,,sand-desert,fdm-xml,wikidata-landform
+sea basin,,,,sea-basin,xcl-brc,wikidata-landform
+sea cliff,,,,sea-cliff,xcl-xrl,wikidata-landform
+sea island,,,,sea-island,xcl-xlm,wikidata-landform
+shallow lake,,,,shallow-lake,dzb-xlr,wikidata-landform
+star dune,,,,star-dune,xcr-zwx,wikidata-landform
+steep rocky cliff,,,,steep-rock-cliff,dxb-xcz-xrl,wikidata-landform
+stone reef,,,,stone-reef,szl-zlf,wikidata-landform
+stony desert,,,,stone-desert,szl-xml,wikidata-landform
+stream valley,,,,stream-valley,xwm-xlz,wikidata-landform
+tectonic fissure cave,,,,fault-crack-cave,krv-zdn-xlx,wikidata-landform
+tree island,,,,tree-island,xsz-xlm,wikidata-landform
+tropical glacier,,,,tropical-glacier,dcd-zwr,wikidata-landform
+valley glacier,,,,valley-glacier,xlz-zwr,wikidata-landform
+volcanic cave,,,,volcano-cave,xwc-xlx,wikidata-landform
+volcanic desert,,,,volcano-desert,xwc-xml,wikidata-landform
+volcanic mountains,,,,volcano-mountain-chain,xwc-xln-zhz,wikidata-landform
+wind cave,,,,wind-cave,wdr-xlx,wikidata-landform
+aquatic environment,水生环境,водная среда,بيئة مائية,water-habitat,szc-xnd,envo-biome
+freshwater ice,淡水冰,пресноводный лед,جليد المياه العذبة,fresh-ice,nsr-slk,envo-biome
+marine environment,海洋环境,морская среда,بيئة بحرية,sea-habitat,xcl-xnd,envo-biome
+marine snow,海雪,морской снег,الثلج البحري,sea-snow,xcl-wbw,envo-biome
+natural environment,自然环境,природная среда,البيئة الطبيعية,wild-habitat,nhr-xnd,envo-biome
+ocean floor,海底,морское дно,قاع المحيطات,ocean-floor,xlh-bmz,envo-biome
+stream bed,河床,речное русло,قاع المجرى,stream-bed,xwm-dlh,envo-biome
+water trough,,поильник,حوض التروية,water-trough,szc-brm,envo-biome
+sulfur spring,,,ينابيع كبريتية,sulfur-spring_water,fdf-zlc,envo-biome
+acidic environment,,,,acid-habitat,ndr-xnd,envo-biome
+acidic hot spring,,,,acid-heat-spring_water,ndr-wdl-zlc,envo-biome
+acidic spring,,,,acid-spring_water,ndr-zlc,envo-biome
+alkaline environment,,,,alkali-habitat,sxl-xnd,envo-biome
+alkaline hot spring,,,,alkali-heat-spring_water,sxl-wdl-zlc,envo-biome
+alkaline salt lake,,,,alkali-salt-lake,sxl-sxf-xlr,envo-biome
+alkaline spring,,,,alkali-spring_water,sxl-zlc,envo-biome
+alpine biome,,,,mountain-habitat,xln-xnd,envo-biome
+alpine tundra biome,,,,mountain-tundra-habitat,xln-zrm-xnd,envo-biome
+aquatic natural environment,,,,water-wild-habitat,szc-nhr-xnd,envo-biome
+arid biome,,,,arid-habitat,vxm-xnd,envo-biome
+blind thrust fault,,,,shut-push-fault,klh-kxm-krv,envo-biome
+blue ice,,,,blue-ice,nvz-slk,envo-biome
+brackish estuary,,,,salt-estuary,sxf-zwc,envo-biome
+brackish pond,,,,salt-pond,sxf-cmk,envo-biome
+brackish water environment,,,,salt-water-habitat,sxf-szc-xnd,envo-biome
+broadleaf forest,,,,leaf-forest,xsf-zfc,envo-biome
+brown sea ice,,,,brown-sea-ice,nvc-xcl-slk,envo-biome
+cave floor,,,,cave-floor,xlx-bmz,envo-biome
+coastal inlet,,,,coast-narrow-bay,xlc-nxx-xmn,envo-biome
+coastal wetland ecosystem,,,,coast-wetland-habitat,xlc-zrd-xnd,envo-biome
+cold desert,,,,cold-desert,nkt-xml,envo-biome
+cold environment,,,,cold-habitat,nkt-xnd,envo-biome
+conifer woodland,,,,pine-open-forest,xxc-nms-zfc,envo-biome
+dead cave,,,,quiet-cave,nbb-xlx,envo-biome
+depositional island,,,,layer-island,tbk-xlm,envo-biome
+desert biome,,,,desert-habitat,xml-xnd,envo-biome
+desert island,,,,desert-island,xml-xlm,envo-biome
+desert oasis,,,,desert-oasis,xml-zlt,envo-biome
+desert spring,,,,desert-spring_water,xml-zlc,envo-biome
+dry lake bed,,,,dry-lake-bed,nzt-xlr-dlh,envo-biome
+dry rainforest,,,,dry-rain-forest,nzt-wbb-zfc,envo-biome
+dry rainforest biome,,,,dry-rain-habitat,nzt-wbb-xnd,envo-biome
+dry river,,,,dry-river,nzt-xlb,envo-biome
+dry river valley,,,,dry-river-valley,nzt-xlb-xlz,envo-biome
+dry stream,,,,dry-stream,nzt-xwm,envo-biome
+dry stream valley,,,,dry-stream-valley,nzt-xwm-xlz,envo-biome
+dry woodland,,,,dry-open-forest,nzt-nms-zfc,envo-biome
+englacial stream,,,,glacier-stream,zwr-xwm,envo-biome
+ephemeral island,,,,brief-island,nbr-xlm,envo-biome
+ephemeral spring,,,,brief-spring_water,nbr-zlc,envo-biome
+erosional cave,,,,wear-cave,kcn-xlx,envo-biome
+estuarine biome,,,,estuary-habitat,zwc-xnd,envo-biome
+falling snow,,,,fall-snow,ckd-wbw,envo-biome
+fault cave,,,,fault-cave,krv-xlx,envo-biome
+fault escarpment,,,,fault-steep-cliff,krv-dxb-xrl,envo-biome
+fissure cave,,,,crack-cave,zdn-xlx,envo-biome
+flood meadow ecosystem,,,,flood-meadow-habitat,wtb-xnv-xnd,envo-biome
+freshwater biome,,,,fresh-habitat,nsr-xnd,envo-biome
+freshwater lake biome,,,,fresh-lake-habitat,nsr-xlr-xnd,envo-biome
+freshwater marsh,,,,fresh-marsh,nsr-cmn,envo-biome
+freshwater river,,,,fresh-river,nsr-xlb,envo-biome
+freshwater river biome,,,,fresh-river-habitat,nsr-xlb-xnd,envo-biome
+freshwater spring,,,,fresh-spring_water,nsr-zlc,envo-biome
+freshwater stream,,,,fresh-stream,nsr-xwm,envo-biome
+freshwater stream biome,,,,fresh-stream-habitat,nsr-xwm-xnd,envo-biome
+freshwater wetland ecosystem,,,,fresh-wetland-habitat,nsr-zrd-xnd,envo-biome
+glacial bed,,,,glacier-bed,zwr-dlh,envo-biome
+glacial ice,,,,glacier-ice,zwr-slk,envo-biome
+gravelly slope,,,,stone-slope,szl-xlf,envo-biome
+ice-covered lake,,,,ice-lake,slk-xlr,envo-biome
+inland cliff,,,,land-cliff,cmw-xrl,envo-biome
+inland sea,,,,land-sea,cmw-xcl,envo-biome
+intermittent estuary,,,,shift-estuary,zmw-zwc,envo-biome
+intermittent wetland,,,,shift-wetland,zmw-zrd,envo-biome
+intertidal ecosystem,,,,tide-habitat,zkl-xnd,envo-biome
+karst cave,,,,lime-cave,fnf-xlx,envo-biome
+lacustrine beach,,,,lake-beach,xlr-xrs,envo-biome
+lacustrine mudflat,,,,lake-mud-plain,xlr-srw-dfn,envo-biome
+lake bed,,,,lake-bed,xlr-dlh,envo-biome
+lake coast,,,,lake-coast,xlr-xlc,envo-biome
+lake inlet,,,,lake-narrow-bay,xlr-nxx-xmn,envo-biome
+lake shore,,,,lake-shore,xlr-xrb,envo-biome
+large freshwater lake biome,,,,big-fresh-lake-habitat,nds-nsr-xlr-xnd,envo-biome
+large freshwater river ecosystem,,,,big-fresh-river-habitat,nds-nsr-xlb-xnd,envo-biome
+large river biome,,,,big-river-habitat,nds-xlb-xnd,envo-biome
+lichen woodland,,,,lichen-open-forest,xfz-nms-zfc,envo-biome
+littoral rainforest,,,,shore-rain-forest,xrb-wbb-zfc,envo-biome
+littoral rainforest biome,,,,shore-rain-habitat,xrb-wbb-xnd,envo-biome
+mangrove biome,,,,coast-habitat,xlc-xnd,envo-biome
+mangrove swamp,,,,coast-swamp,xlc-cmz,envo-biome
+marine abyssal zone biome,,,,sea-deep-habitat,xcl-ndh-xnd,envo-biome
+marine basaltic hydrothermal vent biome,,,,sea-basalt-heat-habitat,xcl-scb-wdl-xnd,envo-biome
+marine bed,,,,sea-bed,xcl-dlh,envo-biome
+marine benthic biome,,,,sea-floor-habitat,xcl-bmz-xnd,envo-biome
+marine channel,,,,sea-channel,xcl-tch,envo-biome
+marine cold seep biome,,,,sea-cold-drip-habitat,xcl-nkt-zdk-xnd,envo-biome
+marine coral reef back reef,,,,sea-coral-reef-back,xcl-fmz-zlf-zct,envo-biome
+marine coral reef biome,,,,sea-coral-reef-habitat,xcl-fmz-zlf-xnd,envo-biome
+marine coral reef crest,,,,sea-coral-reef-crest,xcl-fmz-zlf-xmw,envo-biome
+marine hydrothermal vent,,,,sea-heat-vent,xcl-wdl-thv,envo-biome
+marine hydrothermal vent biome,,,,sea-heat-vent-habitat,xcl-wdl-thv-xnd,envo-biome
+marine neritic benthic zone biome,,,,sea-shelf-floor-habitat,xcl-bln-bmz-xnd,envo-biome
+marine pelagic biome,,,,sea-ocean-habitat,xcl-xlh-xnd,envo-biome
+marine reef,,,,sea-reef,xcl-zlf,envo-biome
+marine reef biome,,,,sea-reef-habitat,xcl-zlf-xnd,envo-biome
+marine salt marsh biome,,,,sea-salt-marsh-habitat,xcl-sxf-cmn-xnd,envo-biome
+marine subtidal rocky reef,,,,sea-tide-rock-reef,xcl-zkl-xcz-zlf,envo-biome
+marine subtidal rocky reef biome,,,,sea-tide-rock-habitat,xcl-zkl-xcz-xnd,envo-biome
+meadow biome,,,,meadow-habitat,xnv-xnd,envo-biome
+mineral spring,,,,mineral-spring_water,lxx-zlc,envo-biome
+mixed forest,,,,mix-forest,cfl-zfc,envo-biome
+mixed grassland,,,,mix-grass-plain,cfl-xfs-dfn,envo-biome
+montane conifer woodland,,,,mountain-pine-open-forest,xln-xxc-nms-zfc,envo-biome
+montane desert biome,,,,mountain-desert-habitat,xln-xml-xnd,envo-biome
+montane grassland,,,,mountain-grass-plain,xln-xfs-dfn,envo-biome
+montane savanna,,,,mountain-savanna,xln-zlz,envo-biome
+montane savanna biome,,,,mountain-savanna-habitat,xln-zlz-xnd,envo-biome
+mouth environment,,,,mouth-habitat,sbm-xnd,envo-biome
+neritic pelagic zone biome,,,,shelf-ocean-habitat,bln-xlh-xnd,envo-biome
+new ice,,,,new-ice,nnf-slk,envo-biome
+nival ecosystem,,,,snow-habitat,wbw-xnd,envo-biome
+oak woodland,,,,oak-open-forest,xfw-nms-zfc,envo-biome
+ocean biome,,,,ocean-habitat,xlh-xnd,envo-biome
+ocean strait,,,,ocean-strait,xlh-zll,envo-biome
+ocean trench,,,,ocean-trench,xlh-thk,envo-biome
+oceanic hadal pelagic zone biome,,,,ocean-deep-habitat,xlh-ndh-xnd,envo-biome
+peat swamp,,,,moss-swamp,xxs-cmz,envo-biome
+permanent spring,,,,steady-spring_water,nbk-zlc,envo-biome
+polar biome,,,,ice-habitat,slk-xnd,envo-biome
+polar desert biome,,,,ice-desert-habitat,slk-xml-xnd,envo-biome
+polar mountain,,,,ice-mountain,slk-xln,envo-biome
+polar tundra biome,,,,ice-tundra-habitat,slk-zrm-xnd,envo-biome
+pond bed,,,,pond-bed,cmk-dlh,envo-biome
+rainforest biome,,,,rain-habitat,wbb-xnd,envo-biome
+raised beach,,,,rise-beach,zmr-xrs,envo-biome
+river bed,,,,river-bed,xlb-dlh,envo-biome
+river channel,,,,river-channel,xlb-tch,envo-biome
+rocky reef,,,,rock-reef,xcz-zlf,envo-biome
+rocky slope,,,,rock-slope,xcz-xlf,envo-biome
+saline environment,,,,salt-habitat,sxf-xnd,envo-biome
+saline marsh,,,,salt-marsh,sxf-cmn,envo-biome
+saline wetland,,,,salt-wetland,sxf-zrd,envo-biome
+salt glacier,,,,salt-glacier,sxf-zwr,envo-biome
+salt spring,,,,salt-spring_water,sxf-zlc,envo-biome
+sandy beach,,,,sand-beach,fdm-xrs,envo-biome
+savanna biome,,,,savanna-habitat,zlz-xnd,envo-biome
+sea beach,,,,sea-beach,xcl-xrs,envo-biome
+sea coast,,,,sea-coast,xcl-xlc,envo-biome
+sea floor,,,,sea-floor,xcl-bmz,envo-biome
+sea grass bed,,,,sea-grass-bed,xcl-xfs-dlh,envo-biome
+sea shore,,,,sea-shore,xcl-xrb,envo-biome
+sea water environment,,,,sea-water-habitat,xcl-szc-xnd,envo-biome
+small freshwater lake biome,,,,small-fresh-lake-habitat,nnz-nsr-xlr-xnd,envo-biome
+small freshwater river ecosystem,,,,small-fresh-river-habitat,nnz-nsr-xlb-xnd,envo-biome
+small river biome,,,,small-river-habitat,nnz-xlb-xnd,envo-biome
+soil environment,,,,soil-habitat,vbd-xnd,envo-biome
+stream pool,,,,stream-pool,xwm-bwv,envo-biome
+subalpine biome,,,,high-habitat,nnx-xnd,envo-biome
+submerged bed,,,,sink-bed,tkf-dlh,envo-biome
+submerged landform,,,,sink-land-form,tkf-cmw-thw,envo-biome
+subtropical biome,,,,warm-habitat,ntw-xnd,envo-biome
+subtropical broadleaf forest,,,,warm-leaf-forest,ntw-xsf-zfc,envo-biome
+subtropical desert biome,,,,warm-desert-habitat,ntw-xml-xnd,envo-biome
+subtropical dry broadleaf forest,,,,warm-dry-leaf-forest,ntw-nzt-xsf-zfc,envo-biome
+subtropical forest,,,,warm-forest,ntw-zfc,envo-biome
+subtropical grassland,,,,warm-grass-plain,ntw-xfs-dfn,envo-biome
+subtropical moist broadleaf forest,,,,warm-moist-leaf-forest,ntw-nxv-xsf-zfc,envo-biome
+subtropical rainforest,,,,warm-rain-forest,ntw-wbb-zfc,envo-biome
+subtropical rainforest biome,,,,warm-rain-habitat,ntw-wbb-xnd,envo-biome
+subtropical savanna,,,,warm-savanna,ntw-zlz,envo-biome
+subtropical savanna biome,,,,warm-savanna-habitat,ntw-zlz-xnd,envo-biome
+subtropical woodland biome,,,,warm-wood-habitat,ntw-sxx-xnd,envo-biome
+swamp ecosystem,,,,swamp-habitat,cmz-xnd,envo-biome
+swamp forest,,,,swamp-forest,cmz-zfc,envo-biome
+temperate biome,,,,mild-habitat,dhb-xnd,envo-biome
+temperate broadleaf evergreen forest,,,,mild-leaf-green-forest,dhb-xsf-nzl-zfc,envo-biome
+temperate broadleaf forest,,,,mild-leaf-forest,dhb-xsf-zfc,envo-biome
+temperate desert biome,,,,mild-desert-habitat,dhb-xml-xnd,envo-biome
+temperate freshwater swamp forest,,,,mild-fresh-swamp-forest,dhb-nsr-cmz-zfc,envo-biome
+temperate grassland,,,,mild-grass-plain,dhb-xfs-dfn,envo-biome
+temperate mixed broadleaf forest,,,,mild-mix-leaf-forest,dhb-cfl-xsf-zfc,envo-biome
+temperate mixed forest,,,,mild-mix-forest,dhb-cfl-zfc,envo-biome
+temperate mountain,,,,mild-mountain,dhb-xln,envo-biome
+temperate rainforest,,,,mild-rain-forest,dhb-wbb-zfc,envo-biome
+temperate rainforest biome,,,,mild-rain-habitat,dhb-wbb-xnd,envo-biome
+temperate savanna,,,,mild-savanna,dhb-zlz,envo-biome
+temperate savanna biome,,,,mild-savanna-habitat,dhb-zlz-xnd,envo-biome
+temperate woodland biome,,,,mild-wood-habitat,dhb-sxx-xnd,envo-biome
+terrestrial biome,,,,land-habitat,cmw-xnd,envo-biome
+terrestrial mountain,,,,land-mountain,cmw-xln,envo-biome
+terrestrial natural environment,,,,land-wild-habitat,cmw-nhr-xnd,envo-biome
+thrust fault,,,,push-fault,kxm-krv,envo-biome
+tidal creek,,,,tide-creek,zkl-cmm,envo-biome
+tidal mangrove shrubland,,,,tide-coast-bush-land,zkl-xlc-xvv-cmw,envo-biome
+tidal mudflat,,,,tide-mud-plain,zkl-srw-dfn,envo-biome
+tidal pool,,,,tide-pool,zkl-bwv,envo-biome
+tidal watercourse,,,,tide-water-stream,zkl-szc-xwm,envo-biome
+tropical biome,,,,tropical-habitat,dcd-xnd,envo-biome
+tropical broadleaf forest,,,,tropical-leaf-forest,dcd-xsf-zfc,envo-biome
+tropical desert biome,,,,tropical-desert-habitat,dcd-xml-xnd,envo-biome
+tropical dry broadleaf forest,,,,tropical-dry-leaf-forest,dcd-nzt-xsf-zfc,envo-biome
+tropical forest,,,,tropical-forest,dcd-zfc,envo-biome
+tropical freshwater swamp forest,,,,tropical-fresh-swamp-forest,dcd-nsr-cmz-zfc,envo-biome
+tropical grassland,,,,tropical-grass-plain,dcd-xfs-dfn,envo-biome
+tropical lower montane forest,,,,tropical-lower-mountain-forest,dcd-zld-xln-zfc,envo-biome
+tropical mangrove,,,,tropical-coast-forest,dcd-xlc-zfc,envo-biome
+tropical marine coral reef biome,,,,tropical-sea-coral-habitat,dcd-xcl-fmz-xnd,envo-biome
+tropical mixed broadleaf forest,,,,tropical-mix-leaf-forest,dcd-cfl-xsf-zfc,envo-biome
+tropical mixed forest,,,,tropical-mix-forest,dcd-cfl-zfc,envo-biome
+tropical moist broadleaf forest,,,,tropical-moist-leaf-forest,dcd-nxv-xsf-zfc,envo-biome
+tropical mountain,,,,tropical-mountain,dcd-xln,envo-biome
+tropical rainforest,,,,tropical-rain-forest,dcd-wbb-zfc,envo-biome
+tropical rainforest biome,,,,tropical-rain-habitat,dcd-wbb-xnd,envo-biome
+tropical savanna,,,,tropical-savanna,dcd-zlz,envo-biome
+tropical savanna biome,,,,tropical-savanna-habitat,dcd-zlz-xnd,envo-biome
+tropical upper montane forest,,,,tropical-upper-mountain-forest,dcd-zrn-xln-zfc,envo-biome
+tropical woodland biome,,,,tropical-wood-habitat,dcd-sxx-xnd,envo-biome
+tundra biome,,,,tundra-habitat,zrm-xnd,envo-biome
+underground river,,,,deep-river,ndh-xlb,envo-biome
+underground stream,,,,deep-stream,ndh-xwm,envo-biome
+volcanic crater glacier,,,,volcano-crater-glacier,xwc-xrr-zwr,envo-biome
+water ice,,,,water-ice,szc-slk,envo-biome
+wet meadow ecosystem,,,,wet-meadow-habitat,nhh-xnv-xnd,envo-biome
+wetland ecosystem,,,,wetland-habitat,zrd-xnd,envo-biome
+woodland biome,,,,wood-habitat,sxx-xnd,envo-biome
+young ice,,,,young-ice,mhv-slk,envo-biome

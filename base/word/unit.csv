@@ -1,0 +1,562 @@
+id,name,symbol,chinese,russian,arabic,expression,code,source
+UO:0000008,meter,m,米,метр,متر,meter,lbk,curated
+UO:0010006,kilometer,km,千米,километр,كيلومتر,thousand-meter,lbl-lbk,curated
+curated:unit:hectometer,hectometer,hm,百米,гектометр,هكتومتر,hundred-meter,lbc-lbk,curated
+curated:unit:decameter,decameter,dam,十米,декаметр,ديكامتر,ten-meter,mdz-lbk,curated
+curated:unit:decimeter,decimeter,dm,分米,дециметр,ديسيمتر,ten-fraction-meter,mdz-srh-lbk,curated
+UO:0000015,centimeter,cm,厘米,сантиметр,سنتيمتر,hundred-fraction-meter,lbc-srh-lbk,curated
+UO:0000016,millimeter,mm,毫米,миллиметр,ملليمتر,thousand-fraction-meter,lbl-srh-lbk,curated
+UO:0000017,micrometer,µm,微米,микрометр,ميكرومتر,million-fraction-meter,lbv-srh-lbk,curated
+UO:0000018,nanometer,nm,纳米,нанометр,نانومتر,billion-fraction-meter,lbh-srh-lbk,curated
+UO:0000020,picometer,pm,皮米,пикометр,بيكومتر,trillion-fraction-meter,lbx-srh-lbk,curated
+curated:unit:femtometer,femtometer,fm,飞米,фемтометр,فيمتومتر,nucleus-scale-meter,ssh-lnh-lbk,curated
+UO:0000019,angstrom,Å,埃,ангстрем,أنغستروم,atom-scale-meter,scd-lnh-lbk,curated
+UO:0010012,inch,in,英寸,дюйм,بوصة,thumb-distance-unit,szt-vzz-mkk,curated
+UO:0010014,foot,ft,英尺,фут,قدم,foot-distance-unit,sdc-vzz-mkk,curated
+UO:0010015,yard,yd,码,ярд,ياردة,yard,ltl,curated
+UO:0010018,mile,mi,英里,миля,ميل,road-distance-unit,dlc-vzz-mkk,curated
+UO:0010022,nautical mile,nmi,海里,морская миля,ميل بحري,sea-distance-unit,xcl-vzz-mkk,curated
+UO:0010020,fathom,ftm,寻,фатом,قامة,sea-deep-unit,xcl-ndh-mkk,curated
+UO:0010017,furlong,fur,弗隆,фарлонг,فرلونغ,farm-row-distance-unit,drz-zft-vzz-mkk,curated
+UO:0010019,league,lea,里格,лига,فرسخ,long-walk-distance-unit,nnv-kvz-vzz-mkk,curated
+ucum:AU,astronomical unit,AU,天文单位,астрономическая единица,وحدة فلكية,earth-sun-distance-unit,xcc-xwx-vzz-mkk,curated
+ucum:[ly],light year,ly,光年,световой год,سنة ضوئية,light-year-distance-unit,nmm-wmt-vzz-mkk,curated
+ucum:pc,parsec,pc,秒差距,парсек,فرسخ فلكي,star-angle-distance-unit,xcr-wkx-vzz-mkk,curated
+UO:0000021,gram,g,克,грамм,غرام,base-mass-unit,nmr-lbn-mkk,curated
+UO:0000009,kilogram,kg,千克,килограмм,كيلوغرام,thousand-mass-unit,lbl-lbn-mkk,curated
+UO:0000022,milligram,mg,毫克,миллиграмм,ملليغرام,thousand-fraction-mass,lbl-srh-lbn,curated
+UO:0000023,microgram,µg,微克,микрограмм,ميكروغرام,million-fraction-mass,lbv-srh-lbn,curated
+UO:0000024,nanogram,ng,纳克,нанограмм,نانوغرام,billion-fraction-mass,lbh-srh-lbn,curated
+UO:0000025,picogram,pg,皮克,пикограмм,بيكوغرام,trillion-fraction-mass,lbx-srh-lbn,curated
+ucum:t,ton,t,吨,тонна,طن,ton,ltd,curated
+UO:0010033,ounce,oz,盎司,унция,أونصة,small-weight-unit,nnz-vcn-mkk,curated
+UO:0010034,pound,lb,磅,фунт,رطل,pound,ltz,curated
+UO:0010035,stone,st,英石,стоун,ستون,stone-mass-unit,szl-lbn-mkk,curated
+UO:0010031,grain,gr,格令,гран,حبة,grain-mass-unit,xcw-lbn-mkk,curated
+ucum:[car_m],carat,ct,克拉,карат,قيراط,gem-mass-unit,bxr-lbn-mkk,curated
+UO:0000221,dalton,Da,道尔顿,дальтон,دالتون,atom-mass-unit,scd-lbn-mkk,curated
+UO:0000010,second,s,秒,секунда,ثانية,second,wmv,curated
+UO:0000028,millisecond,ms,毫秒,миллисекунда,مللي ثانية,thousand-fraction-second,lbl-srh-wmv,curated
+UO:0000029,microsecond,µs,微秒,микросекунда,ميكروثانية,million-fraction-second,lbv-srh-wmv,curated
+UO:0000150,nanosecond,ns,纳秒,наносекунда,نانوثانية,billion-fraction-second,lbh-srh-wmv,curated
+UO:0000030,picosecond,ps,皮秒,пикосекунда,بيكوثانية,trillion-fraction-second,lbx-srh-wmv,curated
+UO:0000031,minute,min,分钟,минута,دقيقة,minute_time,wnc,curated
+UO:0000032,hour,h,小时,час,ساعة,hour,wnx,curated
+UO:0000033,day,d,天,сутки,يوم,day,crr,curated
+UO:0000034,week,wk,周,неделя,أسبوع,week,wmr,curated
+UO:0000035,month,mo,月,месяц,شهر,month,wmw,curated
+UO:0000036,year,a,年,год,سنة,year,wmt,curated
+curated:unit:decade,decade,dec,十年,десятилетие,عقد,ten-year-span,mdz-wmt-wnl,curated
+UO:0000151,century,c,世纪,век,قرن,hundred-year-span,lbc-wmt-wnl,curated
+curated:unit:millennium,millennium,ka,千年,тысячелетие,ألفية,thousand-year-span,lbl-wmt-wnl,curated
+UO:0000080,square meter,m²,平方米,квадратный метр,متر مربع,square-meter,nwn-lbk,curated
+curated:unit:square-kilometer,square kilometer,km²,平方千米,квадратный километр,كيلومتر مربع,square-thousand-meter,nwn-lbl-lbk,curated
+UO:0000081,square centimeter,cm²,平方厘米,квадратный сантиметр,سنتيمتر مربع,square-hundred-fraction-meter,nwn-lbc-srh-lbk,curated
+UO:0000082,square millimeter,mm²,平方毫米,квадратный миллиметр,ملليمتر مربع,square-thousand-fraction-meter,nwn-lbl-srh-lbk,curated
+ucum:[sft_i],square foot,ft²,平方英尺,квадратный фут,قدم مربع,square-foot-area-unit,nwn-sdc-zcb-mkk,curated
+ucum:[smi_us],square mile,mi²,平方英里,квадратная миля,ميل مربع,square-road-area-unit,nwn-dlc-zcb-mkk,curated
+UO:0010010,hectare,ha,公顷,гектар,هكتار,hundred-square-land-unit,lbc-nwn-cmw-mkk,curated
+UO:0010025,acre,ac,英亩,акр,فدان,farm-land-area-unit,drz-cmw-zcb-mkk,curated
+ucum:b,barn,b,靶恩,барн,بارن,nucleus-cross-area-unit,ssh-nss-zcb-mkk,curated
+UO:0000099,liter,L,升,литр,لتر,cube-fluid-unit,whx-ndb-mkk,curated
+UO:0000098,milliliter,mL,毫升,миллилитр,ملليلتر,thousand-fraction-fluid-unit,lbl-srh-ndb-mkk,curated
+UO:0000101,microliter,µL,微升,микролитр,ميكرولتر,million-fraction-fluid-unit,lbv-srh-ndb-mkk,curated
+UO:0000209,deciliter,dL,分升,децилитр,ديسيلتر,ten-fraction-fluid-unit,mdz-srh-ndb-mkk,curated
+UO:0000096,cubic meter,m³,立方米,кубический метр,متر مكعب,cube-meter,whx-lbk,curated
+UO:0000097,cubic centimeter,cm³,立方厘米,кубический сантиметр,سنتيمتر مكعب,cube-hundred-fraction-meter,whx-lbc-srh-lbk,curated
+UO:0010030,gallon,gal,加仑,галлон,غالون,large-fluid-vessel-unit,nhx-ndb-sbf-mkk,curated
+UO:0010029,quart,qt,夸脱,кварта,كوارت,four-part-fluid-unit,mdt-mkm-ndb-mkk,curated
+UO:0010028,pint,pt,品脱,пинта,باينت,two-cup-fluid-unit,mdd-bkz-ndb-mkk,curated
+ucum:[cup_us],cup,cup,杯,чашка,كوب,cup-volume-unit,bkz-lbr-mkk,curated
+UO:0010026,fluid ounce,fl oz,液量盎司,жидкая унция,أونصة سائلة,small-fluid-volume-unit,nnz-ndb-lbr-mkk,curated
+ucum:[tbs_us],tablespoon,tbsp,汤匙,столовая ложка,ملعقة كبيرة,large-spoon-volume-unit,nhx-bzb-lbr-mkk,curated
+UO:0010040,teaspoon,tsp,茶匙,чайная ложка,ملعقة صغيرة,small-spoon-volume-unit,nnz-bzb-lbr-mkk,curated
+ucum:[bbl_us],barrel,bbl,桶,баррель,برميل,barrel-volume-unit,bnh-lbr-mkk,curated
+ucum:[bu_us],bushel,bu,蒲式耳,бушель,بوشل,dry-grain-volume-unit,nzt-xcw-lbr-mkk,curated
+UO:0000012,kelvin,K,开尔文,кельвин,كلفن,absolute-temperature-unit,nwl-vck-mkk,curated
+UO:0000027,celsius,°C,摄氏度,градус Цельсия,درجة مئوية,water-freeze-temperature-unit,szc-lzw-vck-mkk,curated
+UO:0000195,fahrenheit,°F,华氏度,градус Фаренгейта,فهرنهايت,salt-ice-temperature-unit,sxf-slk-vck-mkk,curated
+ucum:[degR],rankine,°R,兰氏度,градус Ранкина,رانكين,absolute-foot-temperature-unit,nwl-sdc-vck-mkk,curated
+UO:0000112,joule,J,焦耳,джоуль,جول,work-energy-unit,kfc-wbd-mkk,curated
+curated:unit:kilojoule,kilojoule,kJ,千焦,килоджоуль,كيلوجول,thousand-energy-unit,lbl-wbd-mkk,curated
+ucum:cal,calorie,cal,卡路里,калория,سعرة,water-heat-energy-unit,szc-wdl-wbd-mkk,curated
+ucum:[Cal],kilocalorie,kcal,千卡,килокалория,كيلو سعرة,food-heat-energy-unit,lcz-wdl-wbd-mkk,curated
+UO:0000266,electronvolt,eV,电子伏特,электронвольт,إلكترون فولت,electron-energy-unit,xwd-wbd-mkk,curated
+ucum:erg,erg,erg,尔格,эрг,إرغ,tiny-work-energy-unit,nwv-kfc-wbd-mkk,curated
+UO:0000114,watt,W,瓦特,ватт,واط,energy-power-unit,wbd-vvx-mkk,curated
+curated:unit:kilowatt,kilowatt,kW,千瓦,киловатт,كيلوواط,thousand-power-unit,lbl-vvx-mkk,curated
+curated:unit:megawatt,megawatt,MW,兆瓦,мегаватт,ميغاواط,million-power-unit,lbv-vvx-mkk,curated
+UO:0000223,watt-hour,Wh,瓦时,ватт-час,واط ساعة,power-hour-energy-unit,vvx-wnx-wbd-mkk,curated
+UO:0000224,kilowatt-hour,kWh,千瓦时,киловатт-час,كيلوواط ساعة,thousand-power-hour-unit,lbl-vvx-wnx-mkk,curated
+ucum:[HP],horsepower,hp,马力,лошадиная сила,حصان ميكانيكي,horse-work-power-unit,fkz-kfc-vvx-mkk,curated
+UO:0000108,newton,N,牛顿,ньютон,نيوتن,mass-force-unit,lbn-mhh-mkk,curated
+ucum:dyn,dyne,dyn,达因,дина,داين,small-mass-force-unit,nnz-lbn-mhh-mkk,curated
+UO:0000110,pascal,Pa,帕斯卡,паскаль,باسكال,force-area-press-unit,mhh-zcb-vbx-mkk,curated
+curated:unit:kilopascal,kilopascal,kPa,千帕,килопаскаль,كيلوباسكال,thousand-press-unit,lbl-vbx-mkk,curated
+UO:0010009,bar,bar,巴,бар,بار,air-press-bar-unit,szw-vbx-bmk-mkk,curated
+curated:unit:millibar,millibar,mbar,毫巴,миллибар,مليبار,thousand-fraction-bar-unit,lbl-srh-bmk-mkk,curated
+ucum:atm,atmosphere,atm,标准大气压,атмосфера,ضغط جوي,earth-air-press-unit,xcc-szw-vbx-mkk,curated
+curated:unit:torr,torr,Torr,托,торр,تور,mercury-column-press-unit,scw-zzr-vbx-mkk,curated
+ucum:[psi],pound per square inch,psi,磅每平方英寸,фунт на квадратный дюйм,رطل لكل بوصة مربعة,pound-square-thumb-press,ltz-nwn-szt-vbx,curated
+UO:0000106,hertz,Hz,赫兹,герц,هرتز,cycle-second-frequency-unit,mbx-wmv-wnz-mkk,curated
+curated:unit:kilohertz,kilohertz,kHz,千赫,килогерц,كيلوهرتز,thousand-frequency-unit,lbl-wnz-mkk,curated
+UO:0000325,megahertz,MHz,兆赫,мегагерц,ميغاهرتز,million-frequency-unit,lbv-wnz-mkk,curated
+curated:unit:gigahertz,gigahertz,GHz,吉赫,гигагерц,غيغاهرتز,billion-frequency-unit,lbh-wnz-mkk,curated
+UO:0000094,meter per second,m/s,米每秒,метр в секунду,متر في الثانية,meter-second-speed-unit,lbk-wmv-wmb-mkk,curated
+UO:0010008,kilometer per hour,km/h,千米每小时,километр в час,كيلومتر في الساعة,thousand-meter-hour-speed,lbl-lbk-wnx-wmb,curated
+ucum:[kn_i],knot,kn,节,узел,عقدة,sea-speed-unit,xcl-wmb-mkk,curated
+curated:unit:mach,mach,Ma,马赫,число Маха,ماخ,sound-speed-ratio-unit,mhw-wmb-ldc-mkk,curated
+UO:0000258,poise,P,泊,пуаз,بواز,fluid-drag-unit,ndb-wkd-mkk,curated
+ucum:St,stokes,St,斯托克斯,стокс,ستوكس,fluid-flow-drag-unit,ndb-zmb-wkd-mkk,curated
+UO:0000011,ampere,A,安培,ампер,أمبير,electric-current_flow-unit,lxl-wtv-mkk,curated
+UO:0000037,milliampere,mA,毫安,миллиампер,مللي أمبير,thousand-fraction-current_flow-unit,lbl-srh-wtv-mkk,curated
+UO:0000218,volt,V,伏特,вольт,فولت,electric-push-unit,lxl-kxm-mkk,curated
+UO:0000247,millivolt,mV,毫伏,милливольт,مللي فولت,thousand-fraction-push-unit,lbl-srh-kxm-mkk,curated
+UO:0000248,kilovolt,kV,千伏,киловольт,كيلوفولت,thousand-electric-push-unit,lbl-lxl-kxm-mkk,curated
+ucum:Ohm,ohm,Ω,欧姆,ом,أوم,electric-resist-unit,lxl-wll-mkk,curated
+UO:0000264,siemens,S,西门子,сименс,سيمنز,electric-conduct-unit,lxl-kcx-mkk,curated
+UO:0000220,coulomb,C,库仑,кулон,كولوم,electric-charge-unit,lxl-kvl-mkk,curated
+ucum:F,farad,F,法拉,фарада,فاراد,charge-store-unit,kvl-drn-mkk,curated
+ucum:H,henry,H,亨利,генри,هنري,coil-magnet-induce-unit,bxd-bsv-lvd-mkk,curated
+UO:0000228,tesla,T,特斯拉,тесла,تسلا,magnet-field-dense-unit,bsv-zcr-dnl-mkk,curated
+ucum:G,gauss,G,高斯,гаусс,غاوس,small-magnet-field-unit,nnz-bsv-zcr-mkk,curated
+UO:0000226,weber,Wb,韦伯,вебер,ويبر,magnet-flow-unit,bsv-zmb-mkk,curated
+ucum:Mx,maxwell,Mx,麦克斯韦,максвелл,ماكسويل,small-magnet-flow-unit,nnz-bsv-zmb-mkk,curated
+ucum:Oe,oersted,Oe,奥斯特,эрстед,أورستد,magnet-field-force-unit,bsv-zcr-mhh-mkk,curated
+UO:0000014,candela,cd,坎德拉,кандела,شمعة,candle-light-unit,bzw-nmm-mkk,curated
+UO:0000118,lumen,lm,流明,люмен,لومن,light-flow-unit,nmm-zmb-mkk,curated
+UO:0000116,lux,lx,勒克斯,люкс,لوكس,light-surface-unit,nmm-zcx-mkk,curated
+ucum:[diop],diopter,dpt,屈光度,диоптрия,ديوبتر,lens-focus-power-unit,tbh-hfr-vvx-mkk,curated
+UO:0000259,decibel,dB,分贝,децибел,ديسيبل,ten-sound-ratio-unit,mdz-mhw-ldc-mkk,curated
+ucum:B,bel,B,贝尔,бел,بل,sound-ratio-level-unit,mhw-ldc-nmz-mkk,curated
+ucum:Np,neper,Np,奈培,непер,نيبر,exponent-ratio-level-unit,vmb-ldc-nmz-mkk,curated
+UO:0000013,mole,mol,摩尔,моль,مول,molecule-count-unit,src-ldl-mkk,curated
+UO:0000040,millimole,mmol,毫摩尔,миллимоль,ملليمول,thousand-fraction-molecule-unit,lbl-srh-src-mkk,curated
+UO:0000039,micromole,µmol,微摩尔,микромоль,ميكرومول,million-fraction-molecule-unit,lbv-srh-src-mkk,curated
+UO:0000062,molar,M,摩尔浓度,молярность,مولاري,molecule-fluid-dense-unit,src-ndb-dnl-mkk,curated
+UO:0000120,katal,kat,卡塔尔,катал,كاتال,molecule-change-rate-unit,src-zmd-mtz-mkk,curated
+UO:0000132,becquerel,Bq,贝克勒尔,беккерель,بيكريل,atom-decay-rate-unit,scd-lxm-mtz-mkk,curated
+UO:0000133,curie,Ci,居里,кюри,كوري,high-decay-rate-unit,nnx-lxm-mtz-mkk,curated
+UO:0000134,gray,Gy,戈瑞,грэй,غراي,absorb-ray-dose-unit,lkn-wtn-tnv-mkk,curated
+UO:0000137,sievert,Sv,希沃特,зиверт,سيفرت,body-ray-dose-unit,sdh-wtn-tnv-mkk,curated
+UO:0000138,millisievert,mSv,毫希沃特,миллизиверт,مللي سيفرت,thousand-fraction-body-dose,lbl-srh-sdh-tnv,curated
+UO:0000136,roentgen,R,伦琴,рентген,رونتغن,air-ray-charge-unit,szw-wtn-kvl-mkk,curated
+UO:0000196,pH,pH,酸碱度,водородный показатель,درجة حموضة,acid-alkali-scale-unit,ndr-sxl-lnh-mkk,curated
+UO:0000123,radian,rad,弧度,радиан,راديان,arc-angle-unit,wbl-wkx-mkk,curated
+UO:0000125,steradian,sr,球面度,стерадиан,ستراديان,sphere-solid-angle-unit,vtz-nbx-wkx-mkk,curated
+UO:0000185,degree,°,度,градус,درجة,degree,mkc,curated
+curated:unit:arcminute,arcminute,′,角分,угловая минута,دقيقة قوسية,angle-minute_time-unit,wkx-wnc-mkk,curated
+curated:unit:arcsecond,arcsecond,″,角秒,угловая секунда,ثانية قوسية,angle-second-unit,wkx-wmv-mkk,curated
+UO:0000187,percent,%,百分之一,процент,بالمئة,hundred-part-ratio,lbc-mkm-ldc,curated
+UO:0000168,parts per thousand,‰,千分之一,промилле,في الألف,thousand-part-ratio,lbl-mkm-ldc,curated
+UO:0000169,parts per million,ppm,百万分之一,миллионная доля,جزء في المليون,million-part-ratio,lbv-mkm-ldc,curated
+UO:0000170,parts per billion,ppb,十亿分之一,миллиардная доля,جزء في المليار,billion-part-ratio,lbh-mkm-ldc,curated
+UO:0000171,parts per trillion,ppt,万亿分之一,триллионная доля,جزء في التريليون,trillion-part-ratio,lbx-mkm-ldc,curated
+UO:0000232,bit,bit,比特,бит,بت,bit,lbd,curated
+UO:0000233,byte,B,字节,байт,بايت,byte,ltt,curated
+UO:0000234,kilobyte,kB,千字节,килобайт,كيلوبايت,thousand-byte,lbl-ltt,curated
+UO:0000235,megabyte,MB,兆字节,мегабайт,ميغابايت,million-byte,lbv-ltt,curated
+UO:0000331,gigabyte,GB,吉字节,гигабайт,غيغابايت,billion-byte,lbh-ltt,curated
+UO:0000332,terabyte,TB,太字节,терабайт,تيرابايت,trillion-byte,lbx-ltt,curated
+curated:unit:petabyte,petabyte,PB,拍字节,петабайт,بيتابايت,vast-trillion-byte,dcz-lbx-ltt,curated
+ucum:Bd,baud,Bd,波特,бод,بود,signal-symbol-rate-unit,twn-twd-mtz-mkk,curated
+UO:0000240,dots per inch,dpi,每英寸点数,точек на дюйм,نقطة في البوصة,dot-thumb-print-scale,whf-szt-tfv-lnh,curated
+UO:0000001,length unit,,,,,distance-unit,vzz-mkk,unit-synth
+UO:0000002,mass unit,,,,,mass-unit,lbn-mkk,unit-synth
+UO:0000003,time unit,,,,,time-unit,mtk-mkk,unit-synth
+UO:0000004,electric current unit,,,,,electric-current_flow-measure,lxl-wtv-mtv,unit-synth
+UO:0000005,temperature unit,,,,,temperature-unit,vck-mkk,unit-synth
+UO:0000006,substance unit,,,,,molecule-unit,src-mkk,unit-synth
+UO:0000007,luminous intensity unit,,,,,light-strong-unit,nmm-nmb-mkk,unit-synth
+UO:0000026,femtogram,,,,,nucleus-fraction-mass-unit,ssh-srh-lbn-mkk,unit-synth
+UO:0000038,microampere,,,,,million-fraction-current_flow-unit,lbv-srh-wtv-mkk,unit-synth
+UO:0000041,nanomole,,,,,billion-fraction-molecule-unit,lbh-srh-src-mkk,unit-synth
+UO:0000042,picomole,,,,,trillion-fraction-molecule-unit,lbx-srh-src-mkk,unit-synth
+UO:0000043,femtomole,,,,,nucleus-fraction-molecule-unit,ssh-srh-src-mkk,unit-synth
+UO:0000044,attomole,,,,,quantum-fraction-molecule-unit,snb-srh-src-mkk,unit-synth
+UO:0000045,base unit,,,,,base-unit,nmr-mkk,unit-synth
+UO:0000046,prefix,,,,,scale-factor-unit,lnh-zdh-mkk,unit-synth
+UO:0000047,area unit,,,,,area-unit,zcb-mkk,unit-synth
+UO:0000048,acceleration unit,,,,,speed-change-unit,wmb-zmd-mkk,unit-synth
+UO:0000049,angular velocity unit,,,,,angle-velocity-unit,wkx-wdc-mkk,unit-synth
+UO:0000050,angular acceleration unit,,,,,angle-speed-change-unit,wkx-wmb-zmd-mkk,unit-synth
+UO:0000051,concentration unit,,,,,dense-unit,dnl-mkk,unit-synth
+UO:0000052,mass density unit,,,,,mass-dense-unit,lbn-dnl-mkk,unit-synth
+UO:0000053,luminance unit,,,,,bright-unit,ndm-mkk,unit-synth
+UO:0000054,area density unit,,,,,area-dense-unit,zcb-dnl-mkk,unit-synth
+UO:0000055,molar mass unit,,,,,molecule-dense-mass-unit,src-dnl-lbn-mkk,unit-synth
+UO:0000056,molar volume unit,,,,,molecule-dense-volume-unit,src-dnl-lbr-mkk,unit-synth
+UO:0000057,momentum unit,,,,,momentum-unit,vrt-mkk,unit-synth
+UO:0000058,rotational frequency unit,,,,,spin-frequency-unit,zbh-wnz-mkk,unit-synth
+UO:0000059,specific volume unit,,,,,pure-volume-unit,ntf-lbr-mkk,unit-synth
+UO:0000060,speed/velocity unit,,,,,speed-velocity,wmb-wdc,unit-synth
+UO:0000061,unit of molarity,,,,,unit-molecule-fluid,mkk-src-ndb,unit-synth
+UO:0000063,millimolar,,,,,thousand-fraction-molecule-dense,lbl-srh-src-dnl,unit-synth
+UO:0000064,micromolar,,,,,million-fraction-molecule-dense,lbv-srh-src-dnl,unit-synth
+UO:0000065,nanomolar,,,,,billion-fraction-molecule-dense,lbh-srh-src-dnl,unit-synth
+UO:0000066,picomolar,,,,,trillion-fraction-molecule-dense,lbx-srh-src-dnl,unit-synth
+UO:0000067,unit of molality,,,,,unit-molecule-mass,mkk-src-lbn,unit-synth
+UO:0000068,molal,,,,,molecule-mass-unit,src-lbn-mkk,unit-synth
+UO:0000069,millimolal,,,,,thousand-fraction-molecule-mass,lbl-srh-src-lbn,unit-synth
+UO:0000070,micromolal,,,,,million-fraction-molecule-mass,lbv-srh-src-lbn,unit-synth
+UO:0000071,nanomolal,,,,,billion-fraction-molecule-mass,lbh-srh-src-lbn,unit-synth
+UO:0000072,picomolal,,,,,trillion-fraction-molecule-mass,lbx-srh-src-lbn,unit-synth
+UO:0000073,femtomolar,,,,,nucleus-fraction-molecule-dense,ssh-srh-src-dnl,unit-synth
+UO:0000074,unit of normality,,,,,unit-acid-dense,mkk-ndr-dnl,unit-synth
+UO:0000075,normal,,,,,standard-unit,ntz-mkk,unit-synth
+UO:0000076,mole fraction,,,,,molecule-fraction-unit,src-srh-mkk,unit-synth
+UO:0000077,meter per second per second,,,,,meter-second-rate,lbk-wmv-mtz,unit-synth
+UO:0000078,radian per second per second,,,,,arc-second-rate,wbl-wmv-mtz,unit-synth
+UO:0000079,radian per second,,,,,arc-angle-second,wbl-wkx-wmv,unit-synth
+UO:0000083,kilogram per cubic meter,,,,,thousand-mass-cube-meter,lbl-lbn-whx-lbk,unit-synth
+UO:0000084,gram per cubic centimeter,,,,,mass-cube-meter,lbn-whx-lbk,unit-synth
+UO:0000085,candela per square meter,,,,,candle-square-meter,bzw-nwn-lbk,unit-synth
+UO:0000086,kilogram per square meter,,,,,thousand-mass-square-meter,lbl-lbn-nwn-lbk,unit-synth
+UO:0000087,kilogram per mole,,,,,thousand-mass-molecule,lbl-lbn-src,unit-synth
+UO:0000088,gram per mole,,,,,mass-molecule,lbn-src,unit-synth
+UO:0000089,cubic meter per mole,,,,,cube-meter-molecule,whx-lbk-src,unit-synth
+UO:0000090,cubic centimeter per mole,,,,,cube-meter-molecule-rate,whx-lbk-src-mtz,unit-synth
+UO:0000091,kilogram meter per second,,,,,thousand-meter-second,lbl-lbk-wmv,unit-synth
+UO:0000092,turns per second,,,,,turn-second,wkc-wmv,unit-synth
+UO:0000093,cubic meter per kilogram,,,,,cube-meter-thousand-mass,whx-lbk-lbl-lbn,unit-synth
+UO:0000095,volume unit,,,,,volume-unit,lbr-mkk,unit-synth
+UO:0000100,cubic decimeter,,,,,cube-ten-fraction-unit,whx-mdz-srh-mkk,unit-synth
+UO:0000102,nanoliter,,,,,billion-fraction-fluid-unit,lbh-srh-ndb-mkk,unit-synth
+UO:0000103,picoliter,,,,,trillion-fraction-fluid-unit,lbx-srh-ndb-mkk,unit-synth
+UO:0000104,femtoliter,,,,,nucleus-fraction-fluid-unit,ssh-srh-ndb-mkk,unit-synth
+UO:0000105,frequency unit,,,,,frequency-unit,wnz-mkk,unit-synth
+UO:0000107,force unit,,,,,force-unit,mhh-mkk,unit-synth
+UO:0000109,pressure unit,,,,,press-unit,vbx-mkk,unit-synth
+UO:0000111,energy unit,,,,,energy-unit,wbd-mkk,unit-synth
+UO:0000113,power unit,,,,,power-unit,vvx-mkk,unit-synth
+UO:0000115,illuminance unit,,,,,light-surface-measure,nmm-zcx-mtv,unit-synth
+UO:0000117,luminous flux unit,,,,,light-flow-measure,nmm-zmb-mtv,unit-synth
+UO:0000119,catalytic activity unit,,,,,change-active-unit,zmd-vbv-mkk,unit-synth
+UO:0000121,angle unit,,,,,angle-unit,wkx-mkk,unit-synth
+UO:0000122,plane angle unit,,,,,plane-angle-unit,whv-wkx-mkk,unit-synth
+UO:0000124,solid angle unit,,,,,solid-angle-unit,nbx-wkx-mkk,unit-synth
+UO:0000127,radiation unit,,,,,ray-unit,wtn-mkk,unit-synth
+UO:0000128,activity (of a radionuclide) unit,,,,,active-unit,vbv-mkk,unit-synth
+UO:0000129,absorbed dose unit,,,,,absorb-dose-unit,lkn-tnv-mkk,unit-synth
+UO:0000130,dose equivalent unit,,,,,dose-equal-unit,tnv-nkk-mkk,unit-synth
+UO:0000131,exposure unit,,,,,open-ray-unit,nms-wtn-mkk,unit-synth
+UO:0000135,rad,,,,,absorb-dose,lkn-tnv,unit-synth
+UO:0000139,microsievert,,,,,million-fraction-body-unit,lbv-srh-sdh-mkk,unit-synth
+UO:0000141,microgray,,,,,million-fraction-ray-unit,lbv-srh-wtn-mkk,unit-synth
+UO:0000142,milligray,,,,,thousand-fraction-ray-unit,lbl-srh-wtn-mkk,unit-synth
+UO:0000143,nanogray,,,,,billion-fraction-ray-unit,lbh-srh-wtn-mkk,unit-synth
+UO:0000144,nanosievert,,,,,billion-fraction-body-unit,lbh-srh-sdh-mkk,unit-synth
+UO:0000145,millicurie,,,,,thousand-fraction-decay-unit,lbl-srh-lxm-mkk,unit-synth
+UO:0000146,microcurie,,,,,million-fraction-decay-unit,lbv-srh-lxm-mkk,unit-synth
+UO:0000147,disintegrations per minute,,,,,atom-decay-minute_time,scd-lxm-wnc,unit-synth
+UO:0000148,counts per minute,,,,,count-minute_time,ldl-wnc,unit-synth
+UO:0000152,half life,,,,,half-life-unit,lbs-vdd-mkk,unit-synth
+UO:0000153,foot candle,,,,,foot-candle-unit,sdc-bzw-mkk,unit-synth
+UO:0000154,irradiance unit,,,,,ray-surface-unit,wtn-zcx-mkk,unit-synth
+UO:0000155,watt per square meter,,,,,power-square-meter,vvx-nwn-lbk,unit-synth
+UO:0000156,einstein per square meter per second,,,,,photon-square-second-rate,xwk-nwn-wmv-mtz,unit-synth
+UO:0000157,light unit,,,,,light-unit,nmm-mkk,unit-synth
+UO:0000158,watt per steradian per square meter,,,,,power-sphere-square-rate,vvx-vtz-nwn-mtz,unit-synth
+UO:0000159,radiant intensity unit,,,,,ray-strong-unit,wtn-nmb-mkk,unit-synth
+UO:0000160,microeinstein per square meter per second,,,,,million-square-second-rate,lbv-nwn-wmv-mtz,unit-synth
+UO:0000161,radiance unit,,,,,ray-bright-unit,wtn-ndm-mkk,unit-synth
+UO:0000162,watt per steradian,,,,,power-sphere-angle,vvx-vtz-wkx,unit-synth
+UO:0000163,mass percentage,,,,,mass-hundred-ratio-unit,lbn-lbc-ldc-mkk,unit-synth
+UO:0000164,mass volume percentage,,,,,mass-volume-hundred-unit,lbn-lbr-lbc-mkk,unit-synth
+UO:0000165,volume percentage,,,,,volume-hundred-ratio-unit,lbr-lbc-ldc-mkk,unit-synth
+UO:0000172,parts per quadrillion,,,,,part-thousand-trillion,mkm-lbl-lbx,unit-synth
+UO:0000173,gram per milliliter,,,,,mass-thousand-fluid,lbn-lbl-ndb,unit-synth
+UO:0000174,kilogram per liter,,,,,thousand-mass-fluid,lbl-lbn-ndb,unit-synth
+UO:0000175,gram per liter,,,,,mass-fluid,lbn-ndb,unit-synth
+UO:0000176,milligram per milliliter,,,,,thousand-mass-rate,lbl-lbn-mtz,unit-synth
+UO:0000177,unit per volume unit,,,,,unit-per-volume,mkk-lrt-lbr,unit-synth
+UO:0000178,unit per milliliter,,,,,unit-per-thousand-fluid,mkk-lrt-lbl-ndb,unit-synth
+UO:0000179,unit per liter,,,,,unit-per-fluid,mkk-lrt-ndb,unit-synth
+UO:0000180,mass per unit volume,,,,,mass-volume,lbn-lbr,unit-synth
+UO:0000181,enzyme unit,,,,,cell_biology-change-unit,shl-zmd-mkk,unit-synth
+UO:0000182,density unit,,,,,dense-measure,dnl-mtv,unit-synth
+UO:0000183,linear density unit,,,,,line-dense-unit,zht-dnl-mkk,unit-synth
+UO:0000184,kilogram per meter,,,,,thousand-mass-meter,lbl-lbn-lbk,unit-synth
+UO:0000186,dimensionless unit,,,,,pure-ratio-unit,ntf-ldc-mkk,unit-synth
+UO:0000188,pi,,,,,circle-ratio-unit,whn-ldc-mkk,unit-synth
+UO:0000189,count unit,,,,,count-unit,ldl-mkk,unit-synth
+UO:0000190,ratio unit,,,,,ratio-unit,ldc-mkk,unit-synth
+UO:0000191,fraction,,,,,fraction-unit,srh-mkk,unit-synth
+UO:0000192,molecule count,,,,,molecule-count,src-ldl,unit-synth
+UO:0000193,purity percentage,,,,,pure-hundred-ratio-unit,ntf-lbc-ldc-mkk,unit-synth
+UO:0000194,confluence percentage,,,,,surface-fill-hundred-unit,zcx-mmn-lbc-mkk,unit-synth
+UO:0000197,liter per kilogram,,,,,fluid-thousand-mass,ndb-lbl-lbn,unit-synth
+UO:0000198,milliliter per kilogram,,,,,thousand-fluid-mass,lbl-ndb-lbn,unit-synth
+UO:0000199,microliter per kilogram,,,,,million-fluid-thousand-mass,lbv-ndb-lbl-lbn,unit-synth
+UO:0000200,cell concentration unit,,,,,cell_biology-dense-unit,shl-dnl-mkk,unit-synth
+UO:0000201,cells per milliliter,,,,,cell_biology-thousand-fluid,shl-lbl-ndb,unit-synth
+UO:0000202,catalytic (activity) concentration unit,,,,,change-dense-unit,zmd-dnl-mkk,unit-synth
+UO:0000203,katal per cubic meter,,,,,molecule-change-cube-meter,src-zmd-whx-lbk,unit-synth
+UO:0000204,katal per liter,,,,,molecule-change-fluid,src-zmd-ndb,unit-synth
+UO:0000205,volume per unit volume,,,,,volume-rate,lbr-mtz,unit-synth
+UO:0000206,milliliter per cubic meter,,,,,thousand-fluid-cube-meter,lbl-ndb-whx-lbk,unit-synth
+UO:0000207,milliliter per liter,,,,,thousand-fluid,lbl-ndb,unit-synth
+UO:0000208,gram per deciliter,,,,,mass-ten-fluid,lbn-mdz-ndb,unit-synth
+UO:0000210,colony forming unit,,,,,group-grow-unit,lcf-wxs-mkk,unit-synth
+UO:0000211,plaque forming unit,,,,,spot-grow-unit,zcs-wxs-mkk,unit-synth
+UO:0000212,colony forming unit per volume,,,,,group-grow-volume,lcf-wxs-lbr,unit-synth
+UO:0000213,colony forming unit per milliliter,,,,,group-grow-thousand-fluid,lcf-wxs-lbl-ndb,unit-synth
+UO:0000214,plaque forming unit per volume,,,,,spot-grow-volume,zcs-wxs-lbr,unit-synth
+UO:0000215,plaque forming unit per milliliter,,,,,spot-grow-thousand-fluid,zcs-wxs-lbl-ndb,unit-synth
+UO:0000216,disintegrations per second,,,,,atom-decay-second,scd-lxm-wmv,unit-synth
+UO:0000217,electric potential difference unit,,,,,electric-push-shift-unit,lxl-kxm-zmw-mkk,unit-synth
+UO:0000219,electric charge,,,,,electric-charge,lxl-kvl,unit-synth
+UO:0000222,kilodalton,,,,,thousand-atom-mass-unit,lbl-scd-lbn-mkk,unit-synth
+UO:0000225,magnetic flux unit,,,,,magnet-flow-measure,bsv-zmb-mtv,unit-synth
+UO:0000227,magnetic flux density unit,,,,,magnet-flow-dense-unit,bsv-zmb-dnl-mkk,unit-synth
+UO:0000229,volt-hour,,,,,electric-push-hour-unit,lxl-kxm-wnx-mkk,unit-synth
+UO:0000230,kilovolt-hour,,,,,thousand-electric-push-hour,lbl-lxl-kxm-wnx,unit-synth
+UO:0000231,information unit,,,,,data-unit,zsd-mkk,unit-synth
+UO:0000236,image resolution unit,,,,,image-sharp-unit,mvn-nfc-mkk,unit-synth
+UO:0000237,chroma sampling unit,,,,,color-sample-unit,nmt-mfl-mkk,unit-synth
+UO:0000238,dynamic range unit,,,,,active-range-unit,vbv-vzr-mkk,unit-synth
+UO:0000239,spatial resolution unit,,,,,space-sharp-unit,lcv-nfc-mkk,unit-synth
+UO:0000241,micron pixel,,,,,million-meter-screen-unit,lbv-lbk-bht-mkk,unit-synth
+UO:0000242,pixels per inch,,,,,screen-dot-thumb,bht-whf-szt,unit-synth
+UO:0000243,pixels per millimeter,,,,,screen-dot-thousand-meter,bht-whf-lbl-lbk,unit-synth
+UO:0000244,base pair,,,,,base-pair-unit,nmr-zsx-mkk,unit-synth
+UO:0000245,kibibyte,,,,,two-thousand-byte-unit,mdd-lbl-ltt-mkk,unit-synth
+UO:0000246,mebibyte,,,,,two-million-byte-unit,mdd-lbv-ltt-mkk,unit-synth
+UO:0000249,microvolt,,,,,million-fraction-electric-unit,lbv-srh-lxl-mkk,unit-synth
+UO:0000250,nanovolt,,,,,billion-fraction-electric-unit,lbh-srh-lxl-mkk,unit-synth
+UO:0000251,picovolt,,,,,trillion-fraction-electric-unit,lbx-srh-lxl-mkk,unit-synth
+UO:0000252,megavolt,,,,,million-electric-push-unit,lbv-lxl-kxm-mkk,unit-synth
+UO:0000253,surface tension unit,,,,,surface-tension-unit,zcx-vtx-mkk,unit-synth
+UO:0000254,newton per meter,,,,,force-meter,mhh-lbk,unit-synth
+UO:0000255,dyne per cm,,,,,force-hundred-meter,mhh-lbc-lbk,unit-synth
+UO:0000256,viscosity unit,,,,,fluid-drag-measure,ndb-wkd-mtv,unit-synth
+UO:0000257,pascal second,,,,,press-second-unit,vbx-wmv-mkk,unit-synth
+UO:0000260,effective dose unit,,,,,real-dose-unit,nnh-tnv-mkk,unit-synth
+UO:0000261,conduction unit,,,,,conduct-unit,kcx-mkk,unit-synth
+UO:0000262,electrical conduction unit,,,,,electric-conduct-measure,lxl-kcx-mtv,unit-synth
+UO:0000263,heat conduction unit,,,,,heat-conduct-unit,wdl-kcx-mkk,unit-synth
+UO:0000265,watt per meter kelvin,,,,,power-meter-temperature,vvx-lbk-vck,unit-synth
+UO:0000267,electric field strength unit,,,,,electric-field-strong-unit,lxl-zcr-nmb-mkk,unit-synth
+UO:0000268,volt per meter,,,,,electric-push-meter,lxl-kxm-lbk,unit-synth
+UO:0000269,absorbance unit,,,,,absorb-unit,lkn-mkk,unit-synth
+UO:0000270,volumetric flow rate unit,,,,,volume-flow-rate-unit,lbr-zmb-mtz-mkk,unit-synth
+UO:0000271,microliters per minute,,,,,million-fluid-minute_time,lbv-ndb-wnc,unit-synth
+UO:0000272,millimetres of mercury,,,,,thousand-meter-mercury-unit,lbl-lbk-scw-mkk,unit-synth
+UO:0000273,milligram per liter,,,,,thousand-mass-fluid-rate,lbl-lbn-ndb-mtz,unit-synth
+UO:0000274,microgram per milliliter,,,,,million-mass-thousand-fluid,lbv-lbn-lbl-ndb,unit-synth
+UO:0000275,nanogram per milliliter,,,,,billion-mass-thousand-fluid,lbh-lbn-lbl-ndb,unit-synth
+UO:0000276,amount per container,,,,,amount-vessel,cmc-sbf,unit-synth
+UO:0000277,ug/disk,,,,,million-mass-disk,lbv-lbn-whs,unit-synth
+UO:0000278,nmole/disk,,,,,billion-molecule-disk,lbh-src-whs,unit-synth
+UO:0000279,milliunits per milliliter,,,,,thousand-unit-fluid,lbl-mkk-ndb,unit-synth
+UO:0000280,rate unit,,,,,rate-unit,mtz-mkk,unit-synth
+UO:0000281,count per nanomolar second,,,,,count-billion-second,ldl-lbh-wmv,unit-synth
+UO:0000282,count per molar second,,,,,count-molecule-second,ldl-src-wmv,unit-synth
+UO:0000283,kilogram per hectare,,,,,thousand-mass-hundred-land,lbl-lbn-lbc-cmw,unit-synth
+UO:0000284,count per nanomolar,,,,,count-billion-dense,ldl-lbh-dnl,unit-synth
+UO:0000285,count per molar,,,,,count-molecule-dense,ldl-src-dnl,unit-synth
+UO:0000286,yotta,Y,,,,extreme-trillion-scale-unit,nsw-lbx-lnh-mkk,unit-synth
+UO:0000287,hecto,h,,,,hundred-scale-unit,lbc-lnh-mkk,unit-synth
+UO:0000288,zetta,Z,,,,giant-trillion-scale-unit,nzc-lbx-lnh-mkk,unit-synth
+UO:0000289,exa,E,,,,large-trillion-scale-unit,nhx-lbx-lnh-mkk,unit-synth
+UO:0000290,peta,P,,,,vast-trillion-scale-unit,dcz-lbx-lnh-mkk,unit-synth
+UO:0000291,tera,T,,,,trillion-scale-unit,lbx-lnh-mkk,unit-synth
+UO:0000292,giga,G,,,,billion-scale-unit,lbh-lnh-mkk,unit-synth
+UO:0000293,mega,M,,,,million-scale-unit,lbv-lnh-mkk,unit-synth
+UO:0000294,kilo,k,,,,thousand-scale-unit,lbl-lnh-mkk,unit-synth
+UO:0000295,deca,,,,,ten-scale-unit,mdz-lnh-mkk,unit-synth
+UO:0000296,deci,d,,,,ten-fraction-scale-unit,mdz-srh-lnh-mkk,unit-synth
+UO:0000297,milli,m,,,,thousand-fraction-scale-unit,lbl-srh-lnh-mkk,unit-synth
+UO:0000298,centi,c,,,,hundred-fraction-scale-unit,lbc-srh-lnh-mkk,unit-synth
+UO:0000299,micro,u,,,,million-fraction-scale-unit,lbv-srh-lnh-mkk,unit-synth
+UO:0000300,nano,n,,,,billion-fraction-scale-unit,lbh-srh-lnh-mkk,unit-synth
+UO:0000301,microgram per liter,,,,,million-mass-fluid,lbv-lbn-ndb,unit-synth
+UO:0000302,pico,p,,,,trillion-fraction-scale-unit,lbx-srh-lnh-mkk,unit-synth
+UO:0000303,femto,f,,,,nucleus-fraction-scale-unit,ssh-srh-lnh-mkk,unit-synth
+UO:0000304,atto,a,,,,quantum-fraction-scale-unit,snb-srh-lnh-mkk,unit-synth
+UO:0000305,zepto,z,,,,deep-quantum-scale-unit,ndh-snb-lnh-mkk,unit-synth
+UO:0000306,yocto,y,,,,tiny-quantum-scale-unit,nwv-snb-lnh-mkk,unit-synth
+UO:0000307,dose unit,,,,,dose-unit,tnv-mkk,unit-synth
+UO:0000308,milligram per kilogram,,,,,thousand-mass,lbl-lbn,unit-synth
+UO:0000309,milligram per square meter,,,,,thousand-mass-square-rate,lbl-lbn-nwn-mtz,unit-synth
+UO:0000310,dosage unit,,,,,dose-measure,tnv-mtv,unit-synth
+UO:0000311,milligram per kilogram per day,,,,,thousand-day-rate,lbl-crr-mtz,unit-synth
+UO:0000312,relative light unit,,,,,scale-light-unit,lnh-nmm-mkk,unit-synth
+UO:0000313,relative luminescence unit,,,,,scale-glow-unit,lnh-vdw-mkk,unit-synth
+UO:0000314,relative fluorescence unit,,,,,scale-flash-glow-unit,lnh-wbr-vdw-mkk,unit-synth
+UO:0000315,turbidity unit,,,,,cloud-fluid-unit,wtd-ndb-mkk,unit-synth
+UO:0000316,cells per microliter,,,,,cell_biology-million-fluid,shl-lbv-ndb,unit-synth
+UO:0000317,cells per well,,,,,cell_biology-well,shl-nnr,unit-synth
+UO:0000318,formazin nephelometric unit,[FNU],,,,cloud-scatter-light-unit,wtd-vcz-nmm-mkk,unit-synth
+UO:0000319,radioactivity concentration,,,,,decay-dense-unit,lxm-dnl-mkk,unit-synth
+UO:0000320,curie per liter,,,,,decay-fluid,lxm-ndb,unit-synth
+UO:0000321,microcurie per milliliter,,,,,million-decay-thousand-fluid,lbv-lxm-lbl-ndb,unit-synth
+UO:0000322,fold dilution,,,,,fold-thin-mix-unit,wkr-ntc-cfl-mkk,unit-synth
+UO:0000323,ton per hectare,,,,,ton-hundred-land,ltd-lbc-cmw,unit-synth
+UO:0000324,square angstrom,,,,,square-atom-meter-unit,nwn-scd-lbk-mkk,unit-synth
+UO:0000326,centiMorgan,,,,,hundred-fraction-gene-unit,lbc-srh-sbt-mkk,unit-synth
+UO:0000327,centiRay,,,,,hundred-fraction-ray-unit,lbc-srh-wtn-mkk,unit-synth
+UO:0010001,square micrometer,,,,,square-million-fraction-unit,nwn-lbv-srh-mkk,unit-synth
+UO:0010002,millisiemens,,,,,thousand-fraction-conduct-unit,lbl-srh-kcx-mkk,unit-synth
+UO:0010003,micromole per litre,,,,,million-molecule-fluid,lbv-src-ndb,unit-synth
+UO:0010004,micromole per kilogram,,,,,million-molecule-thousand-mass,lbv-src-lbl-lbn,unit-synth
+UO:0010005,millimeters per day,,,,,thousand-meter-day,lbl-lbk-crr,unit-synth
+UO:0010007,volt-second per square centimeter,,,,,electric-second-square-meter,lxl-wmv-nwn-lbk,unit-synth
+UO:0010021,cable,,,,,cable-unit,kbb-mkk,unit-synth
+UO:0010023,perch,,,,,land-rod-unit,cmw-bbl-mkk,unit-synth
+UO:0010024,rood,,,,,farm-four-part-unit,drz-mdt-mkm-mkk,unit-synth
+UO:0010027,gill,[gil_us],,,,small-cup-unit,nnz-bkz-mkk,unit-synth
+UO:0010032,drachm,,,,,pinch-weight-unit,vkw-vcn-mkk,unit-synth
+UO:0010036,quarter,,,,,four-part-unit,mdt-mkm-mkk,unit-synth
+UO:0010037,hundredweight,,,,,hundred-pound-unit,lbc-ltz-mkk,unit-synth
+UO:0010039,slug,,,,,mass-force,lbn-mhh,unit-synth
+UO:0010045,metric cup,[cup_m],,,,decimal-cup-unit,dnz-bkz-mkk,unit-synth
+UO:0010049,gram per square meter,,,,,mass-square-meter,lbn-nwn-lbk,unit-synth
+UO:0010050,nanogram per microliter,,,,,billion-mass-million-fluid,lbh-lbn-lbv-ndb,unit-synth
+UO:0010052,pounds per square inch,,,,,pound-square-thumb,ltz-nwn-szt,unit-synth
+UO:0010054,picoampere,,,,,trillion-fraction-current_flow-unit,lbx-srh-wtv-mkk,unit-synth
+UO:0010055,centigray,,,,,hundred-fraction-ray-dose,lbc-srh-wtn-tnv,unit-synth
+UO:0010056,gigaelectronvolt,,,,,billion-electron-energy-unit,lbh-xwd-wbd-mkk,unit-synth
+UO:0010057,gigaelectronvolt per nucleon,,,,,billion-energy-nucleus-particle,lbh-wbd-ssh-sxz,unit-synth
+UO:0010058,megaelectronvolt per nucleon,,,,,million-energy-nucleus-particle,lbv-wbd-ssh-sxz,unit-synth
+UO:0010059,kiloelectronvolt per micron,,,,,thousand-energy-million-meter,lbl-wbd-lbv-lbk,unit-synth
+UO:0010060,gray per minute,,,,,ray-dose-minute_time,wtn-tnv-wnc,unit-synth
+UO:0010061,centigray per minute,,,,,hundred-dose-minute_time,lbc-tnv-wnc,unit-synth
+UO:0010062,milligray per minute,,,,,thousand-dose-minute_time,lbl-tnv-wnc,unit-synth
+UO:0010063,milligray per day,,,,,thousand-dose-day,lbl-tnv-crr,unit-synth
+UO:0010064,milligray per hour,,,,,thousand-dose-hour,lbl-tnv-wnx,unit-synth
+UO:0010065,milligray per second,,,,,thousand-dose-second,lbl-tnv-wmv,unit-synth
+UO:0010067,milligram per deciliter,,,,,thousand-mass-ten-fluid,lbl-lbn-mdz-ndb,unit-synth
+UO:0010068,microgram per deciliter,,,,,million-mass-ten-fluid,lbv-lbn-mdz-ndb,unit-synth
+UO:0010070,picogram per milliliter,,,,,trillion-mass-thousand-fluid,lbx-lbn-lbl-ndb,unit-synth
+UO:0010071,microgram per square centimeter,,,,,million-mass-square-meter,lbv-lbn-nwn-lbk,unit-synth
+UO:0010072,microgram per microliter,,,,,million-mass-rate,lbv-lbn-mtz,unit-synth
+UO:0010073,cell count,,,,,cell_biology-count-unit,shl-ldl-mkk,unit-synth
+UO:0010074,heartbeats per minute,,,,,heart-beat-minute_time,mkb-mmk-wnc,unit-synth
+UO:0010075,multiplicity of infection,,,,,multiple-virus-unit,dhz-fkr-mkk,unit-synth
+UO:0010076,breaths per minute,,,,,breath-minute_time,kzd-wnc,unit-synth
+UO:0010077,PCR quantification cycle,,,,,gene-copy-measure-unit,sbt-tsl-mtv-mkk,unit-synth
+UO:0010080,titer,,,,,mix-strong-unit,cfl-nmb-mkk,unit-synth
+ucum:da,deka,da,,,,ten-scale-factor,mdz-lnh-zdh,unit-synth
+ucum:[pi],the number pi,[pi],,,,number-circle-ratio-unit,vvl-whn-ldc-mkk,unit-synth
+ucum:gon,gon,gon,,,,hundred-angle-unit,lbc-wkx-mkk,unit-synth
+ucum:ar,are,ar,,,,land-area-unit,cmw-zcb-mkk,unit-synth
+ucum:a_t,tropical year,a_t,,,,sun-year-unit,xwx-wmt-mkk,unit-synth
+ucum:a_j,mean Julian year,a_j,,,,mean-old-calendar-unit,nmf-dst-wdd-mkk,unit-synth
+ucum:a_g,mean Gregorian year,a_g,,,,mean-modern-calendar-unit,nmf-dhv-wdd-mkk,unit-synth
+ucum:mo_s,synodal month,mo_s,,,,moon-month-unit,xrn-wmw-mkk,unit-synth
+ucum:mo_j,mean Julian month,mo_j,,,,mean-old-calendar-month,nmf-dst-wdd-wmw,unit-synth
+ucum:mo_g,mean Gregorian month,mo_g,,,,mean-modern-calendar-month,nmf-dhv-wdd-wmw,unit-synth
+ucum:u,unified atomic mass unit,u,,,,standard-atom-mass-unit,ntz-scd-lbn-mkk,unit-synth
+ucum:[c],velocity of light,[c],,,,velocity-light-unit,wdc-nmm-mkk,unit-synth
+ucum:[h],Planck constant,[h],,,,quantum-constant-unit,snb-dmz-mkk,unit-synth
+ucum:[k],Boltzmann constant,[k],,,,heat-atom-constant-unit,wdl-scd-dmz-mkk,unit-synth
+ucum:[eps_0],permittivity of vacuum,[eps_0],,,,electric-space-void-unit,lxl-lcv-dcl-mkk,unit-synth
+ucum:[mu_0],permeability of vacuum,[mu_0],,,,magnet-space-void-unit,bsv-lcv-dcl-mkk,unit-synth
+ucum:[e],elementary charge,[e],,,,base-charge-unit,nmr-kvl-mkk,unit-synth
+ucum:[m_e],electron mass,[m_e],,,,electron-mass-unit,xwd-lbn-mkk,unit-synth
+ucum:[m_p],proton mass,[m_p],,,,proton-mass-unit,xwh-lbn-mkk,unit-synth
+ucum:[G],Newtonian constant of gravitation,[G],,,,gravity-constant-unit,wkt-dmz-mkk,unit-synth
+ucum:[g],standard acceleration of free fall,[g],,,,standard-speed-change-unit,ntz-wmb-zmd-mkk,unit-synth
+ucum:gf,gram-force,gf,,,,mass-force-measure,lbn-mhh-mtv,unit-synth
+ucum:[lbf_av],pound force,[lbf_av],,,,pound-force-unit,ltz-mhh-mkk,unit-synth
+ucum:Ky,Kayser,Ky,,,,wave-count-unit,zmc-ldl-mkk,unit-synth
+ucum:Gal,Gal,Gal,,,,fall-speed-unit,ckd-wmb-mkk,unit-synth
+ucum:Bi,Biot,Bi,,,,flow-charge-unit,zmb-kvl-mkk,unit-synth
+ucum:Gb,Gilbert,Gb,,,,magnet-push-unit,bsv-kxm-mkk,unit-synth
+ucum:sb,stilb,sb,,,,bright-area-unit,ndm-zcb-mkk,unit-synth
+ucum:Lmb,Lambert,Lmb,,,,glow-surface-unit,vdw-zcx-mkk,unit-synth
+ucum:ph,phot,ph,,,,light-area-unit,nmm-zcb-mkk,unit-synth
+ucum:[sin_i],square inch,[sin_i],,,,square-thumb-unit,nwn-szt-mkk,unit-synth
+ucum:[syd_i],square yard,[syd_i],,,,square-yard-unit,nwn-ltl-mkk,unit-synth
+ucum:[cin_i],cubic inch,[cin_i],,,,cube-thumb-unit,whx-szt-mkk,unit-synth
+ucum:[cft_i],cubic foot,[cft_i],,,,cube-foot-unit,whx-sdc-mkk,unit-synth
+ucum:[cyd_i],cubic yard,[cyd_i],,,,cube-yard-unit,whx-ltl-mkk,unit-synth
+ucum:[bf_i],board foot,[bf_i],,,,board_plank-foot-unit,bzz-sdc-mkk,unit-synth
+ucum:[cr_i],cord,[cr_i],,,,wood-volume-unit,sxx-lbr-mkk,unit-synth
+ucum:[mil_i],mil,[mil_i],,,,thousand-thumb-unit,lbl-szt-mkk,unit-synth
+ucum:[cml_i],circular mil,[cml_i],,,,circle-thousand-thumb-unit,whn-lbl-szt-mkk,unit-synth
+ucum:[hd_i],hand,[hd_i],,,,hand-unit,sdw-mkk,unit-synth
+ucum:[rd_us],rod,[rd_us],,,,rod-unit,bbl-mkk,unit-synth
+ucum:[ch_us],Gunter's chain,[ch_us],,,,land-measure-chain-unit,cmw-mtv-zhz-mkk,unit-synth
+ucum:[lk_us],link for Gunter's chain,[lk_us],,,,link-land-measure-unit,mmc-cmw-mtv-mkk,unit-synth
+ucum:[rch_us],Ramden's chain,[rch_us],,,,iron-chain-unit,slh-zhz-mkk,unit-synth
+ucum:[rlk_us],link for Ramden's chain,[rlk_us],,,,link-iron-chain-unit,mmc-slh-zhz-mkk,unit-synth
+ucum:[srd_us],square rod,[srd_us],,,,square-rod-unit,nwn-bbl-mkk,unit-synth
+ucum:[sct],section,[sct],,,,land-square-unit,cmw-nwn-mkk,unit-synth
+ucum:[twp],township,[twp],,,,town-land-unit,zrv-cmw-mkk,unit-synth
+ucum:[pc_br],pace,[pc_br],,,,pace-unit,wnb-mkk,unit-synth
+ucum:[fdr_us],fluid dram,[fdr_us],,,,fluid-pinch-weight-unit,ndb-vkw-vcn-mkk,unit-synth
+ucum:[min_us],minim,[min_us],,,,tiny-drop-unit,nwv-wkw-mkk,unit-synth
+ucum:[pk_us],peck,[pk_us],,,,dry-vessel-unit,nzt-sbf-mkk,unit-synth
+ucum:[dqt_us],dry quart,[dqt_us],,,,dry-four-vessel-unit,nzt-mdt-sbf-mkk,unit-synth
+ucum:[dpt_us],dry pint,[dpt_us],,,,dry-half-vessel-unit,nzt-lbs-sbf-mkk,unit-synth
+ucum:[foz_m],metric fluid ounce,[foz_m],,,,decimal-fluid-small-unit,dnz-ndb-nnz-mkk,unit-synth
+ucum:[tsp_m],metric teaspoon,[tsp_m],,,,decimal-small-spoon-unit,dnz-nnz-bzb-mkk,unit-synth
+ucum:[tbs_m],metric tablespoon,[tbs_m],,,,decimal-large-spoon-unit,dnz-nhx-bzb-mkk,unit-synth
+ucum:[dr_av],dram,[dr_av],,,,pinch-weight,vkw-vcn,unit-synth
+ucum:[scwt_av],short hundredweight,[scwt_av],,,,short-hundred-pound-unit,nfw-lbc-ltz-mkk,unit-synth
+ucum:[lcwt_av],long hundredweight,[lcwt_av],,,,long-hundred-pound-unit,nnv-lbc-ltz-mkk,unit-synth
+ucum:[ston_av],short ton,[ston_av],,,,short-ton-unit,nfw-ltd-mkk,unit-synth
+ucum:[lton_av],long ton,[lton_av],,,,long-ton-unit,nnv-ltd-mkk,unit-synth
+ucum:[pwt_tr],pennyweight,[pwt_tr],,,,coin-weight-unit,cbn-vcn-mkk,unit-synth
+ucum:[sc_ap],scruple,[sc_ap],,,,tiny-weight-unit,nwv-vcn-mkk,unit-synth
+ucum:[oz_m],metric ounce,[oz_m],,,,decimal-small-weight-unit,dnz-nnz-vcn-mkk,unit-synth
+ucum:[lne],line,[lne],,,,line-unit,zht-mkk,unit-synth
+ucum:[pnt],point,[pnt],,,,print-dot-unit,tfv-whf-mkk,unit-synth
+ucum:[pca],pica,[pca],,,,print-line-unit,tfv-zht-mkk,unit-synth
+ucum:[pnt_pr],Printer's point,[pnt_pr],,,,print-dot,tfv-whf,unit-synth
+ucum:[pca_pr],Printer's pica,[pca_pr],,,,print-line,tfv-zht,unit-synth
+ucum:[pied],pied,[pied],,,,old-foot-unit,dst-sdc-mkk,unit-synth
+ucum:[pouce],pouce,[pouce],,,,old-thumb-unit,dst-szt-mkk,unit-synth
+ucum:[ligne],ligne,[ligne],,,,old-line-unit,dst-zht-mkk,unit-synth
+ucum:[didot],didot,[didot],,,,print-point-unit,tfv-hfd-mkk,unit-synth
+ucum:[cicero],cicero,[cicero],,,,print-span-unit,tfv-wnl-mkk,unit-synth
+ucum:cal_m,mean calorie,cal_m,,,,mean-heat-energy-unit,nmf-wdl-wbd-mkk,unit-synth
+ucum:cal_IT,international table calorie,cal_IT,,,,world-table_grid-heat-unit,zwn-txm-wdl-mkk,unit-synth
+ucum:cal_th,thermochemical calorie,cal_th,,,,heat-change-energy-unit,wdl-zmd-wbd-mkk,unit-synth
+ucum:[Btu_m],mean British thermal unit,[Btu_m],,,,mean-island-heat-unit,nmf-xlm-wdl-mkk,unit-synth
+ucum:[Btu_IT],international table British thermal unit,[Btu_IT],,,,world-table_grid-island-unit,zwn-txm-xlm-mkk,unit-synth
+ucum:[Btu_th],thermochemical British thermal unit,[Btu_th],,,,heat-change-island-unit,wdl-zmd-xlm-mkk,unit-synth
+ucum:[Btu],British thermal unit,[Btu],,,,island-heat-unit,xlm-wdl-mkk,unit-synth
+ucum:m[H2O],meter of water column,m[H2O],,,,meter-water-column-unit,lbk-szc-zzr-mkk,unit-synth
+ucum:m[Hg],meter of mercury column,m[Hg],,,,meter-mercury-column-unit,lbk-scw-zzr-mkk,unit-synth
+ucum:[in_i'H2O],inch of water column,[in_i'H2O],,,,thumb-water-column-unit,szt-szc-zzr-mkk,unit-synth
+ucum:[in_i'Hg],inch of mercury column,[in_i'Hg],,,,thumb-mercury-column-unit,szt-scw-zzr-mkk,unit-synth
+ucum:%[slope],percent of slope,%[slope],,,,hundred-ratio-slope-unit,lbc-ldc-xlf-mkk,unit-synth
+ucum:[mesh_i],mesh,[mesh_i],,,,mesh-unit,ltm-mkk,unit-synth
+ucum:[drp],drop,[drp],,,,drop-unit,wkw-mkk,unit-synth
+ucum:eq,equivalents,eq,,,,equal-molecule-unit,nkk-src-mkk,unit-synth
+ucum:osm,osmole,osm,,,,salt-molecule-unit,sxf-src-mkk,unit-synth
+ucum:g%,gram percent,g%,,,,mass-hundred-ratio,lbn-lbc-ldc,unit-synth
+ucum:[S],Svedberg unit,[S],,,,sink-rate-unit,tkf-mtz-mkk,unit-synth
+ucum:[HPF],high power field,[HPF],,,,high-power-field-unit,nnx-vvx-zcr-mkk,unit-synth
+ucum:[LPF],low power field,[LPF],,,,low-power-field-unit,nhc-vvx-zcr-mkk,unit-synth
+ucum:[iU],international unit,[iU],,,,world-unit,zwn-mkk,unit-synth
+ucum:[tb'U],tuberculin unit,[tb'U],,,,lung-germ-unit,ssk-hzk-mkk,unit-synth
+ucum:[FFU],focus forming units,[FFU],,,,focus-grow-unit,hfr-wxs-mkk,unit-synth
+ucum:[IR],index of reactivity,[IR],,,,index-change-unit,ldz-zmd-mkk,unit-synth
+ucum:[AU],allergen unit,[AU],,,,allergy-unit,vtb-mkk,unit-synth
+ucum:[PNU],protein nitrogen unit,[PNU],,,,protein-nitrogen-unit,fnw-fnz-mkk,unit-synth
+ucum:[Lf],Limit of flocculation,[Lf],,,,limit-clump-unit,vzh-zff-mkk,unit-synth
+ucum:[FEU],fibrinogen equivalent unit,[FEU],,,,blood-fiber-equal-unit,sbz-sll-nkk-mkk,unit-synth
+ucum:B[SPL],bel sound pressure,B[SPL],,,,ratio-level-sound-unit,ldc-nmz-mhw-mkk,unit-synth
+ucum:B[V],bel volt,B[V],,,,ratio-level-electric-unit,ldc-nmz-lxl-mkk,unit-synth
+ucum:B[mV],bel millivolt,B[mV],,,,ratio-level-thousand-unit,ldc-nmz-lbl-mkk,unit-synth
+ucum:B[uV],bel microvolt,B[uV],,,,ratio-level-million-unit,ldc-nmz-lbv-mkk,unit-synth
+ucum:B[10.nV],bel 10 nanovolt,B[10.nV],,,,ratio-level-billion-unit,ldc-nmz-lbh-mkk,unit-synth
+ucum:B[W],bel watt,B[W],,,,ratio-level-power-unit,ldc-nmz-vvx-mkk,unit-synth
+ucum:B[kW],bel kilowatt,B[kW],,,,ratio-level-thousand-power,ldc-nmz-lbl-vvx,unit-synth
+ucum:st,stere,st,,,,cube-wood-unit,whx-sxx-mkk,unit-synth
+ucum:att,technical atmosphere,att,,,,work-air-press-unit,kfc-szw-vbx-mkk,unit-synth
+ucum:mho,mho,mho,,,,conduct-measure,kcx-mtv,unit-synth
+ucum:circ,circle,circ,,,,circle-unit,whn-mkk,unit-synth
+ucum:sph,sphere,sph,,,,sphere-unit,vtz-mkk,unit-synth
+ucum:[car_Au],carat of gold alloys,[car_Au],,,,gem-mass-gold-unit,bxr-lbn-slt-mkk,unit-synth
+ucum:[smoot],Smoot,[smoot],,,,human-tall-unit,lxv-nwh-mkk,unit-synth
+ucum:[m/s2/Hz^(1/2)],meter per square seconds per square root of hertz,[m/s2/Hz^(1/2)],,,,meter-square-rate,lbk-nwn-mtz,unit-synth
+ucum:[NTU],Nephelometric Turbidity Unit,[NTU],,,,scatter-light-cloud-unit,vcz-nmm-wtd-mkk,unit-synth
+ucum:Ki,kibi,Ki,,,,two-thousand-scale-unit,mdd-lbl-lnh-mkk,unit-synth
+ucum:Mi,mebi,Mi,,,,two-million-scale-unit,mdd-lbv-lnh-mkk,unit-synth
+ucum:Gi,gibi,Gi,,,,two-billion-scale-unit,mdd-lbh-lnh-mkk,unit-synth
+ucum:Ti,tebi,Ti,,,,two-trillion-scale-unit,mdd-lbx-lnh-mkk,unit-synth

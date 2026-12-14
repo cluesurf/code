@@ -1,0 +1,165 @@
+name,chinese,russian,arabic,parts,expression,code,source
+bronze,青铜,бронза,برونز,copper+tin,bronze,sct,base-atom
+steel,钢,сталь,فولاذ,iron+carbon,hard-iron-alloy,nnn-slh-swc,curated
+brass,黄铜,латунь,نحاس أصفر,copper+zinc,yellow-copper-alloy,nwc-fmv-swc,curated
+pewter,白鑞,Пьютер,بيوتر,tin+copper+antimony,soft-tin-alloy,ndw-fmb-swc,curated
+solder,焊料,припой,سبيكة لحام,tin+lead,melt-join-alloy,lxn-wkl-swc,curated
+amalgam,汞齐,амальгама,ملغم,mercury+silver+tin,mercury-metal-alloy,scw-sxm-swc,curated
+electrum,琥珀金,электрум,إلكتروم,gold+silver,pale-gold-silver-alloy,dsz-slt-fmn-swc,curated
+sterling silver,标准纯银,стерлинговое серебро,فضة استرلينية,silver+copper,pure-copper-silver-alloy,ntf-fmv-fmn-swc,curated
+white gold,白金,белое золото,ذهب أبيض,gold+nickel+palladium,pale-gold-alloy,dsz-slt-swc,curated
+rose gold,玫瑰金,розовое золото,ذهب وردي,gold+copper,red-copper-gold-alloy,ndx-fmv-slt-swc,curated
+green gold,绿金,зелёное золото,ذهب أخضر,gold+silver,green-silver-gold-alloy,nzl-fmn-slt-swc,curated
+crown gold,冠金,кронное золото,,gold+copper,coin-copper-gold-alloy,cbn-fmv-slt-swc,curated
+coin silver,币银,монетное серебро,,silver+copper,coin-copper-silver-alloy,cbn-fmv-fmn-swc,curated
+cast iron,铸铁,чугун,حديد زهر,iron+carbon+silicon,cast-carbon-iron-alloy,zhr-sxs-slh-swc,curated
+wrought iron,熟铁,кованое железо,حديد مطاوع,iron+carbon,forge-pure-iron-alloy,tdd-ntf-slh-swc,curated
+pig iron,生铁,передельный чугун,حديد غفل,iron+carbon,raw-carbon-iron-alloy,dvt-sxs-slh-swc,curated
+stainless steel,不锈钢,нержавеющая сталь,فولاذ مقاوم للصدأ,iron+chromium+nickel+carbon,rust-guard-iron-alloy,fnr-fxf-slh-swc,curated
+carbon steel,碳素钢,углеродистая сталь,صلب كربوني,iron+carbon,carbon-iron-alloy,sxs-slh-swc,curated
+tool steel,工具钢,инструментальная сталь,فولاذ العدد,iron+carbon+tungsten+chromium,tool-hard-iron-alloy,mtd-nnn-slh-swc,curated
+spring steel,弹簧钢,Пружинная сталь,فولاذ النوابض,iron+carbon+silicon+manganese,spring-iron-alloy,wnk-slh-swc,curated
+maraging steel,马氏体时效钢,мартенситно-стареющая сталь,,iron+nickel+cobalt+molybdenum,rocket-strong-iron-alloy,bww-nmb-slh-swc,curated
+high speed steel,高速钢,быстрорежущая сталь,فولاذ السرعات العالية,iron+tungsten+molybdenum+chromium+vanadium,fast-cut-iron-alloy,nnm-kvd-slh-swc,curated
+electrical steel,电工钢,Электротехническая сталь,فولاذ كهربائي,iron+silicon,silicon-magnet-iron-alloy,fdd-bsv-slh-swc,curated
+damascus steel,大马士革钢,дамасская сталь,فولاذ دمشقي,iron+carbon,wave-blade-iron-alloy,zmc-xsv-slh-swc,curated
+wootz steel,烏茲鋼,Вуц,فولاذ هندواني,iron+carbon,ancient-blade-iron-alloy,nlw-xsv-slh-swc,curated
+tamahagane,玉钢,тамахаганэ,,iron+carbon,sand-blade-iron-alloy,fdm-xsv-slh-swc,curated
+bulat steel,布拉特钢,булат,,iron+carbon,river-blade-iron-alloy,xlb-xsv-slh-swc,curated
+corten steel,耐候钢,кортеновская сталь,,iron+copper+chromium+nickel,weather-rust-iron-alloy,wtt-fnr-slh-swc,curated
+mangalloy,高锰钢,Сталь Гадфильда,صلب المنجنيز,iron+manganese+carbon,tough-impact-iron-alloy,dxr-zds-slh-swc,curated
+duralumin,杜拉铝,Дюралюминий,ديورالومين,aluminum+copper+magnesium+manganese,light-copper-wing-alloy,nmm-fmv-fbk-swc,curated
+titanium alloy,钛合金,титановый сплав,سبيكة تيتانيوم,titanium+aluminum+vanadium,strong-light-wing-alloy,nmb-nmm-fbk-swc,curated
+nichrome,镍铬合金,нихром,نيكروم,nickel+chromium,heat-wire-alloy,wdl-bhx-swc,curated
+invar,不变钢,Инвар,إنفار,iron+nickel,calm-size-iron-alloy,nbf-vvr-slh-swc,curated
+elinvar,埃林瓦合金,Элинвар,إيلنفار,iron+nickel+chromium,calm-spring-iron-alloy,nbf-wnk-slh-swc,curated
+cupronickel,白铜,мельхиор,كوبرونيكل,copper+nickel,sea-coin-copper-alloy,xcl-cbn-fmv-swc,curated
+monel,蒙乃尔合金,монель,مونيل,nickel+copper+iron,acid-sea-copper-alloy,ndr-xcl-fmv-swc,curated
+alnico,铝镍钴,альнико,ألنيكو,aluminum+nickel+cobalt+iron,strong-magnet-iron-alloy,nmb-bsv-slh-swc,curated
+babbitt,巴氏合金,баббит,سبيكة بابيت,tin+antimony+copper+lead,smooth-wheel-tin-alloy,nhb-bmm-fmb-swc,curated
+zamak,鋅基合金,Замак,زاماك,zinc+aluminum+magnesium+copper,cast-light-metal-alloy,zhr-nmm-sxm-swc,curated
+constantan,康铜,константан,كونستانتان,copper+nickel,stable-wire-copper-alloy,nbc-bhx-fmv-swc,curated
+manganin,錳銅,манганин,منغانين,copper+manganese+nickel,measure-wire-copper-alloy,mtv-bhx-fmv-swc,curated
+nitinol,镍钛合金,нитинол,نيتينول,nickel+titanium,shape-memory-alloy,vvv-hcz-swc,curated
+inconel,因科镍合金,инконель,إنكونيل,nickel+chromium+iron,jet-heat-alloy,bss-wdl-swc,curated
+hastelloy,哈氏合金,хастеллой,هاستيلوي,nickel+molybdenum+chromium,acid-heat-alloy,ndr-wdl-swc,curated
+stellite,鎢鉻鈷合金,Стеллит,ستيليت,cobalt+chromium+tungsten,hard-edge-blue-alloy,nnn-mkd-nvz-swc,curated
+kovar,封接合金,ковар,كوفار,iron+nickel+cobalt,glass-seal-iron-alloy,sxv-bhk-slh-swc,curated
+permalloy,透磁合金,пермаллой,برمالوي,nickel+iron,soft-magnet-iron-alloy,ndw-bsv-slh-swc,curated
+mu-metal,μ合金,Мю-металл,,nickel+iron+copper+molybdenum,field-shield-iron-alloy,zcr-drl-slh-swc,curated
+sendust,铁硅铝合金,Альсифер,,iron+silicon+aluminum,powder-magnet-iron-alloy,sls-bsv-slh-swc,curated
+chromel,鉻鎳合金,хромель,كروميل,nickel+chromium,heat-measure-alloy,wdl-mtv-swc,curated
+alumel,镍铝测温合金,алюмель,,nickel+aluminum+manganese+silicon,cool-measure-alloy,nsk-mtv-swc,curated
+cobalt-chrome,钴铬合金,Сплавы хром-кобальт-молибденовые,,cobalt+chromium,bone-blue-metal-alloy,sdv-nvz-sxm-swc,curated
+copper-tungsten,铜钨,медно-вольфрамовый сплав,,copper+tungsten,heavy-heat-copper-alloy,nfm-wdl-fmv-swc,curated
+platinum-iridium alloy,铂铱合金,Платиноиридиевый сплав,,platinum+iridium,measure-noble-alloy,mtv-nfh-swc,curated
+plutonium-gallium alloy,钚镓合金,сплав плутония и галлия,سبيكة الغاليوم والبلوتونيوم,plutonium+gallium,bomb-stable-metal-alloy,bhl-nbc-sxm-swc,curated
+billon,低银合金,биллон,بيلون,copper+silver,low-silver-copper-alloy,nhc-fmn-fmv-swc,curated
+orichalcum,山铜,орихалк,أوريكالكوم,copper+zinc,ancient-gold-copper-alloy,nlw-slt-fmv-swc,curated
+tumbaga,通巴加金,тумбага,,gold+copper,red-gold-copper-alloy,ndx-slt-fmv-swc,curated
+shakudo,赤銅,сякудо,شاكودو,copper+gold,dark-purple-copper-alloy,nvr-dvm-fmv-swc,curated
+shibuichi,四分一,сибуити,,copper+silver,gray-silver-copper-alloy,dts-fmn-fmv-swc,curated
+corinthian bronze,科林斯青铜,коринфская бронза,برونز كورنثي,copper+gold+silver,ancient-gold-bronze,nlw-slt-sct,curated
+bell metal,鐘青銅,металл Белла,,copper+tin,ring-bell-bronze,vzf-bhw-sct,curated
+gunmetal,炮铜,пушечная бронза,,copper+tin+zinc,red-cast-bronze,ndx-zhr-sct,curated
+phosphor bronze,磷青銅,фосфористая бронза,برونز مفسفر,copper+tin+phosphorus,spring-glow-bronze,wnk-vdw-sct,curated
+aluminum bronze,铝青铜,алюминиевая бронза,برونز ألومنيوم,copper+aluminum,gold-strong-bronze,slt-nmb-sct,curated
+silicon bronze,硅青铜,кремнистая бронза,,copper+silicon+manganese+zinc,silicon-sea-bronze,fdd-xcl-sct,curated
+bismuth bronze,铋青铜,Висмутовая бронза,,copper+tin+bismuth,prism-tin-bronze,wsl-fmb-sct,curated
+muntz metal,芒茨合金,Мунц-металл,,copper+zinc,hull-yellow-copper-alloy,xzd-nwc-fmv-swc,curated
+naval brass,海军黄铜,морская латунь,,copper+zinc+tin,ship-tin-copper-alloy,drs-fmb-fmv-swc,curated
+tombac,顿巴黄铜,томпак,تنبك,copper+zinc,red-soft-copper-alloy,ndx-ndw-fmv-swc,curated
+german silver,德银,нейзильбер,فضة ألمانية,copper+nickel+zinc,white-coin-copper-alloy,nvb-cbn-fmv-swc,curated
+nordic gold,北欧金,северное золото,ذهب شمالي,copper+aluminum+zinc+tin,coin-yellow-copper-alloy,cbn-nwc-fmv-swc,curated
+britannia metal,不列颠合金,британский металл,,tin+antimony+copper,bright-tin-alloy,ndm-fmb-swc,curated
+speculum metal,鏡面金屬,зеркальная бронза,سبيكة المرايا المعدنية,copper+tin,mirror-tin-copper-alloy,tbw-fmb-fmv-swc,curated
+type metal,金属字體,гарт,,lead+tin+antimony,stamp-lead-tin-alloy,wfb-vvc-fmb-swc,curated
+ashtadhatu,八宝合金,аштадхату,,gold+silver+copper+lead+zinc+tin+iron+mercury,eight-sacred-metal-alloy,mdf-nch-sxm-swc,curated
+panchaloha,五宝合金,панчалоха,,gold+silver+copper+zinc+iron,five-sacred-metal-alloy,mdk-nch-sxm-swc,curated
+wood's metal,伍德合金,Сплав Вуда,فلز وود,bismuth+lead+tin+cadmium,low-melt-lead-alloy,nhc-lxn-vvc-swc,curated
+field's metal,菲尔德合金,сплав Филда,,bismuth+indium+tin,clean-melt-tin-alloy,nnt-lxn-fmb-swc,curated
+rose's metal,罗斯合金,сплав Розе,,bismuth+lead+tin,warm-melt-lead-alloy,ntw-lxn-vvc-swc,curated
+galinstan,镓铟锡合金,Галинстан,غالينستان,gallium+indium+tin,cold-liquid-metal-alloy,nkt-nmk-sxm-swc,curated
+ferrocerium,铈铁,ферроцерий,فيروسيريوم,iron+cerium+lanthanum,spark-iron-alloy,zdc-slh-swc,curated
+ferrochrome,鉻鐵,Феррохром,فروكروم,iron+chromium,mirror-iron-alloy,tbw-slh-swc,curated
+ferronickel,镍铁,Ферроникель,,iron+nickel,coin-iron-alloy,cbn-slh-swc,curated
+ferrosilicon,硅铁合金,Ферросилиций,فروسيليكون,iron+silicon,silicon-iron-alloy,fdd-slh-swc,curated
+ferromanganese,錳鐵,ферромарганец,فرومنغنيز,iron+manganese,tough-iron-alloy,dxr-slh-swc,curated
+ferrotitanium,鈦鐵,Ферротитан,فروتيتانيوم,iron+titanium,light-iron-alloy,nmm-slh-swc,curated
+ferrotungsten,钨铁,Ферровольфрам,,iron+tungsten,heavy-iron-alloy,nfm-slh-swc,curated
+ferrovanadium,釩鐵合金,Феррованадий,,iron+vanadium,hard-spring-iron-alloy,nnn-wnk-slh-swc,curated
+ferromolybdenum,鉬鐵,Ферромолибден,,iron+molybdenum,heat-iron-alloy,wdl-slh-swc,curated
+ferroboron,硼铁合金,Ферробор,,iron+boron,glass-iron-alloy,sxv-slh-swc,curated
+mischmetal,混合稀土金属,Мишметалл,خليط فلزات,cerium+lanthanum+neodymium+praseodymium,rare-earth-metal-alloy,dvb-xcc-sxm-swc,curated
+leaded copper,铅铜,свинцовистая медь,,copper+lead,lead-copper-alloy,vvc-fmv-swc,curated
+440C,,,,carbon+molybdenum+manganese+phosphorus+silicon+sulfur+chromium,carbon-heat-tough-alloy,sxs-wdl-dxr-swc,parts-synth
+7075 aluminum alloy,7075铝合金,,7075 سبائك الألومنيوم,aluminum+titanium+chromium+copper+magnesium+manganese+zinc+silicon+iron,light-strong-mirror-alloy,nmm-nmb-tbw-swc,parts-synth
+9Cr18MoV,,,,molybdenum+phosphorus+sulfur+vanadium+manganese+nickel+silicon+carbon+chromium,heat-glow-sulfur-alloy,wdl-vdw-fdf-swc,parts-synth
+alfenide,,,,copper+nickel+zinc+iron,copper-coin-rust-alloy,fmv-cbn-fnr-swc,parts-synth
+AlSi10Mg,,,,aluminum alloy,light-coat-alloy,nmm-dlr-swc,parts-synth
+aluminum gallium arsenide,砷化鎵鋁,арсенид алюминия-галлия,زرنيخيد ألومنيوم غاليوم,gallium arsenide+aluminum arsenide,melt-light-crystal,lxn-nmm-sln,parts-synth
+argentiferous bronze,,,,bronze+argent,silver-bronze,fmn-sct,parts-synth
+cadmium zinc telluride,碲化鎘鋅,,تيلوريد كادميوم زنك,zinc telluride+cadmium telluride,rust-yellow-crystal,fnr-nwc-sln,parts-synth
+Cerrolow 136,,,,bismuth+lead+tin+indium,prism-lead-tin-alloy,wsl-vvc-fmb-swc,parts-synth
+Copper-aluminum-nickel,,,,aluminum+nickel+copper+aluminum bronze,light-coin-copper-alloy,nmm-cbn-fmv-swc,parts-synth
+Cunife,,,,copper+iron+nickel,magnet-copper-iron-alloy,bsv-fmv-slh-swc,parts-synth
+Devarda's alloy,Devarda合金,Сплав Деварда,سبيكة ديفاردا,aluminum+copper+zinc,light-copper-alloy,nmm-fmv-swc,parts-synth
+gallium arsenide phosphide,磷砷化鎵,,,gallium arsenide+gallium phosphide,melt-glow-crystal,lxn-vdw-sln,parts-synth
+Inconel 625,,,,silicon+manganese+aluminum+chromium+molybdenum+carbon+nickel+cobalt+titanium+niobium+phosphorus+iron+sulfur,silicon-tough-light-alloy,fdd-dxr-nmm-swc,parts-synth
+indium gallium arsenide,砷化铟镓,арсенид галлия-индия,زرنيخيد إنديوم غاليوم,gallium arsenide+indium arsenide,melt-soft-crystal,lxn-ndw-sln,parts-synth
+Indium gallium arsenide phosphide,铟镓砷磷,,,gallium arsenide+indium phosphide,melt-soft-chip,lxn-ndw-xwl,parts-synth
+Magal,,,,manganese+zinc+magnesium+aluminum,flash-tough-rust-alloy,wbr-dxr-fnr-swc,parts-synth
+mercury cadmium telluride,碲化汞镉,Теллурид кадмия-ртути,,cadmium telluride+mercury telluride,yellow-mercury-crystal,nwc-scw-sln,parts-synth
+Mercury zinc telluride,,,,zinc telluride+mercury telluride,rust-mercury-crystal,fnr-scw-sln,parts-synth
+mosaic gold,,,ذهب الفسيفساء,stannic sulfide,tin-gold-alloy,fmb-slt-swc,parts-synth
+Nikasil,,Никасил,,carbide,carbon-coat-alloy,sxs-dlr-swc,parts-synth
+pearlite,波來鐵,перлит,برليت,ferrite+cementite,layer-iron-carbon-alloy,tbk-slh-sxs-swc,parts-synth
+rosin core solder,,,,rosin,resin-melt-join-alloy,swt-lxn-wkl-swc,parts-synth
+SAE 904L stainless steel,,,,iron+molybdenum+nickel+silicon+manganese+chromium+carbon+copper,iron-heat-coin-alloy,slh-wdl-cbn-swc,parts-synth
+VG-10,,VG-10,,cobalt+carbon+molybdenum+chromium,blue-carbon-heat-alloy,nvz-sxs-wdl-swc,parts-synth
+aluminum indium arsenide,,,زرنيخيد ألومنيوم إنديوم,arsenide+aluminum+indium,light-soft-poison-alloy,nmm-ndw-sxt-swc,comp-synth
+aluminum-copper alloy,,,,aluminum+copper,light-copper-metal,nmm-fmv-sxm,comp-synth
+aluminum-magnesium-silicon alloy,,,,aluminum+magnesium+silicon,light-flash-silicon-alloy,nmm-wbr-fdd-swc,comp-synth
+aluminum-manganese alloy,,,,aluminum+manganese,light-tough-alloy,nmm-dxr-swc,comp-synth
+Aluminum-scandium alloys,,,,aluminum+scandium,light-rare-alloy,nmm-dvb-swc,comp-synth
+ballistic steel,,,,iron+carbon,shield-iron-alloy,drl-slh-swc,comp-synth
+beaten iron,,,,iron,hammer-iron-alloy,bvn-slh-swc,comp-synth
+Bismuth Indium,,,,indium+bismuth,prism-soft-alloy,wsl-ndw-swc,comp-synth
+boron-carbon-silicon,,Бор-углерод-кремний,,silicon+boron+carbon,glass-carbon-silicon-alloy,sxv-sxs-fdd-swc,comp-synth
+Calamine brass,,,,copper+zinc,ore-yellow-copper-alloy,srl-nwc-fmv-swc,comp-synth
+chilled cast iron,,отбелённый чугун,,iron,cold-cast-iron-alloy,nkt-zhr-slh-swc,comp-synth
+Chinese silver,,,,silver,white-silver-alloy,nvb-fmn-swc,comp-synth
+Chrome steel,鉻鋼,Хромированная сталь,,iron+carbon+chrome,mirror-iron-metal,tbw-slh-sxm,comp-synth
+Dutch metal,荷兰合金,поталь,معدن هولندي,,bright-metal-alloy,ndm-sxm-swc,comp-synth
+English pewter,,,,tin,fine-tin-alloy,nks-fmb-swc,comp-synth
+Ferrouranium,,,,iron+uranium,uranium-iron-alloy,swf-slh-swc,comp-synth
+Florentine bronze,,,,copper+tin,brown-bronze,nvc-sct,comp-synth
+free machining steel,易切削鋁合金,Автоматная сталь,,iron+carbon,smooth-cut-iron-alloy,nhb-kvd-slh-swc,comp-synth
+French Bronze,,,,copper+tin,dark-bronze,nvr-sct,comp-synth
+French gold,,Французское золото,,gold,dark-gold-alloy,nvr-slt-swc,comp-synth
+Gallium manganese arsenide,,,,arsenide+gallium+manganese,melt-tough-poison-alloy,lxn-dxr-sxt-swc,comp-synth
+green copper,,Халколиван,,copper,green-copper-alloy,nzl-fmv-swc,comp-synth
+heat-resistant alloy,,,,,heat-resist-alloy,wdl-wll-swc,comp-synth
+iron platinum,鐵鉑,,,platinum+iron,iron-noble-alloy,slh-nfh-swc,comp-synth
+iron-carbon alloy,,,,iron+carbon,iron-carbon-alloy,slh-sxs-swc,comp-synth
+Iron-hydrogen alloy,铁氢合金,,,iron+hydrogen,iron-hydrogen-alloy,slh-fnk-swc,comp-synth
+Lanthanum-nickel alloy,镧镍合金,,,lanthanum+nickel,lens-coin-alloy,tbh-cbn-swc,comp-synth
+Lead tin telluride,,,,telluride+lead+tin,lead-tin-earth-alloy,vvc-fmb-xcc-swc,comp-synth
+light alloy,,лёгкий сплав,,,light-alloy,nmm-swc,comp-synth
+Magnetic steel,,,,iron+carbon,magnet-iron-alloy,bsv-slh-swc,comp-synth
+nickel chromium molybdenum steel,,,,iron+carbon+nickel+chromium+molybdenum,coin-mirror-heat-alloy,cbn-tbw-wdl-swc,comp-synth
+nickel chromium steel,鎳鉻鋼,,,iron+carbon+nickel+chromium,coin-mirror-iron-alloy,cbn-tbw-slh-swc,comp-synth
+Nickel pig iron,,,,iron+nickel,coin-raw-iron-alloy,cbn-dvt-slh-swc,comp-synth
+ordered alloy,,,,,grid-alloy,hrc-swc,comp-synth
+random alloy,,,,,mix-alloy,cfl-swc,comp-synth
+Silicon tombac,,,,copper+zinc+silicon,silicon-red-copper-alloy,fdd-ndx-fmv-swc,comp-synth
+Silicon-tin,,,,tin+silicon,silicon-tin-alloy,fdd-fmb-swc,comp-synth
+sintered bronze,,,,copper+tin,powder-bronze,sls-sct,comp-synth
+sodium tungsten bronze,,,,copper+tin+sodium+tungsten,salt-heavy-bronze,sxf-nfm-sct,comp-synth
+Soft iron,,,,iron,soft-iron-alloy,ndw-slh-swc,comp-synth
+Tibetan silver,藏银,,,silver,pale-silver-alloy,dsz-fmn-swc,comp-synth
+tin-lead,,,,lead+tin,tin-lead-alloy,fmb-vvc-swc,comp-synth
+titanium zinc,,,,zinc+titanium,strong-rust-alloy,nmb-fnr-swc,comp-synth
+tungsten heavy metal,,,,tungsten,heavy-metal-alloy,nfm-sxm-swc,comp-synth
+tungsten steel,,,,iron+carbon+tungsten,heavy-iron-metal,nfm-slh-sxm,comp-synth
+weld iron,,сварочное железо,,iron,weld-iron-alloy,hsc-slh-swc,comp-synth

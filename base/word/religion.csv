@@ -1,0 +1,210 @@
+name,chinese,russian,arabic,expression,code,source
+god,神,Бог,الله,god,fxh,curated
+spirit,灵,,,spirit,fzx,curated
+soul,灵魂,,,soul,fls,curated
+ghost,鬼魂,,,ghost,hwx,curated
+angel,天使,,,angel,flr,curated
+demon,恶魔,,,demon,frw,curated
+devil,魔鬼,,,devil,frl,curated
+prophet,先知,,,prophet,vnt,curated
+oracle,神谕者,,,oracle,vmr,curated
+wizard,巫师,,,wizard,flw,curated
+witch,女巫,,,witch,vdn,curated
+myth,神话,,,myth,khv,curated
+faith,信仰,,,faith,hfl,curated
+belief,信念,,,belief,msz,curated
+worship,崇拜,,,worship,hmn,curated
+pray,祈祷,,,pray,knk,curated
+bless,祝福,,,bless,trn,curated
+curse,诅咒,,,curse,trx,curated
+sin,罪孽,,,sin,vwc,curated
+grace,恩典,,,grace,vtf,curated
+fate,命运,,,fate,zdr,curated
+omen,征兆,,,omen,ztx,curated
+miracle,奇迹,,,miracle,ztz,curated
+spell,咒语,,,spell_magic,tzl,curated
+magic,魔法,,,magic,nth,curated
+ritual,仪式,,,ritual,lch,curated
+rite,礼仪,,,rite,msw,curated
+mass,弥撒,,,mass_ritual,zbn,curated
+feast,圣宴,,,feast,zfn,curated
+fast,斋戒,,,fast_abstain,hnf,curated
+altar,祭坛,,,altar,brh,curated
+shrine,神社,,,shrine,blb,curated
+temple,寺庙,,,temple,bhf,curated
+heaven,天堂,,,heaven,xnt,curated
+hell,地狱,,,hell,xnk,curated
+paradise,乐园,,,paradise,xnc,curated
+sacred,神圣,,,sacred,nch,curated
+holy,圣洁,,,holy,ntb,curated
+divine,神性,,,divine,ddh,curated
+pure,纯净,,,pure,ntf,curated
+evil,邪恶,,,evil,nsc,curated
+chant,诵经,,,chant,trt,curated
+prophecy,预言,,,prophecy,snd,curated
+vision,异象,,,vision,hxv,curated
+trance,出神,,,trance,vvn,curated
+ecstasy,狂喜,,,ecstasy,vsf,curated
+sacrifice,献祭,,,sacrifice,hhs,curated
+incense,香,,,incense,swl,curated
+idol,偶像,,,idol,tdr,curated
+icon,圣像,,,icon,kmz,curated
+taboo,禁忌,,,taboo,dxc,curated
+sect,教派,,,sect,zzm,curated
+halo,光环,,,halo,vll,curated
+dragon,龙,,,dragon,frr,curated
+dwarf,矮人,,,dwarf,vmm,curated
+giant,巨人,,,giant,nzc,curated
+fairy,仙子,,,fairy,vmt,curated
+saint,圣人,,,holy-pure-person,ntb-ntf-lcs,curated
+sage,圣贤,,,deep-wise-elder,ndh-ntr-vmn,curated
+karma,业力,,,deed-fate-balance,tvc-zdr-mmb,curated
+meditation,冥想,,,calm-mind-focus,nbf-mmz-hfr,curated
+contemplation,沉思,,,quiet-deep-think,nbb-ndh-hfb,curated
+hymn,圣歌,,,sacred-praise-sing,nch-tff-lfh,curated
+psalm,诗篇,,,holy-verse-chant,ntb-tls-trt,curated
+mantra,真言,,,repeat-sacred-sound,mbc-nch-mhw,curated
+sutra,经文,,,wise-thread-text,ntr-dln-tfh,curated
+scripture,经典,,,sacred-holy-book,nch-ntb-tsb,curated
+gospel,福音,,,good-faith-message,nmv-hfl-tst,curated
+creed,信条,,,formal-faith-belief,mfc-hfl-msz,curated
+dogma,教义,,,firm-belief-rule,ndv-msz-mfb,curated
+heresy,异端,,,opposite-faith-belief,dsh-hfl-msz,curated
+schism,教会分裂,,,sect-belief-split,zzm-msz-kxz,curated
+church,教堂,,,worship-house,hmn-dwv,curated
+monastery,修道院,,,vow-temple-house,twt-bhf-dwv,curated
+pilgrimage,朝圣,,,sacred-place-journey,nch-mtt-kxr,curated
+crusade,圣战,,,holy-faith-war,ntb-hfl-krn,curated
+baptism,洗礼,,,water-clean-rite,szc-nnt-msw,curated
+communion,圣餐,,,sacred-bread-wine-rite,nch-cvd-czz-msw,curated
+confession,忏悔,,,sin-admit-rite,vwc-kdf-msw,curated
+penance,苦修,,,sin-repent-act,vwc-lfm-mbm,curated
+absolution,赦罪,,,sin-forgive-bless,vwc-tww-trn,curated
+ordination,按立,,,priest-office-rite,fln-msf-msw,curated
+consecration,祝圣,,,sacred-holy-make-rite,nch-ntb-mzz-msw,curated
+blessing,赐福,,,grace-bless-act,vtf-trn-mbm,curated
+exorcism,驱魔,,,demon-expel-rite,frw-wzv-msw,curated
+divination,占卜,предсказание,كهانة,omen-future-read,ztx-mzv-tsr,curated
+nirvana,涅槃,,,desire-calm-peace,ccx-nbf-vbm,curated
+enlightenment,开悟,Просветление,تنوير,full-aware-wake,mvc-mmh-vvk,curated
+reincarnation,轮回,,,soul-again-birth,fls-mzc-wmm,curated
+resurrection,复活,,,death-life-rise,zmx-vdd-zmr,curated
+salvation,救赎,,,soul-save-grace,fls-krl-vtf,curated
+redemption,赎罪,,,sin-redeem-act,vwc-wxm-mbm,curated
+atonement,赎愆,,,harm-mend-repent,vdh-tbc-lfm,curated
+offering,供品,,,altar-sacred-offer,brh-nch-tcc,curated
+relic,圣物,,,holy-bone-trace,ntb-sdv-mkf,curated
+talisman,护身符,,,mark-magic-charm,mkv-nth-vzl,curated
+amulet,辟邪物,,,harm-guard-charm,vdh-fxf-vzl,curated
+totem,图腾,,,clan-animal-symbol,zzx-fdl-twd,curated
+sabbath,安息日,,,holy-rest-day,ntb-lnf-crr,curated
+solstice,至日,,,sun-turn-day,xwx-wkc-crr,curated
+equinox,分日,,,equal-day-night,nkk-crr-wmh,curated
+pantheon,万神殿,,,god-group-order,fxh-lcf-tsn,curated
+cosmos,宇宙,,,order-world-whole,tsn-zwn-mkn,curated
+underworld,冥界,,,deep-death-world,ndh-zmx-zwn,curated
+purgatory,炼狱,,,soul-clean-realm,fls-nnt-vff,curated
+phoenix,凤凰,,,fire-ash-bird,zmf-slz-fdr,curated
+unicorn,独角兽,,,one-horn-horse,mdn-sbd-fkz,curated
+griffin,狮鹫,,,eagle-lion-beast,ffz-fhc-lcl,curated
+mermaid,美人鱼,,,fish-tail-woman,fbt-fsf-fzr,curated
+centaur,半人马,,,horse-body-man,fkz-sdh-fzz,curated
+sphinx,斯芬克斯,,,lion-human-riddle-beast,fhc-lxv-ksk-lcl,curated
+goblin,哥布林,,,small-cave-monster,nnz-xlx-fcw,curated
+elf,精灵,,,forest-magic-person,zfc-nth-lcs,curated
+troll,巨魔,,,stone-bridge-monster,szl-brr-fcw,curated
+vampire,吸血鬼,,,blood-drink-ghost,sbz-cfc-hwx,curated
+werewolf,狼人,,,wolf-shift-man,fzv-zmw-fzz,curated
+nymph,宁芙,,,water-nature-spirit,szc-mkz-fzx,curated
+sprite,小精灵,,,air-small-spirit,szw-nnz-fzx,curated
+djinn,灯神,,,smoke-fire-spirit,wtr-zmf-fzx,curated
+golem,魔像,,,clay-magic-figure,srd-nth-tsk,curated
+chimera,奇美拉,,,lion-goat-snake-beast,fhc-ffw-fkw-lcl,curated
+agnostic theism,不可知有神论,Агностический теизм,ألوهية لاأدرية,doubt-god-belief,hzb-fxh-msz,wikidata-synth
+cold reading,冷读法,Холодное чтение,قراءة باردة,cold-omen-read,nkt-ztx-tsr,wikidata-synth
+ethnic religion,传统信仰,этническая религия,دين عرقي,tribe-sacred-belief,zcn-nch-msz,wikidata-synth
+folk religion,民间宗教,народная религия,دين شعبي,folk-sacred-belief,zvv-nch-msz,wikidata-synth
+forced conversion,强制改宗,принудительное обращение,تحول قسري,force-faith-convert,mhh-hfl-frh,wikidata-synth
+guardian angel,守護天使,ангел-хранитель,ملاك حارس,guard-angel,fxf-flr,wikidata-synth
+modern paganism,新异教主义,неоязычество,وثنية جديدة,new-nature-god-belief,nnf-mkz-fxh-msz,wikidata-synth
+new religious movement,新兴宗教,новое религиозное движение,حركات دينية جديدة,new-sacred-faith-group,nnf-nch-hfl-lcf,wikidata-synth
+organized religion,制度性宗教,Организованная религия,دين منظم,order-sacred-belief,tsn-nch-msz,wikidata-synth
+religious conversion,改宗,религиозное обращение,تحول ديني,sacred-faith-convert,nch-hfl-frh,wikidata-synth
+religious experience,宗教經驗,Религиозный опыт,تجربة دينية,sacred-experience,nch-mmm,wikidata-synth
+religious syncretism,宗教融合,религиозный синкретизм,توفيق بين الأديان,sacred-blend-belief,nch-znr-msz,wikidata-synth
+sky deity,,божество неба,آلهة السماء,sky-god,xrt-fxh,wikidata-synth
+solar deity,太阳神,солярное божество,معبود الشمس,sun-god,xwx-fxh,wikidata-synth
+state religion,国教,государственная религия,دين الدولة,state_polity-sacred-belief,zss-nch-msz,wikidata-synth
+vegetation deity,植物神祇,божества вегетации,آلهة نباتية,plant-god,dwf-fxh,wikidata-synth
+war deity,戰神,бог войны,آلهة الحرب,war-god,krn-fxh,wikidata-synth
+water deity,水神,водное божество,معبود مائي,water-god,szc-fxh,wikidata-synth
+agricultural deity,农业神,сельскохозяйственное божество,,farm-god,drz-fxh,wikidata-synth
+chaos magic,混沌魔法,Магия Хаоса,,chaos-magic,vkb-nth,wikidata-synth
+death deity,冥神,бог смерти,,death-god,zmx-fxh,wikidata-synth
+earth deity,土地神靈,божество земли,,earth-god,xcc-fxh,wikidata-synth
+elite religion,精英宗教,,دين النخبة,high-sacred-belief,nnx-nch-msz,wikidata-synth
+evil deity,邪神,злое божество,,evil-god,nsc-fxh,wikidata-synth
+fertility deity,生育之神,божество плодородия,,fertile-god,nzv-fxh,wikidata-synth
+health deity,醫療神祇,бог медицины,,health-god,vdf-fxh,wikidata-synth
+imperial cult,君主崇拜,Культ императора,,empire-close-worship-sect,xnn-nmx-hmn-zzm,wikidata-synth
+indigenous religion,原住民信仰,,دين أهلي,native-sacred-belief,dhr-nch-msz,wikidata-synth
+kitchen god,灶君,Дароприношение Духу очага,,kitchen-god,bdc-fxh,wikidata-synth
+liberal religion,开明宗教,либеральная религия,,free-sacred-belief,mzk-nch-msz,wikidata-synth
+liminal deity,門神,лиминальное божество,,gate-god,bfr-fxh,wikidata-synth
+love deity,爱神,Боги любви и брака,,love-god,ccs-fxh,wikidata-synth
+mountain deity,山神,горное божество,,mountain-god,xln-fxh,wikidata-synth
+philosophical theism,哲学有神论,Философский теизм,,wise-god-belief,ntr-fxh-msz,wikidata-synth
+river god,河神,речной бог,,river-god,xlb-fxh,wikidata-synth
+sea deity,海神,морской бог,,sea-god,xcl-fxh,wikidata-synth
+thunder deity,雷神,бог грома,,thunder-god,zkc-fxh,wikidata-synth
+ceremonial deism,仪式自然神论,,,ceremony-reason-god-belief,zdt-llc-fxh-msz,wikidata-synth
+direction deity,方位神,,,direct-god,nzd-fxh,wikidata-synth
+landlord god,地主神,,,land-god,cmw-fxh,wikidata-synth
+nature religion,天然宗教,,,nature-sacred-belief,mkz-nch-msz,wikidata-synth
+primitive religion,,первобытные религии,ديانات بدائية,primitive-sacred-belief,dfz-nch-msz,wikidata-synth
+ancient religion,,,ديانة قديمة,old-sacred-belief,dst-nch-msz,wikidata-synth
+animal deity,,звериное божество,,animal-god,fdl-fxh,wikidata-synth
+coffee reading,,Гадание на кофейной гуще,,coffee-omen-read,cvl-ztx-tsr,wikidata-synth
+crystal gazing,,,تحديق بلوري,crystal-vision-watch,sln-hxv-dlw,wikidata-synth
+dawn deity,,божество рассвета,,dawn-god,wns-fxh,wikidata-synth
+deity of crafts,,божество ремесла,,craft-god,kzh-fxh,wikidata-synth
+deity of wisdom,,божество мудрости,,wise-god,ntr-fxh,wikidata-synth
+earth goddess,,,إلهة الأرض,earth-female-god,xcc-mhx-fxh,wikidata-synth
+earth spirit,,дух земли,,earth-spirit,xcc-fzx,wikidata-synth
+fire deity,,огненное божество,,fire-god,zmf-fxh,wikidata-synth
+forest spirit,,дух леса,,forest-spirit,zfc-fzx,wikidata-synth
+justice deity,,божество справедливости,,fair-god,nbn-fxh,wikidata-synth
+nature deity,,природное божество,,nature-god,mkz-fxh,wikidata-synth
+night deity,,божество ночи,,night-god,wmh-fxh,wikidata-synth
+rain deity,,божество дождя,,rain-god,wbb-fxh,wikidata-synth
+skeptical theism,,,تأليه شكوكي,skeptical-god-belief,dzz-fxh-msz,wikidata-synth
+sleep deity,,божество сна,,sleep-god,vbn-fxh,wikidata-synth
+storm deity,,грозовое божество,,storm-god,wbv-fxh,wikidata-synth
+traditional religion,,традиционная религия,,habit-sacred-belief,mbs-nch-msz,wikidata-synth
+tree spirit,,дух дерева,,tree-spirit,xsz-fzx,wikidata-synth
+volcano deity,,Божества вулканов,,volcano-god,xwc-fxh,wikidata-synth
+wealth deity,,божество богатства,,wealth-god,cdb-fxh,wikidata-synth
+weather deity,,погодный бог,,weather-god,wtt-fxh,wikidata-synth
+wind deity,,бог ветра,,wind-god,wdr-fxh,wikidata-synth
+art deity,,,,art-god,msv-fxh,wikidata-synth
+beauty deity,,,,beauty-god,vzv-fxh,wikidata-synth
+book religion,,,,book-sacred-belief,tsb-nch-msz,wikidata-synth
+contemporary witchcraft,,,,present-witch-magic,wml-vdn-nth,wikidata-synth
+cultural universalism,,,,culture-whole-grace-belief,zsn-mkn-vtf-msz,wikidata-synth
+dance deity,,,,dance-god,tcs-fxh,wikidata-synth
+deity of lightning,,,,lightning-god,wks-fxh,wikidata-synth
+direct revelation,,,,direct-divine-reveal,nzd-ddh-lzh,wikidata-synth
+ethical monotheism,,,,moral-one-god-belief,nfk-mdn-fxh-msz,wikidata-synth
+forest deity,,,,forest-god,zfc-fxh,wikidata-synth
+general revelation,,,,general-divine-reveal,nzz-ddh-lzh,wikidata-synth
+hunting deity,,,,hunt-god,zhx-fxh,wikidata-synth
+liberal theism,,,,free-god-belief,mzk-fxh-msz,wikidata-synth
+light deity,,,,light-god,nmm-fxh,wikidata-synth
+magic deity,,,,magic-god,nth-fxh,wikidata-synth
+marital conversion,,,,marry-faith-convert,wvn-hfl-frh,wikidata-synth
+natural revelation,,,,nature-divine-reveal,mkz-ddh-lzh,wikidata-synth
+public revelation,,,,public-divine-reveal,nfv-ddh-lzh,wikidata-synth
+smithing deity,,,,forge-god,tdd-fxh,wikidata-synth
+special revelation,,,,special-divine-reveal,nfr-ddh-lzh,wikidata-synth
+stellar deity,,,,star-god,xcr-fxh,wikidata-synth
+tree deity,,,,tree-god,xsz-fxh,wikidata-synth

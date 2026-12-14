@@ -1,0 +1,369 @@
+name,chinese,russian,arabic,bgs_code,expression,code,source
+basalt,玄武岩,базальт,بازلت,BA,basalt,scb,curated
+coal,煤炭,древесный уголь,فحم حجري,COAL,coal,sww,curated
+chalk,白垩,,,CHLK,chalk,fms,curated
+granite,花岗岩,гранит,غرانيت,GN,granite,scf,curated
+obsidian,黑曜岩,,,OBS,black-lava-glass,nsn-fns-sxv,curated
+pumice,浮石,,,,light-foam-rock,nmm-xwv-xcz,curated
+scoria,火山渣,,,,dark-bubble-rock,nvr-xcx-xcz,curated
+gabbro,輝長岩,,,GB,dark-coarse-rock,nvr-dmt-xcz,curated
+diorite,閃長岩,,,DI,spot-gray-rock,zcs-dts-xcz,curated
+granodiorite,花崗閃長岩,,,GD,pale-spot-crust-rock,dsz-zcs-xlw-xcz,curated
+rhyolite,流纹岩,,,RY,pale-lava-rock,dsz-fns-xcz,curated
+andesite,安山岩,,,AND,gray-volcano-rock,dts-xwc-xcz,curated
+dacite,英安岩,,,DA,pale-gray-lava-rock,dsz-dts-fns-xcz,curated
+peridotite,橄欖岩,,,PDT,green-deep-rock,nzl-ndh-xcz,curated
+dunite,纯橄榄岩,,,DUN,pure-olive-deep-rock,ntf-xfl-ndh-xcz,curated
+komatiite,科马提岩,,,KOMT,hot-old-lava-rock,ntt-dst-fns-xcz,curated
+pegmatite,偉晶岩,,,PEG,giant-crystal-rock,nzc-sln-xcz,curated
+aplite,細晶岩,,,,fine-white-vein-rock,nks-nvb-shz-xcz,curated
+kimberlite,金伯利岩,,,KMB,deep-pipe-rock,ndh-drh-xcz,curated
+syenite,正長岩,,,SY,pink-grain-rock,ncm-xcw-xcz,curated
+trachyte,粗面岩,,,TR,rough-pale-rock,nct-dsz-xcz,curated
+phonolite,響岩,,,PN,ring-sound-rock,vzf-mhw-xcz,curated
+anorthosite,斜長岩,,,ANO,white-moon-rock,nvb-xrn-xcz,curated
+diabase,辉绿岩,,,,dark-wall-lava-rock,nvr-drf-fns-xcz,curated
+dolerite,粒玄岩,,,DOLR,medium-dark-lava-rock,nft-nvr-fns-xcz,curated
+carbonatite,碳酸岩,,,CBT,lime-lava-rock,fnf-fns-xcz,curated
+lamprophyre,煌斑岩,,,LMPY,dark-flake-vein-rock,nvr-wkb-shz-xcz,curated
+porphyry,斑岩,,,PPHY,crystal-spot-lava-rock,sln-zcs-fns-xcz,curated
+tuff,凝灰岩,вулканический туф,طفة,TUF,volcano-ash-rock,xwc-slz-xcz,curated
+ignimbrite,熔结凝灰岩,,,PSPYR,weld-ash-rock,hsc-slz-xcz,curated
+tephra,火山碎屑,,,TPH,loose-volcano-ash,nxh-xwc-slz,curated
+lapilli,火山砾,,,,small-lava-stone,nnz-fns-szl,curated
+volcanic bomb,火山弹,,,,melt-lava-stone,lxn-fns-szl,curated
+pitchstone,松脂岩,,,PTST,pitch-lava-glass,vrh-fns-sxv,curated
+perlite,珍珠岩,перлит,برليت,,pearl-lava-glass,slm-fns-sxv,curated
+pyroclastic rock,火山碎屑岩,,,,fire-ash-piece-rock,zmf-slz-dwd-xcz,curated
+igneous rock,火成岩,,,IGRU,melt-fire-rock,lxn-zmf-xcz,curated
+volcanic rock,火山岩,,,,volcano-lava-rock,xwc-fns-xcz,curated
+plutonic rock,深成岩,,,,deep-melt-rock,ndh-lxn-xcz,curated
+sandstone,砂岩,песчаник,حَجَر رَمْلي,SDST,sand-layer-rock,fdm-tbk-xcz,curated
+limestone,石灰岩,известняк,حجر جيري,LMST,lime-shell-rock,fnf-drm-xcz,curated
+shale,頁岩,глинистые сланцы,حَجَر طِيني,,thin-mud-rock,ntc-srw-xcz,curated
+mudstone,泥岩,аргиллиты,حجر طيني,MDST,dense-mud-rock,dnl-srw-xcz,curated
+siltstone,粉砂岩,,,SLST,silt-layer-rock,swh-tbk-xcz,curated
+claystone,粘土岩,,,CST,hard-clay-rock,nnn-srd-xcz,curated
+dolostone,白云岩,,,DOLO,lime-crust-rock,fnf-xlw-xcz,curated
+dolomite rock,白云质灰岩,,,,pale-lime-layer-rock,dsz-fnf-tbk-xcz,curated
+flint,燧石,,,FLNT,spark-dark-stone,zdc-nvr-szl,curated
+chert,燧石,,,CHRT,dense-silicon-rock,dnl-fdd-xcz,curated
+conglomerate,砾岩,,,CONG,round-stone-rock,ndf-szl-xcz,curated
+breccia,角礫岩,,,BREC,sharp-piece-rock,nfc-dwd-xcz,curated
+arkose,长石砂岩,,,,red-coarse-sand-rock,ndx-dmt-fdm-xcz,curated
+greywacke,雜砂岩,,,,dark-mud-sand-rock,nvr-srw-fdm-xcz,curated
+graywacke,硬砂岩,,,,dark-grain-sand-rock,nvr-xcw-fdm-xcz,curated
+oolite,鲕粒灰岩,,,,egg-grain-rock,fkl-xcw-xcz,curated
+coquina,贝壳灰岩,,,,loose-shell-rock,nxh-drm-xcz,curated
+marl,泥灰岩,,,,lime-clay-rock,fnf-srd-xcz,curated
+travertine,石灰华,,,,spring-lime-rock,wnk-fnf-xcz,curated
+tufa,钙华,,,TUFA,porous-spring-lime-rock,nts-wnk-fnf-xcz,curated
+evaporite,蒸发岩,,,,dry-salt-rock,nzt-sxf-xcz,curated
+rock salt,岩盐,,,,salt-layer-rock,sxf-tbk-xcz,curated
+ironstone,铁石,железняк,فلز حَديدي مخلوط بمَوَاد ترابيَّة أو طينيَّة,FEST,red-iron-rock,ndx-slh-xcz,curated
+banded iron formation,条带状铁建,,,,stripe-iron-layer-rock,bzk-slh-tbk-xcz,curated
+phosphorite,磷块岩,,,PHOST,bone-layer-rock,sdv-tbk-xcz,curated
+oil shale,油頁岩,нефтеносные сланцы,الحَجَر النفطي,,oil-mud-rock,sxk-srw-xcz,curated
+anthracite,无烟煤,,,ANTHRA,hard-shine-coal,nnn-vzb-sww,curated
+bituminous coal,烟煤,,,,tar-black-coal,fdv-nsn-sww,curated
+lignite,褐煤,лигнит,لغنيت,LIGN,brown-soft-coal,nvc-ndw-sww,curated
+peat,泥煤,торф,خث,PEAT,peat,swm,curated
+laterite,红土,,,,iron-crust-rock,slh-xlw-xcz,curated
+diatomite,矽藻土,диатомит,دياتوميت,DIATOM,white-shell-dust-rock,nvb-drm-sld-xcz,curated
+radiolarite,放射虫岩,,,RADLAR,deep-sea-silicon-rock,ndh-xcl-fdd-xcz,curated
+sedimentary rock,沉积岩,,,,layer-grain-rock,tbk-xcw-xcz,curated
+carbonate rock,碳酸盐岩,,,,lime-carbon-rock,fnf-sxs-xcz,curated
+clastic rock,碎屑岩,,,,break-grain-layer-rock,zmh-xcw-tbk-xcz,curated
+slate,板岩,,,SLTE,flat-split-rock,nbd-kxz-xcz,curated
+phyllite,千枚岩,,,,silk-sheet-rock,blt-xcv-xcz,curated
+schist,片岩,,,SCH,flake-shine-rock,wkb-vzb-xcz,curated
+gneiss,片麻岩,,,GNSS,band-hard-rock,zhv-nnn-xcz,curated
+marble,大理岩,,,MARBLE,shine-lime-rock,vzb-fnf-xcz,curated
+quartzite,石英岩,,,QZITE,hard-sand-rock,nnn-fdm-xcz,curated
+hornfels,角岩,,,HNFELS,bake-hard-rock,wch-nnn-xcz,curated
+amphibolite,角閃岩,,,AMPHB,black-needle-rock,nsn-xxf-xcz,curated
+eclogite,榴輝岩,,,ECLOG,red-green-deep-rock,ndx-nzl-ndh-xcz,curated
+granulite,麻粒岩,,,,hot-grain-rock,ntt-xcw-xcz,curated
+migmatite,混合岩,,,,melt-band-rock,lxn-zhv-xcz,curated
+serpentinite,蛇紋岩,,,SEPITE,green-wax-rock,nzl-fdc-xcz,curated
+soapstone,皂石,,,,soft-wax-rock,ndw-fdc-xcz,curated
+steatite,块滑石,,,,dense-grease-rock,dnl-fnd-xcz,curated
+greenstone,绿岩,,,,dark-green-rock,nvr-nzl-xcz,curated
+greenschist,绿片岩,,,,green-flake-rock,nzl-wkb-xcz,curated
+blueschist,蓝片岩,,,,blue-flake-rock,nvz-wkb-xcz,curated
+skarn,矽卡岩,,,SKN,heat-lime-rock,wdl-fnf-xcz,curated
+mylonite,糜棱岩,,,MYLO,crush-band-rock,slw-zhv-xcz,curated
+cataclasite,碎裂岩,,,CAT,break-grain-rock,zmh-xcw-xcz,curated
+metaconglomerate,变质砾岩,,,MCONG,stretch-stone-rock,klv-szl-xcz,curated
+metamorphic rock,变质岩,,,+#MET,heat-press-rock,wdl-vbx-xcz,curated
+meteorite,陨石,,,,fall-star-stone,ckd-xcr-szl,curated
+chondrite,球粒陨石,,,,grain-star-stone,xcw-xcr-szl,curated
+iron meteorite,铁陨石,,,,iron-star-stone,slh-xcr-szl,curated
+tektite,玻璃陨石,,,,impact-black-glass,zds-nsn-sxv,curated
+impactite,撞击岩,,,,impact-melt-rock,zds-lxn-xcz,curated
+Contact metamorphic rock,接觸變質岩,,,MRC,contact-heat-rock,htd-wdl-xcz,petro-synth
+Dynamic metamorphic rock,動力變質岩,,,,dynamic-heat-rock,ddc-wdl-xcz,petro-synth
+Alkali basalt,,,,BAALK,alkali-basalt,sxl-scb,petro-synth
+Alkali granite,,,,GNAK,alkali-grain-rock,sxl-xcw-xcz,petro-synth
+Alkali-feldspar-granite,,,,AFGN,alkali-pale-grain-rock,sxl-dsz-xcw-xcz,petro-synth
+Alkali-feldspar-rhyolite,,,,AFRY,alkali-pale-lava-rock,sxl-dsz-fns-xcz,petro-synth
+Alkali-feldspar-syenite,,,,AFSY,alkali-pale-pink-rock,sxl-dsz-ncm-xcz,petro-synth
+Alkali-feldspar-trachyte,,,,AFTR,alkali-pale-rough-rock,sxl-dsz-nct-xcz,petro-synth
+Andesite lava,,,,ANDLAV,lava-volcano-rock,fns-xwc-xcz,petro-synth
+Argillaceous chalk,,,,CLKA,clay-chalk,srd-fms,petro-synth
+Argillaceous rock,,,,ARGL,clay-rock,srd-xcz,petro-synth
+Ash fill (industrial),,,,ASHFIL,fill-volcano-ash,mmn-xwc-slz,petro-synth
+Ash-breccia,,,,ASHBRC,ash-sharp-piece-rock,slz-nfc-dwd-xcz,petro-synth
+Banded-bright-coal,,,,BBRCOL,band-bright-coal,zhv-ndm-sww,petro-synth
+Banded-coal,,,,BNCOAL,band-coal,zhv-sww,petro-synth
+Banded-dull-coal,,,,BDCOAL,band-dull-coal,zhv-ddz-sww,petro-synth
+Basalt lava,,,,BALAVA,lava-basalt,fns-scb,petro-synth
+Basalt tuff,,,,BASTUF,basalt-ash-rock,scb-slz-xcz,petro-synth
+Basaltic pyroclastic-breccia,,,,PYBRB,basalt-ash-sharp-rock,scb-slz-nfc-xcz,petro-synth
+Basaltic volcaniclastic-sandstone,,,,BAVST,basalt-ash-sand-rock,scb-slz-fdm-xcz,petro-synth
+Basaltic-andesite,,,,BAANDT,basalt-volcano-rock,scb-xwc-xcz,petro-synth
+Basaltic-rock,,,,BAR,basalt-rock,scb-xcz,petro-synth
+Basin peat,,,,BPEAT,basin-moss-soil,brc-xxs-vbd,petro-synth
+Biotite gabbro,,,,GBBI,black-coarse-dark-rock,nsn-dmt-nvr-xcz,petro-synth
+Biotite granite,,,,GNB,black-grain-rock,nsn-xcw-xcz,petro-synth
+Biotite pegmatite,,,,PEGBI,black-crystal-rock,nsn-sln-xcz,petro-synth
+Biotite quartz-gabbro,,,,QGBBT,black-silicon-coarse-rock,nsn-fdd-dmt-xcz,petro-synth
+Biotite trachyte,,,,TRBI,black-rough-rock,nsn-nct-xcz,petro-synth
+Bituminous mudstone,,,,BMDST,tar-mud-rock,fdv-srw-xcz,petro-synth
+Bituminous-coal,,,,BITCOL,tar-coal,fdv-sww,petro-synth
+Bog iron-ore,,,,BGFEOR,bog-iron-ore,xrf-slh-srl,petro-synth
+Bone-coal,,,,BOCOAL,bone-coal,sdv-sww,petro-synth
+Brecciated quartzite,,,,QZITBR,sharp-silicon-rock,nfc-fdd-xcz,petro-synth
+Brecciated-feldspar-quartz pegmatite,,,,PGFQB,sharp-pale-silicon-rock,nfc-dsz-fdd-xcz,petro-synth
+Bright-coal,,,,BRCOAL,bright-coal,ndm-sww,petro-synth
+Calcareous mud,,,,CAMU,lime-mud,fnf-srw,petro-synth
+Calcareous mudstone,,,,CAMDST,lime-mud-rock,fnf-srw-xcz,petro-synth
+Calcareous sandstone,,,,CALSST,lime-sand-rock,fnf-fdm-xcz,petro-synth
+Calcareous schist,,,,CASCH,lime-flake-rock,fnf-wkb-xcz,petro-synth
+Calcareous siltstone,,,,CASLST,lime-fine-mud-rock,fnf-nks-srw-xcz,petro-synth
+Calcareous tuff,,,,TUFCA,lime-ash-rock,fnf-slz-xcz,petro-synth
+Calcareous-basalt lava,,,,LVCB,lime-lava-basalt,fnf-fns-scb,petro-synth
+Calcareous-basaltic tuff,,,,TUFCB,lime-basalt-ash-rock,fnf-scb-slz-xcz,petro-synth
+Carbonaceous argillaceous sandstone,,,,CASST,carbon-clay-sand-rock,sxs-srd-fdm-xcz,petro-synth
+Carbonaceous ironstone,,,,CBFEST,carbon-iron-rock,sxs-slh-xcz,petro-synth
+Carbonaceous meta-ironstone,,,,MCBFST,carbon-meta-iron-rock,sxs-smv-slh-xcz,petro-synth
+Carbonaceous mudstone,,,,CMDST,carbon-mud-rock,sxs-srw-xcz,petro-synth
+Carbonaceous sandstone,,,,CSST,carbon-sand-rock,sxs-fdm-xcz,petro-synth
+Carbonaceous siltstone,,,,CSLST,carbon-fine-mud-rock,sxs-nks-srw-xcz,petro-synth
+Carbonate-rock,,,,CABR,lime-rock,fnf-xcz,petro-synth
+Clay (brick/tile) waste,,,,CLYBTW,waste-clay,mks-srd,petro-synth
+Clay-ironstone,,,,FESTC,clay-iron-rock,srd-slh-xcz,petro-synth
+Clayey limestone,,,,CLLMST,clay-lime-rock,srd-fnf-xcz,petro-synth
+Clayey sand,,,,CLSA,clay-sand,srd-fdm,petro-synth
+Clayey sandstone,,,,CLSDST,clay-sand-rock,srd-fdm-xcz,petro-synth
+Coal shale,,,,COLSHL,coal-thin-mud-rock,sww-ntc-srw-xcz,petro-synth
+Coarse-crystalline intermediate igneous-rock,,,,ICCIR,coarse-crystal-intermediate-rock,dmt-sln-lnc-xcz,petro-synth
+Crystal ash,,,,ASHC,crystal-volcano-ash,sln-xwc-slz,petro-synth
+Crystal tuff,,,,TUFCY,crystal-ash-rock,sln-slz-xcz,petro-synth
+Crystalline igneous rock,,,,CIR,crystal-melt-rock,sln-lxn-xcz,petro-synth
+Dacite lava,,,,DALAVA,lava-rock,fns-xcz,petro-synth
+Dolomite-gravel,,,,DLGV,gravel-lime-crust-rock,scv-fnf-xlw-xcz,petro-synth
+Dolomitic quartzite,,,,QZTD,lime-silicon-rock,fnf-fdd-xcz,petro-synth
+Dolomitic sedimentary rock,,,,SDRD,lime-layer-rock,fnf-tbk-xcz,petro-synth
+Dull-coal,,,,DCOAL,dull-coal,ddz-sww,petro-synth
+Fault-breccia,,,,FBRC,crack-sharp-piece-rock,zdn-nfc-dwd-xcz,petro-synth
+Feldspar-quartz pegmatite,,,,PEGFQ,pale-silicon-crystal-rock,dsz-fdd-sln-xcz,petro-synth
+Feldspathic peridotite,,,,PDTFC,pale-olive-deep-rock,dsz-xfl-ndh-xcz,petro-synth
+Feldspathic quartzite,,,,QZF,pale-silicon-rock,dsz-fdd-xcz,petro-synth
+Felsic tuff,,,,FTUFF,pale-ash-rock,dsz-slz-xcz,petro-synth
+Felsic-rock,,,,FELSR,pale-rock,dsz-xcz,petro-synth
+Ferruginous dolostone,,,,FDOLO,iron-lime-crust-rock,slh-fnf-xlw-xcz,petro-synth
+Ferruginous limestone,,,,FLMST,iron-lime-rock,slh-fnf-xcz,petro-synth
+Ferruginous mudstone,,,,FMDST,iron-mud-rock,slh-srw-xcz,petro-synth
+Ferruginous sandstone,,,,FGSST,iron-sand-rock,slh-fdm-xcz,petro-synth
+Ferruginous siltstone,,,,FSLST,iron-fine-mud-rock,slh-nks-srw-xcz,petro-synth
+Fine-crystalline intermediate igneous-rock,,,,IFCIR,fine-crystal-intermediate-rock,nks-sln-lnc-xcz,petro-synth
+Flow-laminated rhyolite,,,,RYFL,flow-layer-pale-rock,zmb-tbk-dsz-xcz,petro-synth
+Foliated amphibolite,,,,AMPHFO,sheet-needle-rock,xcv-xxf-xcz,petro-synth
+Foliated andesite,,,,ANDFO,sheet-volcano-rock,xcv-xwc-xcz,petro-synth
+Foliated basalt,,,,BAFO,sheet-basalt,xcv-scb,petro-synth
+Foliated diorite,,,,DIFO,sheet-gray-grain-rock,xcv-dts-xcw-xcz,petro-synth
+Foliated gabbro,,,,GBFO,sheet-coarse-dark-rock,xcv-dmt-nvr-xcz,petro-synth
+Foliated granite,,,,GNFO,sheet-grain-rock,xcv-xcw-xcz,petro-synth
+Foliated meta-andesite,,,,MANFO,sheet-meta-volcano-rock,xcv-smv-xwc-xcz,petro-synth
+Foliated pegmatite,,,,PEGF,sheet-crystal-rock,xcv-sln-xcz,petro-synth
+Foliated quartz-diorite,,,,QDIF,sheet-silicon-gray-rock,xcv-fdd-dts-xcz,petro-synth
+Foliated ultramafic-rock,,,,UMRF,sheet-deep-rock,xcv-ndh-xcz,petro-synth
+Foliated-biotite granite,,,,GNBF,sheet-black-grain-rock,xcv-nsn-xcw-xcz,petro-synth
+Foliated-feldspar-quartz pegmatite,,,,PGFQF,sheet-pale-silicon-rock,xcv-dsz-fdd-xcz,petro-synth
+Foliated-muscovite-biotite granite,,,,GNMBF,sheet-white-black-rock,xcv-nvb-nsn-xcz,petro-synth
+Fragmental igneous rock and sediment,,,,+~FIS,piece-melt-rock-soil,dwd-lxn-xcz-vbd,petro-synth
+Garnet peridotite,,,,PDTG,red-olive-deep-rock,ndx-xfl-ndh-xcz,petro-synth
+Garnet-bearing andesite,,,,ANDGB,red-volcano-rock,ndx-xwc-xcz,petro-synth
+Garnet-bearing dacite,,,,DAGB,red-lava-rock,ndx-fns-xcz,petro-synth
+Garnet-bearing meta-andesite,,,,MANGB,red-meta-volcano-rock,ndx-smv-xwc-xcz,petro-synth
+Garnet-hornblende schist,,,,GHSCH,red-black-flake-rock,ndx-nsn-wkb-xcz,petro-synth
+Glassy andesite,,,,ANDGL,glass-volcano-rock,sxv-xwc-xcz,petro-synth
+Glassy basalt,,,,BAGL,glass-basalt,sxv-scb,petro-synth
+Glassy dacite,,,,DAGL,glass-lava-rock,sxv-fns-xcz,petro-synth
+Glassy meta-andesite,,,,MANGL,glass-meta-volcano-rock,sxv-smv-xwc-xcz,petro-synth
+Glassy rhyolite,,,,RYGL,glass-pale-lava-rock,sxv-dsz-fns-xcz,petro-synth
+Glassy-igneous-rock,,,,GLIG,glass-melt-rock,sxv-lxn-xcz,petro-synth
+Glassy-meta-igneous-rock,,,,MIGGL,glass-meta-melt-rock,sxv-smv-lxn-xcz,petro-synth
+Granitic-rock,,,,GNR,grain-rock,xcw-xcz,petro-synth
+Graphitic schist,,,,SCHGR,carbon-flake-rock,sxs-wkb-xcz,petro-synth
+Gravelly clay,,,,CLYGV,stone-clay,szl-srd,petro-synth
+Gravelly limestone,,,,LSGRAV,stone-lime-rock,szl-fnf-xcz,petro-synth
+Gravelly mud,,,,GVMUDU,stone-mud,szl-srw,petro-synth
+Gravelly muddy sand,,,,GVMSDU,stone-mud-sand,szl-srw-fdm,petro-synth
+Gravelly sand,,,,GVSNDU,stone-sand,szl-fdm,petro-synth
+Gravelly sandy mud,,,,GVSMDU,stone-sand-mud,szl-fdm-srw,petro-synth
+Hornblende diorite,,,,HBDI,black-gray-grain-rock,nsn-dts-xcw-xcz,petro-synth
+Hornblende schist,,,,HBSCH,black-flake-rock,nsn-wkb-xcz,petro-synth
+Hornblende-andesite lava,,,,ANDLVH,black-lava-volcano-rock,nsn-fns-xwc-xcz,petro-synth
+Hornblende-biotite gneiss,,,,GNEHB,black-band-rock,nsn-zhv-xcz,petro-synth
+Hornblende-peridotite,,,,HBPDT,black-olive-deep-rock,nsn-xfl-ndh-xcz,petro-synth
+Hornblende-rock,,,,HBR,black-rock,nsn-xcz,petro-synth
+Hybrid sediment,,,,HYBSD,hybrid-layer-soil,dtc-tbk-vbd,petro-synth
+Igneous fault-breccia,,,,IFBRC,melt-crack-sharp-rock,lxn-zdn-nfc-xcz,petro-synth
+Igneous rock and sediment,,,,+~IR,melt-rock-layer-soil,lxn-xcz-tbk-vbd,petro-synth
+Igneous-sediment,,,,IGSDU,melt-layer-soil,lxn-tbk-vbd,petro-synth
+Impact metamorphic rock,,,,MRI,impact-heat-rock,zds-wdl-xcz,petro-synth
+Iron-mud,,,,FEMUD,iron-mud,slh-srw,petro-synth
+Iron-sand,,,,FESND,iron-sand,slh-fdm,petro-synth
+Iron-sediment,,,,FESD,iron-layer-soil,slh-tbk-vbd,petro-synth
+Laminated clay,,,,CLAM,layer-clay,tbk-srd,petro-synth
+Lime-sand,,,,LMSND,lime-sand,fnf-fdm,petro-synth
+Lime-sediment,,,,LMSD,lime-layer-soil,fnf-tbk-vbd,petro-synth
+Mafic gneiss,,,,GNSMF,dark-band-rock,nvr-zhv-xcz,petro-synth
+Mafic igneous-rock,,,,MFIR,dark-melt-rock,nvr-lxn-xcz,petro-synth
+Mafic syenite,,,,SYGM,dark-pink-rock,nvr-ncm-xcz,petro-synth
+Mafic tuff,,,,MFTUF,dark-ash-rock,nvr-slz-xcz,petro-synth
+Mafic-rock,,,,MR,dark-rock,nvr-xcz,petro-synth
+Marine sediment,,,,MARSDU,sea-layer-soil,xcl-tbk-vbd,petro-synth
+Meta-alkali-feldspar-granite,,,,MAFGN,meta-alkali-pale-rock,smv-sxl-dsz-xcz,petro-synth
+Meta-andesite,,,,MAND,meta-volcano-rock,smv-xwc-xcz,petro-synth
+Meta-igneous rock,,,,+#~IR,meta-melt-rock,smv-lxn-xcz,petro-synth
+"Meta-igneous-rock, intermediate, coarse-crystalline",,,,MICCIR,meta-melt-intermediate-rock,smv-lxn-lnc-xcz,petro-synth
+Meta-iron-mudstone,,,,MFEMDT,meta-iron-mud-rock,smv-slh-srw-xcz,petro-synth
+Meta-ironstone,,,,+#*ISR,meta-iron-rock,smv-slh-xcz,petro-synth
+Meta-olivine-basalt,,,,MOLBA,meta-olive-basalt,smv-xfl-scb,petro-synth
+Meta-olivine-gabbro,,,,MOLGB,meta-olive-coarse-rock,smv-xfl-dmt-xcz,petro-synth
+Meta-ultramafic-rock,,,,MULMR,meta-deep-rock,smv-ndh-xcz,petro-synth
+Metamorphic carbonate sedimentary rock,,,,+#*CSR,heat-lime-layer-rock,wdl-fnf-tbk-xcz,petro-synth
+Micaceous gneiss,,,,GNSMI,flake-band-rock,wkb-zhv-xcz,petro-synth
+Micaceous mudstone,,,,MIMDST,flake-mud-rock,wkb-srw-xcz,petro-synth
+Micaceous sand,,,,MCSND,flake-sand,wkb-fdm,petro-synth
+Micaceous sandstone,,,,MCASST,flake-sand-rock,wkb-fdm-xcz,petro-synth
+Micaceous siltstone,,,,MISLST,flake-fine-mud-rock,wkb-nks-srw-xcz,petro-synth
+Mineral-type-clay (specified mineral),,,,MINCLY,mineral-clay,lxx-srd,petro-synth
+Mineral-type-claystone (specified mineral),,,,MTCST,mineral-clay-rock,lxx-srd-xcz,petro-synth
+Mud-flake conglomerate,,,,CONGMF,mud-flake-round-rock,srw-wkb-ndf-xcz,petro-synth
+"Muddy sand (Sea bed sediment, based on Folk)",,,,MUDSND,mud-sand,srw-fdm,petro-synth
+Muddy sandstone,,,,MDSST,mud-sand-rock,srw-fdm-xcz,petro-synth
+Muddy siltstone,,,,MDSLST,mud-fine-rock,srw-nks-xcz,petro-synth
+Muddy-peat,,,,MPEAT,mud-moss-soil,srw-xxs-vbd,petro-synth
+Muscovite-biotite granite,,,,MBGN,white-black-grain-rock,nvb-nsn-xcw-xcz,petro-synth
+Oil shale waste,,,,OILSHW,oil-waste-thin-rock,sxk-mks-ntc-xcz,petro-synth
+Olivine diorite,,,,DIOL,olive-gray-grain-rock,xfl-dts-xcw-xcz,petro-synth
+Olivine-basalt,,,,OLBA,olive-basalt,xfl-scb,petro-synth
+Olivine-gabbro,,,,OLGB,olive-coarse-dark-rock,xfl-dmt-nvr-xcz,petro-synth
+Organic clay,,,,ORCL,life-clay,vdd-srd,petro-synth
+Organic mud,,,,ORMUD,life-mud,vdd-srw,petro-synth
+Organic sand,,,,ORSA,life-sand,vdd-fdm,petro-synth
+Pebbly (gravelly) sandstone,,,,PESST,stone-sand-rock,szl-fdm-xcz,petro-synth
+Pebbly mudstone,,,,PEMDST,stone-mud-rock,szl-srw-xcz,petro-synth
+Pebbly quartzite,,,,QZTPB,stone-silicon-rock,szl-fdd-xcz,petro-synth
+Pebbly siltstone,,,,PESLST,stone-fine-mud-rock,szl-nks-srw-xcz,petro-synth
+Pebbly volcaniclastic-sandstone,,,,VSSTP,stone-ash-sand-rock,szl-slz-fdm-xcz,petro-synth
+Porphyritic andesite,,,,PAND,spot-volcano-rock,zcs-xwc-xcz,petro-synth
+Porphyritic basalt,,,,PHBA,spot-basalt,zcs-scb,petro-synth
+Porphyritic basaltic andesite,,,,BAAPH,spot-basalt-volcano-rock,zcs-scb-xwc-xcz,petro-synth
+Porphyritic dacite,,,,DAP,spot-lava-rock,zcs-fns-xcz,petro-synth
+Porphyritic granite,,,,GNP,spot-grain-rock,zcs-xcw-xcz,petro-synth
+Porphyritic meta-andesite,,,,MANDP,spot-meta-volcano-rock,zcs-smv-xwc-xcz,petro-synth
+Porphyritic meta-olivine-gabbro,,,,MOLGBP,spot-meta-olive-rock,zcs-smv-xfl-xcz,petro-synth
+Porphyritic olivine-gabbro,,,,OLGBP,spot-olive-coarse-rock,zcs-xfl-dmt-xcz,petro-synth
+Porphyritic rhyolite,,,,PRY,spot-pale-lava-rock,zcs-dsz-fns-xcz,petro-synth
+Pyritic quartzite,,,,QZPY,sulfur-silicon-rock,fdf-fdd-xcz,petro-synth
+Pyritic rock or vein,,,,PYRT,sulfur-vein-rock,fdf-shz-xcz,petro-synth
+Pyroclastic rock and sediment,,,,+^PYSD,ash-rock-layer-soil,slz-xcz-tbk-vbd,petro-synth
+Pyroclastic-rock,,,,PYRR,ash-rock,slz-xcz,petro-synth
+Pyroclastic-sediment,,,,PYRSD,ash-layer-soil,slz-tbk-vbd,petro-synth
+Pyroxene andesite,,,,ANDPX,dark-volcano-rock,nvr-xwc-xcz,petro-synth
+Pyroxene diorite,,,,PXDI,dark-gray-grain-rock,nvr-dts-xcw-xcz,petro-synth
+Pyroxene meta-andesite,,,,MANPX,dark-meta-volcano-rock,nvr-smv-xwc-xcz,petro-synth
+Pyroxene-biotite diorite,,,,PXBDI,dark-black-gray-rock,nvr-nsn-dts-xcz,petro-synth
+Pyroxene-hornblende-gabbro,,,,PXHBGB,dark-black-coarse-rock,nvr-nsn-dmt-xcz,petro-synth
+Pyroxene-hornblende-peridotite,,,,PXHBPD,dark-black-olive-rock,nvr-nsn-xfl-xcz,petro-synth
+Pyroxene-peridotite,,,,PXPRD,dark-olive-deep-rock,nvr-xfl-ndh-xcz,petro-synth
+Quartz breccia (vein),,,,VQBR,silicon-sharp-piece-rock,fdd-nfc-dwd-xcz,petro-synth
+Quartz schist,,,,SCHQZ,silicon-flake-rock,fdd-wkb-xcz,petro-synth
+Quartz-alkali-feldspar-syenite,,,,QAFSY,silicon-alkali-pale-rock,fdd-sxl-dsz-xcz,petro-synth
+Quartz-biotite-rock,,,,QBRK,silicon-black-rock,fdd-nsn-xcz,petro-synth
+Quartz-diorite,,,,QDI,silicon-gray-grain-rock,fdd-dts-xcw-xcz,petro-synth
+Quartz-gabbro,,,,QGB,silicon-coarse-dark-rock,fdd-dmt-nvr-xcz,petro-synth
+Quartz-rich-coarse-grained-crystalline-rock,,,,QRCGCR,silicon-coarse-crystal-rock,fdd-dmt-sln-xcz,petro-synth
+Quartz-rich-granitic-rock,,,,QRGNR,silicon-grain-rock,fdd-xcw-xcz,petro-synth
+Quartz-rich-medium-grained-crystalline-rock,,,,MQRCR,silicon-medium-crystal-rock,fdd-nft-sln-xcz,petro-synth
+Quartz-syenite,,,,QSY,silicon-pink-rock,fdd-ncm-xcz,petro-synth
+Quartz-trachyte,,,,QTR,silicon-rough-rock,fdd-nct-xcz,petro-synth
+Quartzose mylonite,,,,MYLQ,silicon-crush-rock,fdd-slw-xcz,petro-synth
+Quartzose-chert,,,,QCHERT,silicon-dense-rock,fdd-dnl-xcz,petro-synth
+Rhyolite lava,,,,RYLAVA,lava-pale-rock,fns-dsz-xcz,petro-synth
+Rock and sediment,,,,+@RSD,rock-layer-soil,xcz-tbk-vbd,petro-synth
+Rock waste,,,,ROCKW,waste-rock,mks-xcz,petro-synth
+Sandy chalk,,,,SACHLK,sand-chalk,fdm-fms,petro-synth
+Sandy clay,,,,SACL,sand-clay,fdm-srd,petro-synth
+Sandy clayey limestone,,,,SACLLM,sand-clay-lime-rock,fdm-srd-fnf-xcz,petro-synth
+Sandy clayey sediment,,,,SNDCSD,sand-clay-layer-soil,fdm-srd-tbk-vbd,petro-synth
+Sandy dolostone,,,,SADOLO,sand-lime-crust-rock,fdm-fnf-xlw-xcz,petro-synth
+Sandy limestone,,,,SALMST,sand-lime-rock,fdm-fnf-xcz,petro-synth
+"Sandy mud (Sea bed sediment, based on Folk)",,,,SNDMUD,sand-mud,fdm-srw,petro-synth
+Sandy mudstone,,,,SAMDST,sand-mud-rock,fdm-srw-xcz,petro-synth
+Sandy siltstone,,,,SASLST,sand-fine-mud-rock,fdm-nks-srw-xcz,petro-synth
+Sandy-peat,,,,SNDYPT,sand-moss-soil,fdm-xxs-vbd,petro-synth
+Schistose amphibolite,,,,AMPSCH,flake-needle-rock,wkb-xxf-xcz,petro-synth
+Schistose basalt,,,,BASCH,flake-basalt,wkb-scb,petro-synth
+Shale waste,,,,SHLWAS,waste-thin-mud-rock,mks-ntc-srw-xcz,petro-synth
+Sheared diorite,,,,DISH,cut-gray-grain-rock,kvd-dts-xcw-xcz,petro-synth
+Sheared gabbro,,,,GBSH,cut-coarse-dark-rock,kvd-dmt-nvr-xcz,petro-synth
+Sheared granite,,,,GNSH,cut-grain-rock,kvd-xcw-xcz,petro-synth
+Sheared pegmatite,,,,PEGSH,cut-crystal-rock,kvd-sln-xcz,petro-synth
+Sheared quartzite,,,,QZITSH,cut-silicon-rock,kvd-fdd-xcz,petro-synth
+Shell clay,,,,CLSH,shell-clay,drm-srd,petro-synth
+Shell mud,,,,MDSHL,shell-mud,drm-srw,petro-synth
+Shell sand,,,,SNSH,shell-sand,drm-fdm,petro-synth
+Shell sediment (shells),,,,SDSH,shell-layer-soil,drm-tbk-vbd,petro-synth
+Shell-lime-sediment,,,,SHLMSD,shell-lime-layer-soil,drm-fnf-tbk-vbd,petro-synth
+Shell-limestone,,,,SHLST,shell-lime-rock,drm-fnf-xcz,petro-synth
+Shelly Ironstone,,,,SHFEST,shell-iron-rock,drm-slh-xcz,petro-synth
+Shelly marine mudstone,,,,SHMDM,shell-sea-mud-rock,drm-xcl-srw-xcz,petro-synth
+Shelly marly chalk,,,,SMARL,shell-clay-chalk,drm-srd-fms,petro-synth
+Shelly meta-ironstone,,,,MSHFST,shell-meta-iron-rock,drm-smv-slh-xcz,petro-synth
+Shelly mudstone,,,,SHMDST,shell-mud-rock,drm-srw-xcz,petro-synth
+Shelly sandstone,,,,SHSST,shell-sand-rock,drm-fdm-xcz,petro-synth
+Shelly siltstone,,,,SHSLST,shell-fine-mud-rock,drm-nks-srw-xcz,petro-synth
+Siliceous ironstone,,,,FSTSI,silicon-iron-rock,fdd-slh-xcz,petro-synth
+Siliceous limestone,,,,LMSTS,silicon-lime-rock,fdd-fnf-xcz,petro-synth
+Siliceous meta-ironstone,,,,MFSTSI,silicon-meta-iron-rock,fdd-smv-slh-xcz,petro-synth
+Siliceous mudstone,,,,SMDST,silicon-mud-rock,fdd-srw-xcz,petro-synth
+Siliceous organic mudstone,,,,SOMDST,silicon-life-mud-rock,fdd-vdd-srw-xcz,petro-synth
+Siliceous rock,,,,SILICR,silicon-rock,fdd-xcz,petro-synth
+Silt-grade limestone,,,,LMSG,silt-lime-rock,swh-fnf-xcz,petro-synth
+Slate waste,,,,SLTWAS,waste-flat-rock,mks-nbd-xcz,petro-synth
+Slaty mudstone,,,,MDSTST,flat-mud-rock,nbd-srw-xcz,petro-synth
+Slide breccia,,,,BRECSL,slide-sharp-piece-rock,drr-nfc-dwd-xcz,petro-synth
+Talc-rock,,,,TALCR,soft-rock,ndw-xcz,petro-synth
+Trachyte lava,,,,TLAVA,lava-rough-rock,fns-nct-xcz,petro-synth
+Tuffaceous-conglomerate,,,,TFACNG,ash-round-stone-rock,slz-ndf-szl-xcz,petro-synth
+Tuffaceous-mud,,,,TFAMUD,ash-mud,slz-srw,petro-synth
+Tuffaceous-mudstone,,,,TFAMST,ash-mud-rock,slz-srw-xcz,petro-synth
+Tuffaceous-sand,,,,TFASND,ash-sand,slz-fdm,petro-synth
+Tuffaceous-sandstone,,,,TFASST,ash-sand-rock,slz-fdm-xcz,petro-synth
+Tuffaceous-sedimentary-rock,,,,TFASR,ash-layer-rock,slz-tbk-xcz,petro-synth
+Tuffaceous-siltstone,,,,TFSLST,ash-fine-mud-rock,slz-nks-srw-xcz,petro-synth
+Ultramafic-rock,,,,UMR,deep-rock,ndh-xcz,petro-synth
+Vein rock,,,,VROC,vein-rock,shz-xcz,petro-synth
+Volcaniclastic igneous rock and sediment,,,,+^~VIS,ash-melt-rock-soil,slz-lxn-xcz-vbd,petro-synth
+Volcaniclastic sedimentary rock and sediment,,,,+^*SSD,ash-layer-rock-soil,slz-tbk-xcz-vbd,petro-synth
+Volcaniclastic-igneous-rock,,,,VCIR,ash-melt-rock,slz-lxn-xcz,petro-synth
+Volcaniclastic-igneous-sediment,,,,VCISD,ash-melt-layer-soil,slz-lxn-tbk-vbd,petro-synth
+Weathered rock,,,,WRC,old-rock,dst-xcz,petro-synth
+Weathered-grade I rock,,,,WRCI,old-i-rock,dst-xkk-xcz,petro-synth
+Welded-crystal tuff,,,,TFWC,weld-crystal-ash-rock,hsc-sln-slz-xcz,petro-synth

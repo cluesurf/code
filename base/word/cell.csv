@@ -1,0 +1,629 @@
+cl_id,name,chinese,russian,arabic,expression,code,source
+CL:0000000,cell,细胞,,,cell_biology,shl,curated
+CL:0000540,neuron,神经元,,,signal-nerve-cell_biology,twn-skc-shl,curated
+CL:0000232,erythrocyte,红细胞,,,red-blood-cell_biology,ndx-sbz-shl,curated
+CL:0000738,leukocyte,白细胞,,,white-blood-cell_biology,nvb-sbz-shl,curated
+CL:0000233,platelet,血小板,,,blood-seal-cell_biology,sbz-bhk-shl,curated
+CL:0000235,macrophage,巨噬细胞,,,large-eat-immune-cell_biology,nhx-llk-lcd-shl,curated
+CL:0000775,neutrophil,中性粒细胞,,,fast-guard-blood-cell_biology,nnm-fxf-sbz-shl,curated
+CL:0000542,lymphocyte,淋巴细胞,,,lymph-immune-cell_biology,stk-lcd-shl,curated
+CL:0000084,T cell,T细胞,,,chest-immune-cell_biology,shm-lcd-shl,curated
+CL:0000236,B cell,B细胞,,,marrow-immune-cell_biology,svh-lcd-shl,curated
+CL:0000623,natural killer cell,自然杀伤细胞,,,kill-guard-immune-cell_biology,kvv-fxf-lcd-shl,curated
+CL:0000576,monocyte,单核细胞,,,single-nucleus-immune-cell_biology,dzf-ssh-lcd-shl,curated
+CL:0000034,stem cell,干细胞,,,origin-grow-cell_biology,zrl-wxs-shl,curated
+CL:0000023,oocyte,卵母细胞,,,female-egg-cell_biology,mhx-fkl-shl,curated
+CL:0000019,sperm cell,精子细胞,,,male-sperm-cell_biology,mhz-szn-shl,curated
+CL:0000127,astrocyte,星形胶质细胞,,,star-brain-cell_biology,xcr-skb-shl,curated
+CL:0000128,oligodendrocyte,少突胶质细胞,,,brain-sheath-nerve-cell_biology,skb-blm-skc-shl,curated
+CL:0000129,microglial cell,小胶质细胞,,,brain-immune-cell_biology,skb-lcd-shl,curated
+CL:0002573,Schwann cell,施万细胞,,,outer-nerve-sheath-cell_biology,zlk-skc-blm-shl,curated
+CL:0000125,glial cell,神经胶质细胞,,,nerve-support-cell_biology,skc-kvh-shl,curated
+CL:0000746,cardiomyocyte,心肌细胞,,,heart-muscle-cell_biology,mkb-sdl-shl,curated
+CL:0000182,hepatocyte,肝细胞,,,liver-cell_biology,sks-shl,curated
+CL:0000062,osteoblast,成骨细胞,,,bone-build-cell_biology,sdv-vvw-shl,curated
+CL:0000092,osteoclast,破骨细胞,,,bone-break-cell_biology,sdv-zmh-shl,curated
+CL:0000137,osteocyte,骨细胞,,,mature-bone-cell_biology,nxs-sdv-shl,curated
+CL:0000138,chondrocyte,软骨细胞,,,cartilage-cell_biology,sfs-shl,curated
+CL:0000136,adipocyte,脂肪细胞,,,fat-store-cell_biology,ndd-drn-shl,curated
+CL:0000148,melanocyte,黑素细胞,,,dark-color-skin-cell_biology,nvr-nmt-mhr-shl,curated
+CL:0000312,keratinocyte,角质形成细胞,,,tough-skin-cell_biology,dxr-mhr-shl,curated
+CL:0000057,fibroblast,成纤维细胞,,,fiber-build-cell_biology,sll-vvw-shl,curated
+CL:0000115,endothelial cell,内皮细胞,,,vessel-inner-cell_biology,sbf-zlm-shl,curated
+CL:0000066,epithelial cell,上皮细胞,,,surface-cover-cell_biology,zcx-mkt-shl,curated
+CL:0000210,photoreceptor cell,光感受器细胞,,,light-sense-cell_biology,nmm-hfx-shl,curated
+CL:0000604,rod cell,视杆细胞,,,dim-light-rod-cell_biology,ddb-nmm-bbl-shl,curated
+CL:0000573,cone cell,视锥细胞,,,color-light-cone-cell_biology,nmt-nmm-tmr-shl,curated
+CL:0000202,hair cell,毛细胞,,,ear-sound-hair-cell_biology,sbb-mhw-sds-shl,curated
+CL:0000097,mast cell,肥大细胞,,,swell-guard-cell_biology,lzf-fxf-shl,curated
+CL:0000767,basophil,嗜碱性粒细胞,,,base-grain-immune-cell_biology,nmr-xcw-lcd-shl,curated
+CL:0000771,eosinophil,嗜酸性粒细胞,,,acid-grain-immune-cell_biology,ndr-xcw-lcd-shl,curated
+CL:0000451,dendritic cell,树突状细胞,,,branch-alert-immune-cell_biology,zsr-nlv-lcd-shl,curated
+CL:0000786,plasma cell,浆细胞,,,shield-release-immune-cell_biology,drl-drw-lcd-shl,curated
+CL:0000169,beta cell,胰岛B细胞,,,sugar-lower-gland-cell_biology,cvm-zld-skk-shl,curated
+CL:0000170,alpha cell,胰岛A细胞,,,sugar-raise-gland-cell_biology,cvm-vct-skk-shl,curated
+CL:0000162,parietal cell,壁细胞,,,stomach-acid-cell_biology,skw-ndr-shl,curated
+CL:0000160,goblet cell,杯状细胞,,,wet-cup-gland-cell_biology,nhh-bkz-skk-shl,curated
+CL:0000064,ciliated cell,纤毛细胞,,,fine-hair-wave-cell_biology,nks-sds-zmc-shl,curated
+CL:0000192,smooth muscle cell,平滑肌细胞,,,smooth-muscle-cell_biology,nhb-sdl-shl,curated
+CL:0000188,skeletal muscle cell,骨骼肌细胞,,,skeleton-muscle-cell_biology,ltw-sdl-shl,curated
+CL:0000586,germ cell,生殖细胞,,,breed-seed-cell_biology,zfh-xsh-shl,curated
+CL:0010017,zygote,合子,,,prime-join-egg-cell_biology,dfv-wkl-fkl-shl,curated
+UBERON:0000358,blastocyst,囊胚,,,early-hollow-embryo-sphere,nzh-nfn-xxn-vtz,curated
+CL:0000351,trophoblast,滋养层细胞,,,outer-nourish-embryo-cell_biology,zlk-kwz-xxn-shl,curated
+CL:0000653,podocyte,足细胞,,,kidney-foot-filter-cell_biology,svb-sdc-tnl-shl,curated
+CL:0000091,Kupffer cell,库普弗细胞,,,liver-eat-immune-cell_biology,sks-llk-lcd-shl,curated
+CL:0000121,Purkinje cell,浦肯野细胞,,,back-brain-tree-cell_biology,zct-skb-xsz-shl,curated
+CL:0002068,Purkinje myocyte,浦肯野心肌细胞,,,heart-beat-muscle-cell_biology,mkb-mmk-sdl-shl,curated
+CL:0000100,motor neuron,运动神经元,,,move-signal-nerve-cell_biology,kfx-twn-skc-shl,curated
+CL:0000101,sensory neuron,感觉神经元,,,sense-signal-nerve-cell_biology,hfx-twn-skc-shl,curated
+CL:0000099,interneuron,中间神经元,,,link-nerve-cell_biology,mmc-skc-shl,curated
+CL:0000556,megakaryocyte,巨核细胞,,,giant-marrow-nucleus-cell_biology,nzc-svh-ssh-shl,curated
+CL:0000669,pericyte,周细胞,,,vessel-wrap-cell_biology,sbf-bnt-shl,curated
+CL:0000584,enterocyte,肠上皮细胞,,,intestine-absorb-cell_biology,svd-lkn-shl,curated
+CL:0000056,myoblast,成肌细胞,,,young-muscle-cell_biology,mhv-sdl-shl,curated
+CL:0000740,retinal ganglion cell,视网膜神经节细胞,,,retina-send-nerve-cell_biology,stz-ckn-skc-shl,curated
+CL:0000207,olfactory receptor cell,嗅觉感受器细胞,,,smell-sense-cell_biology,hvx-hfx-shl,curated
+CL:0000209,taste receptor cell,味觉感受器细胞,,,taste-sense-cell_biology,hvr-hfx-shl,curated
+CL:0000242,Merkel cell,默克尔细胞,,,skin-touch-sense-cell_biology,mhr-zmz-hfx-shl,curated
+CL:0000453,Langerhans cell,朗格汉斯细胞,,,skin-guard-immune-cell_biology,mhr-fxf-lcd-shl,curated
+CL:0000178,Leydig cell,间质细胞,,,male-hormone-cell_biology,mhz-svm-shl,curated
+CL:0000216,Sertoli cell,支持细胞,,,sperm-nourish-cell_biology,szn-kwz-shl,curated
+CL:0000501,granulosa cell,颗粒细胞,,,egg-nourish-cell_biology,fkl-kwz-shl,curated
+CL:0000622,acinar cell,腺泡细胞,,,gland-cluster-cell_biology,skk-zzc-shl,curated
+CL:0000077,mesothelial cell,间皮细胞,,,cavity-layer-cell_biology,xrw-tbk-shl,curated
+CL:2000020,inner cell mass cell,内细胞团细胞,,,embryo-core-cell_biology,xxn-zvk-shl,curated
+CL:0000059,ameloblast,,,,tooth-coat-cell_biology,shv-dlr-shl,cell-synth
+CL:0000061,cementoblast,,,,tooth-root-build-cell_biology,shv-xsc-vvw-shl,cell-synth
+CL:0000141,cementocyte,,,,tooth-root-cell_biology,shv-xsc-shl,cell-synth
+CL:1000488,cholangiocyte,,,,liver-duct-cell_biology,sks-sfx-shl,cell-synth
+CL:0000058,chondroblast,,,,young-cartilage-cell_biology,mhv-sfs-shl,cell-synth
+CL:0000765,erythroblast,,,,young-red-blood-cell_biology,mhv-ndx-sbz-shl,cell-synth
+CL:0000030,glioblast,,,,young-support-cell_biology,mhv-kvh-shl,cell-synth
+CL:0000094,granulocyte,,,,grain-immune-cell_biology,xcw-lcd-shl,cell-synth
+CL:0017005,lymphoblast,,,,young-lymph-cell_biology,mhv-stk-shl,cell-synth
+CL:0000040,monoblast,,,,young-immune-cell_biology,mhv-lcd-shl,cell-synth
+CL:0000835,myeloblast,,,,young-marrow-cell_biology,mhv-svh-shl,cell-synth
+CL:0000060,odontoblast,,,,tooth-build-cell_biology,shv-vvw-shl,cell-synth
+CL:0000140,odontocyte,,,,tooth-bone-cell_biology,shv-sdv-shl,cell-synth
+CL:0000234,phagocyte,,,,eat-immune-cell_biology,llk-lcd-shl,cell-synth
+CL:0000018,spermatid,,,,young-sperm-cell_biology,mhv-szn-shl,cell-synth
+CL:0000017,spermatocyte,,,,sperm-cell_biology,szn-shl,cell-synth
+CL:0000020,spermatogonium,,,,origin-sperm-cell_biology,zrl-szn-shl,cell-synth
+CL:0002085,tanycyte,,,,brain-stretch-cell_biology,skb-klv-shl,cell-synth
+CL:0002477,adipose macrophage,,,,fat-eat-immune-cell_biology,ndd-llk-lcd-shl,cell-synth
+CL:0000109,adrenergic neuron,,,,alert-signal-nerve-cell_biology,nlv-twn-skc-shl,cell-synth
+CL:0000526,afferent neuron,,,,enter-nerve-cell_biology,ckh-skc-shl,cell-synth
+CL:0000561,amacrine cell,,,,short-nerve-cell_biology,nfw-skc-shl,cell-synth
+CL:0000033,apocrine cell,,,,tip-release-cell_biology,zrf-drw-shl,cell-synth
+CL:1001607,articular chondrocyte,,,,joint-cartilage-cell_biology,nfd-sfs-shl,cell-synth
+CL:0000107,autonomic neuron,,,,self-nerve-cell_biology,mms-skc-shl,cell-synth
+CL:0000646,basal cell,,,,base-cell_biology,nmr-shl,cell-synth
+CL:0000118,basket cell,,,,basket-cell_biology,bkn-shl,cell-synth
+CL:0000968,Be cell,,,,be-cell_biology,wld-shl,cell-synth
+CL:7770005,beam cell,,,,beam-cell_biology,bmn-shl,cell-synth
+CL:0000103,bipolar neuron,,,,two-pole_axis-nerve-cell_biology,mdd-xmf-skc-shl,cell-synth
+CL:1001319,bladder cell,,,,bladder-cell_biology,sfb-shl,cell-synth
+CL:0000081,blood cell,,,,blood-cell_biology,sbz-shl,cell-synth
+CL:4030029,blood lymphocyte,,,,blood-lymph-immune-cell_biology,sbz-stk-lcd-shl,cell-synth
+CL:0001035,bone cell,,,,bone-cell_biology,sdv-shl,cell-synth
+CL:0007020,bottle cell,,,,bottle-cell_biology,bkt-shl,cell-synth
+CL:2000043,brain pericyte,,,,brain-vessel-wrap-cell_biology,skb-sbf-bnt-shl,cell-synth
+CL:0000449,brown adipocyte,,,,brown-fat-cell_biology,nvc-ndd-shl,cell-synth
+CL:0000676,cap cell,,,,cap-cell_biology,bms-shl,cell-synth
+CL:0010021,cardiac myoblast,,,,heart-young-muscle-cell_biology,mkb-mhv-sdl-shl,cell-synth
+CL:0010022,cardiac neuron,,,,heart-nerve-cell_biology,mkb-skc-shl,cell-synth
+CL:1001611,cerebellar neuron,,,,back-brain-nerve-cell_biology,zct-skb-skc-shl,cell-synth
+CL:0000206,chemoreceptor cell,,,,smell-sense-nerve-cell_biology,hvx-hfx-skc-shl,cell-synth
+CL:0000108,cholinergic neuron,,,,send-signal-nerve-cell_biology,ckn-twn-skc-shl,cell-synth
+CL:0000166,chromaffin cell,,,,hormone-grain-cell_biology,svm-xcw-shl,cell-synth
+CL:0000080,circulating cell,,,,flow-cell_biology,zmb-shl,cell-synth
+CL:0000135,circulating fibrocyte,,,,flow-fiber-cell_biology,zmb-sll-shl,cell-synth
+CL:0000860,classical monocyte,,,,single-immune-cell_biology,dzf-lcd-shl,cell-synth
+CL:0000158,club cell,,,,club-cell_biology,zvt-shl,cell-synth
+CL:0010016,collar cell,,,,collar-cell_biology,bxb-shl,cell-synth
+CL:0000744,columnar chondrocyte,,,,column-cartilage-cell_biology,zzr-sfs-shl,cell-synth
+CL:0000112,columnar neuron,,,,column-nerve-cell_biology,zzr-skc-shl,cell-synth
+CL:0000183,contractile cell,,,,contract-cell_biology,twv-shl,cell-synth
+CL:0000392,crystal cell,,,,crystal-cell_biology,sln-shl,cell-synth
+CL:4033076,cycling macrophage,,,,cycle-eat-immune-cell_biology,mbx-llk-lcd-shl,cell-synth
+CL:4033073,cycling monocyte,,,,cycle-single-immune-cell_biology,mbx-dzf-lcd-shl,cell-synth
+CL:0002566,dark melanocyte,,,,dark-color-cell_biology,nvr-nmt-shl,cell-synth
+CL:0002482,dermal melanocyte,,,,skin-dark-color-cell_biology,mhr-nvr-nmt-shl,cell-synth
+CL:0000700,dopaminergic neuron,,,,reward-signal-nerve-cell_biology,zdx-twn-skc-shl,cell-synth
+CL:4047019,early enterocyte,,,,early-intestine-cell_biology,nzh-svd-shl,cell-synth
+CL:4030036,early spermatid,,,,early-young-sperm-cell_biology,nzh-mhv-szn-shl,cell-synth
+CL:0000221,ectodermal cell,,,,outer-embryo-cell_biology,zlk-xxn-shl,cell-synth
+CL:0020023,effector chondrocyte,,,,act-cartilage-cell_biology,mbm-sfs-shl,cell-synth
+CL:0000527,efferent neuron,,,,exit-nerve-cell_biology,bxz-skc-shl,cell-synth
+CL:0000025,egg cell,,,,egg-cell_biology,fkl-shl,cell-synth
+CL:2000042,embryonic fibroblast,,,,embryo-fiber-build-cell_biology,xxn-sll-vvw-shl,cell-synth
+CL:0002350,endocardial cell,,,,heart-inner-cell_biology,mkb-zlm-shl,cell-synth
+CL:0000163,endocrine cell,,,,hormone-gland-cell_biology,svm-skk-shl,cell-synth
+CL:0000223,endodermal cell,,,,inner-embryo-cell_biology,zlm-xxn-shl,cell-synth
+CL:0002157,endosteal cell,,,,bone-inner-cell_biology,sdv-zlm-shl,cell-synth
+CL:0007011,enteric neuron,,,,gut-nerve-cell_biology,skh-skc-shl,cell-synth
+CL:0000164,enteroendocrine cell,,,,gut-hormone-cell_biology,skh-svm-shl,cell-synth
+CL:0000065,ependymal cell,,,,brain-cavity-cell_biology,skb-xrw-shl,cell-synth
+CL:1000309,epicardial adipocyte,,,,heart-outer-fat-cell_biology,mkb-zlk-ndd-shl,cell-synth
+CL:0000362,epidermal cell,,,,outer-skin-cell_biology,zlk-mhr-shl,cell-synth
+CL:4052061,epidermal keratinocyte,,,,outer-skin-tough-cell_biology,zlk-mhr-dxr-shl,cell-synth
+CL:0002484,epithelial melanocyte,,,,surface-dark-color-cell_biology,zcx-nvr-nmt-shl,cell-synth
+CL:0000152,exocrine cell,,,,duct-gland-cell_biology,sfx-skk-shl,cell-synth
+CL:2000057,femoral osteoblast,,,,thigh-bone-build-cell_biology,szb-sdv-vvw-shl,cell-synth
+CL:0002495,fetal cardiomyocyte,,,,embryo-heart-muscle-cell_biology,xxn-mkb-sdl-shl,cell-synth
+CL:0002404,fetal thymocyte,,,,embryo-chest-immune-cell_biology,xxn-shm-lcd-shl,cell-synth
+CL:4042008,fibrous astrocyte,,,,fiber-star-brain-cell_biology,sll-xcr-skb-shl,cell-synth
+CL:0000891,foam cell,,,,foam-cell_biology,xwv-shl,cell-synth
+CL:0000521,fungal cell,,,,fungus-cell_biology,xvz-shl,cell-synth
+CL:0002369,fungal spore,,,,fungus-spore-cell_biology,xvz-xvb-shl,cell-synth
+CL:0000617,GABAergic neuron,,,,calm-signal-nerve-cell_biology,nbf-twn-skc-shl,cell-synth
+CL:0000397,ganglion interneuron,,,,nerve-knot-link-cell_biology,skc-zsk-mmc-shl,cell-synth
+CL:1000746,glomerular cell,,,,kidney-filter-cell_biology,svb-tnl-shl,cell-synth
+CL:0000679,glutamatergic neuron,,,,spark-signal-nerve-cell_biology,zdc-twn-skc-shl,cell-synth
+CL:0000120,granule cell,,,,grain-cell_biology,xcw-shl,cell-synth
+CL:0000988,hematopoietic cell,,,,blood-make-cell_biology,sbz-mzz-shl,cell-synth
+CL:0002604,hippocampal astrocyte,,,,memory-brain-star-cell_biology,hcz-skb-xcr-shl,cell-synth
+CL:0002608,hippocampal neuron,,,,memory-brain-nerve-cell_biology,hcz-skb-skc-shl,cell-synth
+CL:2000030,hypothalamus cell,,,,hormone-brain-cell_biology,svm-skb-shl,cell-synth
+CL:0002626,immature astrocyte,,,,young-star-brain-cell_biology,mhv-xcr-skb-shl,cell-synth
+CL:0000768,immature basophil,,,,young-base-immune-cell_biology,mhv-nmr-lcd-shl,cell-synth
+CL:0000772,immature eosinophil,,,,young-acid-immune-cell_biology,mhv-ndr-lcd-shl,cell-synth
+CL:4042028,immature neuron,,,,young-nerve-cell_biology,mhv-skc-shl,cell-synth
+CL:0000776,immature neutrophil,,,,young-fast-immune-cell_biology,mhv-nnm-lcd-shl,cell-synth
+CL:4047007,immature pericyte,,,,young-vessel-wrap-cell_biology,mhv-sbf-bnt-shl,cell-synth
+CL:0002393,intermediate monocyte,,,,middle-single-immune-cell_biology,zrw-dzf-lcd-shl,cell-synth
+CL:4030031,interstitial cell,,,,gap-cell_biology,vzc-shl,cell-synth
+CL:1000497,kidney cell,,,,kidney-cell_biology,svb-shl,cell-synth
+CL:4030037,late spermatid,,,,late-young-sperm-cell_biology,dkf-mhv-szn-shl,cell-synth
+CL:0000384,ligament cell,,,,bone-band-cell_biology,sdv-zhv-shl,cell-synth
+CL:0002567,light melanocyte,,,,light-dark-color-cell_biology,nmm-nvr-nmt-shl,cell-synth
+CL:0004001,local interneuron,,,,local-link-nerve-cell_biology,nxk-mmc-skc-shl,cell-synth
+CL:1001603,lung macrophage,,,,lung-eat-immune-cell_biology,ssk-llk-lcd-shl,cell-synth
+CL:4033018,lung megakaryocyte,,,,lung-giant-marrow-cell_biology,ssk-nzc-svh-shl,cell-synth
+CL:0009089,lung pericyte,,,,lung-vessel-wrap-cell_biology,ssk-sbf-bnt-shl,cell-synth
+CL:0000175,luteal cell,,,,yellow-egg-cell_biology,nwc-fkl-shl,cell-synth
+CL:0000126,macroglial cell,,,,large-support-cell_biology,nhx-kvh-shl,cell-synth
+CL:0002240,marrow fibroblast,,,,marrow-fiber-build-cell_biology,svh-sll-vvw-shl,cell-synth
+CL:0002627,mature astrocyte,,,,mature-star-brain-cell_biology,nxs-xcr-skb-shl,cell-synth
+CL:0000043,mature basophil,,,,mature-base-immune-cell_biology,nxs-nmr-lcd-shl,cell-synth
+CL:0000041,mature eosinophil,,,,mature-acid-immune-cell_biology,nxs-ndr-lcd-shl,cell-synth
+CL:0000096,mature neutrophil,,,,mature-fast-immune-cell_biology,nxs-nnm-lcd-shl,cell-synth
+CL:0000199,mechanoreceptor cell,,,,touch-sense-nerve-cell_biology,zmz-hfx-skc-shl,cell-synth
+CL:0008019,mesenchymal cell,,,,embryo-mesh-cell_biology,xxn-ltm-shl,cell-synth
+CL:0000222,mesodermal cell,,,,middle-embryo-cell_biology,zrw-xxn-shl,cell-synth
+CL:0002523,mesonephric podocyte,,,,early-kidney-foot-cell_biology,nzh-svb-sdc-shl,cell-synth
+CL:0002525,metanephric podocyte,,,,kidney-foot-cell_biology,svb-sdc-shl,cell-synth
+CL:0000104,multipolar neuron,,,,many-pole_axis-nerve-cell_biology,xbs-xmf-skc-shl,cell-synth
+CL:0000187,muscle cell,,,,muscle-cell_biology,sdl-shl,cell-synth
+CL:1001609,muscle fibroblast,,,,muscle-fiber-build-cell_biology,sdl-sll-vvw-shl,cell-synth
+CL:0000763,myeloid cell,,,,marrow-cell_biology,svh-shl,cell-synth
+CL:0000766,myeloid leukocyte,,,,marrow-white-blood-cell_biology,svh-nvb-sbz-shl,cell-synth
+CL:0000185,myoepithelial cell,,,,muscle-surface-cell_biology,sdl-zcx-shl,cell-synth
+CL:0002366,myometrial cell,,,,womb-muscle-cell_biology,ssr-sdl-shl,cell-synth
+CL:0002319,neural cell,,,,nerve-cell_biology,skc-shl,cell-synth
+CL:0000133,neurectodermal cell,,,,nerve-embryo-cell_biology,skc-xxn-shl,cell-synth
+CL:0000165,neuroendocrine cell,,,,nerve-hormone-cell_biology,skc-svm-shl,cell-synth
+CL:0000024,oogonial cell,,,,origin-egg-cell_biology,zrl-fkl-shl,cell-synth
+CL:0002665,otic fibrocyte,,,,ear-fiber-cell_biology,sbb-sll-shl,cell-synth
+CL:0000510,paneth cell,,,,gut-guard-cell_biology,skh-fxf-shl,cell-synth
+CL:0011102,parasympathetic neuron,,,,calm-nerve-cell_biology,nbf-skc-shl,cell-synth
+CL:4033014,peg cell,,,,peg-cell_biology,ttt-shl,cell-synth
+CL:0000155,peptic cell,,,,digest-cell_biology,trw-shl,cell-synth
+CL:0000110,peptidergic neuron,,,,protein-signal-nerve-cell_biology,fnw-twn-skc-shl,cell-synth
+CL:0000078,peridermal cell,,,,embryo-skin-cell_biology,xxn-mhr-shl,cell-synth
+CL:0002165,phalangeal cell,,,,digit-bone-cell_biology,lth-sdv-shl,cell-synth
+CL:0000147,pigment cell,,,,color-cell_biology,nmt-shl,cell-synth
+CL:1000191,pillar cell,,,,pillar-cell_biology,sml-shl,cell-synth
+CL:0002090,polar body,,,,pole_axis-body-cell_biology,xmf-sdh-shl,cell-synth
+CL:0000301,pole cell,,,,pole-cell_biology,bmw-shl,cell-synth
+CL:0000425,pore cell,,,,pore-cell_biology,stv-shl,cell-synth
+CL:0011115,precursor cell,,,,early-cell_biology,nzh-shl,cell-synth
+CL:0000654,primary oocyte,,,,main-egg-cell_biology,nfb-fkl-shl,cell-synth
+CL:0000656,primary spermatocyte,,,,main-sperm-cell_biology,nfb-szn-shl,cell-synth
+CL:0011026,progenitor cell,,,,parent-cell_biology,fxl-shl,cell-synth
+CL:0000598,pyramidal neuron,,,,triangle-nerve-cell_biology,wsn-skc-shl,cell-synth
+CL:0020019,regulatory chondrocyte,,,,rule-cartilage-cell_biology,mfb-sfs-shl,cell-synth
+CL:0000432,reticular cell,,,,net-cell_biology,bkl-shl,cell-synth
+CL:4033015,retinal astrocyte,,,,retina-star-brain-cell_biology,stz-xcr-skb-shl,cell-synth
+CL:0009004,retinal cell,,,,retina-cell_biology,stz-shl,cell-synth
+CL:0002485,retinal melanocyte,,,,retina-dark-color-cell_biology,stz-nvr-nmt-shl,cell-synth
+CL:0000347,scleral cell,,,,white-eye-cell_biology,nvb-sbr-shl,cell-synth
+CL:0000419,seam cell,,,,seam-cell_biology,tkh-shl,cell-synth
+CL:0000655,secondary oocyte,,,,second-egg-cell_biology,wmv-fkl-shl,cell-synth
+CL:0000657,secondary spermatocyte,,,,second-sperm-cell_biology,wmv-szn-shl,cell-synth
+CL:0000151,secretory cell,,,,release-cell_biology,drw-shl,cell-synth
+CL:4047032,secretory pericyte,,,,release-vessel-wrap-cell_biology,drw-sbf-bnt-shl,cell-synth
+CL:0000850,serotonergic neuron,,,,mood-signal-nerve-cell_biology,ccz-twn-skc-shl,cell-synth
+CL:0000618,sheath cell,,,,sheath-cell_biology,blm-shl,cell-synth
+CL:0002620,skin fibroblast,,,,skin-fiber-build-cell_biology,mhr-sll-vvw-shl,cell-synth
+CL:2000051,splenic fibroblast,,,,spleen-fiber-build-cell_biology,szd-sll-vvw-shl,cell-synth
+CL:0000871,splenic macrophage,,,,spleen-eat-immune-cell_biology,szd-llk-lcd-shl,cell-synth
+CL:0000691,stellate interneuron,,,,star-link-nerve-cell_biology,xcr-mmc-skc-shl,cell-synth
+CL:0000122,stellate neuron,,,,star-nerve-cell_biology,xcr-skc-shl,cell-synth
+CL:0000499,stromal cell,,,,support-mesh-cell_biology,kvh-ltm-shl,cell-synth
+CL:0002521,subcutaneous adipocyte,,,,deep-skin-fat-cell_biology,ndh-mhr-ndd-shl,cell-synth
+CL:0000630,supporting cell,,,,support-cell_biology,kvh-shl,cell-synth
+CL:0011103,sympathetic neuron,,,,alert-nerve-cell_biology,nlv-skc-shl,cell-synth
+CL:0000214,synovial cell,,,,joint-fluid-cell_biology,nfd-ndb-shl,cell-synth
+CL:0000388,tendon cell,,,,tendon-cell_biology,ssx-shl,cell-synth
+CL:0000205,thermoreceptor cell,,,,heat-sense-nerve-cell_biology,wdl-hfx-skc-shl,cell-synth
+CL:0000423,tip cell,,,,tip-cell_biology,zrf-shl,cell-synth
+CL:0002073,transitional myocyte,,,,shift-muscle-cell_biology,zmw-sdl-shl,cell-synth
+CL:4023169,trigeminal neuron,,,,three-face-nerve-cell_biology,mdb-sdf-skc-shl,cell-synth
+CL:0002204,tuft cell,,,,brush-cell_biology,zfs-shl,cell-synth
+CL:0000106,unipolar neuron,,,,one-pole_axis-nerve-cell_biology,mdn-xmf-skc-shl,cell-synth
+CL:1000601,ureteral cell,,,,urine-tube-cell_biology,slv-dls-shl,cell-synth
+CL:1001320,urethra cell,,,,bladder-tube-cell_biology,sfb-dls-shl,cell-synth
+CL:0000731,urothelial cell,,,,urine-layer-cell_biology,slv-tbk-shl,cell-synth
+CL:0000448,white adipocyte,,,,white-fat-cell_biology,nvb-ndd-shl,cell-synth
+CL:0002617,adipocyte of breast,,,,breast-fat-cell_biology,sfk-ndd-shl,cell-synth
+CL:0002462,adipose dendritic cell,,,,fat-branch-cell_biology,ndd-zsr-shl,cell-synth
+CL:0007021,alarm substance cell,,,,alarm-substance-cell_biology,clr-lcx-shl,cell-synth
+CL:0000435,alkali secreting cell,,,,alkali-release-cell_biology,sxl-drw-shl,cell-synth
+CL:0002223,anterior lens cell,,,,front-lens-cell_biology,zrt-tbh-shl,cell-synth
+CL:0000946,antibody secreting cell,,,,immune-shield-release-cell_biology,lcd-drl-drw-shl,cell-synth
+CL:0010005,atrioventricular bundle cell,,,,heart-valve-bundle-cell_biology,mkb-szs-zfm-shl,cell-synth
+CL:0002491,auditory epithelial cell,,,,hear-surface-cell_biology,lvf-zcx-shl,cell-synth
+CL:0000613,basophil progenitor cell,,,,base-immune-parent-cell_biology,nmr-lcd-fxl-shl,cell-synth
+CL:4052033,biliary tuft cell,,,,liver-fluid-brush-cell_biology,sks-ndb-zfs-shl,cell-synth
+CL:1001428,bladder urothelial cell,,,,bladder-urine-layer-cell_biology,sfb-slv-tbk-shl,cell-synth
+CL:0002092,bone marrow cell,,,,bone-marrow-cell_biology,sdv-svh-shl,cell-synth
+CL:0000579,border follicle cell,,,,border-sac-cell_biology,xmx-wht-shl,cell-synth
+CL:2000005,brain macroglial cell,,,,brain-large-support-cell_biology,skb-nhx-kvh-shl,cell-synth
+CL:4023072,brain vascular cell,,,,brain-vessel-cell_biology,skb-sbf-shl,cell-synth
+CL:0002328,bronchial epithelial cell,,,,lung-branch-surface-cell_biology,ssk-zsr-zcx-shl,cell-synth
+CL:0002336,buccal mucosa cell,,,,cheek-wet-membrane-cell_biology,sff-nhh-tbx-shl,cell-synth
+CL:0002144,capillary endothelial cell,,,,fine-vessel-inner-cell_biology,nks-sbf-zlm-shl,cell-synth
+CL:0010008,cardiac endothelial cell,,,,heart-vessel-inner-cell_biology,mkb-sbf-zlm-shl,cell-synth
+CL:0010020,cardiac glial cell,,,,heart-nerve-support-cell_biology,mkb-skc-kvh-shl,cell-synth
+CL:0000569,cardiac mesenchymal cell,,,,heart-embryo-mesh-cell_biology,mkb-xxn-ltm-shl,cell-synth
+CL:0000513,cardiac muscle myoblast,,,,heart-muscle-young-cell_biology,mkb-sdl-mhv-shl,cell-synth
+CL:2000022,cardiac septum cell,,,,heart-wall-cell_biology,mkb-drf-shl,cell-synth
+CL:1000147,cardiac valve cell,,,,heart-valve-cell_biology,mkb-szs-shl,cell-synth
+CL:2000027,cerebellar basket cell,,,,back-brain-basket-cell_biology,zct-skb-bkn-shl,cell-synth
+CL:0001031,cerebellar granule cell,,,,back-brain-grain-cell_biology,zct-skb-xcw-shl,cell-synth
+CL:0010010,cerebellar stellate cell,,,,back-brain-star-cell_biology,zct-skb-xcr-shl,cell-synth
+CL:0000067,ciliated epithelial cell,,,,hair-surface-cell_biology,sds-zcx-shl,cell-synth
+CL:0002342,circulating endothelial cell,,,,flow-vessel-inner-cell_biology,zmb-sbf-zlm-shl,cell-synth
+CL:0000667,collagen secreting cell,,,,bind-fiber-release-cell_biology,hvh-sll-drw-shl,cell-synth
+CL:0011108,colon epithelial cell,,,,large-intestine-surface-cell_biology,nhx-svd-zcx-shl,cell-synth
+CL:1001588,colon glandular cell,,,,large-intestine-gland-cell_biology,nhx-svd-skk-shl,cell-synth
+CL:0001029,common dendritic progenitor,,,,common-branch-parent-cell_biology,dmk-zsr-fxl-shl,cell-synth
+CL:0000051,common lymphoid progenitor,,,,common-lymph-parent-cell_biology,dmk-stk-fxl-shl,cell-synth
+CL:0000049,common myeloid progenitor,,,,common-marrow-parent-cell_biology,dmk-svh-fxl-shl,cell-synth
+CL:1000432,conjunctival epithelial cell,,,,eye-membrane-surface-cell_biology,sbr-tbx-zcx-shl,cell-synth
+CL:0002320,connective tissue cell,,,,bind-tissue-cell_biology,hvh-sbs-shl,cell-synth
+CL:0000132,corneal endothelial cell,,,,cornea-vessel-inner-cell_biology,sbl-sbf-zlm-shl,cell-synth
+CL:0000575,corneal epithelial cell,,,,cornea-surface-cell_biology,sbl-zcx-shl,cell-synth
+CL:0001032,cortical granule cell,,,,outer-layer-grain-cell_biology,zlk-tbk-xcw-shl,cell-synth
+CL:0015000,cranial motor neuron,,,,skull-motor-nerve-cell_biology,ssv-ttm-skc-shl,cell-synth
+CL:0020029,cuboidal epithelial cell,,,,cube-surface-cell_biology,whx-zcx-shl,cell-synth
+CL:4033084,cuboidal granulosa cell,,,,cube-egg-support-cell_biology,whx-fkl-kvh-shl,cell-synth
+CL:4033082,cycling basal cell,,,,cycle-base-cell_biology,mbx-nmr-shl,cell-synth
+CL:4033070,cycling dendritic cell,,,,cycle-branch-cell_biology,mbx-zsr-shl,cell-synth
+CL:4047002,cycling glial cell,,,,cycle-nerve-support-cell_biology,mbx-skc-kvh-shl,cell-synth
+CL:4033081,cycling myeloid cell,,,,cycle-marrow-cell_biology,mbx-svh-shl,cell-synth
+CL:4047003,cycling plasma cell,,,,cycle-plasma-cell_biology,mbx-svc-shl,cell-synth
+CL:4047001,cycling stromal cell,,,,cycle-support-mesh-cell_biology,mbx-kvh-ltm-shl,cell-synth
+CL:0000345,dental papilla cell,,,,tooth-bump-cell_biology,shv-vbb-shl,cell-synth
+CL:0002148,dental pulp cell,,,,tooth-pulp-cell_biology,shv-cmh-shl,cell-synth
+CL:0001006,dermal dendritic cell,,,,skin-branch-cell_biology,mhr-zsr-shl,cell-synth
+CL:0000068,duct epithelial cell,,,,duct-surface-cell_biology,sfx-zcx-shl,cell-synth
+CL:1001589,duodenum secretory cell,,,,upper-gut-release-cell_biology,zrn-skh-drw-shl,cell-synth
+CL:0002374,ear hair cell,,,,ear-hair-cell_biology,sbb-sds-shl,cell-synth
+CL:4052046,early luteal cell,,,,early-yellow-egg-cell_biology,nzh-nwc-fkl-shl,cell-synth
+CL:0000936,early lymphoid progenitor,,,,early-lymph-parent-cell_biology,nzh-stk-fxl-shl,cell-synth
+CL:0000715,embryonic crystal cell,,,,embryo-crystal-cell_biology,xxn-sln-shl,cell-synth
+CL:0002322,embryonic stem cell,,,,embryo-stem-cell_biology,xxn-tck-shl,cell-synth
+CL:0008022,endocardial cushion cell,,,,heart-inner-cushion-cell_biology,mkb-zlm-bdt-shl,cell-synth
+CL:0002671,endothelial stalk cell,,,,vessel-inner-stalk-cell_biology,sbf-zlm-xvl-shl,cell-synth
+CL:0000704,endothelial tip cell,,,,vessel-inner-tip-cell_biology,sbf-zlm-zrf-shl,cell-synth
+CL:0009058,enterocyte of anorectum,,,,end-gut-intestine-cell_biology,zcv-skh-svd-shl,cell-synth
+CL:0000611,eosinophil progenitor cell,,,,acid-immune-parent-cell_biology,ndr-lcd-fxl-shl,cell-synth
+CL:0002457,epidermal Langerhans cell,,,,outer-skin-immune-cell_biology,zlk-mhr-lcd-shl,cell-synth
+CL:1001590,epididymis secretory cell,,,,sperm-coil-release-cell_biology,szn-bxd-drw-shl,cell-synth
+CL:0000764,erythroid lineage cell,,,,red-blood-lineage-cell_biology,ndx-sbz-zxh-shl,cell-synth
+CL:0000038,erythroid progenitor cell,,,,red-blood-parent-cell_biology,ndx-sbz-fxl-shl,cell-synth
+CL:0000190,fast muscle cell,,,,fast-muscle-cell_biology,nnm-sdl-shl,cell-synth
+CL:0000858,fast muscle myoblast,,,,fast-muscle-young-cell_biology,nnm-sdl-mhv-shl,cell-synth
+CL:0000565,fat body cell,,,,fat-body-cell_biology,ndd-sdh-shl,cell-synth
+CL:0000021,female germ cell,,,,female-breed-cell_biology,mhx-zfh-shl,cell-synth
+CL:2000015,fibroblast of arm,,,,arm-fiber-build-cell_biology,sbn-sll-vvw-shl,cell-synth
+CL:4006000,fibroblast of breast,,,,breast-fiber-build-cell_biology,sfk-sll-vvw-shl,cell-synth
+CL:0002552,fibroblast of gingiva,,,,gum_mouth-fiber-build-cell_biology,ssn-sll-vvw-shl,cell-synth
+CL:0002553,fibroblast of lung,,,,lung-fiber-build-cell_biology,ssk-sll-vvw-shl,cell-synth
+CL:0004220,flag amacrine cell,,,,flag-short-nerve-cell_biology,tnr-nfw-skc-shl,cell-synth
+CL:0000442,follicular dendritic cell,,,,sac-branch-cell_biology,wht-zsr-shl,cell-synth
+CL:0000500,follicular epithelial cell,,,,sac-surface-cell_biology,wht-zcx-shl,cell-synth
+CL:0004237,fountain amacrine cell,,,,fountain-short-nerve-cell_biology,tdk-nfw-skc-shl,cell-synth
+CL:1001592,gallbladder glandular cell,,,,liver-sac-gland-cell_biology,sks-wht-skk-shl,cell-synth
+CL:0000469,ganglion mother cell,,,,nerve-knot-mother-cell_biology,skc-zsk-fcl-shl,cell-synth
+CL:1000313,gastric goblet cell,,,,stomach-wet-cup-cell_biology,skw-nhh-bkz-shl,cell-synth
+CL:4033035,giant bipolar cell,,,,giant-two-pole_axis-cell_biology,nzc-mdd-xmf-shl,cell-synth
+CL:0002621,gingival epithelial cell,,,,gum_mouth-surface-cell_biology,ssn-zcx-shl,cell-synth
+CL:0000677,gut absorptive cell,,,,gut-absorb-cell_biology,skh-lkn-shl,cell-synth
+CL:0000131,gut endothelial cell,,,,gut-vessel-inner-cell_biology,skh-sbf-zlm-shl,cell-synth
+CL:0002559,hair follicle cell,,,,hair-sac-cell_biology,sds-wht-shl,cell-synth
+CL:0008001,hematopoietic precursor cell,,,,blood-make-early-cell_biology,sbz-mzz-nzh-shl,cell-synth
+CL:0000037,hematopoietic stem cell,,,,blood-make-stem-cell_biology,sbz-mzz-tck-shl,cell-synth
+CL:2000054,hepatic pit cell,,,,liver-pit-cell_biology,sks-xld-shl,cell-synth
+CL:0000632,hepatic stellate cell,,,,liver-star-cell_biology,sks-xcr-shl,cell-synth
+CL:0002195,hepatic stem cell,,,,liver-stem-cell_biology,sks-tck-shl,cell-synth
+CL:0001033,hippocampal granule cell,,,,memory-brain-grain-cell_biology,hcz-skb-xcw-shl,cell-synth
+CL:0002274,histamine secreting cell,,,,swell-signal-release-cell_biology,lzf-twn-drw-shl,cell-synth
+CL:4023066,horizontal pyramidal neuron,,,,flat-triangle-nerve-cell_biology,nbd-wsn-skc-shl,cell-synth
+CL:0002628,immature microglial cell,,,,young-brain-immune-cell_biology,mhv-skb-lcd-shl,cell-synth
+CL:0002377,immature Schwann cell,,,,young-nerve-sheath-cell_biology,mhv-skc-blm-shl,cell-synth
+CL:4070012,inferior cardiac neuron,,,,lower-heart-nerve-cell_biology,zld-mkb-skc-shl,cell-synth
+CL:0001065,innate lymphoid cell,,,,native-lymph-cell_biology,dhr-stk-shl,cell-synth
+CL:0005015,inner phalangeal cell,,,,inner-digit-bone-cell_biology,zlm-lth-sdv-shl,cell-synth
+CL:0000168,insulin secreting cell,,,,sugar-hormone-release-cell_biology,cvm-svm-drw-shl,cell-synth
+CL:0002216,intermediate muscle cell,,,,middle-muscle-cell_biology,zrw-sdl-shl,cell-synth
+CL:0002217,intermediate trophoblast cell,,,,middle-embryo-nourish-cell_biology,zrw-xxn-kwz-shl,cell-synth
+CL:0001007,interstitial dendritic cell,,,,gap-branch-cell_biology,vzc-zsr-shl,cell-synth
+CL:1001516,intestinal enteroendocrine cell,,,,intestine-gut-hormone-cell_biology,svd-skh-svm-shl,cell-synth
+CL:0002563,intestinal epithelial cell,,,,intestine-surface-cell_biology,svd-zcx-shl,cell-synth
+CL:0019032,intestinal tuft cell,,,,intestine-brush-cell_biology,svd-zfs-shl,cell-synth
+CL:0019031,intestine goblet cell,,,,intestine-wet-cup-cell_biology,svd-nhh-bkz-shl,cell-synth
+CL:0002337,keratinocyte stem cell,,,,tough-skin-stem-cell_biology,dxr-mhr-tck-shl,cell-synth
+CL:0002681,kidney cortical cell,,,,kidney-outer-layer-cell_biology,svb-zlk-tbk-shl,cell-synth
+CL:0002518,kidney epithelial cell,,,,kidney-surface-cell_biology,svb-zcx-shl,cell-synth
+CL:0000648,kidney granular cell,,,,kidney-grain-cell_biology,svb-xcw-shl,cell-synth
+CL:1000500,kidney interstitial cell,,,,kidney-gap-cell_biology,svb-vzc-shl,cell-synth
+CL:1000693,kidney interstitial fibrocyte,,,,kidney-gap-fiber-cell_biology,svb-vzc-sll-shl,cell-synth
+CL:1000504,kidney medulla cell,,,,kidney-inner-core-cell_biology,svb-zlm-zvk-shl,cell-synth
+CL:1000606,kidney nerve cell,,,,kidney-nerve-cell_biology,svb-skc-shl,cell-synth
+CL:1000505,kidney pelvis cell,,,,kidney-pelvis-cell_biology,svb-svx-shl,cell-synth
+CL:1000507,kidney tubule cell,,,,kidney-small-tube-cell_biology,svb-nnz-dls-shl,cell-synth
+CL:4023088,large basket cell,,,,large-basket-cell_biology,nhx-bkn-shl,cell-synth
+CL:0000592,large luteal cell,,,,large-yellow-egg-cell_biology,nhx-nwc-fkl-shl,cell-synth
+CL:4052047,late luteal cell,,,,late-yellow-egg-cell_biology,dkf-nwc-fkl-shl,cell-synth
+CL:4070011,lateral gastric neuron,,,,side-stomach-nerve-cell_biology,zcf-skw-skc-shl,cell-synth
+CL:0011010,lateral mesodermal cell,,,,side-middle-embryo-cell_biology,zcf-zrw-xxn-shl,cell-synth
+CL:1001582,lateral ventricle neuron,,,,side-chamber-nerve-cell_biology,zcf-bmf-skc-shl,cell-synth
+CL:0002224,lens epithelial cell,,,,lens-surface-cell_biology,tbh-zcx-shl,cell-synth
+CL:0011004,lens fiber cell,,,,lens-fiber-cell_biology,tbh-sll-shl,cell-synth
+CL:0009091,Leydig stem cell,,,,male-hormone-stem-cell_biology,mhz-svm-tck-shl,cell-synth
+CL:2000055,liver dendritic cell,,,,liver-branch-cell_biology,sks-zsr-shl,cell-synth
+CL:0008039,lower motor neuron,,,,lower-motor-nerve-cell_biology,zld-ttm-skc-shl,cell-synth
+CL:1001567,lung endothelial cell,,,,lung-vessel-inner-cell_biology,ssk-sbf-zlm-shl,cell-synth
+CL:1000143,lung goblet cell,,,,lung-wet-cup-cell_biology,ssk-nhh-bkz-shl,cell-synth
+CL:1000272,lung secretory cell,,,,lung-release-cell_biology,ssk-drw-shl,cell-synth
+CL:0000015,male germ cell,,,,male-breed-cell_biology,mhz-zfh-shl,cell-synth
+CL:0002451,mammary stem cell,,,,milk-gland-stem-cell_biology,cvh-skk-tck-shl,cell-synth
+CL:0000831,mast cell progenitor,,,,swell-guard-parent-cell_biology,lzf-fxf-fxl-shl,cell-synth
+CL:0002629,mature microglial cell,,,,mature-brain-immune-cell_biology,nxs-skb-lcd-shl,cell-synth
+CL:1001474,medium spiny neuron,,,,medium-thorn-nerve-cell_biology,nft-sdd-skc-shl,cell-synth
+CL:0009106,medullary reticular cell,,,,inner-core-net-cell_biology,zlm-zvk-bkl-shl,cell-synth
+CL:0000553,megakaryocyte progenitor cell,,,,giant-marrow-parent-cell_biology,nzc-svh-fxl-shl,cell-synth
+CL:0000134,mesenchymal stem cell,,,,embryo-mesh-stem-cell_biology,xxn-ltm-tck-shl,cell-synth
+CL:4047054,migratory dendritic cell,,,,move-branch-cell_biology,kfx-zsr-shl,cell-synth
+CL:0020044,migratory muscle precursor,,,,move-muscle-early-cell_biology,kfx-sdl-nzh-shl,cell-synth
+CL:0000314,milk secreting cell,,,,milk-release-cell_biology,cvh-drw-shl,cell-synth
+CL:0000319,mucus secreting cell,,,,wet-gel-release-cell_biology,nhh-srv-drw-shl,cell-synth
+CL:4052001,multiciliated ependymal cell,,,,hair-brain-cavity-cell_biology,sds-skb-xrw-shl,cell-synth
+CL:0000680,muscle precursor cell,,,,muscle-early-cell_biology,sdl-nzh-shl,cell-synth
+CL:0000782,myeloid dendritic cell,,,,marrow-branch-cell_biology,svh-zsr-shl,cell-synth
+CL:1001573,nasopharyngeal epithelial cell,,,,nose-throat-surface-cell_biology,shk-sbh-zcx-shl,cell-synth
+CL:4023089,nest basket cell,,,,nest-basket-cell_biology,xrd-bkn-shl,cell-synth
+CL:0011012,neural crest cell,,,,nerve-crest-cell_biology,skc-xmw-shl,cell-synth
+CL:0011020,neural progenitor cell,,,,nerve-parent-cell_biology,skc-fxl-shl,cell-synth
+CL:0000047,neural stem cell,,,,nerve-stem-cell_biology,skc-tck-shl,cell-synth
+CL:0000006,neuronal receptor cell,,,,nerve-sense-cell_biology,skc-hfx-shl,cell-synth
+CL:0000834,neutrophil progenitor cell,,,,fast-immune-parent-cell_biology,nnm-lcd-fxl-shl,cell-synth
+CL:4023004,nuclear bag fiber,,,,nucleus-bag-fiber-cell_biology,ssh-dww-sll-shl,cell-synth
+CL:4023003,nuclear chain fiber,,,,nucleus-chain-fiber-cell_biology,ssh-zhz-sll-shl,cell-synth
+CL:0002167,olfactory epithelial cell,,,,smell-surface-cell_biology,hvx-zcx-shl,cell-synth
+CL:0000626,olfactory granule cell,,,,smell-grain-cell_biology,hvx-xcw-shl,cell-synth
+CL:0002453,oligodendrocyte precursor cell,,,,brain-sheath-early-cell_biology,skb-blm-nzh-shl,cell-synth
+CL:1001591,oviduct secretory cell,,,,egg-tube-release-cell_biology,fkl-dls-drw-shl,cell-synth
+CL:0000198,pain receptor cell,,,,pain-sense-cell_biology,vdk-hfx-shl,cell-synth
+CL:0000171,pancreatic A cell,,,,digest-gland-cell_biology,trw-skk-shl,cell-synth
+CL:0002064,pancreatic acinar cell,,,,digest-gland-cluster-cell_biology,trw-skk-zzc-shl,cell-synth
+CL:0008024,pancreatic endocrine cell,,,,digest-gland-hormone-cell_biology,trw-skk-svm-shl,cell-synth
+CL:0002410,pancreatic stellate cell,,,,digest-gland-star-cell_biology,trw-skk-xcr-shl,cell-synth
+CL:1001593,parathyroid glandular cell,,,,side-neck-gland-cell_biology,zcf-svs-skk-shl,cell-synth
+CL:1000452,parietal epithelial cell,,,,wall-surface-cell_biology,drf-zcx-shl,cell-synth
+CL:3000004,peripheral sensory neuron,,,,outer-sense-nerve-cell_biology,zlk-hfx-skc-shl,cell-synth
+CL:0000529,pigmented epithelial cell,,,,color-surface-cell_biology,nmt-zcx-shl,cell-synth
+CL:2000004,pituitary gland cell,,,,brain-gland-cell_biology,skb-skk-shl,cell-synth
+CL:0002577,placental epithelial cell,,,,womb-nourish-surface-cell_biology,ssr-kwz-zcx-shl,cell-synth
+CL:0000784,plasmacytoid dendritic cell,,,,shield-branch-cell_biology,drl-zsr-shl,cell-synth
+CL:0002248,pluripotent stem cell,,,,many-grow-stem-cell_biology,xbs-wxs-tck-shl,cell-synth
+CL:0002228,primary lens fiber,,,,main-lens-fiber-cell_biology,nfb-tbh-sll-shl,cell-synth
+CL:0002091,primary polar body,,,,main-pole_axis-body-cell_biology,nfb-xmf-sdh-shl,cell-synth
+CL:0002249,primitive cardiac myocyte,,,,primitive-heart-muscle-cell_biology,dfz-mkb-sdl-shl,cell-synth
+CL:0002339,prostate stem cell,,,,male-gland-stem-cell_biology,mhz-skk-tck-shl,cell-synth
+CL:0000154,protein secreting cell,,,,protein-release-cell_biology,fnw-drw-shl,cell-synth
+CL:1000223,pulmonary neuroendocrine cell,,,,lung-nerve-hormone-cell_biology,ssk-skc-svm-shl,cell-synth
+CL:0000681,radial glial cell,,,,ray-nerve-support-cell_biology,wtn-skc-kvh-shl,cell-synth
+CL:1001595,rectum glandular cell,,,,end-gut-gland-cell_biology,zcv-skh-skk-shl,cell-synth
+CL:0002210,red muscle cell,,,,red-muscle-cell_biology,ndx-sdl-shl,cell-synth
+CL:0002098,regular cardiac myocyte,,,,regular-heart-muscle-cell_biology,nfz-mkb-sdl-shl,cell-synth
+CL:0005010,renal intercalated cell,,,,kidney-insert-cell_biology,svb-kmc-shl,cell-synth
+CL:0005009,renal principal cell,,,,kidney-chief-cell_biology,svb-nhf-shl,cell-synth
+CL:0002633,respiratory basal cell,,,,breath-base-cell_biology,kzd-nmr-shl,cell-synth
+CL:0000745,retina horizontal cell,,,,retina-flat-cell_biology,stz-nbd-shl,cell-synth
+CL:0002672,retinal progenitor cell,,,,retina-parent-cell_biology,stz-fxl-shl,cell-synth
+CL:0000751,rod bipolar cell,,,,rod-two-pole_axis-cell_biology,bbl-mdd-xmf-shl,cell-synth
+CL:0009005,salivary gland cell,,,,saliva-gland-cell_biology,svw-skk-shl,cell-synth
+CL:0002375,Schwann cell precursor,,,,nerve-sheath-early-cell_biology,skc-blm-nzh-shl,cell-synth
+CL:2000021,sebaceous gland cell,,,,oil-gland-cell_biology,sxk-skk-shl,cell-synth
+CL:0002225,secondary lens fiber,,,,second-lens-fiber-cell_biology,wmv-tbh-sll-shl,cell-synth
+CL:0002093,secondary polar body,,,,second-pole_axis-body-cell_biology,wmv-xmf-sdh-shl,cell-synth
+CL:1100001,secretory epithelial cell,,,,release-surface-cell_biology,drw-zcx-shl,cell-synth
+CL:0000098,sensory epithelial cell,,,,sense-surface-cell_biology,hfx-zcx-shl,cell-synth
+CL:0000855,sensory hair cell,,,,sense-hair-cell_biology,hfx-sds-shl,cell-synth
+CL:0000197,sensory receptor cell,,,,sense-cell_biology,hfx-shl,cell-synth
+CL:0000313,serous secreting cell,,,,clear-fluid-release-cell_biology,nmh-ndb-drw-shl,cell-synth
+CL:0008002,skeletal muscle fiber,,,,skeleton-muscle-fiber-cell_biology,ltw-sdl-sll-shl,cell-synth
+CL:0000515,skeletal muscle myoblast,,,,skeleton-muscle-young-cell_biology,ltw-sdl-mhv-shl,cell-synth
+CL:0000189,slow muscle cell,,,,slow-muscle-cell_biology,nhd-sdl-shl,cell-synth
+CL:0000857,slow muscle myoblast,,,,slow-muscle-young-cell_biology,nhd-sdl-mhv-shl,cell-synth
+CL:4023090,small basket cell,,,,small-basket-cell_biology,nnz-bkn-shl,cell-synth
+CL:0000590,small luteal cell,,,,small-yellow-egg-cell_biology,nnz-nwc-fkl-shl,cell-synth
+CL:0000514,smooth muscle myoblast,,,,smooth-muscle-young-cell_biology,nhb-sdl-mhv-shl,cell-synth
+CL:0008004,somatic muscle cell,,,,body-muscle-cell_biology,sdh-sdl-shl,cell-synth
+CL:0008018,somatic muscle myoblast,,,,body-muscle-young-cell_biology,sdh-sdl-mhv-shl,cell-synth
+CL:4029003,somatic nurse-like cell,,,,body-nurse-like-cell_biology,sdh-vmw-mvb-shl,cell-synth
+CL:0000723,somatic stem cell,,,,body-stem-cell_biology,sdh-tck-shl,cell-synth
+CL:0000172,somatostatin secreting cell,,,,stop-hormone-release-cell_biology,zmv-svm-drw-shl,cell-synth
+CL:0004225,spider amacrine cell,,,,spider-short-nerve-cell_biology,fhn-nfw-skc-shl,cell-synth
+CL:0011113,spiral ganglion neuron,,,,spiral-nerve-knot-cell_biology,nwm-skc-zsk-shl,cell-synth
+CL:2000053,splenic endothelial cell,,,,spleen-vessel-inner-cell_biology,szd-sbf-zlm-shl,cell-synth
+CL:0002653,squamous endothelial cell,,,,flat-vessel-inner-cell_biology,nbd-sbf-zlm-shl,cell-synth
+CL:0000076,squamous epithelial cell,,,,flat-surface-cell_biology,nbd-zcx-shl,cell-synth
+CL:4033083,squamous granulosa cell,,,,flat-egg-support-cell_biology,nbd-fkl-kvh-shl,cell-synth
+CL:4023093,stellate pyramidal neuron,,,,star-triangle-nerve-cell_biology,xcr-wsn-skc-shl,cell-synth
+CL:1001517,stomach enteroendocrine cell,,,,stomach-gut-hormone-cell_biology,skw-skh-svm-shl,cell-synth
+CL:1000222,stomach neuroendocrine cell,,,,stomach-nerve-hormone-cell_biology,skw-skc-svm-shl,cell-synth
+CL:0000079,stratified epithelial cell,,,,layer-surface-cell_biology,tbk-zcx-shl,cell-synth
+CL:1000082,stretch receptor cell,,,,stretch-sense-cell_biology,klv-hfx-shl,cell-synth
+CL:0000737,striated muscle cell,,,,stripe-muscle-cell_biology,bzk-sdl-shl,cell-synth
+CL:0000114,surface ectodermal cell,,,,surface-outer-embryo-cell_biology,zcx-zlk-xxn-shl,cell-synth
+CL:0000157,surfactant secreting cell,,,,lung-soap-release-cell_biology,ssk-tkc-drw-shl,cell-synth
+CL:0000318,sweat secreting cell,,,,sweat-release-cell_biology,shf-drw-shl,cell-synth
+CL:0000315,tear secreting cell,,,,tear_eye-release-cell_biology,stw-drw-shl,cell-synth
+CL:0000692,terminal Schwann cell,,,,end-nerve-sheath-cell_biology,zcv-skc-blm-shl,cell-synth
+CL:4030004,thymic nurse cell,,,,chest-gland-nurse-cell_biology,shm-skk-vmw-shl,cell-synth
+CL:0002258,thyroid follicular cell,,,,neck-gland-sac-cell_biology,svs-skk-wht-shl,cell-synth
+CL:0002673,tongue muscle cell,,,,tongue-muscle-cell_biology,skz-sdl-shl,cell-synth
+CL:1001577,tonsil squamous cell,,,,throat-node-flat-cell_biology,sbh-wsc-nbd-shl,cell-synth
+CL:0000052,totipotent stem cell,,,,whole-grow-stem-cell_biology,mkn-wxs-tck-shl,cell-synth
+CL:0000200,touch receptor cell,,,,touch-sense-cell_biology,zmz-hfx-shl,cell-synth
+CL:0000307,tracheal epithelial cell,,,,wind-pipe-surface-cell_biology,wdr-drh-zcx-shl,cell-synth
+CL:0000244,transitional epithelial cell,,,,shift-surface-cell_biology,zmw-zcx-shl,cell-synth
+CL:0002488,trophoblast giant cell,,,,embryo-nourish-giant-cell_biology,xxn-kwz-nzc-shl,cell-synth
+CL:4023161,unipolar brush cell,,,,one-pole_axis-brush-cell_biology,mdn-xmf-zfs-shl,cell-synth
+CL:0008048,upper motor neuron,,,,upper-motor-nerve-cell_biology,zrn-ttm-skc-shl,cell-synth
+CL:1000706,ureter urothelial cell,,,,urine-tube-layer-cell_biology,slv-dls-tbk-shl,cell-synth
+CL:4030066,ureteric bud cell,,,,urine-tube-bud-cell_biology,slv-dls-xzc-shl,cell-synth
+CL:1001578,vagina squamous cell,,,,vagina-flat-cell_biology,szh-nbd-shl,cell-synth
+CL:4030033,valve endothelial cell,,,,valve-vessel-inner-cell_biology,szs-sbf-zlm-shl,cell-synth
+CL:4030032,valve interstitial cell,,,,valve-gap-cell_biology,szs-vzc-shl,cell-synth
+CL:0002543,vein endothelial cell,,,,vein-vessel-inner-cell_biology,shz-sbf-zlm-shl,cell-synth
+CL:0000846,vestibular dark cell,,,,balance-ear-dark-cell_biology,mmb-sbb-nvr-shl,cell-synth
+CL:0000609,vestibular hair cell,,,,balance-ear-hair-cell_biology,mmb-sbb-sds-shl,cell-synth
+CL:0000149,visual pigment cell,,,,vision-color-cell_biology,hxv-nmt-shl,cell-synth
+CL:0008028,visual system neuron,,,,vision-system-nerve-cell_biology,hxv-msh-skc-shl,cell-synth
+CL:0002213,white muscle cell,,,,white-muscle-cell_biology,nvb-sdl-shl,cell-synth
+CL:1001601,adrenal gland glandular cell,,,,kidney-gland-cell_biology,svb-skk-shl,cell-synth
+CL:0012000,astrocyte of the forebrain,,,,front-brain-star-cell_biology,zrt-skb-xcr-shl,cell-synth
+CL:0005014,auditory epithelial supporting cell,,,,hear-surface-support-cell_biology,lvf-zcx-kvh-shl,cell-synth
+CL:0002187,basal cell of epidermis,,,,outer-skin-base-cell_biology,zlk-mhr-nmr-shl,cell-synth
+CL:0000071,blood vessel endothelial cell,,,,blood-vessel-inner-cell_biology,sbz-sbf-zlm-shl,cell-synth
+CL:0002168,border cell of cochlea,,,,ear-spiral-border-cell_biology,sbb-nwm-xmx-shl,cell-synth
+CL:0000069,branched duct epithelial cell,,,,branch-duct-surface-cell_biology,zsr-sfx-zcx-shl,cell-synth
+CL:0000239,brush border epithelial cell,,,,brush-border-surface-cell_biology,zfs-xmx-zcx-shl,cell-synth
+CL:0002208,brush cell of bronchus,,,,lung-branch-brush-cell_biology,ssk-zsr-zfs-shl,cell-synth
+CL:0002207,brush cell of trachea,,,,wind-pipe-brush-cell_biology,wdr-drh-zfs-shl,cell-synth
+CL:2000029,central nervous system neuron,,,,center-nerve-system-cell_biology,zwm-skc-msh-shl,cell-synth
+CL:0000718,compound eye cone cell,,,,compound-eye-cone-cell_biology,nbm-sbr-tmr-shl,cell-synth
+CL:0009001,compound eye retinal cell,,,,compound-eye-retina-cell_biology,nbm-sbr-stz-shl,cell-synth
+CL:4030035,dental pulp stem cell,,,,tooth-pulp-stem-cell_biology,shv-cmh-tck-shl,cell-synth
+CL:4033028,diffuse bipolar 2 cell,,,,diffuse-two-pole_axis-cell_biology,ddn-mdd-xmf-shl,cell-synth
+CL:1000413,endothelial cell of artery,,,,artery-vessel-inner-cell_biology,shx-sbf-zlm-shl,cell-synth
+CL:0009095,endothelial cell of uterus,,,,womb-vessel-inner-cell_biology,ssr-sbf-zlm-shl,cell-synth
+CL:0009063,enteroendocrine cell of anorectum,,,,end-gut-hormone-cell_biology,zcv-skh-svm-shl,cell-synth
+CL:0002252,epithelial cell of esophagus,,,,food-tube-surface-cell_biology,lcz-dls-zcx-shl,cell-synth
+CL:1000415,epithelial cell of gallbladder,,,,liver-sac-surface-cell_biology,sks-wht-zcx-shl,cell-synth
+CL:0000082,epithelial cell of lung,,,,lung-surface-cell_biology,ssk-zcx-shl,cell-synth
+CL:1000449,epithelial cell of nephron,,,,kidney-unit-surface-cell_biology,svb-mkk-zcx-shl,cell-synth
+CL:0000083,epithelial cell of pancreas,,,,digest-gland-surface-cell_biology,trw-skk-zcx-shl,cell-synth
+CL:0002231,epithelial cell of prostate,,,,male-gland-surface-cell_biology,mhz-skk-zcx-shl,cell-synth
+CL:0002178,epithelial cell of stomach,,,,stomach-surface-cell_biology,skw-zcx-shl,cell-synth
+CL:0002293,epithelial cell of thymus,,,,chest-gland-surface-cell_biology,shm-skk-zcx-shl,cell-synth
+CL:1000296,epithelial cell of urethra,,,,bladder-tube-surface-cell_biology,sfb-dls-zcx-shl,cell-synth
+CL:0002149,epithelial cell of uterus,,,,womb-surface-cell_biology,ssr-zcx-shl,cell-synth
+CL:0000036,epithelial fate stem cell,,,,surface-fate-stem-cell_biology,zcx-zdr-tck-shl,cell-synth
+CL:4052018,fallopian tube epithelial cell,,,,egg-tube-surface-cell_biology,fkl-dls-zcx-shl,cell-synth
+CL:0002174,follicular cell of ovary,,,,egg-gland-sac-cell_biology,fkl-skk-wht-shl,cell-synth
+CL:0002657,glandular cell of esophagus,,,,food-tube-gland-cell_biology,lcz-dls-skk-shl,cell-synth
+CL:0000150,glandular secretory epithelial cell,,,,gland-release-surface-cell_biology,skk-drw-zcx-shl,cell-synth
+CL:0002189,granular cell of epidermis,,,,outer-skin-grain-cell_biology,zlk-mhr-xcw-shl,cell-synth
+CL:1000217,growth plate cartilage chondrocyte,,,,grow-plate-cartilage-cell_biology,wxs-drc-sfs-shl,cell-synth
+CL:0000356,hair matrix stem cell,,,,hair-matrix-stem-cell_biology,sds-zxs-tck-shl,cell-synth
+CL:0002196,hepatic oval stem cell,,,,liver-oval-stem-cell_biology,sks-dsv-tck-shl,cell-synth
+CL:0001009,immature dermal dendritic cell,,,,young-skin-branch-cell_biology,mhv-mhr-zsr-shl,cell-synth
+CL:0001082,immature innate lymphoid cell,,,,young-native-lymph-cell_biology,mhv-dhr-stk-shl,cell-synth
+CL:0001011,immature interstitial dendritic cell,,,,young-gap-branch-cell_biology,mhv-vzc-zsr-shl,cell-synth
+CL:0002560,inner root sheath cell,,,,inner-root-sheath-cell_biology,zlm-xsc-blm-shl,cell-synth
+CL:0002094,interstitial cell of ovary,,,,egg-gland-gap-cell_biology,fkl-skk-vzc-shl,cell-synth
+CL:4030003,interstitial cell of thymus,,,,chest-gland-gap-cell_biology,shm-skk-vzc-shl,cell-synth
+CL:0002250,intestinal crypt stem cell,,,,intestine-pit-stem-cell_biology,svd-xld-tck-shl,cell-synth
+CL:1000854,kidney blood vessel cell,,,,kidney-blood-vessel-cell_biology,svb-sbz-sbf-shl,cell-synth
+CL:1001225,kidney collecting duct cell,,,,kidney-gather-duct-cell_biology,svb-drk-sfx-shl,cell-synth
+CL:1000510,kidney glomerular epithelial cell,,,,kidney-filter-surface-cell_biology,svb-tnl-zcx-shl,cell-synth
+CL:1000699,kidney resident dendritic cell,,,,kidney-local-branch-cell_biology,svb-nxk-zsr-shl,cell-synth
+CL:1000600,lower urinary tract cell,,,,lower-urine-path-cell_biology,zld-slv-mtr-shl,cell-synth
+CL:4033045,lung migratory dendritic cell,,,,lung-move-branch-cell_biology,ssk-kfx-zsr-shl,cell-synth
+CL:1000271,lung multiciliated epithelial cell,,,,lung-hair-surface-cell_biology,ssk-sds-zcx-shl,cell-synth
+CL:0000716,lymph gland crystal cell,,,,lymph-gland-crystal-cell_biology,stk-skk-sln-shl,cell-synth
+CL:0002327,mammary gland epithelial cell,,,,milk-gland-surface-cell_biology,cvh-skk-zcx-shl,cell-synth
+CL:1001586,mammary gland glandular cell,,,,milk-gland-cell_biology,cvh-skk-shl,cell-synth
+CL:0001010,mature dermal dendritic cell,,,,mature-skin-branch-cell_biology,nxs-mhr-zsr-shl,cell-synth
+CL:0001013,mature interstitial dendritic cell,,,,mature-gap-branch-cell_biology,nxs-vzc-zsr-shl,cell-synth
+CL:4052058,Merkel cell of epidermis,,,,outer-skin-touch-cell_biology,zlk-mhr-zmz-shl,cell-synth
+CL:0008041,mesothelial cell of intestine,,,,intestine-cavity-inner-cell_biology,svd-xrw-zlm-shl,cell-synth
+CL:0000333,migratory neural crest cell,,,,move-nerve-crest-cell_biology,kfx-skc-xmw-shl,cell-synth
+CL:0002180,mucous cell of stomach,,,,stomach-wet-gel-cell_biology,skw-nhh-srv-shl,cell-synth
+CL:0012001,neuron of the forebrain,,,,front-brain-nerve-cell_biology,zrt-skb-skc-shl,cell-synth
+CL:0000853,olfactory epithelial supporting cell,,,,smell-surface-support-cell_biology,hvx-zcx-kvh-shl,cell-synth
+CL:0002561,outer root sheath cell,,,,outer-root-sheath-cell_biology,zlk-xsc-blm-shl,cell-synth
+CL:2000064,ovarian surface epithelial cell,,,,egg-gland-surface-cell_biology,fkl-skk-zcx-shl,cell-synth
+CL:1001599,pancreas exocrine glandular cell,,,,digest-gland-duct-cell_biology,trw-skk-sfx-shl,cell-synth
+CL:0009055,paneth cell of anorectum,,,,end-gut-guard-cell_biology,zcv-skh-fxf-shl,cell-synth
+CL:0000167,peptide hormone secreting cell,,,,protein-hormone-release-cell_biology,fnw-svm-drw-shl,cell-synth
+CL:0002246,peripheral blood stem cell,,,,outer-blood-stem-cell_biology,zlk-sbz-tck-shl,cell-synth
+CL:2000032,peripheral nervous system neuron,,,,outer-nerve-system-cell_biology,zlk-skc-msh-shl,cell-synth
+CL:0002355,primitive red blood cell,,,,primitive-red-blood-cell_biology,dfz-ndx-sbz-shl,cell-synth
+CL:0002368,respiratory tract epithelial cell,,,,breath-path-surface-cell_biology,kzd-mtr-zcx-shl,cell-synth
+CL:4030034,respiratory tract multiciliated cell,,,,breath-path-hair-cell_biology,kzd-mtr-sds-shl,cell-synth
+CL:0002586,retinal pigment epithelial cell,,,,retina-color-surface-cell_biology,stz-nmt-zcx-shl,cell-synth
+CL:0000146,simple columnar epithelial cell,,,,simple-column-surface-cell_biology,ncx-zzr-zcx-shl,cell-synth
+CL:0005013,single ciliated epithelial cell,,,,single-hair-surface-cell_biology,dzf-sds-zcx-shl,cell-synth
+CL:0000035,single fate stem cell,,,,single-fate-stem-cell_biology,dzf-zdr-tck-shl,cell-synth
+CL:0000594,skeletal muscle satellite cell,,,,skeleton-muscle-satellite-cell_biology,ltw-sdl-xws-shl,cell-synth
+CL:1001598,small intestine secretory cell,,,,small-intestine-release-cell_biology,nnz-svd-drw-shl,cell-synth
+CL:0002190,squamous cell of epidermis,,,,outer-skin-flat-cell_biology,zlk-mhr-nbd-shl,cell-synth
+CL:1000428,stem cell of epidermis,,,,outer-skin-stem-cell_biology,zlk-mhr-tck-shl,cell-synth
+CL:0000174,steroid hormone secreting cell,,,,fat-hormone-release-cell_biology,ndd-svm-drw-shl,cell-synth
+CL:0000241,stratified cuboidal epithelial cell,,,,layer-cube-surface-cell_biology,tbk-whx-zcx-shl,cell-synth
+CL:0000357,stratified epithelial stem cell,,,,layer-surface-stem-cell_biology,tbk-zcx-tck-shl,cell-synth
+CL:0000240,stratified squamous epithelial cell,,,,layer-flat-surface-cell_biology,tbk-nbd-zcx-shl,cell-synth
+CL:0002315,supporting cell of cochlea,,,,ear-spiral-support-cell_biology,sbb-nwm-kvh-shl,cell-synth
+CL:0009065,tuft cell of anorectum,,,,end-gut-brush-cell_biology,zcv-skh-zfs-shl,cell-synth
+CL:0009041,tuft cell of colon,,,,large-intestine-brush-cell_biology,nhx-svd-zfs-shl,cell-synth
+CL:4052040,tuft cell of stomach,,,,stomach-brush-cell_biology,skw-zfs-shl,cell-synth
+CL:4052034,tuft cell of thymus,,,,chest-gland-brush-cell_biology,shm-skk-zfs-shl,cell-synth
+CL:4052042,tuft cell of urethra,,,,bladder-tube-brush-cell_biology,sfb-dls-zfs-shl,cell-synth
+CL:0002212,type II muscle cell,,,,type-two-muscle-cell_biology,hfn-mdd-sdl-shl,cell-synth
+CL:0002286,type II taste cell,,,,type-two-taste-cell_biology,hfn-mdd-hvr-shl,cell-synth
+CL:0002601,uterine smooth muscle cell,,,,womb-smooth-muscle-cell_biology,ssr-nhb-sdl-shl,cell-synth
+CL:0011017,vagal neural crest cell,,,,gut-nerve-crest-cell_biology,skh-skc-xmw-shl,cell-synth
+CL:2000046,ventricular cardiac muscle cell,,,,chamber-heart-muscle-cell_biology,bmf-mkb-sdl-shl,cell-synth
+CL:0002623,acinar cell of salivary gland,,,,saliva-gland-cluster-cell_biology,svw-skk-zzc-shl,cell-synth
+CL:2000007,articular chondrocyte of knee joint,,,,knee-joint-cartilage-cell_biology,ssb-nfd-sfs-shl,cell-synth
+CL:0002138,endothelial cell of lymphatic vessel,,,,lymph-vessel-inner-cell_biology,stk-sbf-zlm-shl,cell-synth
+CL:0002139,endothelial cell of vascular tree,,,,vessel-tree-inner-cell_biology,sbf-xsz-zlm-shl,cell-synth
+CL:1000436,epithelial cell of lacrimal sac,,,,tear_eye-sac-surface-cell_biology,stw-wht-zcx-shl,cell-synth
+CL:0002308,epithelial cell of skin gland,,,,skin-gland-surface-cell_biology,mhr-skk-zcx-shl,cell-synth
+CL:0002254,epithelial cell of small intestine,,,,small-intestine-surface-cell_biology,nnz-svd-zcx-shl,cell-synth
+CL:1000448,epithelial cell of sweat gland,,,,sweat-gland-surface-cell_biology,shf-skk-zcx-shl,cell-synth
+CL:0002257,epithelial cell of thyroid gland,,,,neck-gland-surface-cell_biology,svs-skk-zcx-shl,cell-synth
+CL:0010002,epithelial cell of umbilical artery,,,,navel-artery-surface-cell_biology,stf-shx-zcx-shl,cell-synth
+CL:0000477,follicle cell of egg chamber,,,,egg-chamber-sac-cell_biology,fkl-bmf-wht-shl,cell-synth
+CL:0002659,glandular epithelial cell of stomach,,,,stomach-gland-surface-cell_biology,skw-skk-zcx-shl,cell-synth
+CL:4052048,intercalated cell of salivary gland,,,,saliva-gland-insert-cell_biology,svw-skk-kmc-shl,cell-synth
+CL:0002220,interstitial cell of pineal gland,,,,sleep-gland-gap-cell_biology,vbn-skk-vzc-shl,cell-synth
+CL:1000489,reticular cell of splenic cord,,,,spleen-cord-net-cell_biology,szd-bsm-bkl-shl,cell-synth
+CL:0009000,sensory neuron of spinal nerve,,,,spine-nerve-sense-cell_biology,shs-skc-hfx-shl,cell-synth
+CL:0002597,smooth muscle cell of bladder,,,,bladder-smooth-muscle-cell_biology,sfb-nhb-sdl-shl,cell-synth
+CL:4047034,smooth muscle cell of stomach,,,,stomach-smooth-muscle-cell_biology,skw-nhb-sdl-shl,cell-synth
+CL:0002183,stem cell of gastric gland,,,,stomach-gland-stem-cell_biology,skw-skk-tck-shl,cell-synth
+CL:4052049,striated cell of salivary gland,,,,saliva-gland-stripe-cell_biology,svw-skk-bzk-shl,cell-synth
+CL:4033049,taste receptor cell of tongue,,,,tongue-taste-sense-cell_biology,skz-hvr-hfx-shl,cell-synth
+CL:4052041,tuft cell of auditory tube,,,,hear-tube-brush-cell_biology,lvf-dls-zfs-shl,cell-synth
+CL:4052036,tuft cell of nasal cavity,,,,nose-cavity-brush-cell_biology,shk-xrw-zfs-shl,cell-synth
+CL:0009080,tuft cell of small intestine,,,,small-intestine-brush-cell_biology,nnz-svd-zfs-shl,cell-synth

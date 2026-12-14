@@ -1,0 +1,405 @@
+name,chinese,russian,arabic,expression,code,source
+law,法律,право,قانون,law,msl,curated
+rule,规则,,,rule,mfb,curated
+right,权利,,,right,mfm,curated
+duty,义务,,,duty,mfn,curated
+crime,犯罪,,,crime,kzx,curated
+court,法院,,,court,zvh,curated
+fine,罚款,,,fine_fee,cnh,curated
+tax,税,,,tax,cbs,curated
+toll,通行费,,,toll,ctc,curated
+fee,费用,,,fee,mtx,curated
+debt,债务,,,debt,mfs,curated
+loan,贷款,,,loan,cbb,curated
+rent,租金,,,rent,cdk,curated
+wage,工资,,,wage,ctl,curated
+price,价格,,,price,vzx,curated
+cost,成本,,,cost,cnn,curated
+profit,利润,,,profit,cdt,curated
+credit,信用,,,credit,mfv,curated
+bank,银行,,,bank,xlt,curated
+coin,硬币,,,coin,cbn,curated
+cash,现金,Кэш,,cash,cnk,curated
+mint,铸币,,,mint_coin,kwv,curated
+stock,股票,,,stock_share,cnx,curated
+share,股份,,,share,mkh,curated
+trade,贸易,,,trade,msc,curated
+market,市场,,,market,hdn,curated
+treaty,条约,международный договор,معاهدة,treaty,txb,curated
+contract,合同,,,contract,twv,curated
+covenant,契约,,,covenant,ktn,curated
+license,许可证,,,license,khk,curated
+warrant,逮捕令,,,warrant,txs,curated
+verdict,裁决,,,verdict,txt,curated
+pardon,赦免,,,pardon,hmk,curated
+grant,拨款,,,grant,cdv,curated
+audit,审计,,,audit,cbx,curated
+receipt,收据,,,receipt,hhm,curated
+currency,通货,валюта,عملة,currency,cbr,curated
+monopoly,垄断,,,monopoly,vkz,curated
+union,工会,,,union,zsl,curated
+trust,信托,,,trust,cnm,curated
+arson,纵火罪,,,arson,hbl,curated
+assault,袭击罪,,,assault,hmr,curated
+slander,口头诽谤,,,slander,ksc,curated
+oath,誓言,,,oath,knb,curated
+vow,誓约,,,vow,twt,curated
+vote,投票,,,vote,krm,curated
+poll,民意调查,,,poll,snm,curated
+ban,禁令,запрет,,ban,mfd,curated
+guilt,有罪,,,guilt,vbk,curated
+blame,责备,,,blame,mff,curated
+claim,主张,,,claim,mfh,curated
+suit,诉讼,,,suit_law,tzr,curated
+deed,契据,,,deed,tvc,curated
+seal,印章,,,seal,bhk,curated
+badge,徽章,,,badge,tlr,curated
+flag,旗帜,,,flag,tnr,curated
+witness,证人,свидетель,شاهد,witness,flc,curated
+bribe,贿赂,,,bribe,cbm,curated
+ransom,赎金,,,ransom,cts,curated
+tribute,贡品,,,tribute,kfh,curated
+pledge,质权,залог,,pledge,cdx,curated
+fund,基金,,,fund,cns,curated
+property,财产,,,property,cdn,curated
+wealth,财富,,,wealth,cdb,curated
+prison,监狱,,,prison,bvz,curated
+jail,看守所,,,jail,bck,curated
+council,议会,,,council,zxn,curated
+parliament,国会,,,parliament,zxv,curated
+police,警察,,,police,zxz,curated
+trial,审判,,,court-judge-event,zvh-fxt-mbd,curated
+jury,陪审团,,,citizen-verdict-group,frb-txt-lcf,curated
+proof,证据,,,fact-evidence-prove,hfc-hrs-wlf,curated
+will,遗嘱,,,death-property-deed,zmx-cdn-tvc,curated
+bond,债券,,,debt-promise-note,mfs-tft-tsh,curated
+loss,亏损,,,money-lose-amount,cml-cnf-cmc,curated
+gold bullion,金条,,,gold-bar-wealth,slt-bmk-cdb,curated
+constitution,宪法,Конституция,دُسْتُور,base-state_polity-law,nmr-zss-msl,curated
+statute,法規,Статут (описание),تشريع (قانون),write-formal-law,lfb-mfc-msl,curated
+ordinance,行政命令,распоряжение,,city-local-law,zwb-nxk-msl,curated
+decree,政令,декрет,مرسوم,chief-command-law,nhf-txc-msl,curated
+edict,诏书,эдикт,,public-official-order,nfv-nff-tsn,curated
+charter,宪章,,,found-right-deed,hkm-mfm-tvc,curated
+lease,租约,,,time-rent-contract,mtk-cdk-twv,curated
+mortgage,抵押贷款,,,house-pledge-loan,dwv-cdx-cbb,curated
+patent,专利,,,invent-right,lvb-mfm,curated
+copyright,版权,,,copy-right,tsl-mfm,curated
+trademark,商标,,,trade-mark-right,msc-mkv-mfm,curated
+permit,许可,,,official-allow-paper,nff-wff-szr,curated
+subpoena,传票,,,court-witness-command,zvh-flc-txc,curated
+summons,法院传唤,,,court-appear-order,zvh-lvh-tsn,curated
+indictment,起诉书,,,formal-crime-accuse,mfc-kzx-tws,curated
+sentence,判决,,,court-punish-order,zvh-wzr-tsn,curated
+parole,假释,,,early-prison-release,nzh-bvz-drw,curated
+amnesty,大赦,,,group-crime-pardon,lcf-kzx-hmk,curated
+appeal,上诉,,,high-court-check,nnx-zvh-kvc,curated
+bail,保释金,,,release-pledge-money,drw-cdx-cml,curated
+custody,拘留,,,law-guard-hold,msl-fxf-kfw,curated
+exile,流放,,,nation-expel-punish,zfb-wzv-wzr,curated
+asylum,庇护,,,foreign-safe-shelter,dtm-nml-bml,curated
+citizenship,公民身份,,,nation-citizen-status,zfb-frb-vtn,curated
+sovereignty,主权,,,top-state_polity-power,zcz-zss-vvx,curated
+jurisdiction,管辖权,,,court-law-domain,zvh-msl-msb,curated
+embargo,禁运,,,nation-trade-ban,zfb-msc-mfd,curated
+sanction,制裁,,,state_polity-penalty-ban,zss-hdt-mfd,curated
+tariff,关税,,,border-goods-tax,xmx-lrd-cbs,curated
+customs,海关,,,border-trade-check,xmx-msc-kvc,curated
+subsidy,补贴,,,public-support-grant,nfv-kvh-cdv,curated
+pension,养老金,,,retire-wage-fund,wxb-ctl-cns,curated
+stipend,津贴,,,regular-study-wage,nfz-msn-ctl,curated
+royalty,版税,,,use-right-fee,kfl-mfm-mtx,curated
+dividend,股息,,,stock_share-profit-share,cnx-cdt-mkh,curated
+interest,利息,,,loan-rate-fee,cbb-mtz-mtx,curated
+collateral,抵押品,,,loan-pledge-property,cbb-cdx-cdn,curated
+equity,股权,,,net-own-share,bkl-xdf-mkh,curated
+ledger,总账,,,money-account-book,cml-twh-tsb,curated
+budget,预算,,,spend-money-plan,wlt-cml-hfs,curated
+invoice,发票,,,goods-pay-bill,lrd-cmr-kbn,curated
+banknote,纸币,,,bank-pay-paper,xlt-cmr-szr,curated
+treasury,国库,,,state_polity-money-vault,zss-cml-brd,curated
+cartel,卡特尔,,,price-fix-group,vzx-vdz-lcf,curated
+guild,行会,,,craft-trade-union,kzh-msc-zsl,curated
+bankruptcy,破产,,,debt-pay-fail,mfs-cmr-wfw,curated
+fraud,欺诈,,,deceive-money-crime,wzh-cml-kzx,curated
+bribery,贿赂罪,,,bribe-corrupt-crime,cbm-dmc-kzx,curated
+forgery,伪造罪,,,fake-sign-crime,mfr-tsd-kzx,curated
+perjury,伪证罪,,,oath-lie-crime,knb-tcx-kzx,curated
+treason,叛国罪,,,betray-nation-crime,kdr-zfb-kzx,curated
+piracy,海盗行为,,,sea-ship-rob,xcl-drs-cbk,curated
+smuggling,走私,,,secret-border-smuggle,ndt-xmx-ctx,curated
+burglary,入室盗窃,,,house-break-steal,dwv-zmh-cds,curated
+robbery,抢劫,,,force-property-rob,mhh-cdn-cbk,curated
+theft,盗窃,,,property-steal-crime,cdn-cds-kzx,curated
+libel,书面诽谤,,,print-false-blame,tfv-nhz-mff,curated
+active suffrage,选举权,активное избирательное право,حق التصويت,active-vote-right,vbv-krm-mfm,wikidata-synth
+administrative law,行政法,Административное право,قانون اداري,administer-law,wzm-msl,wikidata-synth
+agricultural law,农业法律,сельскохозяйственное право,قانون زراعي,farm-law,drz-msl,wikidata-synth
+alcohol law,酒精法,Алкогольная политика,قانون الكحول,alcohol-law,cvn-msl,wikidata-synth
+animal rights,动物权利,права животных,حقوق الحيوان,animal-right,fdl-mfm,wikidata-synth
+aviation law,航空法律,воздушное право,قانون طيران,plane_aircraft-law,bws-msl,wikidata-synth
+bank regulation,银行监管,банковское право,تنظيم مصرفي,bank-regulate-rule,xlt-wwf-mfb,wikidata-synth
+bilateral investment treaty,國際投資協定,двусторонний инвестиционный договор,معاهدة الاستثمار الثنائية,two-invest-treaty,mdd-ctt-txb,wikidata-synth
+bilateral treaty,双边条约,двусторонний договор,معاهدة ثنائية,two-treaty,mdd-txb,wikidata-synth
+bill of rights,权利法案,билль о правах,وثيقة حقوق,right-draft-law,mfm-mfw-msl,wikidata-synth
+canon law,教会法,каноническое право,قانون كنسي,canon-law,kbt-msl,wikidata-synth
+central bank digital currency,央行数字货币,цифровая валюта Центрального Банка,عملة البنك المركزي الرقمية,center-bank-digit-currency,zwm-xlt-lth-cbr,wikidata-synth
+child custody,子女撫養權,Родительские права,حضانة,child-guard-hold,fzc-fxf-kfw,wikidata-synth
+civil code,民法典,гражданский кодекс,القانون المدني,citizen-law-code,frb-msl-tsz,wikidata-synth
+civil law,民法,гражданское право,قانون مدني,citizen-law,frb-msl,wikidata-synth
+civil procedure,民事诉讼,гражданский процесс,إجراءات مدنية,citizen-law-method,frb-msl-mtb,wikidata-synth
+climate change litigation,氣候變化訴訟,судебные разбирательства по изменению климата,التقاضي بشأن تغير المناخ,climate-change-court-suit_law,vkt-zmd-zvh-tzr,wikidata-synth
+code of law,法典,кодекс,مدونة قانونية,law-code,msl-tsz,wikidata-synth
+commercial law,商法,торговое право,فانون تجاري,trade-law,msc-msl,wikidata-synth
+competition law,竞争法,конкурентное право,قانون المنافسة,compete-law,lln-msl,wikidata-synth
+complementary currency,替代货币,дополнительная валюта,عملة مكملة,extra-currency,dbv-cbr,wikidata-synth
+constitutional amendment,宪法修正案,конституционные поправки,تعديل دستوري,base-modify-law,nmr-wxv-msl,wikidata-synth
+constitutional law,宪制性法律,конституционный закон,القانون الدستوري,base-law,nmr-msl,wikidata-synth
+contract law,合同法,Договорное право,قانون العقود,contract-law,twv-msl,wikidata-synth
+corporate law,公司法,корпоративное право,قانون الشركات,company-law,zfv-msl,wikidata-synth
+criminal code,刑法典,уголовное законодательство,مجموعة القانون الجنائي,crime-law-code,kzx-msl-tsz,wikidata-synth
+criminal law,刑法,уголовное право,القانون الجنائي,crime-law,kzx-msl,wikidata-synth
+defense pact,防卫协定,договор об обороне,معاهدة الدفاع المشترك,defend-pledge-treaty,ktk-cdx-txb,wikidata-synth
+digital currency,数字货币,цифровая валюта,عملة رقمية,digit-currency,lth-cbr,wikidata-synth
+divine law,神聖法,Закон Божий,قانون إلهي,divine-law,ddh-msl,wikidata-synth
+election law,选举法,объективное избирательное право,قانون الانتخابات,elect-law,htf-msl,wikidata-synth
+environmental law,环境法学,экологическое право,قانون بيئي,nature-law,mkz-msl,wikidata-synth
+environmental legislation,环境法规,природоохранное законодательство,التشريع البيئي,nature-formal-law,mkz-mfc-msl,wikidata-synth
+expert witness,专家证人,судебный эксперт,شاهد خبير,expert-witness,nmw-flc,wikidata-synth
+family law,家庭法,семейное право,قانون الأسرة,family-law,zsz-msl,wikidata-synth
+fiat money,法定货币,фиатные деньги,نقد إلزامي,command-money,txc-cml,wikidata-synth
+food legislation,食品法,законы о продуктах питания,تشريعات غذائية,food-formal-law,lcz-mfc-msl,wikidata-synth
+foreign currencies,外幣,девиза,عملات أجنبية,foreign-currency,dtm-cbr,wikidata-synth
+foreign reserve,外汇储备,золотовалютные резервы,احتياطي النقد الأجنبي,foreign-reserve-fund,dtm-vrx-cns,wikidata-synth
+forest law,森林法,лесное право,قانون الغابة,forest-law,zfc-msl,wikidata-synth
+free trade agreement,自由貿易協定,договор о свободной торговле,اتفاقية تجارة حرة,free-trade-agree-contract,mzk-msc-tsf-twv,wikidata-synth
+hard currency,硬通货,твёрдая валюта,عملة صعبة,hard-currency,nnn-cbr,wikidata-synth
+insurance law,保險法,Страховое право,قانون التأمين,risk-law,mfk-msl,wikidata-synth
+labor law,勞工法,трудовое право,قانون العمل,labor-law,zfr-msl,wikidata-synth
+land law,土地法,земельное право,قانون الأرض,land-law,cmw-msl,wikidata-synth
+law of the sea,海洋法,морское право,قانون البحار,sea-law,xcl-msl,wikidata-synth
+law of war,战争法,законы войны,قوانين الحرب,war-law,krn-msl,wikidata-synth
+legal system,法律制度,правовая система,النظام القانوني/ القضائي,law-system,msl-msh,wikidata-synth
+local currency,区域货币,Региональная валюта,عملة محلية,local-currency,nxk-cbr,wikidata-synth
+marriage law,婚姻法,брачное право,الزواج في القانون,marry-law,wvn-msl,wikidata-synth
+media law,新聞法,Право масс-медиа,قانون إعلام,press_news-law,tzf-msl,wikidata-synth
+medical law,醫療法,медицинское право,القانون الطبي,medicine-law,hxn-msl,wikidata-synth
+military law,军事审判,военное право,قضاء عسكري,military-law,lxr-msl,wikidata-synth
+moral rights,精神权利,моральное право,حقوق معنوية,moral-right,nfk-mfm,wikidata-synth
+multilateral treaty,多边条约,многосторонний договор,معاهدة متعددة الأطراف,many-treaty,xbs-txb,wikidata-synth
+passive suffrage,被选权,пассивное избирательное право,قواعد الترشح,passive-vote-right,dsw-krm-mfm,wikidata-synth
+peace treaty,和平条约,мирный договор,معاهدة سلام,peace-treaty,vbm-txb,wikidata-synth
+plant rights,植物权利,Права растений,حقوق النباتات,plant-right,dwf-mfm,wikidata-synth
+plastic bag ban,禁用塑料購物袋,запрет на пластиковые пакеты,منع الأكياس البلاستيكية,plastic-bag-ban,slr-dww-mfd,wikidata-synth
+political rights,政治权利,политические права,الحقوق السياسية,state_polity-right,zss-mfm,wikidata-synth
+positive law,实在法,позитивное право,قانون وضعي,positive-law,dft-msl,wikidata-synth
+primary legislation,初级立法,первичное законодательство,تشريع أولي,main-formal-law,nfb-mfc-msl,wikidata-synth
+private currency,私营货币,Частные деньги,العملات الخاصة,private-currency,dfx-cbr,wikidata-synth
+procedural law,程序法,процессуальное право,قانون إجرائي,method-law,mtb-msl,wikidata-synth
+prohibition of drugs,禁毒,запрет наркотиков,منع المخدرات,drug-forbid-ban,drd-kkh-mfd,wikidata-synth
+property law,物权法,право собственности,قانون الملكية,property-law,cdn-msl,wikidata-synth
+public law,公法,Публичное право,قانون عام,public-law,nfv-msl,wikidata-synth
+religious law,宗教法,религиозное право,قانون ديني,sacred-law,nch-msl,wikidata-synth
+reserve currency,储备货币,резервная валюта,احتياطي العملة,reserve-currency,vrx-cbr,wikidata-synth
+right of self-defense,正当防卫,необходимая оборона,حق الدفاع عن النفس,self-defend-right,mms-ktk-mfm,wikidata-synth
+right to property,財產權,Право собственности,حق في الملكية,right-property,mfm-cdn,wikidata-synth
+secret treaty,秘密條約,тайное соглашение,معاهدة سرية,secret-treaty,ndt-txb,wikidata-synth
+social legislation,社会立法,социальное законодательство,التشريع الاجتماعي,society-formal-law,msd-mfc-msl,wikidata-synth
+soft law,软法,мягкое право,قانون غير ملزم,soft-law,ndw-msl,wikidata-synth
+space law,太空法,космическое право,قانون الفضاء,space-law,lcv-msl,wikidata-synth
+state immunity,国家豁免,иммунитет государства,حصانة الدولة,state_polity-free-punish-right,zss-mzk-wzr-mfm,wikidata-synth
+tax law,税法,налоговое право,قانون الضريبة,tax-law,cbs-msl,wikidata-synth
+time banking,时间银行,Банк времени,عملة زمنية,time-bank-trade,mtk-xlt-msc,wikidata-synth
+token coin,代币,жетон,عملة رمزية,token-coin,mfx-cbn,wikidata-synth
+trade agreement,贸易协议,торговое соглашение,اتفاق تجاري,trade-agree-contract,msc-tsf-twv,wikidata-synth
+traffic code,道路交通法,правила дорожного движения,قانون السير,traffic-law-code,zcm-msl-tsz,wikidata-synth
+virtual currency,虚拟货币,виртуальная валюта,عملة افتراضية,simulate-currency,lvk-cbr,wikidata-synth
+water law,水法,водное право,قانون المياه,water-law,szc-msl,wikidata-synth
+act of parliament,议会法令,акт парламента,,parliament-formal-law-act,zxv-mfc-msl-mbm,wikidata-synth
+air rights,空间所有权,,حقوق الهواء,air-right,szw-mfm,wikidata-synth
+bankruptcy code,倒產法,банкротное законодательство,,debt-law-code,mfs-msl-tsz,wikidata-synth
+blank cheque,空頭支票,,صك على بياض,empty-bank-pay-note,nzs-xlt-cmr-tsh,wikidata-synth
+broadcast law,广播法,,قانون البث,broadcast-law,tvs-msl,wikidata-synth
+certified check,證明支票,,شيك مصدق,prove-bank-pay-note,wlf-xlt-cmr-tsh,wikidata-synth
+constitutional convention,宪法惯例,Конституционный обычай,,base-formal-treaty,nmr-mfc-txb,wikidata-synth
+constitutional right,憲法權利,,حق دستوري,base-right,nmr-mfm,wikidata-synth
+contemporary witness,时代见证者,современный свидетель,,present-witness,wml-flc,wikidata-synth
+criminal procedure law,刑事诉讼法,уголовно-процессуальное право,,crime-procedure-law,kzx-hkl-msl,wikidata-synth
+currency swap agreement,货币互换,Валютный своп,,currency-swap-agree-contract,cbr-hmc-tsf-twv,wikidata-synth
+currency unit,货币单位,денежная единица,,currency-money-unit,cbr-cml-mkk,wikidata-synth
+decimal currency,十进制货币,десятичная денежная система,,ten-currency,mdz-cbr,wikidata-synth
+digital gold currency,数字黄金货币,Обезличенный металлический счет,,digit-gold-currency,lth-slt-cbr,wikidata-synth
+health law,衛生法,,قانون الصحة,health-law,vdf-msl,wikidata-synth
+home rule,地方自治運動,гомруль,,home-rule,mhc-mfb,wikidata-synth
+joint custody,共同監護權,,حضانة مشتركة,joint-guard-hold,nfd-fxf-kfw,wikidata-synth
+labour code,法國勞動法典,,قانون العمل الفرنسي,labor-law-code,zfr-msl-tsz,wikidata-synth
+market right,集市权,право рыночной торговли,,market-right,hdn-mfm,wikidata-synth
+mineral rights,採礦權,Право на недра,,mineral-right,lxx-mfm,wikidata-synth
+monetary subunit,辅币单位,разменная денежная единица,,money-small-unit,cml-nnz-mkk,wikidata-synth
+monetary unit,貨幣單位,денежная единица,,money-unit,cml-mkk,wikidata-synth
+oral law,口传法,,قانون شفهي,mouth-law,sbm-msl,wikidata-synth
+pass laws,通過法,,قانون اجتياز,pass-law,ckm-msl,wikidata-synth
+political party charter,黨章程,устав политической партии,,state_polity-party-found-deed,zss-zsc-hkm-tvc,wikidata-synth
+public health law,公共卫生法律,,قانون الصحة العامة,public-health-law,nfv-vdf-msl,wikidata-synth
+public notice,公告,бюллетень,,public-formal-notice,nfv-mfc-tfn,wikidata-synth
+sample credit,采样致谢,авторство сэмпла,,sample-credit,mfl-mfv,wikidata-synth
+secret law,保密法律,,القانون السري,secret-law,ndt-msl,wikidata-synth
+tax treaty,租稅協定,,معاهدة ضريبية,tax-treaty,cbs-txb,wikidata-synth
+three-strikes law,三振出局法,Закон трёх ошибок,,three-strike-law,mdb-kzr-msl,wikidata-synth
+type of legislation,立法种类,тип законодательства,,type-formal-law,hfn-mfc-msl,wikidata-synth
+administrative regulation,行政法规,,,administer-regulate-rule,wzm-wwf-mfb,wikidata-synth
+air sovereignty,,Суверенитет воздушного пространства,سيادة جوية,air-top-state_polity-rule,szw-zcz-zss-mfb,wikidata-synth
+archive legislation,,Архивное законодательство,تشريعات الارشيف,archive-formal-law,brz-mfc-msl,wikidata-synth
+child tax credit,儿童税收抵免,,,child-tax-credit,fzc-cbs-mfv,wikidata-synth
+commercial treaty,,коммерческий договор,معاهدة تجارية,trade-treaty,msc-txb,wikidata-synth
+commodity agreement,,товарные соглашения,اتفاقات السلع الأساسية,goods-agree-contract,lrd-tsf-twv,wikidata-synth
+cultural legislation,,Законодательство в области культуры,تشريعات ثقافية,culture-formal-law,zsn-mfc-msl,wikidata-synth
+death penalty,,Смертная казнь,عقوبة الاعدام,death-penalty,zmx-hdt,wikidata-synth
+diplomatic law,,Дипломатическое право,قانون دبلوماسي,diplomatic-law,lcn-msl,wikidata-synth
+economic law,经济法,,,wealth-law,cdb-msl,wikidata-synth
+economic legislation,,Законодательство в области экономики,تشريعات اقتصادية,wealth-formal-law,cdb-mfc-msl,wikidata-synth
+economics of property rights,,экономика прав собственности,حقوق الملكية,wealth-property-right,cdb-cdn-mfm,wikidata-synth
+emergency decree,紧急法令,,,crisis-command-law,znt-txc-msl,wikidata-synth
+emergency martial law,緊急戒嚴,,,crisis-battle-law,znt-kck-msl,wikidata-synth
+hostile witness,敵對證人,,,hostile-witness,dtz-flc,wikidata-synth
+law of the air,,Воздушное право,قانون جوي,air-law,szw-msl,wikidata-synth
+monetary agreement,货币协议,,,money-agree-contract,cml-tsf-twv,wikidata-synth
+money bill,撥款法案,,,money-draft-law,cml-mfw-msl,wikidata-synth
+museum legislation,,Законодательство в области музейного дела,تشريعات المتاحف,display-formal-law,tvm-mfc-msl,wikidata-synth
+nuclear law,核能法,,,nucleus-law,ssh-msl,wikidata-synth
+personal law,,личностное право,القانون الشخصي,person-law,lcs-msl,wikidata-synth
+play money,遊戲錢,,,play-money,krt-cml,wikidata-synth
+point system,交通违法记分制度,,,point-law-system,hfd-msl-msh,wikidata-synth
+restraint of trade,贸易限制,,,restraint-trade,hhk-msc,wikidata-synth
+right of way,通行权,,,way-right,vvf-mfm,wikidata-synth
+right-to-try law,尝试权法律,,,right-try-law,mfm-kll-msl,wikidata-synth
+royal order,皇家法令,,,crown-formal-order,bdb-mfc-tsn,wikidata-synth
+separate system,賓夕法尼亞制度,,,separate-law-system,dzm-msl-msh,wikidata-synth
+siege money,,осадная монета,نقود الحصار,siege-money,hhv-cml,wikidata-synth
+social law,,социальное право,قانون اجتماعي,society-law,msd-msl,wikidata-synth
+special legislation,特殊立法,,,special-formal-law,nfr-mfc-msl,wikidata-synth
+state treaty,国家协定,,,state_polity-treaty,zss-txb,wikidata-synth
+wine law,葡萄酒法,,,wine-law,czz-msl,wikidata-synth
+youth suffrage,青少年投票權利,,,young-vote-right,mhv-krm-mfm,wikidata-synth
+accounting law,,Виды учёта,,record-law,mtc-msl,wikidata-synth
+alternative currency,,альтернативная валюта,,spare-currency,ncl-cbr,wikidata-synth
+asset currency,,,عملة مضمونة بأصول,property-currency,cdn-cbr,wikidata-synth
+bicycle law,,Правила дорожного движения для велосипедов,,wheel-law,bmm-msl,wikidata-synth
+border agreement,,Пограничные соглашения,,border-agree-contract,xmx-tsf-twv,wikidata-synth
+card money,,карточные деньги,,card-money,bzl-cml,wikidata-synth
+child labour law,,,قانون عمالة الاطفال,child-labor-law,fzc-zfr-msl,wikidata-synth
+civil procedural law,,гражданское процессуальное право,,citizen-method-law,frb-mtb-msl,wikidata-synth
+code of criminal procedure,,уголовно-процессуальный кодекс,,crime-procedure-law-code,kzx-hkl-msl-tsz,wikidata-synth
+commodity currency,,товарная валюта,,goods-currency,lrd-cbr,wikidata-synth
+diplomatic act,,дипломатический акт,,diplomatic-formal-law-act,lcn-mfc-msl-mbm,wikidata-synth
+education law,,Образовательное право,,educate-law,wvm-msl,wikidata-synth
+foreign agents law,,закон об иностранных агентах,,foreign-agent-law,dtm-mbr-msl,wikidata-synth
+funeral notice,,объявление о похоронах,,grave-formal-notice,zrc-mfc-tfn,wikidata-synth
+game law,,,قانون الصيد,game-law,msr-msl,wikidata-synth
+liberty rights,,права свободы,,liberty-right,vfh-mfm,wikidata-synth
+library legislation,,библиотечное законодательство,,book-formal-law,tsb-mfc-msl,wikidata-synth
+market law,,рыночное законодательство,,market-law,hdn-msl,wikidata-synth
+ordinary law,,,القانون العادي,ordinary-law,dsf-msl,wikidata-synth
+penal system,,пенитенциарная система,,punish-law-system,wzr-msl-msh,wikidata-synth
+political law,,,قانون سياسي,state_polity-law,zss-msl,wikidata-synth
+presidential pardon,,президентское помиловане,,chief-pardon,nhf-hmk,wikidata-synth
+public easement,,Публичный сервитут,,public-land-use-right,nfv-cmw-kfl-mfm,wikidata-synth
+public interest law,,,قانون المصلحة العامة,public-interest-law,nfv-hvt-msl,wikidata-synth
+real property law,,закон о недвижимости,,real-property-law,nnh-cdn-msl,wikidata-synth
+royal decree,,королевский указ,,crown-command-law,bdb-txc-msl,wikidata-synth
+slave code,,рабский кодекс,,slave-law-code,flh-msl-tsz,wikidata-synth
+social security law,,закон о социальном обеспечении,,society-guard-law,msd-fxf-msl,wikidata-synth
+state constitution,,конституция штата,,state_polity-base-law,zss-nmr-msl,wikidata-synth
+tax exemption,,Налоговая скидка,,tax-free-duty-rule,cbs-mzk-mfn-mfb,wikidata-synth
+trust receipt,,,وصل أمانة,trust-receipt,cnm-hhm,wikidata-synth
+written law,,письменный закон,,write-law,lfb-msl,wikidata-synth
+author book ban,,,,author-book-ban,fcs-tsb-mfd,wikidata-synth
+banking law,,,,bank-law,xlt-msl,wikidata-synth
+blanket law,,,,blanket-law,bkb-msl,wikidata-synth
+bottom procedure,,,,bottom-law-method,zrb-msl-mtb,wikidata-synth
+civil procedure code,,,,citizen-procedure-law-code,frb-hkl-msl-tsz,wikidata-synth
+climate legislation,,,,climate-formal-law,vkt-mfc-msl,wikidata-synth
+collectible banknote,,,,collection-bank-paper,msk-xlt-szr,wikidata-synth
+commercial code,,,,trade-law-code,msc-msl-tsz,wikidata-synth
+constitutional litigation,,,,base-court-suit_law,nmr-zvh-tzr,wikidata-synth
+constitutional order,,,,base-formal-order,nmr-mfc-tsn,wikidata-synth
+cultural convention,,,,culture-formal-treaty,zsn-mfc-txb,wikidata-synth
+cultural property law,,,,culture-property-law,zsn-cdn-msl,wikidata-synth
+data law,,,,data-law,zsd-msl,wikidata-synth
+dental legislation,,,,tooth-formal-law,shv-mfc-msl,wikidata-synth
+direct witness,,,,direct-witness,nzd-flc,wikidata-synth
+divorce law,,,,divorce-law,hts-msl,wikidata-synth
+draft law,,,,draft-law,mfw-msl,wikidata-synth
+drug legislation,,,,drug-formal-law,drd-mfc-msl,wikidata-synth
+dumb law,,,,dumb-law,ddx-msl,wikidata-synth
+early modern law,,,,early-new-law,nzh-nnf-msl,wikidata-synth
+economic criminal law,,,,wealth-crime-law,cdb-kzx-msl,wikidata-synth
+election act,,,,elect-formal-law-act,htf-mfc-msl-mbm,wikidata-synth
+election day prohibition,,,,elect-day-forbid-ban,htf-crr-kkh-mfd,wikidata-synth
+electric bicycle laws,,,,electric-wheel-law,lxl-bmm-msl,wikidata-synth
+emergency edict,,,,crisis-official-order,znt-nff-tsn,wikidata-synth
+emergency law,,,,crisis-law,znt-msl,wikidata-synth
+environmental criminal law,,,,nature-crime-law,mkz-kzx-msl,wikidata-synth
+equal suffrage,,,,equal-vote-right,nkk-krm-mfm,wikidata-synth
+family constitution,,,,family-base-law,zsz-nmr-msl,wikidata-synth
+ferry right,,,,ferry-right,tnw-mfm,wikidata-synth
+final agreement,,,,last-agree-contract,nbv-tsf-twv,wikidata-synth
+financial constitutional law,,,,money-base-law,cml-nmr-msl,wikidata-synth
+financial markets law,,,,money-market-law,cml-hdn-msl,wikidata-synth
+full crew law,,,,full-crew-law,mvc-zvs-msl,wikidata-synth
+giant cheque,,,,giant-bank-pay-note,nzc-xlt-cmr-tsh,wikidata-synth
+government decree,,,,govern-command-law,wvx-txc-msl,wikidata-synth
+hospital legislation,,,,hospital-formal-law,tdw-mfc-msl,wikidata-synth
+hunting right,,,,hunt-right,zhx-mfm,wikidata-synth
+imperial edict,,,,empire-official-order,xnn-nff-tsn,wikidata-synth
+indigenous law,,,,native-law,dhr-msl,wikidata-synth
+industrial law,,,,industry-law,zvc-msl,wikidata-synth
+industrial property law,,,,industry-property-law,zvc-cdn-msl,wikidata-synth
+industrial property rights,,,,industry-property-right,zvc-cdn-mfm,wikidata-synth
+knife legislation,,,,knife-formal-law,bmt-mfc-msl,wikidata-synth
+land-use statute,,,,land-use-write-law,cmw-kfl-lfb-msl,wikidata-synth
+law of exchange,,,,exchange-law,wbx-msl,wikidata-synth
+legal credit,,,,law-credit,msl-mfv,wikidata-synth
+legal jurisdiction,,,,law-domain,msl-msb,wikidata-synth
+legal notice,,,,law-formal-notice,msl-mfc-tfn,wikidata-synth
+main rule,,,,main-rule,nfb-mfb,wikidata-synth
+medical device legislation,,,,medicine-device-formal-law,hxn-dwz-mfc-msl,wikidata-synth
+medical exemption,,,,medicine-free-duty-rule,hxn-mzk-mfn-mfb,wikidata-synth
+mental health law,,,,mind-health-law,mmz-vdf-msl,wikidata-synth
+military exemption,,,,military-free-duty-rule,lxr-mzk-mfn-mfb,wikidata-synth
+minister regulation,,,,minister-regulate-rule,fwl-wwf-mfb,wikidata-synth
+natural resources law,,,,nature-resource-law,mkz-ctv-msl,wikidata-synth
+naval law,,,,navy-law,zxf-msl,wikidata-synth
+nuclear test ban,,,,nucleus-test-ban,ssh-hvm-mfd,wikidata-synth
+nursing legislation,,,,nurse-formal-law,vmw-mfc-msl,wikidata-synth
+particular law,,,,particular-law,dsc-msl,wikidata-synth
+pharmaceutical law,,,,drug-law,drd-msl,wikidata-synth
+plural voting,,,,plural-vote-act,dfd-krm-mbm,wikidata-synth
+plural voting right,,,,plural-vote-right,dfd-krm-mfm,wikidata-synth
+poll tax,,,,poll-tax,snm-cbs,wikidata-synth
+postal contract,,,,post_mail-contract,tzh-twv,wikidata-synth
+presidential exemption,,,,chief-free-duty-rule,nhf-mzk-mfn-mfb,wikidata-synth
+private claims,,,,private-claim,dfx-mfh,wikidata-synth
+procedural administrative law,,,,method-administer-law,mtb-wzm-msl,wikidata-synth
+public claims,,,,public-claim,nfv-mfh,wikidata-synth
+regulation of fees,,,,fee-regulate-rule,mtx-wwf-mfb,wikidata-synth
+religious exemption,,,,sacred-free-duty-rule,nch-mzk-mfn-mfb,wikidata-synth
+ring money,,,,ring-money,vzf-cml,wikidata-synth
+sale of goods law,,,,sell-goods-law,kzf-lrd-msl,wikidata-synth
+school order,,,,school-formal-order,msx-mfc-tsn,wikidata-synth
+secret budget,,,,secret-money-plan,ndt-cml-hfs,wikidata-synth
+secret witness,,,,secret-witness,ndt-flc,wikidata-synth
+social token,,,,society-token,msd-mfx,wikidata-synth
+special law,,,,special-law,nfr-msl,wikidata-synth
+state regulation,,,,state_polity-regulate-rule,zss-wwf-mfb,wikidata-synth
+stock exchange law,,,,stock_share-exchange-law,cnx-wbx-msl,wikidata-synth
+tax code,,,,tax-law-code,cbs-msl-tsz,wikidata-synth
+tax litigation,,,,tax-court-suit_law,cbs-zvh-tzr,wikidata-synth
+temporary law,,,,temporary-law,nws-msl,wikidata-synth
+test currency,,,,test-currency,hvm-cbr,wikidata-synth
+trade union law,,,,trade-union-law,msc-zsl-msl,wikidata-synth
+trigger law,,,,trigger-law,bfk-msl,wikidata-synth
+wages regulation,,,,wage-regulate-rule,ctl-wwf-mfb,wikidata-synth
+waste legislation,,,,waste-formal-law,mks-mfc-msl,wikidata-synth
+wedding witness,,,,marry-witness,wvn-flc,wikidata-synth
+wind rights,,,,wind-right,wdr-mfm,wikidata-synth

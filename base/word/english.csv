@@ -1492,7 +1492,6 @@ honest,adjective,2,1,base,,
 hug,verb,2,1,base,,
 if,conjunction,2,1,base,grammar,
 ignore,verb,2,1,base,,
-inhale,verb,2,1,base,,
 jam,verb,2,1,base,,squeeze or wedge tightly so motion stops
 jelly,noun,2,1,base,,
 lever,noun,2,1,base,,
@@ -2701,7 +2700,6 @@ evolve,verb,0,0,base,,
 except,preposition,0,0,base,,
 exclude,verb,0,0,base,,
 exempt,adjective,0,0,base,,
-exhale,,0,0,pin,,
 exhaust,verb,0,0,base,,
 experiment,verb,0,0,base,,
 expire,verb,0,0,base,,
@@ -3776,3 +3774,22 @@ draft_air,noun,1,1,base,phenomenon,cool current of air moving through an enclose
 drill_practice,noun,1,1,base,act,repeated disciplined physical or military training exercise
 refuse_trash,noun,1,1,base,substance,discarded waste material or rubbish
 stern_ship,noun,1,1,base,location,rear end of a boat or ship
+hot,adjective,10,5,terminology,quality,having a high temperature
+porous,adjective,10,5,terminology,quality,full of tiny holes or channels allowing fluid or gas to pass
+peat,noun,10,5,terminology,substance,partially decayed bog moss and plant matter accumulated in wet soil
+silt,noun,10,5,terminology,substance,fine mineral sediment intermediate in grain size between sand and clay
+gravel,noun,10,5,terminology,substance,loose rounded fragments of rock coarser than sand
+quartz,noun,10,5,terminology,substance,hard crystalline silicon dioxide mineral abundant in continental crust
+granite,noun,10,5,terminology,substance,coarse-grained light igneous rock forming continental crust
+pyramid,noun,10,5,terminology,shape,solid figure or monument with a polygon base and triangular faces meeting at an apex
+guitar,noun,10,5,terminology,artifact,fretted plucked string musical instrument with a resonant body
+piano,noun,10,5,terminology,artifact,keyboard musical instrument whose felt hammers strike stretched strings
+truck,noun,10,5,terminology,artifact,heavy motor vehicle built for hauling cargo or freight
+bike,noun,10,5,terminology,artifact,two-wheeled pedal or motor cycle ridden astride
+calcium,noun,10,5,terminology,substance,alkaline earth metal element Ca forming bone shell and limestone
+sodium,noun,10,5,terminology,substance,soft reactive alkali metal element Na forming common salt
+aluminum,noun,10,5,terminology,substance,lightweight silvery corrosion-resistant metal element Al
+magnesium,noun,10,5,terminology,substance,lightweight silvery alkaline earth metal element Mg in chlorophyll and rock
+zinc,noun,10,5,terminology,substance,bluish-white metal element Zn used in brass and galvanizing
+chlorine,noun,10,5,terminology,substance,reactive yellow-green halogen gas element Cl
+phosphorus,noun,10,5,terminology,substance,reactive nonmetal element P essential to bone and living energy

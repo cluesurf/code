@@ -1,0 +1,1021 @@
+name,chinese,russian,arabic,expression,code,source
+car,汽车,автомобиль,سيارة بمحرك,car,dll,curated
+van,厢型车,фургон,عربة نقل,van,zzb,curated
+train,铁路列车,поезд,قطار,train,bhz,curated
+ship,船,корабль,سفينة,ship,drs,curated
+boat,艇,лодка,قارب,boat,drv,curated
+raft,筏,плот,طوف,raft,ttc,curated
+sail,帆,,,sail,bzm,curated
+plane,平面,плоскость,مستو,plane_aircraft,bws,curated
+jet,喷气机,,,jet,bss,curated
+rocket,芝麻芥,индау посевной,جرجير منتفخ,rocket,bww,curated
+cart,手推車,повозка,عربة,cart,bnr,curated
+wagon,四轮马车,воз,عربة شحن,wagon,thz,curated
+sled,雪橇,сани,مزلجة,sled,blk,curated
+ferry,渡轮,паром,سفينة عبارة,ferry,tnw,curated
+truck,卡车,грузовой автомобиль,شاحنة,truck,btz,curated
+bus,巴士,автобус,حافلة,long-passenger-vehicle,nnv-vnm-dwx,curated
+bike,自行车,,,bike,bnf,curated
+bicycle,自行车,велосипед,دراجة هوائية ثنائية,pedal-chain-vehicle,lct-zhz-dwx,curated
+ski,滑雪板,,,snow-glide-board_plank,wbw-twl-bzz,curated
+skate,冰鞋,,,ice-blade-shoe,slk-xsv-bld,curated
+tank,坦克,танк,دبابة,track-shield-war-vehicle,xwf-drl-krn-dwx,curated
+taxi,出租车,такси,سيارة أجرة,hire-ride-car,fwc-kxk-dll,curated
+yacht,游艇,яхта,يخت,pleasure-sail-ship,cwn-bzm-drs,curated
+barge,驳船,баржа,الصندل,flat-river-load-boat,nbd-xlb-dld-drv,curated
+canoe,独木舟,каноэ,ركوب الزورق,narrow-paddle-boat,nxx-bwk-drv,curated
+kayak,皮艇,каяк,كاياك,cover-twin-paddle-boat,mkt-dcb-bwk-drv,curated
+gondola,贡多拉,Гондола,غندول,long-canal-oar-boat,nnv-bnw-bwd-drv,curated
+sampan,舢舨,сампан,,flat-wood-river-boat,nbd-sxx-xlb-drv,curated
+junk,中国帆船,джонка,جنك,rib-sail-sea-ship,bvc-bzm-xcl-drs,curated
+catamaran,双体船,катамаран,قطمران,twin-hull-sail-boat,dcb-xzd-bzm-drv,curated
+trimaran,三體船,тримаран,,three-hull-sail-boat,mdb-xzd-bzm-drv,curated
+schooner,双桅纵帆船,шхуна,سكونة,two-mast-sail-ship,mdd-bcl-bzm-drs,curated
+frigate,巡防舰,фрегат,فرقاطة,fast-war-escort-ship,nnm-krn-vmd-drs,curated
+galleon,加利恩帆船,Галеон,جاليون,tall-deck-sail-ship,nwh-tnt-bzm-drs,curated
+caravel,卡拉维尔帆船,Каравелла,كارافيل,light-ocean-sail-ship,nmm-xlh-bzm-drs,curated
+galley,桨帆船,галера,القادس,long-oar-war-ship,nnv-bwd-krn-drs,curated
+tugboat,拖船,,,strong-pull-harbor-boat,nmb-kzl-xnb-drv,curated
+lifeboat,救生艇,спасательная шлюпка,قارب نجاة,sea-rescue-boat,xcl-hhb-drv,curated
+houseboat,住家艇,хаусбот,بيت عائم,home-float-boat,mhc-cfb-drv,curated
+speedboat,快艇,,,fast-motor-boat,nnm-ttm-drv,curated
+motorboat,摩托艇,моторная лодка,زورق آلي,engine-drive-boat,bsd-kzc-drv,curated
+hovercraft,气垫船,судно на воздушной подушке,حوامة,air-cushion-glide-craft,szw-bdt-twl-kzh,curated
+hydrofoil,水翼船,судно на подводных крыльях,,wing-lift-water-boat,fbk-kxt-szc-drv,curated
+submarine,潛艇,подводная лодка,غواصة,deep-dive-sea-ship,ndh-bfc-xcl-drs,curated
+submersible,潜水器,,غاطسة,small-deep-sea-craft,nnz-ndh-xcl-kzh,curated
+icebreaker,破冰船,ледокол,كاسحة جليد,thick-hull-ice-ship,nwf-xzd-slk-drs,curated
+oil tanker,油輪,нефтяной танкер,ناقلة نفط,bulk-oil-ship,vln-sxk-drs,curated
+cargo ship,货船,грузовое судно,سفينة بضائع,bulk-goods-ship,vln-lrd-drs,curated
+cruise ship,游轮,круизное судно,سفينة سياحية,travel-sleep-ship,kvx-vbn-drs,curated
+aircraft carrier,航空母舰,авианосец,حاملة طائرات,fly-deck-war-ship,ckb-tnt-krn-drs,curated
+glider,無動力滑翔機,планёр,الطائرة الشراعية,glide-wing-plane_aircraft,twl-fbk-bws,curated
+biplane,双翼机,,,twin-wing-plane_aircraft,dcb-fbk-bws,curated
+seaplane,水上飞机,гидросамолёт,طائرة مائية,water-float-plane_aircraft,szc-cfb-bws,curated
+helicopter,直升机,вертолёт,مروحية,top-spin-wing-vehicle,zcz-zbh-fbk-dwx,curated
+airship,飞艇,дирижабль,سفينة هوائية,steer-gas-balloon,hbm-vds-brx,curated
+zeppelin,齊柏林飛船,цеппелин,زبلين,frame-gas-air-ship,drb-vds-szw-drs,curated
+hot air balloon,热气球,монгольфьер,منطاد الهواء الساخن,heat-air-balloon,wdl-szw-brx,curated
+parachute,降落伞,,,cloth-air-drop-wing,dwb-szw-wkw-fbk,curated
+spacecraft,航天器,Космические аппараты,مركبات فضائية,space-travel-vehicle,lcv-kvx-dwx,curated
+satellite,人造卫星,,,orbit-signal-vehicle,xnx-twn-dwx,curated
+space shuttle,航天飞机,спейс-шаттл,مكوك فضاء,wing-orbit-space-plane_aircraft,fbk-xnx-lcv-bws,curated
+rover,探测车,планетоход,عربة فضائية,wheel-planet-explore-vehicle,bmm-cmb-hrv-dwx,curated
+locomotive,铁路机车,локомотив,قاطرة,rail-pull-engine,bsc-kzl-bsd,curated
+tram,有轨电车,трамвай,ترام,street-rail-car,bzt-bsc-dll,curated
+streetcar,街车,,,city-wire-rail-car,zwb-bhx-bsc-dll,curated
+trolley,无轨电车,,,high-wire-passenger-vehicle,nnx-bhx-vnm-dwx,curated
+subway,地铁,,,tunnel-city-train,ths-zwb-bhz,curated
+monorail,单轨列车,,,single-beam-train,dzf-bmn-bhz,curated
+cable car,缆车铁路,канатный трамвай,,rope-pull-hill-car,bhb-kzl-xwz-dll,curated
+carriage,客車,конный экипаж,عربة ركاب,horse-passenger-wagon,fkz-vnm-thz,curated
+stagecoach,驿站马车,Дилижанс,الحنطور المرحلي,long-route-horse-wagon,nnv-mxd-fkz-thz,curated
+chariot,戰車,колесница,عجلة حربية,two-wheel-war-cart,mdd-bmm-krn-bnr,curated
+rickshaw,人力车,Рикша,ركشة,human-pull-wheel-cart,lxv-kzl-bmm-bnr,curated
+palanquin,轿子,,المحفة,pole-carry-box-chair,bmw-kzk-dwt-bzr,curated
+tricycle,自行三轮车,трицикл,دراجة ثلاثية,three-wheel-pedal-vehicle,mdb-bmm-lct-dwx,curated
+unicycle,单轮车,моноцикл,دراجة أحادية,one-wheel-pedal-vehicle,mdn-bmm-lct-dwx,curated
+scooter,滑板车,,,stand-two-wheel-vehicle,dwc-mdd-bmm-dwx,curated
+moped,轻便摩托车,мопед,دراجة نارية صغيرة,small-motor-pedal-vehicle,nnz-ttm-lct-dwx,curated
+motorcycle,摩托车,мотоцикл,دراجة نارية,two-wheel-engine-vehicle,mdd-bmm-bsd-dwx,curated
+ambulance,救护车,автомобиль скорой помощи,سيارة إسعاف,hospital-rescue-van,tdw-hhb-zzb,curated
+fire engine,消防车,пожарный автомобиль,سيارة إطفاء,water-pump-fire-vehicle,szc-ttv-zmf-dwx,curated
+dump truck,自卸车,самосвал,شاحنة تفريغ,tilt-bed-load-vehicle,zkr-dlh-dld-dwx,curated
+snowmobile,雪上摩托車,снегоход,زحافة الثلج,track-motor-snow-sled,xwf-ttm-wbw-blk,curated
+dogsled,狗拉雪橇,,,dog-pull-snow-sled,fbb-kzl-wbw-blk,curated
+toboggan,平底雪撬,Тобогган,توبوغان,flat-curve-snow-sled,nbd-whd-wbw-blk,curated
+surfboard,冲浪板,доска для сёрфинга,لوح الركمجة,wave-ride-board_plank,zmc-kxk-bzz,curated
+skateboard,滑板,скейтборд,لوح تزلج,wheel-ride-board_plank,bmm-kxk-bzz,curated
+snowboard,单板滑雪板,Снегомер,,wide-snow-ride-board_plank,nbh-wbw-kxk-bzz,curated
+wheelchair,轮椅,инвалидная коляска,كرسي متحرك,hand-wheel-chair,sdw-bmm-bzr,curated
+stroller,婴儿车,детская коляска,عربة أطفال,push-baby-cart,kxm-fxs-bnr,curated
+battleship,战列舰,линейный корабль,بارجة,heavy-gun-war-ship,nfm-bmb-krn-drs,curated
+destroyer,驱逐舰,эскадренный миноносец,مدمرة,fast-missile-war-ship,nnm-tbl-krn-drs,curated
+cruiser,巡洋舰,крейсер,طراد,long-range-war-ship,nnv-vzr-krn-drs,curated
+agricultural aircraft,农业机,сельскохозяйственная авиация,طائرة زراعية,farm-plane_aircraft,drz-bws,wikidata-synth
+air taxi,出租飞机,Воздушное такси,طائرة أجرة,air-hire-car,szw-fwc-dll,wikidata-synth
+airport bus,機場巴士,аэропортный автобус,حافلة المطار,plane_aircraft-passenger-vehicle,bws-vnm-dwx,wikidata-synth
+amphibious aircraft,水陸兩用飛機,воздушное судно амфибия,طائرة برمائية,land-water-plane_aircraft,cmw-szc-bws,wikidata-synth
+amphibious assault ship,两栖攻击舰,универсальный десантный корабль,سفينة هجومية برمائية,land-water-attack-ship,cmw-szc-kzn-drs,wikidata-synth
+amphibious vehicle,兩棲車輛,машина-амфибия,مدرعات برمائية,land-water-vehicle,cmw-szc-dwx,wikidata-synth
+armored car,防彈車,бронированный представительский автомобиль,سيارة مصفحة,shield-car,drl-dll,wikidata-synth
+armored cruiser,装甲巡洋舰,броненосный крейсер,طراد مدرع,shield-range-ship,drl-vzr-drs,wikidata-synth
+armored fighting vehicle,装甲战斗车辆,боевая бронированная машина,مركبة قتال مدرعة,shield-fight-vehicle,drl-kvk-dwx,wikidata-synth
+armored personnel carrier,装甲运兵车,бронетранспортёр,ناقلة جنود مدرعة,shield-person-carry-vehicle,drl-lcs-kzk-dwx,wikidata-synth
+armored recovery vehicle,裝甲回收車,бронированная ремонтно-эвакуационная машина,مركبة إصلاح مدرعة,shield-rescue-vehicle,drl-hhb-dwx,wikidata-synth
+armored train,裝甲列車,бронепоезд,قطار مدرع,shield-train,drl-bhz,wikidata-synth
+armoured bus,軍用巴士,Бронированный автобус,حافلة مدرعة,shield-passenger-vehicle,drl-vnm-dwx,wikidata-synth
+articulated bus,铰接客车,сочленённый автобус,حافلة مفصلية,hinge-passenger-vehicle,tdc-vnm-dwx,wikidata-synth
+articulated vehicle,铰接式车辆,сочленённый транспорт,مركبة مفصلية,hinge-vehicle,tdc-dwx,wikidata-synth
+artificial satellite,人造卫星,искусственный спутник,قمر اصطناعي,artificial-orbit-vehicle,nrb-xnx-dwx,wikidata-synth
+attack helicopter,攻击直升机,Ударный вертолёт,مروحية هجومية,attack-spin-plane_aircraft,kzn-zbh-bws,wikidata-synth
+attack submarine,攻擊潛艇,многоцелевая подводная лодка,غواصة هجومية,attack-deep-ship,kzn-ndh-drs,wikidata-synth
+autonomous car,自动驾驶汽车,беспилотный автомобиль,مركبة قيادة ذاتية,self-car,mms-dll,wikidata-synth
+autonomous underwater vehicle,自主水下載具,Автономный необитаемый подводный аппарат,مركبة تحت الماء ذاتية القيادة,self-deep-vehicle,mms-ndh-dwx,wikidata-synth
+ballistic missile submarine,弹道导弹潜艇,ракетный подводный крейсер стратегического назначения,غواصة صواريخ بالستية,arc-missile-deep-ship,wbl-tbl-ndh-drs,wikidata-synth
+banana boat,香蕉船 (艇),Банан (аттракцион),قارب موزة,banana-boat,xzx-drv,wikidata-synth
+battery electric vehicle,纯电动汽车,аккумуляторный электротранспорт,سيارة كهربائية تعمل بالبطارية,battery-electric-vehicle,zzs-lxl-dwx,wikidata-synth
+black helicopter,黑色直升机,Чёрный вертолёт,المروحية السوداء,black-spin-plane_aircraft,nsn-zbh-bws,wikidata-synth
+bulk carrier,散货船,балкер,ناقلة بضائع سائبة,bulk-carry-vehicle,vln-kzk-dwx,wikidata-synth
+capital ship,主力艦,Корабли большого тоннажа,سفن رئيسية,capital-ship,nrl-drs,wikidata-synth
+cargo aircraft,货机,транспортный самолёт,طائرة شحن,load-plane_aircraft,dld-bws,wikidata-synth
+cargo tricycle,倒骑驴,грузовой трёхколёсный велосипед,دراجة شحن ثلاثية,load-three-vehicle,dld-mdb-dwx,wikidata-synth
+chemical tanker,化学品船,химический танкер,ناقلة المواد الكيماوية,poison-fluid-ship,sxt-ndb-drs,wikidata-synth
+city car,都市车,городской автомобиль,سيارة مدينة,city-car,zwb-dll,wikidata-synth
+civil aircraft,民用飞机,гражданский самолёт,طائرة مدنية,civil-plane_aircraft,dmd-bws,wikidata-synth
+combat aircraft,战斗机,боевой самолёт,طائرة مقاتلة,battle-plane_aircraft,kck-bws,wikidata-synth
+combat vehicle,戰鬥車輛,боевая машина,مركبة قتالية,battle-vehicle,kck-dwx,wikidata-synth
+compact car,紧凑型轿车,компакт-кар,سيارة مدمجة,small-car,nnz-dll,wikidata-synth
+compact sport utility vehicle,紧凑型SUV,компактный кроссовер,سيارة رياضية صغيرة متعددة الأغراض,small-sport-work-vehicle,nnz-hmv-kfc-dwx,wikidata-synth
+crane vessel,起重機船,плавучий кран,سفينة رافعة رهوية,crane_machine-ship,bdd-drs,wikidata-synth
+cycle rickshaw,三輪車,Велорикша,عربة الجنركشة,cycle-pull-cart,mbx-kzl-bnr,wikidata-synth
+diesel locomotive,柴油機車,тепловоз,قاطرة ديزل,oil-rail-engine,sxk-bsc-bsd,wikidata-synth
+direct-broadcast satellite,廣播衛星,Непосредственное спутниковое вещание,قمر صناعي للبث التلفزيوني,direct-broadcast-orbit-vehicle,nzd-tvs-xnx-dwx,wikidata-synth
+dive bomber,俯冲轰炸机,пикирующий бомбардировщик,قاذفة انقضاضية,dive-bomb-plane_aircraft,bfc-bhl-bws,wikidata-synth
+dragon boat,龙舟,Драгонбот,قارب التنين,dragon-boat,frr-drv,wikidata-synth
+electric aircraft,电动飞机,электросамолёт,طائرة كهربائية,electric-plane_aircraft,lxl-bws,wikidata-synth
+electric bicycle,电动自行车,электровелосипед,دراجة كهربائية,electric-pedal-vehicle,lxl-lct-dwx,wikidata-synth
+electric bus,电动公共汽车,электробус,حافلة كهربائية,electric-passenger-vehicle,lxl-vnm-dwx,wikidata-synth
+electric car,电动汽车,электромобиль,سيارة كهربائية,electric-car,lxl-dll,wikidata-synth
+electric locomotive,电力机车,электровоз,قاطرة كهربائية,electric-rail-engine,lxl-bsc-bsd,wikidata-synth
+electric skateboard,电动滑板,Электроскейтборд,لوح تزلج كهربائي,electric-wheel-board_plank,lxl-bmm-bzz,wikidata-synth
+electric truck,電車卡車,грузовой электромобиль,شاحنة كهربائية,electric-load-vehicle,lxl-dld-dwx,wikidata-synth
+electric vehicle,电动载具,электротранспорт,مركبة كهربائية,electric-vehicle,lxl-dwx,wikidata-synth
+electric vessel,電動船,Электрическая лодка,قارب كهربائي,electric-ship,lxl-drs,wikidata-synth
+electric wheelchair,電動輪椅,электрическая инвалидная коляска,كرسي متحرك آلي,electric-wheel-chair,lxl-bmm-bzr,wikidata-synth
+emergency vehicle,应急车辆,спасательный транспорт,سيارة الطوارئ,rescue-vehicle,hhb-dwx,wikidata-synth
+express train,快速列车,скорый поезд,قطار إكسبريس,fast-train,nnm-bhz,wikidata-synth
+fast attack craft,快速攻擊艇,быстроходный ударный катер,سفينة هجوم سريع,fast-attack-vehicle,nnm-kzn-dwx,wikidata-synth
+fire ship,火船,брандер,حراقة,fire-ship,zmf-drs,wikidata-synth
+flame tank,噴火坦克,огнемётный танк,دبابة لهب,flame-shield-vehicle,lzc-drl-dwx,wikidata-synth
+flying boat,飞行艇,летающая лодка,طائرة قارب,fly-boat,ckb-drv,wikidata-synth
+flying car,飞天车,Летающий автомобиль,سيارة طائرة,fly-car,ckb-dll,wikidata-synth
+food truck,美食車,продуктовый фургон,شاحنة طعام,food-load-vehicle,lcz-dld-dwx,wikidata-synth
+freight car,铁路货车,грузовой вагон,عربة البضائع,load-car,dld-dll,wikidata-synth
+fuel cell vehicle,燃料电池载具,Автомобиль на топливных элементах,مركبة خلايا الوقود,fuel-cell-vehicle,sxc-dwr-dwx,wikidata-synth
+full-size car,标准车,представительский класс,سيارة عائلية كبيرة,full-size-car,mvc-vvr-dll,wikidata-synth
+gas van,毒气车,газваген,شاحنات الغاز,gas-van,vds-zzb,wikidata-synth
+ghost ship,鬼船,корабль-призрак,سفينة أشباح,ghost-ship,hwx-drs,wikidata-synth
+ghost train,幽靈列車,Поезд-призрак,قطار شبحي,ghost-train,hwx-bhz,wikidata-synth
+gravity tractor,重力牽引機,Гравитационный тягач,جرار الجاذبية,gravity-pull-vehicle,wkt-kzl-dwx,wikidata-synth
+green vehicle,绿色汽车,Экологичные автомобили,مركبات خضراء,green-vehicle,nzl-dwx,wikidata-synth
+ground attack aircraft,强击机,штурмовик,طائرة هجومية,ground-attack-plane_aircraft,xcs-kzn-bws,wikidata-synth
+ground-effect vehicle,里海怪物,экраноплан,إيكرانوبلاين,ground-effect-vehicle,xcs-wbm-dwx,wikidata-synth
+guided missile destroyer,导弹驱逐舰,эскадренный миноносец с управляемым ракетным оружием,مدمرة صواريخ موجهة,guide-missile-fast-ship,fzl-tbl-nnm-drs,wikidata-synth
+hand truck,老虎车,Ручная тележка,شاحنة يد,hand-load-vehicle,sdw-dld-dwx,wikidata-synth
+heavy bomber,重型轰炸机,тяжёлый бомбардировщик,قاذفة ثقيلة,heavy-bomb-plane_aircraft,nfm-bhl-bws,wikidata-synth
+heavy cruiser,重巡洋舰,тяжёлый крейсер,طراد ثقيل,heavy-range-ship,nfm-vzr-drs,wikidata-synth
+heavy fighter,重型战斗机,тяжёлый истребитель,مقاتلة ثقيلة,heavy-fight-plane_aircraft,nfm-kvk-bws,wikidata-synth
+heavy lift ship,大件运输船,судно для перевозки крупногабаритных / сверхтяжёлых грузов,سفينة حمولات ثقيلة,heavy-lift-ship,nfm-kxt-drs,wikidata-synth
+heavy tank,重型戰車,тяжёлый танк,دبابة ثقيلة,heavy-shield-vehicle,nfm-drl-dwx,wikidata-synth
+high-altitude balloon,探空气球,стратостат,منطاد بحثي,high-altitude-balloon,nnx-vwr-brx,wikidata-synth
+high-speed train,高速列车,высокоскоростной железнодорожный транспорт,قطار فائق السرعة,high-speed-train,nnx-wmb-bhz,wikidata-synth
+horse-drawn vehicle,马车,лошадиный транспорт,عربة محركة بالخيل,horse-draw-vehicle,fkz-xcf-dwx,wikidata-synth
+hospital ship,医疗船,госпитальное судно,سفينة مستشفى,hospital-ship,tdw-drs,wikidata-synth
+human-powered helicopter,人力直升机,Мускулолёт вертолётного типа,هليكوبتر تعمل بالطاقة البشرية,human-power-spin-plane_aircraft,lxv-vvx-zbh-bws,wikidata-synth
+human-powered vehicle,人力交通工具,транспортное средство на человеческой тяге,مركبة تعمل بالطاقة البشرية,human-power-vehicle,lxv-vvx-dwx,wikidata-synth
+hydrogen vehicle,氢能载具,Водородный транспорт,سيارة هيدروجينية,hydrogen-vehicle,fnk-dwx,wikidata-synth
+ice cream van,冰淇淋車,фургон мороженщика,شاحنة مثلجات,ice-cream-van,slk-cvx-zzb,wikidata-synth
+infantry fighting vehicle,装步战车,боевая машина пехоты,مركبة مشاة قتالية,soldier-fight-vehicle,fck-kvk-dwx,wikidata-synth
+infantry tank,步兵坦克,Танки непосредственной поддержки пехоты,دبابة مشاة,soldier-shield-vehicle,fck-drl-dwx,wikidata-synth
+jet aircraft,喷气式飞机,реактивный самолёт,طائرة نفاثة,jet-plane_aircraft,bss-bws,wikidata-synth
+kick scooter,滑板车,самокат,سكوتر الركل,kick-stand-vehicle,hks-dwc-dwx,wikidata-synth
+land vehicle,陆地车辆,наземное транспортное средство,مركبة برية,land-vehicle,cmw-dwx,wikidata-synth
+launch vehicle,运载火箭,ракета-носитель,صاروخ حامل,launch-vehicle,bcz-dwx,wikidata-synth
+lead ship,主导舰,головное судно,سفينة رائدة,lead-ship,vvc-drs,wikidata-synth
+light aircraft,轻型飞机,легкое воздушное судно,طائرة خفيفة,light-plane_aircraft,nmm-bws,wikidata-synth
+light bomber,轻型轰炸机,Лёгкий бомбардировщик,قاذفة خفيفة,light-bomb-plane_aircraft,nmm-bhl-bws,wikidata-synth
+light cruiser,輕巡洋艦,лёгкий крейсер,طراد خفيف,light-range-ship,nmm-vzr-drs,wikidata-synth
+light tank,轻型坦克,лёгкий танк,دبابة خفيفة,light-shield-vehicle,nmm-drl-dwx,wikidata-synth
+low-floor bus,低地台巴士,автобус с низким полом,حافلة منخفضة الأرضية,low-floor-passenger-vehicle,nhc-bmz-vnm-dwx,wikidata-synth
+lunar lander,月球登陆器,посадочный лунный модуль,مركبة هبوط قمرية,moon-land-vehicle,xrn-cmw-dwx,wikidata-synth
+lunar rover,月球车,луноход,مركبة قمرية متجولة,moon-wheel-vehicle,xrn-bmm-dwx,wikidata-synth
+luxury train,豪华列车,фирменный поезд,قطار فاخر,luxury-train,vrn-bhz,wikidata-synth
+luxury vehicle,豪華汽車,Автомобиль класса люкс,سيارة فارهة,luxury-vehicle,vrn-dwx,wikidata-synth
+maritime patrol aircraft,反潛機,патрульный самолёт базовой авиации,طائرة دورية,sea-guard-plane_aircraft,xcl-fxf-bws,wikidata-synth
+medium tank,中型坦克,средний танк,دبابة متوسطة,medium-shield-vehicle,nft-drl-dwx,wikidata-synth
+medium-lift launch vehicle,中型運載火箭,Сравнение ракет-носителей среднего класса,مركبة إطلاق متوسطة الرفع,medium-lift-launch-vehicle,nft-kxt-bcz-dwx,wikidata-synth
+military aircraft,军用航空器,военно-воздушное судно,طائرة عسكرية,military-plane_aircraft,lxr-bws,wikidata-synth
+military cargo transport aircraft,运输机,военно-транспортный самолёт,طائرة نقل عسكرية,military-load-transport-plane_aircraft,lxr-dld-chx-bws,wikidata-synth
+military helicopter,军用直升机,военный вертолёт,مروحية عسكرية,military-spin-plane_aircraft,lxr-zbh-bws,wikidata-synth
+military light utility vehicle,军用轻型多功能车,Лёгкий военный вседорожник,مركبة عسكرية خفيفة متعددة الاستخدام,military-light-work-vehicle,lxr-nmm-kfc-dwx,wikidata-synth
+military satellite,军用卫星,военный спутник,الاقمار الاصطناعية العسكرية,military-orbit-vehicle,lxr-xnx-dwx,wikidata-synth
+military vehicle,军用车,военное наземное транспортное средство,مركبة عسكرية,military-vehicle,lxr-dwx,wikidata-synth
+missile boat,导弹快艇,ракетный катер,زورق صواريخ,missile-boat,tbl-drv,wikidata-synth
+monster truck,怪兽卡车,монстр-трак,سيارات وحشية,monster-load-vehicle,fcw-dld-dwx,wikidata-synth
+motor scooter,踏板式两轮轻便摩托车,мотороллер,سكوتر,motor-stand-vehicle,ttm-dwc-dwx,wikidata-synth
+motor vehicle,机动车,транспортное средство с мотором,مركبة ذات محرك,motor-vehicle,ttm-dwx,wikidata-synth
+motorized bicycle,摩托化自行车,велосипед с мотором,دراجة ذات محرك,motor-pedal-vehicle,ttm-lct-dwx,wikidata-synth
+mountain bike,登山车,горный велосипед,دراجة جبلية,mountain-pedal-vehicle,xln-lct-dwx,wikidata-synth
+muscle car,肌肉車,muscle car,سيارات العضلات,muscle-car,sdl-dll,wikidata-synth
+naval vessel,海軍艦艇,военный корабль,سفينة قوات بحرية,sea-ship,xcl-drs,wikidata-synth
+night bomber,夜间轰炸机,ночной бомбардировщик,قاذفة ليلية,night-bomb-plane_aircraft,wmh-bhl-bws,wikidata-synth
+night fighter,夜間戰鬥機,Ночной истребитель,مقاتلة ليلية,night-fight-plane_aircraft,wmh-kvk-bws,wikidata-synth
+night train,夜间列车,ночной поезд,قطار الليل,night-train,wmh-bhz,wikidata-synth
+nuclear aircraft,核动力飞机,атомолёт,طائرات تعمل بالطاقة النووية,atom-plane_aircraft,scd-bws,wikidata-synth
+nuclear submarine,核潜艇,атомная подводная лодка,غواصة نووية,atom-deep-ship,scd-ndh-drs,wikidata-synth
+nuclear-powered attack submarine,攻擊型核潛艇,ПЛАТ,الغواصات إس إس إن النووية,atom-power-deep-ship,scd-vvx-ndh-drs,wikidata-synth
+nuclear-powered icebreaker,核动力破冰船,атомный ледокол,كاسحة الجليد بالطاقة النووية,atom-power-ice-ship,scd-vvx-slk-drs,wikidata-synth
+open-wheel car,開輪式賽車,Автомобиль с открытыми колёсами,سيارة ذات مقعد,open-wheel-car,nms-bmm-dll,wikidata-synth
+paper plane,纸飞机,бумажный самолёт,طائرة ورقية,paper-plane_aircraft,szr-bws,wikidata-synth
+passenger car,载客汽车,легковой автомобиль,سيارة ركاب,passenger-car,vnm-dll,wikidata-synth
+passenger railroad car,铁路客车,пассажирский вагон,عربة ركاب,passenger-rail-car,vnm-bsc-dll,wikidata-synth
+passenger train,旅客列车,пассажирский поезд,قطار مسافرين,passenger-train,vnm-bhz,wikidata-synth
+passenger vessel,客轮,пассажирское судно,سفينة ركاب,passenger-ship,vnm-drs,wikidata-synth
+patrol vessel,巡逻舰,cторожевой корабль,زورق دورية,guard-ship,fxf-drs,wikidata-synth
+plug-in electric vehicle,充电式电动车辆,Заряжаемый электромобиль,مركبات كهربائية قابلة للشحن الخارجي,plug-electric-vehicle,bhn-lxl-dwx,wikidata-synth
+police car,警察车辆,полицейский автомобиль,سيارة شرطة,police-car,zxz-dll,wikidata-synth
+police van,警用厢型车,полицейский автобус,عربة السجناء,police-van,zxz-zzb,wikidata-synth
+powered aircraft,马达飞行器,Самолёт с двигателем,مركبة جوية بمحرك,power-plane_aircraft,vvx-bws,wikidata-synth
+prison ship,监狱船,плавучая тюрьма,سفينة السجن,prison-ship,bvz-drs,wikidata-synth
+radar satellite,雷达卫星,спутник с бортовой радиолокационной станцией,قمر اصطناعي راداري,radar-orbit-vehicle,ttx-xnx-dwx,wikidata-synth
+railroad car,鐵路車輛,вагон,عربة قطار,rail-car,bsc-dll,wikidata-synth
+reconnaissance aircraft,侦察机,cамолёт-разведчик,طائرة استطلاع,inspect-plane_aircraft,lzd-bws,wikidata-synth
+reconnaissance satellite,间谍卫星,разведывательный спутник,قمر تجسس,inspect-orbit-vehicle,lzd-xnx-dwx,wikidata-synth
+reconnaissance vehicle,侦查装甲车,боевая разведывательная машина,مركبة استطلاع,inspect-vehicle,lzd-dwx,wikidata-synth
+remote-control vehicle,遠程遙控載具,радиоуправляемый транспорт,مركبة تحكم عن بعد,remote-control-vehicle,dvv-vzm-dwx,wikidata-synth
+research vessel,研究船,научно-исследовательское судно,سفينة أبحاث,science-ship,hfh-drs,wikidata-synth
+rigid airship,硬式飛船,Жёсткий дирижабль,منطاد صلب,rigid-gas-ship,dvz-vds-drs,wikidata-synth
+rigid bus,刚体客车,односекционный автобус,حافلة ثابتة,rigid-passenger-vehicle,dvz-vnm-dwx,wikidata-synth
+road train,汽車列車,автопоезд,قطار الطريق,road-train,dlc-bhz,wikidata-synth
+road vehicle,公路车辆,дорожное транспортное средство,سيارة الطريق,road-vehicle,dlc-dwx,wikidata-synth
+robotic spacecraft,機器人太空船,автоматический космический аппарат,المسبار,robot-space-vehicle,bvl-lcv-dwx,wikidata-synth
+rocket-powered aircraft,火箭動力飛機,Ракетоплан,طائرة صاروخية,rocket-power-plane_aircraft,bww-vvx-bws,wikidata-synth
+safety bicycle,安全型自行車,безопасный велосипед,دراجة السلامة,protect-pedal-vehicle,lwl-lct-dwx,wikidata-synth
+safety car,安全车,машина безопасности,سيارة أمان,protect-car,lwl-dll,wikidata-synth
+school bus,校车,школьный автобус,حافلة مدرسية,school-passenger-vehicle,msx-vnm-dwx,wikidata-synth
+screw frigate,蒸汽快速戰艦,пароходофрегат,فرقاطة بخارية,screw-war-ship,fwm-krn-drs,wikidata-synth
+single-track vehicle,單軌車輛,одноколейный транспорт,مركبة وحيدة الأثر,single-track-vehicle,dzf-xwf-dwx,wikidata-synth
+slave ship,奴隸船,невольничий корабль,سفينة عبيد,slave-ship,flh-drs,wikidata-synth
+small-lift launch vehicle,小型運載火箭,ракета-носитель малой грузоподъёмности,مركبة إطلاق للحمولات الصغيرة,small-lift-launch-vehicle,nnz-kxt-bcz-dwx,wikidata-synth
+solar vehicle,太阳能车,средство передвижения на солнечной энергии,سيارة شمسية,sun-vehicle,xwx-dwx,wikidata-synth
+space tug,太空拖船,разгонный блок,قاطرة فضائية,space-pull-boat,lcv-kzl-drv,wikidata-synth
+space vehicle,空间载具,космическое транспортное средство,مركبة فضائية,space-vehicle,lcv-dwx,wikidata-synth
+station wagon,旅行车,универсал,ستيشن واغن,station-wagon,bth-thz,wikidata-synth
+steam car,蒸汽汽车,Паровой автомобиль,سيارة بخارية,steam-car,fds-dll,wikidata-synth
+steam locomotive,蒸汽机车,паровоз,قاطرة بخارية,steam-rail-engine,fds-bsc-bsd,wikidata-synth
+strategic bomber,战略轰炸机,стратегический бомбардировщик,قاذفة قنابل استراتيجية,war-bomb-plane_aircraft,krn-bhl-bws,wikidata-synth
+target drone,靶機,дрон-мишень,طائرة هدف بدون طيار,target-fly-robot,mtm-ckb-bvl,wikidata-synth
+tow truck,拖吊車,эвакуатор,شاحنة قطر,tow-load-vehicle,hsk-dld-dwx,wikidata-synth
+track geometry car,轨道勘探车,вагон-дефектоскоп,عربة المسار الجيومتري (الهندسي),track-geometry-car,xwf-hrx-dll,wikidata-synth
+training vessel,教练船,учебное судно,سفينة تدريب,school-ship,msx-drs,wikidata-synth
+transit bus,路線巴士,городской автобус,حافلة المدينة,transit-passenger-vehicle,tht-vnm-dwx,wikidata-synth
+travel trailer,拖挂房车,караван,مقطورة سفر,travel-tow-wagon,kvx-hsk-thz,wikidata-synth
+treaty battleship,条约型战列舰,вашингтонские линкоры,بارجة المعاهدة,treaty-gun-ship,txb-bmb-drs,wikidata-synth
+turtle ship,龟船,Кобуксон,سفينة السلحفاة,turtle-ship,fzh-drs,wikidata-synth
+utility aircraft,多用途飛機,многоцелевое воздушное судно,طائرة منافع,work-plane_aircraft,kfc-bws,wikidata-synth
+utility helicopter,通用直升機,многоцелевой вертолёт,مروحية متعددة الأغراض,work-spin-plane_aircraft,kfc-zbh-bws,wikidata-synth
+water rocket,水火箭,Пневмогидравлическая ракета,صاروخ مائي,water-rocket,szc-bww,wikidata-synth
+water taxi,水上計程車,Речной трамвай,تاكسي مائي,water-hire-car,szc-fwc-dll,wikidata-synth
+weather balloon,气象气球,метеозонд,منطاد سبر,weather-balloon,wtt-brx,wikidata-synth
+weather satellite,气象卫星,метеорологический спутник,قمر أرصاد جوية,weather-orbit-vehicle,wtt-xnx-dwx,wikidata-synth
+wheeled vehicle,轮式车辆,колёсное транспортное средство,مركبة بعجلات,wheel-vehicle,bmm-dwx,wikidata-synth
+agricultural drone,农业无人机,сельскохозяйственный дрон,,farm-fly-robot,drz-ckb-bvl,wikidata-synth
+amphibious tank,兩棲坦克,плавающий танк,,land-water-shield-vehicle,cmw-szc-drl-dwx,wikidata-synth
+art car,藝術汽車,арт-автомобиль,,art-car,msv-dll,wikidata-synth
+articulated locomotive,活節機車,Сочленённый паровоз,,hinge-rail-engine,tdc-bsc-bsd,wikidata-synth
+artillery boat,河川炮舰,артиллерийский катер,,gun-boat,bmb-drv,wikidata-synth
+artillery tractor,火炮牵引车,артиллерийский тягач,,gun-pull-vehicle,bmb-kzl-dwx,wikidata-synth
+atmospheric satellite,高空平台站,атмосферный спутник,,atmosphere-orbit-vehicle,vhx-xnx-dwx,wikidata-synth
+balance bike,儿童滑行车,Беспедальный велосипед,,balance-pedal-vehicle,mmb-lct-dwx,wikidata-synth
+balloon carrier,氣球母艦,аэростатоносец,,balloon-carry-vehicle,brx-kzk-dwx,wikidata-synth
+battery electric bus,電動公車,Аккумуляторный электробус,,battery-electric-passenger-vehicle,zzs-lxl-vnm-dwx,wikidata-synth
+belt-driven bicycle,带传动自行车,Велосипед с ременным приводом,,belt-drive-pedal-vehicle,brw-kzc-lct-dwx,wikidata-synth
+blood bike,血液摩托車,blood bike,,blood-pedal-vehicle,sbz-lct-dwx,wikidata-synth
+bomb vessel,迫擊炮船,бомбардирский корабль,,bomb-ship,bhl-drs,wikidata-synth
+cable ferry,横水渡,тросовый паром,,rope-ferry,bhb-tnw,wikidata-synth
+cargo spacecraft,货运飞船,беспилотный грузовой космический корабль,,load-space-vehicle,dld-lcv-dwx,wikidata-synth
+centre car,中部车厢,промежуточный вагон,,center-car,zwm-dll,wikidata-synth
+coastal defense ship,装甲舰,броненосец береговой обороны,,sea-defend-ship,xcl-ktk-drs,wikidata-synth
+command ship,指挥舰,Корабль управления,,command-ship,txc-drs,wikidata-synth
+concrete ship,混凝土船,Железобетонное судостроение,,concrete-ship,dms-drs,wikidata-synth
+control car,控制车,головной вагон,,control-car,vzm-dll,wikidata-synth
+diesel car,柴油汽車,дизельное транспортное средство,,oil-car,sxk-dll,wikidata-synth
+diesel-electric locomotive,柴油电动机车,тепловоз с электрической передачей,,oil-electric-rail-engine,sxk-lxl-bsc-bsd,wikidata-synth
+diesel-hydraulic locomotive,液壓傳動柴油引擎機車,Тепловоз с гидропередачей,,oil-water-rail-engine,sxk-szc-bsc-bsd,wikidata-synth
+dive boat,潜水船,Дайв-бот,,dive-boat,bfc-drv,wikidata-synth
+diving support vessel,潛水支援船,водолазное судно,,dive-support-ship,bfc-kvh-drs,wikidata-synth
+electric kick scooter,电动滑板车,электросамокат,,electric-kick-stand-vehicle,lxl-hks-dwc-dwx,wikidata-synth
+electric motorcycle,电动摩托车,электромотоцикл,,electric-motor-vehicle,lxl-ttm-dwx,wikidata-synth
+electric scooter,电动助动车,электромотороллер,,electric-stand-vehicle,lxl-dwc-dwx,wikidata-synth
+escort carrier,护航航空母舰,эскортный авианосец,,guard-carry-vehicle,fxf-kzk-dwx,wikidata-synth
+factory ship,工廠船,рыбоконсервная плавучая база,,factory-ship,bdk-drs,wikidata-synth
+fire motorcycle,消防摩托車,Пожарный мотоцикл,,fire-motor-vehicle,zmf-ttm-dwx,wikidata-synth
+folding bicycle,折叠车,складные велосипеды,,fold-pedal-vehicle,wkr-lct-dwx,wikidata-synth
+four funnel liner,四煙囪客輪,четырёхтрубный лайнер,,four-funnel-ocean-ship,mdt-wsv-xlh-drs,wikidata-synth
+freight train,货物列车,Грузовой поезд,,load-train,dld-bhz,wikidata-synth
+fuel cell bus,燃料电池客车,Водоробус,,fuel-cell-passenger-vehicle,sxc-dwr-vnm-dwx,wikidata-synth
+gas balloon,燃氣氣球,Шарльер,,gas-balloon,vds-brx,wikidata-synth
+guided bus,导向巴士,направляемый автобус,,guide-passenger-vehicle,fzl-vnm-dwx,wikidata-synth
+guided missile cruiser,飛彈巡洋艦,ракетный крейсер,,guide-missile-range-ship,fzl-tbl-vzr-drs,wikidata-synth
+gun carriage,炮架,лафет,,gun-horse-wagon,bmb-fkz-thz,wikidata-synth
+gun truck,武裝卡車,ган-трак,,gun-load-vehicle,bmb-dld-dwx,wikidata-synth
+heavy-lift launch vehicle,大型运载火箭,тяжёлая ракета-носитель,,heavy-lift-launch-vehicle,nfm-kxt-bcz-dwx,wikidata-synth
+horse-drawn boat,馬拉船,конная баржа,,horse-draw-boat,fkz-xcf-drv,wikidata-synth
+hospital train,醫療列車,Санитарный поезд,,hospital-train,tdw-bhz,wikidata-synth
+human powered aircraft,人力飞机,Мускулолёт,,human-power-plane_aircraft,lxv-vvx-bws,wikidata-synth
+hydrogen train,氫能車輛,Железнодорожный водородный подвижной состав,,hydrogen-train,fnk-bhz,wikidata-synth
+lake freighter,澳菲舊輪,Грузовое судно Великих озёр,,lake-goods-ship,xlr-lrd-drs,wikidata-synth
+liberty ship,自由轮,транспорты типа «Либерти»,,liberty-ship,vfh-drs,wikidata-synth
+life raft,充气救生筏,надувной спасательный плот,,life-raft,vdd-ttc,wikidata-synth
+light truck,輕型卡車 (美國),легкий грузовой автомобиль,,light-load-vehicle,nmm-dld-dwx,wikidata-synth
+luxury yacht,豪华游艇,мега-яхта,,luxury-sail-ship,vrn-bzm-drs,wikidata-synth
+mail coach,邮件马车,почтовый дилижанс,,mail-travel-vehicle,knm-kvx-dwx,wikidata-synth
+micro air vehicle,微型飞行器,MAV,,tiny-air-vehicle,nwv-szw-dwx,wikidata-synth
+military glider,軍用滑翔機,Военный планёр,,military-glide-plane_aircraft,lxr-twl-bws,wikidata-synth
+military spacecraft,宇宙戰艦,боевые космические станции,,military-space-vehicle,lxr-lcv-dwx,wikidata-synth
+mother ship,母舰,корабль-матка,,mother-ship,fcl-drs,wikidata-synth
+motor glider,动力滑翔机,Мотопланер,,motor-glide-plane_aircraft,ttm-twl-bws,wikidata-synth
+motor ship,摩托船,теплоход,,motor-ship,ttm-drs,wikidata-synth
+motor yacht,摩托游艇,моторная яхта,,motor-sail-ship,ttm-bzm-drs,wikidata-synth
+museum ship,博物馆船,корабль-музей,,museum-ship,ttn-drs,wikidata-synth
+nuclear-powered ship,核子動力船隻,атомное судно,,atom-power-ship,scd-vvx-drs,wikidata-synth
+open top bus,開篷巴士,автобус с открытым верхом,,open-top-passenger-vehicle,nms-zcz-vnm-dwx,wikidata-synth
+open wagon,敞车,вагон открытого типа,,open-wagon,nms-thz,wikidata-synth
+panel van,厢式货车,Панельный фургон,,panel-van,bbs-zzb,wikidata-synth
+party bus,派對公車,Автобус-клуб,,party-passenger-vehicle,zsc-vnm-dwx,wikidata-synth
+passenger ferry,客运渡船,пассажирский паром,,passenger-ferry,vnm-tnw,wikidata-synth
+passenger vehicle,旅客载具,пассажирский транспорт,,passenger-vehicle,vnm-dwx,wikidata-synth
+pilot boat,引水船,лоцманский катер,,pilot-boat,flm-drv,wikidata-synth
+pleasure craft,游船,Маломерное судно,,pleasure-vehicle,cwn-dwx,wikidata-synth
+police motorcycle,警用摩托車,полицейский мотоцикл,,police-motor-vehicle,zxz-ttm-dwx,wikidata-synth
+racing bicycle,公路自行车,шоссейный велосипед,,race-pedal-vehicle,znm-lct-dwx,wikidata-synth
+red seal ship,朱印船,Сюинсэн,,red-seal-ship,ndx-bhk-drs,wikidata-synth
+repair ship,维修船,Плавучая мастерская,,fix-ship,vdz-drs,wikidata-synth
+rescue helicopter,救護直升機,спасательный вертолет,,rescue-spin-plane_aircraft,hhb-zbh-bws,wikidata-synth
+road-rail vehicle,公铁两用车辆,Автомобильно-железнодорожное транспортное средство,,road-rail-vehicle,dlc-bsc-dwx,wikidata-synth
+rocket sled,火箭滑橇,Ракетные сани,,rocket-sled,bww-blk,wikidata-synth
+scout car,偵察車,разведывательная машина,,inspect-car,lzd-dll,wikidata-synth
+scout cruiser,偵查巡洋艦,крейсер-скаут,,inspect-range-ship,lzd-vzr-drs,wikidata-synth
+screw-propelled vehicle,螺旋推進車輛,шнеко-роторный вездеход,,screw-push-vehicle,fwm-kxm-dwx,wikidata-synth
+shaft-driven bicycle,軸傳動,Велосипед с вальным приводом,,shaft-drive-pedal-vehicle,ksv-kzc-lct-dwx,wikidata-synth
+small satellite,微型衛星,малый спутник,,small-orbit-vehicle,nnz-xnx-dwx,wikidata-synth
+snow coach,冰原雪车,Terra Bus,,snow-travel-vehicle,wbw-kvx-dwx,wikidata-synth
+solar-powered aircraft,電動客機,электросамолёт на солнечных батареях,,sun-power-plane_aircraft,xwx-vvx-bws,wikidata-synth
+steam bus,蒸汽巴士,Паровой автобус,,steam-passenger-vehicle,fds-vnm-dwx,wikidata-synth
+steam railcar,蒸汽动车,паромотриса,,steam-rail-car,fds-bsc-dll,wikidata-synth
+steam tractor,蒸汽拖拉机,Паровой трактор,,steam-pull-vehicle,fds-kzl-dwx,wikidata-synth
+steam wagon,蒸汽卡車,Паровой грузовик,,steam-wagon,fds-thz,wikidata-synth
+stock car,家畜货车,вагон для скота,,stock-car,nwb-dll,wikidata-synth
+survey vessel,测量船,Гидрографическое судно,,measure-ship,mtv-drs,wikidata-synth
+target ship,靶舰,Корабль-цель,,target-ship,mtm-drs,wikidata-synth
+target tug,拖靶機,буксировщик мишеней,,target-pull-boat,mtm-kzl-drv,wikidata-synth
+tour boat,遊船,прогулочное судно,,travel-boat,kvx-drv,wikidata-synth
+track bicycle,场地自行车,трековый велосипед,,track-pedal-vehicle,xwf-lct-dwx,wikidata-synth
+turtle tank,烏龜坦克,Танк-черепаха,,turtle-shield-vehicle,fzh-drl-dwx,wikidata-synth
+twin-boom aircraft,雙尾椼,Двухбалочный самолёт,,twin-boom-plane_aircraft,dcb-zbf-bws,wikidata-synth
+underwater glider,水下滑翔仪,Подводный планер,,deep-glide-plane_aircraft,ndh-twl-bws,wikidata-synth
+vacuum airship,真空飛船,вакуумный дирижабль,,suck-gas-ship,hmx-vds-drs,wikidata-synth
+vacuum truck,吸污车,Илосос,,suck-load-vehicle,hmx-dld-dwx,wikidata-synth
+water bus,水上巴士,Речной трамвай,,water-passenger-vehicle,szc-vnm-dwx,wikidata-synth
+well car,雙層貨櫃平車,фитинговая платформа,,well-car,nnr-dll,wikidata-synth
+wood-gas automobile,木炭汽车,газогенераторный автомобиль,,wood-gas-car,sxx-vds-dll,wikidata-synth
+zero-drag satellite,無阻尼技術,Спутник без сноса,,zero-drag-orbit-vehicle,mdm-wkd-xnx-dwx,wikidata-synth
+boat train,船联运列车,,قطار سفينة,boat-train,drv-bhz,wikidata-synth
+ceiling balloon,測高氣球,,منطاد كشاف,ceiling-balloon,tms-brx,wikidata-synth
+coastal submarine,近岸潜艇,,غواصة ساحلية,sea-deep-ship,xcl-ndh-drs,wikidata-synth
+early warning satellite,预警卫星,,قمر اصطناعي للإنذار المبكر,early-alarm-orbit-vehicle,nzh-clr-xnx-dwx,wikidata-synth
+escort fighter,盟軍護航戰鬥機,,مقاتلة مواكبة,guard-fight-plane_aircraft,fxf-kvk-bws,wikidata-synth
+fast battleship,快速战列舰,,بارجة سريعة,fast-gun-ship,nnm-bmb-drs,wikidata-synth
+food cart,行動餐車,,عربة طعام,food-cart,lcz-bnr,wikidata-synth
+gas carrier,液化石油氣載運船,,ناقلة غاز,gas-carry-vehicle,vds-kzk-dwx,wikidata-synth
+glass-bottom boat,玻璃底船,,قارب زجاجي القاع,glass-bottom-boat,sxv-zrb-drv,wikidata-synth
+jet car,噴射引擎賽車,,سيارة نفاثة,jet-car,bss-dll,wikidata-synth
+medium bomber,中型轰炸机,,قاذفة متوسطة,medium-bomb-plane_aircraft,nft-bhl-bws,wikidata-synth
+motorized tricycle,摩托化三輪車,,طرطيرة,motor-three-vehicle,ttm-mdb-dwx,wikidata-synth
+share taxi,合乘計程車,,سيارة أجرة مشتركة,share-hire-car,mkh-fwc-dll,wikidata-synth
+solar balloon,太陽能氣球,,منطاد شمسي,sun-balloon,xwx-brx,wikidata-synth
+strike fighter,打擊战斗机,,مقاتلة ضاربة,strike-fight-plane_aircraft,kzr-kvk-bws,wikidata-synth
+utility vehicle,专用车,,مركبة خدمات,work-vehicle,kfc-dwx,wikidata-synth
+water ambulance,救护艇,,إسعاف مائي,water-rescue-van,szc-hhb-zzb,wikidata-synth
+weather ship,氣象船,,سفينة الأرصاد الجوية,weather-ship,wtt-drs,wikidata-synth
+airborne tank,空降戰車,,,air-shield-vehicle,szw-drl-dwx,wikidata-synth
+amphibious cargo ship,兩棲貨物運輸艦,,,land-water-load-ship,cmw-szc-dld-drs,wikidata-synth
+amphibious command ship,兩棲指揮艦,,,land-water-command-ship,cmw-szc-txc-drs,wikidata-synth
+armored wheeled vehicle,輪型裝甲車,,,shield-wheel-vehicle,drl-bmm-dwx,wikidata-synth
+art bike,藝術自行車,,,art-pedal-vehicle,msv-lct-dwx,wikidata-synth
+articulated car,鉸接式車輛,,,hinge-car,tdc-dll,wikidata-synth
+assault boat,衝鋒舟,,,attack-boat,kzn-drv,wikidata-synth
+bait car,誤餌車,,,bait-car,hlz-dll,wikidata-synth
+box truck,箱式卡车,,,box-load-vehicle,dwt-dld-dwx,wikidata-synth
+brake van,司閘車,,,brake-van,brl-zzb,wikidata-synth
+bush plane,荒野飛機,,,bush-plane_aircraft,xvv-bws,wikidata-synth
+coal railway wagon,关6000号,,,coal-rail-wagon,sww-bsc-thz,wikidata-synth
+coastal motor boat,沿海魚雷快艇,,,sea-motor-boat,xcl-ttm-drv,wikidata-synth
+combat support ship,運輸艦,,,battle-support-ship,kck-kvh-drs,wikidata-synth
+combine car,合造车,,,combine-car,bfv-dll,wikidata-synth
+day fighter,日間戰機,,,day-fight-plane_aircraft,crr-kvk-bws,wikidata-synth
+diesel motorcycle,柴油摩托車,,,oil-motor-vehicle,sxk-ttm-dwx,wikidata-synth
+diesel railcar,台鐵柴油客車,,,oil-rail-car,sxk-bsc-dll,wikidata-synth
+dispatch boat,公文船,,,dispatch-boat,ktr-drv,wikidata-synth
+dome car,圆顶车厢,,,dome-car,whc-dll,wikidata-synth
+electric heating-locomotive,发电机车,,,electric-heat-rail-engine,lxl-wdl-bsc-bsd,wikidata-synth
+electric rickshaw,电动三轮车,,,electric-pull-cart,lxl-kzl-bnr,wikidata-synth
+escort destroyer,护卫驱逐舰,,,guard-fast-ship,fxf-nnm-drs,wikidata-synth
+fast combat support ship,快速戰鬥支援艦,,,fast-battle-support-ship,nnm-kck-kvh-drs,wikidata-synth
+fast tank,騎兵坦克,,,fast-shield-vehicle,nnm-drl-dwx,wikidata-synth
+haul truck,矿山自卸车,,,haul-load-vehicle,ckx-dld-dwx,wikidata-synth
+heating car,暖房车,,,heat-car,wdl-dll,wikidata-synth
+heavy aircraft,重型机,,,heavy-plane_aircraft,nfm-bws,wikidata-synth
+heavy rescue vehicle,救援车辆,,,heavy-rescue-vehicle,nfm-hhb-dwx,wikidata-synth
+high-speed craft,高速艇,,,high-speed-vehicle,nnx-wmb-dwx,wikidata-synth
+highway bus,高速巴士,,,road-passenger-vehicle,dlc-vnm-dwx,wikidata-synth
+human-powered hydrofoil,水上滑行器,,,human-power-wing-boat,lxv-vvx-fbk-drv,wikidata-synth
+hydrogen tanker,液態氫運輸船,,,hydrogen-fluid-ship,fnk-ndb-drs,wikidata-synth
+hydrogen-powered aircraft,氫動力飛機,,,hydrogen-power-plane_aircraft,fnk-vvx-bws,wikidata-synth
+kite balloon,系留气球,,,kite-balloon,bdw-brx,wikidata-synth
+large cruiser,大巡洋舰,,,large-range-ship,nhx-vzr-drs,wikidata-synth
+large goods vehicle,大型貨車,,,large-goods-vehicle,nhx-lrd-dwx,wikidata-synth
+light rail vehicle,轻轨车辆,,,light-rail-vehicle,nmm-bsc-dwx,wikidata-synth
+low-floor tram,特低地台電車,,,low-floor-street-train,nhc-bmz-bzt-bhz,wikidata-synth
+mail truck,送件卡車,,,mail-load-vehicle,knm-dld-dwx,wikidata-synth
+military training ship,军事训练舰,,,military-school-ship,lxr-msx-drs,wikidata-synth
+milk car,奶車,,,milk-car,cvh-dll,wikidata-synth
+mineral wagon,矿物车,,,mineral-wagon,lxx-thz,wikidata-synth
+mini truck,微型卡車,,,tiny-load-vehicle,nwv-dld-dwx,wikidata-synth
+museum bus,公共汽车博物馆,,,museum-passenger-vehicle,ttn-vnm-dwx,wikidata-synth
+naval trawler,军用拖网船,,,sea-net-boat,xcl-bkl-drv,wikidata-synth
+open coach,开放座车,,,open-travel-vehicle,nms-kvx-dwx,wikidata-synth
+parasite aircraft,寄生式飛機,,,parasite-plane_aircraft,fvz-bws,wikidata-synth
+passenger-cargo ship,定期貨船,,,passenger-load-ship,vnm-dld-drs,wikidata-synth
+platform supply vessel,钻井平台供应船,,,platform-supply-ship,bbx-lbm-drs,wikidata-synth
+power car,动车,,,power-car,vvx-dll,wikidata-synth
+powered lift aircraft,动力升降机,,,power-lift-plane_aircraft,vvx-kxt-bws,wikidata-synth
+reed boat,蘆葦船,,,reed-boat,xxl-drv,wikidata-synth
+research balloon,研究氣球,,,science-balloon,hfh-brx,wikidata-synth
+rocket ship,火箭船,,,rocket-ship,bww-drs,wikidata-synth
+romance car,浪漫車,,,romance-car,vkm-dll,wikidata-synth
+small cruiser,小巡洋舰,,,small-range-ship,nnz-vzr-drs,wikidata-synth
+steam rocket,水蒸气火箭,,,steam-rocket,fds-bww,wikidata-synth
+surface effect ship,表面效應船,,,surface-effect-ship,zcx-wbm-drs,wikidata-synth
+take-home vehicle,公司車,,,take-home-vehicle,mzr-mhc-dwx,wikidata-synth
+tall bike,高單車,,,tall-pedal-vehicle,nwh-lct-dwx,wikidata-synth
+tall ship,高桅帆船,,,tall-ship,nwh-drs,wikidata-synth
+three-wheeled automobile,三輪汽車,,,three-wheel-car,mdb-bmm-dll,wikidata-synth
+train ferry,火车渡轮,,,train-ferry,bhz-tnw,wikidata-synth
+trainer helicopter,訓練直升機,,,school-spin-plane_aircraft,msx-zbh-bws,wikidata-synth
+tribute ship,进贡船,,,tribute-ship,kfh-drs,wikidata-synth
+tub boat,内河驳船,,,tub-boat,bfh-drv,wikidata-synth
+vehicle cargo ship,車輛運輸艦,,,vehicle-load-ship,dwx-dld-drs,wikidata-synth
+wave power ship,波浪推进鳍,,,wave-power-ship,zmc-vvx-drs,wikidata-synth
+agricultural motor vehicle,,сельскохозяйственный транспорт,مركبة زراعية ذات محرك,farm-motor-vehicle,drz-ttm-dwx,wikidata-synth
+animal-powered vehicle,,транспорт на животной тяге,عربة محركة بواسطة حيوان,animal-power-vehicle,fdl-vvx-dwx,wikidata-synth
+armored vehicle,,бронетехника,مركبة مدرعة,shield-vehicle,drl-dwx,wikidata-synth
+battery electric locomotive,,Контактно-аккумуляторный электровоз,قاطرة بطارية,battery-electric-rail-engine,zzs-lxl-bsc-bsd,wikidata-synth
+boat trailer,,Лодочный прицеп,مقطورة قارب,boat-tow-wagon,drv-hsk-thz,wikidata-synth
+car carrier,,судно-автовоз,حاملة سيارات,car-carry-vehicle,dll-kzk-dwx,wikidata-synth
+cargo bike,,Грузовой велосипед,دراجة شحن,load-pedal-vehicle,dld-lct-dwx,wikidata-synth
+cargo vessel,,грузовое судно,سفينة شحن,load-ship,dld-drs,wikidata-synth
+combat training aircraft,,учебно-боевой самолёт,طائرة تدريب قتالي,battle-school-plane_aircraft,kck-msx-bws,wikidata-synth
+double-deck aircraft,,двухпалубный самолёт,طائرة ذات طابقين,twin-deck-plane_aircraft,dcb-tnt-bws,wikidata-synth
+human-powered land vehicle,,наземный транспорт на человеческой тяге,مركبة بالقوى البشرية,human-power-land-vehicle,lxv-vvx-cmw-dwx,wikidata-synth
+mail plane,,Почтовый самолёт,طائرة بريد,mail-plane_aircraft,knm-bws,wikidata-synth
+racing automobile,,гоночный автомобиль,سيارة سباق,race-car,znm-dll,wikidata-synth
+solar bus,,Автобус на солнечных батареях,حافلة شمسية,sun-passenger-vehicle,xwx-vnm-dwx,wikidata-synth
+steam-powered rail vehicle,,рельсовое транспортное средство на паровой тяге,مركبة سكة حديد تعمل بالبخار,steam-power-rail-vehicle,fds-vvx-bsc-dwx,wikidata-synth
+tracked tractor,,гусеничный трактор,جرار مجنزر,track-pull-vehicle,xwf-kzl-dwx,wikidata-synth
+tracked vehicle,,гусеничное транспортное средство,مركبة مجنزرة,track-vehicle,xwf-dwx,wikidata-synth
+transport vehicle,,транспортное средство,مركبة نقل,transport-vehicle,chx-dwx,wikidata-synth
+underwater vehicle,,подводная машина,مركبة تحت مائية,deep-vehicle,ndh-dwx,wikidata-synth
+wind-powered vehicle,,ветродвигатель,سيارة ريحية,wind-power-vehicle,wdr-vvx-dwx,wikidata-synth
+air ambulance,,воздушная скорая помощь,,air-rescue-van,szw-hhb-zzb,wikidata-synth
+amphibious assault submarine,,Десантная подводная лодка,,land-water-deep-ship,cmw-szc-ndh-drs,wikidata-synth
+amphibious automobile,,автомобиль-амфибия,,land-water-car,cmw-szc-dll,wikidata-synth
+amphibious helicopter,,вертолёт-амфибия,,land-water-spin-plane_aircraft,cmw-szc-zbh-bws,wikidata-synth
+armored tractor,,Бронированный трактор,,shield-pull-vehicle,drl-kzl-dwx,wikidata-synth
+artillery tank,,Артиллерийский танк,,gun-shield-vehicle,bmb-drl-dwx,wikidata-synth
+artillery training ship,,учебный артиллерийский корабль,,gun-school-ship,bmb-msx-drs,wikidata-synth
+atomic tank,,Атомный танк,,atom-shield-vehicle,scd-drl-dwx,wikidata-synth
+attack jet,,реактивный штурмовик,,attack-jet,kzn-bss,wikidata-synth
+autonomous bus,,Беспилотный автобус,,self-passenger-vehicle,mms-vnm-dwx,wikidata-synth
+autonomous truck,,Беспилотный грузовой автомобиль,,self-load-vehicle,mms-dld-dwx,wikidata-synth
+autonomous vehicle,,беспилотное транспортное средство,,self-vehicle,mms-dwx,wikidata-synth
+baby carriage,,детская коляска,,baby-horse-wagon,fxs-fkz-thz,wikidata-synth
+broom wagon,,Машина-метла,,broom-wagon,bkh-thz,wikidata-synth
+cement carrier,,судно-цементовоз,,cement-carry-vehicle,fmh-kzk-dwx,wikidata-synth
+chain boat,,туер,,chain-boat,zhz-drv,wikidata-synth
+chase plane,,Самолёт сопровождения,,chase-plane_aircraft,hnd-bws,wikidata-synth
+closed body car,,автомобиль с закрытым кузовом,,shut-body-car,klh-sdh-dll,wikidata-synth
+command vehicle,,командно-штабная машина,,command-vehicle,txc-dwx,wikidata-synth
+crew car,,турный вагон,,crew-car,zvs-dll,wikidata-synth
+deck barge,,палубная баржа,,deck-flat-boat,tnt-nbd-drv,wikidata-synth
+diesel-electric submarine,,дизель-электрическая подводная лодка,,oil-electric-deep-ship,sxk-lxl-ndh-drs,wikidata-synth
+diesel-mechanical locomotive,,Локомотив с механической передачей,,oil-gear-rail-engine,sxk-bdf-bsc-bsd,wikidata-synth
+dump car,,думпкар,,dump-car,lxk-dll,wikidata-synth
+electric rail motor coach,,электромотриса,,electric-rail-travel-vehicle,lxl-bsc-kvx-dwx,wikidata-synth
+electric tram,,электрический трамвай,,electric-street-train,lxl-bzt-bhz,wikidata-synth
+flying submarine,,Летающая подводная лодка,,fly-deep-ship,ckb-ndh-drs,wikidata-synth
+folding boat,,складная лодка,,fold-boat,wkr-drv,wikidata-synth
+folding kayak,,складной каяк,,fold-cover-boat,wkr-mkt-drv,wikidata-synth
+four-wheel carriage,,карета,,four-wheel-horse-wagon,mdt-bmm-fkz-thz,wikidata-synth
+freight liner,,Freight liner,,load-ocean-ship,dld-xlh-drs,wikidata-synth
+freight locomotive,,Грузовой локомотив,,load-rail-engine,dld-bsc-bsd,wikidata-synth
+freight tram,,Грузовой трамвай,,load-street-train,dld-bzt-bhz,wikidata-synth
+freight vehicle,,грузовое транспортное средство,,load-vehicle,dld-dwx,wikidata-synth
+gravel bike,,гравийный велосипед,,gravel-pedal-vehicle,scv-lct-dwx,wikidata-synth
+hang glider,,Дельтаплан,,hang-glide-plane_aircraft,hrw-twl-bws,wikidata-synth
+hell ship,,Корабли ада,,hell-ship,xnk-drs,wikidata-synth
+horse-drawn wagon,,запряженная лошадьми повозка,,horse-draw-wagon,fkz-xcf-thz,wikidata-synth
+hydraulic bicycle,,Велосипед с гидравлическим приводом,,water-pedal-vehicle,szc-lct-dwx,wikidata-synth
+ice boat,,Буер,,ice-boat,slk-drv,wikidata-synth
+ice navigation vessel,,судно ледового плавания,,ice-guide-ship,slk-fzl-drs,wikidata-synth
+laboratory railcar,,вагон-лаборатория,,science-rail-car,hfh-bsc-dll,wikidata-synth
+large rocket ship,,Большой ракетный корабль,,large-rocket-ship,nhx-bww-drs,wikidata-synth
+liquid nitrogen vehicle,,Транспортные средства на жидком азоте,,water-nitrogen-vehicle,szc-fnz-dwx,wikidata-synth
+live fish carrier,,Прорезь (лодка),,life-fish-carry-vehicle,vdd-fbt-kzk-dwx,wikidata-synth
+long ship,,Унирема,,long-ship,nnv-drs,wikidata-synth
+long-range tank,,Танки дальнего действия,,long-range-shield-vehicle,nnv-vzr-drl-dwx,wikidata-synth
+long-tail boat,,Длиннохвостая лодка,,long-tail-boat,nnv-fsf-drv,wikidata-synth
+mail boat,,Пассажбот,,mail-boat,knm-drv,wikidata-synth
+military ambulance,,бронированная медицинская машина,,military-rescue-van,lxr-hhb-zzb,wikidata-synth
+military bicycle,,велосипед военного назначения,,military-pedal-vehicle,lxr-lct-dwx,wikidata-synth
+military motorcycle,,военный мотоцикл,,military-motor-vehicle,lxr-ttm-dwx,wikidata-synth
+milk truck,,Молоковоз,,milk-load-vehicle,cvh-dld-dwx,wikidata-synth
+missile ship,,ракетный корабль,,missile-ship,tbl-drs,wikidata-synth
+missile tank,,ракетный танк,,missile-shield-vehicle,tbl-drl-dwx,wikidata-synth
+monument featuring aircraft,,самолёт-памятник,,monument-featuring-plane_aircraft,tbr-mvv-bws,wikidata-synth
+navigation satellite,,навигационный спутник,,guide-orbit-vehicle,fzl-xnx-dwx,wikidata-synth
+nuclear-powered missile cruiser,,Атомный ракетный крейсер,,atom-power-range-ship,scd-vvx-vzr-drs,wikidata-synth
+ore-bulk-oil carrier,,нефтерудовоз,,ore-bulk-carry-vehicle,srl-vln-kzk-dwx,wikidata-synth
+passive satellite,,пассивный спутник,,passive-orbit-vehicle,dsw-xnx-dwx,wikidata-synth
+patrol boat,,Патрульный катер,,guard-boat,fxf-drv,wikidata-synth
+pit bike,,питбайк,,pit-pedal-vehicle,xld-lct-dwx,wikidata-synth
+plastic boat,,Пластиковая лодка,,plastic-boat,slr-drv,wikidata-synth
+pocket wagon,,Вагон-кенгуру,,pocket-wagon,bwf-thz,wikidata-synth
+postal car,,почтовый вагон,,mail-car,knm-dll,wikidata-synth
+postal train,,Почтовый поезд,,mail-train,knm-bhz,wikidata-synth
+power truck,,автокар,,power-load-vehicle,vvx-dld-dwx,wikidata-synth
+power-driven vehicle,,механическое транспортное средство,,power-drive-vehicle,vvx-kzc-dwx,wikidata-synth
+railway coach,,сидячий пассажирский вагон,,rail-travel-vehicle,bsc-kvx-dwx,wikidata-synth
+rat bike,,Рэт байк,,rat-pedal-vehicle,fvl-lct-dwx,wikidata-synth
+reconnaissance flying boat,,разведывательный летательный аппарат,,inspect-fly-boat,lzd-ckb-drv,wikidata-synth
+remote sensing satellite,,спутник ДЗЗ,,remote-sense-orbit-vehicle,dvv-hfx-xnx-dwx,wikidata-synth
+research satellite,,научно-исследовательский спутник,,science-orbit-vehicle,hfh-xnx-dwx,wikidata-synth
+road bicycle,,шоссейный велосипед,,road-pedal-vehicle,dlc-lct-dwx,wikidata-synth
+rocket artillery fighting vehicle,,Боевая машина реактивной артиллерии,,rocket-gun-fight-vehicle,bww-bmb-kvk-dwx,wikidata-synth
+rocket drone,,ракета-дрон,,rocket-fly-robot,bww-ckb-bvl,wikidata-synth
+sea kayak,,Морской каяк,,sea-cover-boat,xcl-mkt-drv,wikidata-synth
+search and rescue cruiser,,поисково-спасательный крейсер,,search-rescue-range-ship,kxn-hhb-vzr-drs,wikidata-synth
+single-engine combat plane,,однодвигательный боевой самолёт,,single-engine-battle-plane_aircraft,dzf-bsd-kck-bws,wikidata-synth
+single-jet aircraft,,однодвигательный реактивный самолёт,,single-jet-plane_aircraft,dzf-bss-bws,wikidata-synth
+slip coach,,отцепной вагон,,slip-travel-vehicle,hmf-kvx-dwx,wikidata-synth
+small missile ship,,малый ракетный корабль,,small-missile-ship,nnz-tbl-drs,wikidata-synth
+solar car,,Электромобили на солнечных батареях,,sun-car,xwx-dll,wikidata-synth
+steam-powered tram,,паровой трамвай,,steam-power-street-train,fds-vvx-bzt-bhz,wikidata-synth
+steam-powered vehicle,,транспорт на паровой тяге,,steam-power-vehicle,fds-vvx-dwx,wikidata-synth
+steam-powered vessel,,судно на паровой тяге,,steam-power-ship,fds-vvx-drs,wikidata-synth
+sugar carrier,,сахаровоз,,sugar-carry-vehicle,cvm-kzk-dwx,wikidata-synth
+tactical truck,,тактический грузовик,,battle-load-vehicle,kck-dld-dwx,wikidata-synth
+tail car,,хвост поезда,,tail-car,fsf-dll,wikidata-synth
+team boat,,Коноводное судно,,team-boat,zhc-drv,wikidata-synth
+temple car,,Ратха,,temple-car,bhf-dll,wikidata-synth
+three-wheeled motorcycle,,трёхколёсный мотоцикл,,three-wheel-motor-vehicle,mdb-bmm-ttm-dwx,wikidata-synth
+tower frigate,,Башенный фрегат,,tower-war-ship,thb-krn-drs,wikidata-synth
+towing vehicle,,тягач автопоезда,,pull-vehicle,kzl-dwx,wikidata-synth
+toy wagon,,игрушечная тележка,,toy-wagon,bzs-thz,wikidata-synth
+transport aircraft,,транспортный самолёт,,transport-plane_aircraft,chx-bws,wikidata-synth
+ultimate tank,,Танк предельных параметров,,ultimate-shield-vehicle,dck-drl-dwx,wikidata-synth
+utility bicycle,,утилитарный велосипед,,work-pedal-vehicle,kfc-lct-dwx,wikidata-synth
+utility transport aircraft,,многоцелевое транспортное воздушное судно,,work-transport-plane_aircraft,kfc-chx-bws,wikidata-synth
+water carrier,,водоналивное судно,,water-carry-vehicle,szc-kzk-dwx,wikidata-synth
+weather control aircraft,,метеорологический самолет,,weather-control-plane_aircraft,wtt-vzm-bws,wikidata-synth
+wheeled tank,,Колёсный танк,,wheel-shield-vehicle,bmm-drl-dwx,wikidata-synth
+wood chip transporter,,Судно-щеповоз,,wood-chip-carry-vehicle,sxx-xwl-kzk-dwx,wikidata-synth
+wooden boat,,деревянная лодка,,wood-boat,sxx-drv,wikidata-synth
+work train,,путевые машины,,work-train,kfc-bhz,wikidata-synth
+world ship,,корабль-мир,,world-ship,zwn-drs,wikidata-synth
+ambulance bus,,,حافلة الإسعاف,rescue-passenger-vehicle,hhb-vnm-dwx,wikidata-synth
+fiber optic drone,,,مسيرة الألياف الضوئية,fiber-eye-fly-robot,sll-sbr-ckb-bvl,wikidata-synth
+horse-drawn sleigh,,,مزلجة حصان,draw-horse-sled,xcf-fkz-blk,wikidata-synth
+hot dog cart,,,عربة هوت دوغ,hot-dog-cart,ntt-fbb-bnr,wikidata-synth
+ice cream cart,,,عربة مثلجات,ice-cream-cart,slk-cvx-bnr,wikidata-synth
+incendiary balloon,,,بالون حارق,fire-balloon,zmf-brx,wikidata-synth
+light combat aircraft,,,طائرة قتالية خفيفة,light-battle-plane_aircraft,nmm-kck-bws,wikidata-synth
+light fighter,,,مقاتلة خفيفة,light-fight-plane_aircraft,nmm-kvk-bws,wikidata-synth
+military biplane,,,طائرة عسكرية ثنائية الأجنحة,military-twin-plane_aircraft,lxr-dcb-bws,wikidata-synth
+mining cart,,,عربة صغيرة,mine-cart,bcr-bnr,wikidata-synth
+petrol locomotive,,,قاطرة بنزين,fuel-rail-engine,sxc-bsc-bsd,wikidata-synth
+scale test car,,,عربة_اختبار_الموازين,scale_measure-test-car,bbr-hvm-dll,wikidata-synth
+steam aircraft,,,طائرات البخار,steam-plane_aircraft,fds-bws,wikidata-synth
+support vessel,,,مركب دعم,support-ship,kvh-drs,wikidata-synth
+tow plane,,,طائرة قاطرة,tow-plane_aircraft,hsk-bws,wikidata-synth
+tracked infantry fighting vehicle,,,مركبة مشاة قتالية مجنزرة,track-soldier-fight-vehicle,xwf-fck-kvk-dwx,wikidata-synth
+agricultural floatplane,,,,farm-float-plane_aircraft,drz-cfb-bws,wikidata-synth
+agricultural helicopter,,,,farm-spin-plane_aircraft,drz-zbh-bws,wikidata-synth
+agricultural tractor,,,,farm-pull-vehicle,drz-kzl-dwx,wikidata-synth
+agricultural vehicle,,,,farm-vehicle,drz-dwx,wikidata-synth
+air defence cruiser,,,,air-defend-range-ship,szw-ktk-vzr-drs,wikidata-synth
+air defense frigate,,,,air-defend-war-ship,szw-ktk-krn-drs,wikidata-synth
+air freighter,,,,air-goods-ship,szw-lrd-drs,wikidata-synth
+airborne early warning aircraft,,,,air-early-alarm-plane_aircraft,szw-nzh-clr-bws,wikidata-synth
+airborne early warning and command helicopter,,,,air-early-spin-plane_aircraft,szw-nzh-zbh-bws,wikidata-synth
+airborne early warning blimp,,,,air-early-soft-balloon,szw-nzh-ndw-brx,wikidata-synth
+airborne lifeboat,,,,air-rescue-boat,szw-hhb-drv,wikidata-synth
+alien vehicle,,,,alien-vehicle,nlz-dwx,wikidata-synth
+aluminium boat,,,,metal-boat,sxm-drv,wikidata-synth
+aluminum alloy railway vehicle,,,,metal-alloy-rail-vehicle,sxm-swc-bsc-dwx,wikidata-synth
+ambulance airplane,,,,rescue-plane_aircraft,hhb-bws,wikidata-synth
+amphibious armored car,,,,land-water-shield-car,cmw-szc-drl-dll,wikidata-synth
+amphibious armored personnel carrier,,,,land-water-carry-vehicle,cmw-szc-kzk-dwx,wikidata-synth
+amphibious military vehicle,,,,land-water-military-vehicle,cmw-szc-lxr-dwx,wikidata-synth
+animal ambulance,,,,animal-rescue-van,fdl-hhb-zzb,wikidata-synth
+animal-drawn sled,,,,animal-draw-sled,fdl-xcf-blk,wikidata-synth
+archipelago boat,,,,archipelago-boat,zwh-drv,wikidata-synth
+armored command vehicle,,,,shield-command-vehicle,drl-txc-dwx,wikidata-synth
+armored frigate,,,,shield-war-ship,drl-krn-drs,wikidata-synth
+armored military vehicle,,,,shield-military-vehicle,drl-lxr-dwx,wikidata-synth
+armored reconnaissance carrier,,,,shield-inspect-carry-vehicle,drl-lzd-kzk-dwx,wikidata-synth
+army field car,,,,army-field-car,zsf-zcr-dll,wikidata-synth
+army vehicle,,,,army-vehicle,zsf-dwx,wikidata-synth
+articulated tram,,,,hinge-street-train,tdc-bzt-bhz,wikidata-synth
+articulated tug-barge,,,,hinge-tug-flat-boat,tdc-hsf-nbd-drv,wikidata-synth
+attack airplane,,,,attack-plane_aircraft,kzn-bws,wikidata-synth
+attack biplane,,,,attack-twin-plane_aircraft,kzn-dcb-bws,wikidata-synth
+attack drone,,,,attack-fly-robot,kzn-ckb-bvl,wikidata-synth
+attack fighter,,,,attack-fight-plane_aircraft,kzn-kvk-bws,wikidata-synth
+attack monoplane,,,,attack-one-plane_aircraft,kzn-mdn-bws,wikidata-synth
+autonomous aircraft,,,,self-plane_aircraft,mms-bws,wikidata-synth
+autonomous spacecraft,,,,self-space-vehicle,mms-lcv-dwx,wikidata-synth
+autonomous surface vessel,,,,self-surface-ship,mms-zcx-drs,wikidata-synth
+aviation vessel,,,,air-ship,szw-drs,wikidata-synth
+balloon satellite,,,,balloon-orbit-vehicle,brx-xnx-dwx,wikidata-synth
+bar car,,,,bar-car,bmk-dll,wikidata-synth
+bass boat,,,,bass-boat,nrs-drv,wikidata-synth
+beach lifeboat,,,,beach-rescue-boat,xrs-hhb-drv,wikidata-synth
+beam trawler,,,,beam-net-boat,bmn-bkl-drv,wikidata-synth
+block train,,,,block-train,dwl-bhz,wikidata-synth
+boom defence vessel,,,,boom-defend-ship,zbf-ktk-drs,wikidata-synth
+bottom-dump barge,,,,bottom-dump-flat-boat,zrb-lxk-nbd-drv,wikidata-synth
+bucket truck,,,,bucket-load-vehicle,bks-dld-dwx,wikidata-synth
+bush taxi,,,,bush-hire-car,xvv-fwc-dll,wikidata-synth
+canon boat,,,,canon-boat,kbt-drv,wikidata-synth
+car bulk goods transporter,,,,car-bulk-carry-vehicle,dll-vln-kzk-dwx,wikidata-synth
+car ferry,,,,car-ferry,dll-tnw,wikidata-synth
+car-boat,,,,car-boat,dll-drv,wikidata-synth
+cargo trailer,,,,load-tow-wagon,dld-hsk-thz,wikidata-synth
+cattle wagon,,,,cattle-wagon,ffn-thz,wikidata-synth
+cavalry tank,,,,horse-shield-vehicle,fkz-drl-dwx,wikidata-synth
+church boat,,,,temple-boat,bhf-drv,wikidata-synth
+church ship,,,,temple-ship,bhf-drs,wikidata-synth
+civil airship,,,,civil-gas-ship,dmd-vds-drs,wikidata-synth
+civil helicopter,,,,civil-spin-plane_aircraft,dmd-zbh-bws,wikidata-synth
+close air support aircraft,,,,close-air-support-plane_aircraft,nmx-szw-kvh-bws,wikidata-synth
+coal train,,,,coal-train,sww-bhz,wikidata-synth
+coal wagon,,,,coal-wagon,sww-thz,wikidata-synth
+coastal cargo vessel,,,,sea-load-ship,xcl-dld-drs,wikidata-synth
+coastal escort ship,,,,sea-guard-ship,xcl-fxf-drs,wikidata-synth
+cod-fishing ship,,,,cod-fish-ship,ffk-fbt-drs,wikidata-synth
+cold weather aircraft,,,,cold-weather-plane_aircraft,nkt-wtt-bws,wikidata-synth
+combat biplane,,,,battle-twin-plane_aircraft,kck-dcb-bws,wikidata-synth
+combat helicopter,,,,battle-spin-plane_aircraft,kck-zbh-bws,wikidata-synth
+combat monoplane,,,,battle-one-plane_aircraft,kck-mdn-bws,wikidata-synth
+combat support tank,,,,battle-support-shield-vehicle,kck-kvh-drl-dwx,wikidata-synth
+command truck,,,,command-load-vehicle,txc-dld-dwx,wikidata-synth
+commuter railroad car,,,,city-rail-car,zwb-bsc-dll,wikidata-synth
+compact van,,,,small-van,nnz-zzb,wikidata-synth
+company car,,,,company-car,zfv-dll,wikidata-synth
+concrete barge,,,,concrete-flat-boat,dms-nbd-drv,wikidata-synth
+construction support vessel,,,,build-support-ship,vvw-kvh-drs,wikidata-synth
+construction vehicle,,,,build-vehicle,vvw-dwx,wikidata-synth
+continuous tracked tractor,,,,continue-track-pull-vehicle,wlc-xwf-kzl-dwx,wikidata-synth
+crane tank,,,,crane_machine-shield-vehicle,bdd-drl-dwx,wikidata-synth
+crash rescue boat,,,,crash-rescue-boat,zdl-hhb-drv,wikidata-synth
+crew boat,,,,crew-boat,zvs-drv,wikidata-synth
+crew transfer vessel,,,,crew-transfer-ship,zvs-hbh-drs,wikidata-synth
+day boat,,,,day-boat,crr-drv,wikidata-synth
+day jet fighter,,,,day-jet-fight-plane_aircraft,crr-bss-kvk-bws,wikidata-synth
+deck carrier,,,,deck-carry-vehicle,tnt-kzk-dwx,wikidata-synth
+defense research ship,,,,defend-science-ship,ktk-hfh-drs,wikidata-synth
+delta motor car,,,,delta-motor-car,zwz-ttm-dll,wikidata-synth
+diesel train,,,,oil-train,sxk-bhz,wikidata-synth
+diesel-steam locomotive,,,,oil-steam-rail-engine,sxk-fds-bsc-bsd,wikidata-synth
+dirt bike,,,,dirt-pedal-vehicle,sxb-lct-dwx,wikidata-synth
+diving gondola,,,,dive-canal-boat,bfc-bnw-drv,wikidata-synth
+diving vessel,,,,dive-ship,bfc-drs,wikidata-synth
+double kayak,,,,twin-cover-boat,dcb-mkt-drv,wikidata-synth
+double locomotive,,,,twin-rail-engine,dcb-bsc-bsd,wikidata-synth
+drink truck,,,,drink-load-vehicle,cfc-dld-dwx,wikidata-synth
+dry bulk cargo barge,,,,dry-bulk-flat-boat,nzt-vln-nbd-drv,wikidata-synth
+duty locomotive,,,,duty-rail-engine,mfn-bsc-bsd,wikidata-synth
+eel boat,,,,eel-boat,cxf-drv,wikidata-synth
+electric cargo bicycle,,,,electric-load-pedal-vehicle,lxl-dld-lct-dwx,wikidata-synth
+electric ferry,,,,electric-ferry,lxl-tnw,wikidata-synth
+electric platform truck,,,,electric-platform-load-vehicle,lxl-bbx-dld-dwx,wikidata-synth
+electric train,,,,electric-train,lxl-bhz,wikidata-synth
+electric van,,,,electric-van,lxl-zzb,wikidata-synth
+electronic intelligence aircraft,,,,electric-intelligence-plane_aircraft,lxl-hxr-bws,wikidata-synth
+electronic reconnaissance aircraft,,,,electric-inspect-plane_aircraft,lxl-lzd-bws,wikidata-synth
+emergency tow vessel,,,,rescue-tow-ship,hhb-hsk-drs,wikidata-synth
+end of life automobile,,,,end-life-car,zcv-vdd-dll,wikidata-synth
+engine test-bed aircraft,,,,engine-test-bed-plane_aircraft,bsd-hvm-dlh-bws,wikidata-synth
+escort tug,,,,guard-pull-boat,fxf-kzl-drv,wikidata-synth
+escort vehicle,,,,guard-vehicle,fxf-dwx,wikidata-synth
+exchange ship,,,,exchange-ship,wbx-drs,wikidata-synth
+expedition ship,,,,expedition-ship,znh-drs,wikidata-synth
+explosive motorboat,,,,explode-motor-boat,wcr-ttm-drv,wikidata-synth
+express locomotive,,,,fast-rail-engine,nnm-bsc-bsd,wikidata-synth
+express railcar,,,,fast-rail-car,nnm-bsc-dll,wikidata-synth
+farm truck,,,,farm-load-vehicle,drz-dld-dwx,wikidata-synth
+fast action speedboat,,,,action-fast-boat,mnf-nnm-drv,wikidata-synth
+fast escort ship,,,,fast-guard-ship,nnm-fxf-drs,wikidata-synth
+fast ferry,,,,fast-ferry,nnm-tnw,wikidata-synth
+fast patrol boat,,,,fast-guard-boat,nnm-fxf-drv,wikidata-synth
+fast river craft,,,,fast-river-vehicle,nnm-xlb-dwx,wikidata-synth
+field artillery tractor,,,,field-gun-pull-vehicle,zcr-bmb-kzl-dwx,wikidata-synth
+fishing boat,,,,fish-boat,fbt-drv,wikidata-synth
+fishing trawler,,,,fish-net-boat,fbt-bkl-drv,wikidata-synth
+fishing vessel,,,,fish-ship,fbt-drs,wikidata-synth
+flat wagon,,,,flat-wagon,nbd-thz,wikidata-synth
+fleet carrier,,,,fleet-carry-vehicle,dbw-kzk-dwx,wikidata-synth
+fleet escort ship,,,,fleet-guard-ship,dbw-fxf-drs,wikidata-synth
+fleet submarine,,,,fleet-deep-ship,dbw-ndh-drs,wikidata-synth
+fleet tug,,,,fleet-pull-boat,dbw-kzl-drv,wikidata-synth
+flight deck cruiser,,,,fly-deck-range-ship,ckb-tnt-vzr-drs,wikidata-synth
+float boat,,,,float-boat,cfb-drv,wikidata-synth
+flying boat biplane,,,,fly-boat-twin-plane_aircraft,ckb-drv-dcb-bws,wikidata-synth
+flying boat monoplane,,,,fly-boat-one-plane_aircraft,ckb-drv-mdn-bws,wikidata-synth
+folding scooter,,,,fold-stand-vehicle,wkr-dwc-dwx,wikidata-synth
+folding ship,,,,fold-ship,wkr-drs,wikidata-synth
+food trailer,,,,food-tow-wagon,lcz-hsk-thz,wikidata-synth
+forward control motor vehicle,,,,forward-control-motor-vehicle,zww-vzm-ttm-dwx,wikidata-synth
+four-wheel drive vehicle,,,,four-wheel-drive-vehicle,mdt-bmm-kzc-dwx,wikidata-synth
+freight railcar,,,,load-rail-car,dld-bsc-dll,wikidata-synth
+fruit juice tanker,,,,fruit-juice-fluid-ship,xsx-cvb-ndb-drs,wikidata-synth
+fruit ship,,,,fruit-ship,xsx-drs,wikidata-synth
+fuel tanker,,,,fuel-fluid-ship,sxc-ndb-drs,wikidata-synth
+full trailer,,,,full-tow-wagon,mvc-hsk-thz,wikidata-synth
+full-size luxury car,,,,full-size-luxury-car,mvc-vvr-vrn-dll,wikidata-synth
+full-size van,,,,full-size-van,mvc-vvr-zzb,wikidata-synth
+funeral barge,,,,funeral-flat-boat,zth-nbd-drv,wikidata-synth
+gravity wagon,,,,gravity-wagon,wkt-thz,wikidata-synth
+guided missile corvette,,,,guide-missile-small-ship,fzl-tbl-nnz-drs,wikidata-synth
+guided missile frigate,,,,guide-missile-war-ship,fzl-tbl-krn-drs,wikidata-synth
+half-track armored personnel carrier,,,,half-track-carry-vehicle,lbs-xwf-kzk-dwx,wikidata-synth
+hand held drone,,,,hand-hold-fly-robot,sdw-kfw-ckb-bvl,wikidata-synth
+harbor tugboat,,,,harbor-pull-boat,xnb-kzl-drv,wikidata-synth
+harbor vessel,,,,harbor-ship,xnb-drs,wikidata-synth
+hay wagon,,,,hay-wagon,cxx-thz,wikidata-synth
+heavy attack airplane,,,,heavy-attack-plane_aircraft,nfm-kzn-bws,wikidata-synth
+heavy helicopter,,,,heavy-spin-plane_aircraft,nfm-zbh-bws,wikidata-synth
+herring boat,,,,herring-boat,cxc-drv,wikidata-synth
+high-altitude airship,,,,high-altitude-gas-ship,nnx-vwr-vds-drs,wikidata-synth
+high-pressure steam locomotive,,,,high-press-rail-engine,nnx-vbx-bsc-bsd,wikidata-synth
+hook and ladder truck,,,,hook-ladder-load-vehicle,bvb-tbb-dld-dwx,wikidata-synth
+horse locomotive,,,,horse-rail-engine,fkz-bsc-bsd,wikidata-synth
+horse trailer,,,,horse-tow-wagon,fkz-hsk-thz,wikidata-synth
+horse-drawn carriage,,,,draw-horse-wagon,xcf-fkz-thz,wikidata-synth
+horse-drawn cart,,,,horse-draw-cart,fkz-xcf-bnr,wikidata-synth
+human-powered airship,,,,human-power-gas-ship,lxv-vvx-vds-drs,wikidata-synth
+human-powered railway vehicle,,,,human-power-rail-vehicle,lxv-vvx-bsc-dwx,wikidata-synth
+human-powered submarine,,,,human-power-deep-ship,lxv-vvx-ndh-drs,wikidata-synth
+hydrogen ship,,,,hydrogen-ship,fnk-drs,wikidata-synth
+hydrogen-powered tractor,,,,hydrogen-power-pull-vehicle,fnk-vvx-kzl-dwx,wikidata-synth
+industrial locomotive,,,,factory-rail-engine,bdk-bsc-bsd,wikidata-synth
+intermediate vehicle,,,,intermediate-vehicle,lnc-dwx,wikidata-synth
+iron ship,,,,iron-ship,slh-drs,wikidata-synth
+iron-free ship,,,,iron-free-ship,slh-mzk-drs,wikidata-synth
+jet bomber,,,,jet-bomb-plane_aircraft,bss-bhl-bws,wikidata-synth
+jet fighter,,,,jet-fight-plane_aircraft,bss-kvk-bws,wikidata-synth
+jet hydrofoil,,,,jet-wing-boat,bss-fbk-drv,wikidata-synth
+jet transport airplane,,,,jet-transport-plane_aircraft,bss-chx-bws,wikidata-synth
+joint support ship,,,,joint-support-ship,nfd-kvh-drs,wikidata-synth
+junk car,,,,waste-car,mks-dll,wikidata-synth
+kitchen trailer,,,,kitchen-tow-wagon,bdc-hsk-thz,wikidata-synth
+kitchen van,,,,kitchen-van,bdc-zzb,wikidata-synth
+ladder wagon,,,,ladder-wagon,tbb-thz,wikidata-synth
+large patrol boat,,,,large-guard-boat,nhx-fxf-drv,wikidata-synth
+large-capacity rescue helicopter,,,,large-capacity-spin-plane_aircraft,nhx-vlt-zbh-bws,wikidata-synth
+library boat,,,,library-boat,tbs-drv,wikidata-synth
+light attack aircraft,,,,light-attack-plane_aircraft,nmm-kzn-bws,wikidata-synth
+light car,,,,light-car,nmm-dll,wikidata-synth
+light helicopter,,,,light-spin-plane_aircraft,nmm-zbh-bws,wikidata-synth
+light motorcycle,,,,light-motor-vehicle,nmm-ttm-dwx,wikidata-synth
+light strike fighter,,,,light-strike-fight-plane_aircraft,nmm-kzr-kvk-bws,wikidata-synth
+light-sport aircraft,,,,light-sport-plane_aircraft,nmm-hmv-bws,wikidata-synth
+light-weight train,,,,light-weight-train,nmm-vcn-bhz,wikidata-synth
+liquid cargo barge,,,,water-load-flat-boat,szc-dld-nbd-drv,wikidata-synth
+loan ship,,,,loan-ship,cbb-drs,wikidata-synth
+lobster fishing boat,,,,lobster-fish-boat,ccn-fbt-drv,wikidata-synth
+log canoe,,,,log-paddle-boat,swr-bwk-drv,wikidata-synth
+log raft,,,,log-raft,swr-ttc,wikidata-synth
+long train,,,,long-train,nnv-bhz,wikidata-synth
+low deck wagon,,,,low-deck-wagon,nhc-tnt-thz,wikidata-synth
+low-energy vehicle,,,,low-energy-vehicle,nhc-wbd-dwx,wikidata-synth
+lunar car,,,,moon-car,xrn-dll,wikidata-synth
+mail ship,,,,mail-ship,knm-drs,wikidata-synth
+maritime patrol flying boat,,,,sea-guard-fly-boat,xcl-fxf-ckb-drv,wikidata-synth
+medical car,,,,doctor-car,fxm-dll,wikidata-synth
+medical cart,,,,doctor-cart,fxm-bnr,wikidata-synth
+medical helicopter,,,,doctor-spin-plane_aircraft,fxm-zbh-bws,wikidata-synth
+medium aircraft,,,,medium-plane_aircraft,nft-bws,wikidata-synth
+medium attack airplane,,,,medium-attack-plane_aircraft,nft-kzn-bws,wikidata-synth
+medium helicopter,,,,medium-spin-plane_aircraft,nft-zbh-bws,wikidata-synth
+merry-go-round train,,,,happy-go-round-train,nnk-ctr-ndf-bhz,wikidata-synth
+military dirigible,,,,military-steer-balloon,lxr-hbm-brx,wikidata-synth
+military floatplane,,,,military-float-plane_aircraft,lxr-cfb-bws,wikidata-synth
+military flying boat,,,,military-fly-boat,lxr-ckb-drv,wikidata-synth
+military flying boat biplane,,,,military-fly-twin-plane_aircraft,lxr-ckb-dcb-bws,wikidata-synth
+military monoplane,,,,military-one-plane_aircraft,lxr-mdn-bws,wikidata-synth
+military passenger transport aircraft,,,,military-passenger-transport-plane_aircraft,lxr-vnm-chx-bws,wikidata-synth
+military trainer airplane,,,,military-school-plane_aircraft,lxr-msx-bws,wikidata-synth
+military trainer floatplane,,,,military-school-float-plane_aircraft,lxr-msx-cfb-bws,wikidata-synth
+military trainer monoplane,,,,military-school-one-plane_aircraft,lxr-msx-mdn-bws,wikidata-synth
+military transport helicopter,,,,military-transport-spin-plane_aircraft,lxr-chx-zbh-bws,wikidata-synth
+military transport vehicle,,,,military-transport-vehicle,lxr-chx-dwx,wikidata-synth
+military utility aircraft,,,,military-work-plane_aircraft,lxr-kfc-bws,wikidata-synth
+mining locomotive,,,,mine-rail-engine,bcr-bsc-bsd,wikidata-synth
+motive vehicle,,,,motive-vehicle,nxz-dwx,wikidata-synth
+motor ferry,,,,motor-ferry,ttm-tnw,wikidata-synth
+motor lifeboat,,,,motor-rescue-boat,ttm-hhb-drv,wikidata-synth
+motor sled,,,,motor-sled,ttm-blk,wikidata-synth
+motor transporter,,,,motor-carry-vehicle,ttm-kzk-dwx,wikidata-synth
+motor-powered paddle-wheel boat,,,,motor-power-paddle-boat,ttm-vvx-bwk-drv,wikidata-synth
+motorized skateboard,,,,motor-wheel-board_plank,ttm-bmm-bzz,wikidata-synth
+museum aircraft,,,,museum-plane_aircraft,ttn-bws,wikidata-synth
+museum train,,,,museum-train,ttn-bhz,wikidata-synth
+narrow gauge locomotive,,,,narrow-gauge-rail-engine,nxx-bkx-bsc-bsd,wikidata-synth
+narrow gauge rail car,,,,narrow-gauge-rail-car,nxx-bkx-bsc-dll,wikidata-synth
+narrow-track vehicle,,,,narrow-track-vehicle,nxx-xwf-dwx,wikidata-synth
+naval aircraft,,,,sea-plane_aircraft,xcl-bws,wikidata-synth
+naval biplane,,,,sea-twin-plane_aircraft,xcl-dcb-bws,wikidata-synth
+naval floatplane,,,,sea-float-plane_aircraft,xcl-cfb-bws,wikidata-synth
+naval helicopter,,,,sea-spin-plane_aircraft,xcl-zbh-bws,wikidata-synth
+naval monoplane,,,,sea-one-plane_aircraft,xcl-mdn-bws,wikidata-synth
+naval trainer aircraft,,,,sea-school-plane_aircraft,xcl-msx-bws,wikidata-synth
+naval trainer biplane,,,,sea-school-twin-plane_aircraft,xcl-msx-dcb-bws,wikidata-synth
+naval trainer floatplane,,,,sea-school-float-plane_aircraft,xcl-msx-cfb-bws,wikidata-synth
+naval trainer monoplane,,,,sea-school-one-plane_aircraft,xcl-msx-mdn-bws,wikidata-synth
+naval tug,,,,sea-pull-boat,xcl-kzl-drv,wikidata-synth
+navigation trainer airplane,,,,guide-school-plane_aircraft,fzl-msx-bws,wikidata-synth
+net ship,,,,net-ship,bkl-drs,wikidata-synth
+night jet fighter,,,,night-jet-fight-plane_aircraft,wmh-bss-kvk-bws,wikidata-synth
+nuclear cruiser,,,,atom-range-ship,scd-vzr-drs,wikidata-synth
+nuclear-powered car,,,,atom-power-car,scd-vvx-dll,wikidata-synth
+ocean patrol frigate,,,,ocean-guard-war-ship,xlh-fxf-krn-drs,wikidata-synth
+oil recovery ship,,,,oil-rescue-ship,sxk-hhb-drs,wikidata-synth
+open hatch bulk carrier,,,,open-hatch-carry-vehicle,nms-lxd-kzk-dwx,wikidata-synth
+open ship,,,,open-ship,nms-drs,wikidata-synth
+optical satellite,,,,light-orbit-vehicle,nmm-xnx-dwx,wikidata-synth
+ore carrier,,,,ore-carry-vehicle,srl-kzk-dwx,wikidata-synth
+ore train,,,,ore-train,srl-bhz,wikidata-synth
+orphan bicycle,,,,orphan-pedal-vehicle,fwr-lct-dwx,wikidata-synth
+ox-drawn cart,,,,ox-draw-cart,fts-xcf-bnr,wikidata-synth
+ox-wagon,,,,ox-wagon,fts-thz,wikidata-synth
+paddle frigate,,,,paddle-war-ship,bwk-krn-drs,wikidata-synth
+paddle-wheel boat,,,,paddle-wheel-boat,bwk-bmm-drv,wikidata-synth
+party bike,,,,party-pedal-vehicle,zsc-lct-dwx,wikidata-synth
+party boat,,,,party-boat,zsc-drv,wikidata-synth
+passenger drone,,,,passenger-fly-robot,vnm-ckb-bvl,wikidata-synth
+passenger locomotive,,,,passenger-rail-engine,vnm-bsc-bsd,wikidata-synth
+passive wheelchair,,,,passive-wheel-chair,dsw-bmm-bzr,wikidata-synth
+patrol blimp,,,,guard-soft-balloon,fxf-ndw-brx,wikidata-synth
+patrol bomber,,,,guard-bomb-plane_aircraft,fxf-bhl-bws,wikidata-synth
+patrol submarine,,,,guard-deep-ship,fxf-ndh-drs,wikidata-synth
+patrol trawler,,,,guard-net-boat,fxf-bkl-drv,wikidata-synth
+patrol yacht,,,,guard-sail-ship,fxf-bzm-drs,wikidata-synth
+pay car,,,,pay-car,cmr-dll,wikidata-synth
+peace ship,,,,peace-ship,vbm-drs,wikidata-synth
+peat ship,,,,peat-ship,swm-drs,wikidata-synth
+pedal bus,,,,pedal-passenger-vehicle,lct-vnm-dwx,wikidata-synth
+petrol railcar,,,,fuel-rail-car,sxc-bsc-dll,wikidata-synth
+petrol-electric locomotive,,,,fuel-electric-rail-engine,sxc-lxl-bsc-bsd,wikidata-synth
+petrol-hydraulic locomotive,,,,fuel-water-rail-engine,sxc-szc-bsc-bsd,wikidata-synth
+petrol-mechanical locomotive,,,,fuel-gear-rail-engine,sxc-bdf-bsc-bsd,wikidata-synth
+plasma rocket,,,,plasma-rocket,svc-bww,wikidata-synth
+pocket cruiser,,,,pocket-range-ship,bwf-vzr-drs,wikidata-synth
+police bus,,,,police-passenger-vehicle,zxz-vnm-dwx,wikidata-synth
+police helicopter,,,,police-spin-plane_aircraft,zxz-zbh-bws,wikidata-synth
+police truck,,,,police-load-vehicle,zxz-dld-dwx,wikidata-synth
+postal barge,,,,mail-flat-boat,knm-nbd-drv,wikidata-synth
+postal railcar,,,,mail-rail-car,knm-bsc-dll,wikidata-synth
+postal vehicle,,,,mail-vehicle,knm-dwx,wikidata-synth
+powered biplane,,,,power-twin-plane_aircraft,vvx-dcb-bws,wikidata-synth
+powered combat aircraft,,,,power-battle-plane_aircraft,vvx-kck-bws,wikidata-synth
+powered military aircraft,,,,power-military-plane_aircraft,vvx-lxr-bws,wikidata-synth
+powered military monoplane,,,,power-military-one-plane_aircraft,vvx-lxr-mdn-bws,wikidata-synth
+powered monoplane,,,,power-one-plane_aircraft,vvx-mdn-bws,wikidata-synth
+powered naval aircraft,,,,power-sea-plane_aircraft,vvx-xcl-bws,wikidata-synth
+powered reconnaissance aircraft,,,,power-inspect-plane_aircraft,vvx-lzd-bws,wikidata-synth
+powered trainer aircraft,,,,power-school-plane_aircraft,vvx-msx-bws,wikidata-synth
+powered transport aircraft,,,,power-transport-plane_aircraft,vvx-chx-bws,wikidata-synth
+powered utility aircraft,,,,power-work-plane_aircraft,vvx-kfc-bws,wikidata-synth
+push sleigh,,,,push-horse-sled,kxm-fkz-blk,wikidata-synth
+quarry wagon,,,,rock-wagon,xcz-thz,wikidata-synth
+racing aircraft,,,,race-plane_aircraft,znm-bws,wikidata-synth
+racing wheelchair,,,,race-wheel-chair,znm-bmm-bzr,wikidata-synth
+rack locomotive,,,,rack-rail-engine,czh-bsc-bsd,wikidata-synth
+rack rail vehicle,,,,rack-rail-vehicle,czh-bsc-dwx,wikidata-synth
+rack railcar,,,,rack-rail-car,czh-bsc-dll,wikidata-synth
+rail ambulance,,,,rail-rescue-van,bsc-hhb-zzb,wikidata-synth
+rail skiff,,,,rail-light-boat,bsc-nmm-drv,wikidata-synth
+rail vehicle,,,,rail-vehicle,bsc-dwx,wikidata-synth
+reconnaissance biplane,,,,inspect-twin-plane_aircraft,lzd-dcb-bws,wikidata-synth
+reconnaissance helicopter,,,,inspect-spin-plane_aircraft,lzd-zbh-bws,wikidata-synth
+reconnaissance monoplane,,,,inspect-one-plane_aircraft,lzd-mdn-bws,wikidata-synth
+rescue boat,,,,rescue-boat,hhb-drv,wikidata-synth
+research submarine,,,,science-deep-ship,hfh-ndh-drs,wikidata-synth
+reserve locomotive,,,,reserve-rail-engine,vrx-bsc-bsd,wikidata-synth
+river combat craft,,,,river-battle-vehicle,xlb-kck-dwx,wikidata-synth
+river icebreaker,,,,river-ice-ship,xlb-slk-drs,wikidata-synth
+road ferry,,,,road-ferry,dlc-tnw,wikidata-synth
+road sign trailer,,,,road-sign-tow-wagon,dlc-tsd-hsk-thz,wikidata-synth
+road vehicle transport truck,,,,road-transport-load-vehicle,dlc-chx-dld-dwx,wikidata-synth
+rocket fighter,,,,rocket-fight-plane_aircraft,bww-kvk-bws,wikidata-synth
+row galley,,,,row-oar-ship,zft-bwd-drs,wikidata-synth
+scout bomber,,,,inspect-bomb-plane_aircraft,lzd-bhl-bws,wikidata-synth
+scout training aircraft,,,,inspect-school-plane_aircraft,lzd-msx-bws,wikidata-synth
+sea rescue cruiser,,,,sea-rescue-range-ship,xcl-hhb-vzr-drs,wikidata-synth
+sea rescue vessel,,,,sea-rescue-ship,xcl-hhb-drs,wikidata-synth
+search and rescue aircraft,,,,search-rescue-plane_aircraft,kxn-hhb-bws,wikidata-synth
+search and rescue blimp,,,,search-rescue-soft-balloon,kxn-hhb-ndw-brx,wikidata-synth
+search and rescue flying boat,,,,search-rescue-fly-boat,kxn-hhb-ckb-drv,wikidata-synth
+search and rescue helicopter,,,,search-rescue-spin-plane_aircraft,kxn-hhb-zbh-bws,wikidata-synth
+short train,,,,short-train,nfw-bhz,wikidata-synth
+show car,,,,show-car,kvn-dll,wikidata-synth
+shrimp trawler,,,,shrimp-net-boat,vnc-bkl-drv,wikidata-synth
+side-car motorcycle,,,,side-car-motor-vehicle,zcf-dll-ttm-dwx,wikidata-synth
+sightseeing aircraft,,,,view-plane_aircraft,hft-bws,wikidata-synth
+sightseeing bus,,,,view-passenger-vehicle,hft-vnm-dwx,wikidata-synth
+single-engine transport biplane,,,,single-engine-twin-plane_aircraft,dzf-bsd-dcb-bws,wikidata-synth
+single-speed bicycle,,,,single-speed-pedal-vehicle,dzf-wmb-lct-dwx,wikidata-synth
+single-wheel trailer,,,,single-wheel-tow-wagon,dzf-bmm-hsk-thz,wikidata-synth
+sit-ski,,,,sit-snow-board_plank,lks-wbw-bzz,wikidata-synth
+skin boat,,,,skin-boat,mhr-drv,wikidata-synth
+small combat vehicle,,,,small-battle-vehicle,nnz-kck-dwx,wikidata-synth
+small patrol boat,,,,small-guard-boat,nnz-fxf-drv,wikidata-synth
+small-wheel bicycle,,,,small-wheel-pedal-vehicle,nnz-bmm-lct-dwx,wikidata-synth
+smart bike,,,,smart-pedal-vehicle,nbt-lct-dwx,wikidata-synth
+solar boat,,,,sun-boat,xwx-drv,wikidata-synth
+solar ferry,,,,sun-ferry,xwx-tnw,wikidata-synth
+space launch aircraft,,,,space-launch-plane_aircraft,lcv-bcz-bws,wikidata-synth
+spinning sled,,,,spin-sled,zbh-blk,wikidata-synth
+spirit boat,,,,spirit-boat,fzx-drv,wikidata-synth
+sponge-fishing boat,,,,sponge-fish-boat,fdk-fbt-drv,wikidata-synth
+sport catamaran,,,,sport-twin-boat,hmv-dcb-drv,wikidata-synth
+sport fishing boat,,,,sport-fish-boat,hmv-fbt-drv,wikidata-synth
+sport helicopter,,,,sport-spin-plane_aircraft,hmv-zbh-bws,wikidata-synth
+sport motorcycle,,,,sport-motor-vehicle,hmv-ttm-dwx,wikidata-synth
+sport utility vehicle,,,,sport-work-vehicle,hmv-kfc-dwx,wikidata-synth
+sprung cart,,,,spring_coil-cart,btt-bnr,wikidata-synth
+spy ship,,,,spy-ship,vnl-drs,wikidata-synth
+stable ship,,,,stable_barn-ship,blv-drs,wikidata-synth
+staff car,,,,staff-car,tkw-dll,wikidata-synth
+stay schooner,,,,stay-sail-ship,wls-bzm-drs,wikidata-synth
+steam barge,,,,steam-flat-boat,fds-nbd-drv,wikidata-synth
+steam bicycle,,,,steam-pedal-vehicle,fds-lct-dwx,wikidata-synth
+steam corvette,,,,steam-small-ship,fds-nnz-drs,wikidata-synth
+steam gun boat,,,,steam-gun-boat,fds-bmb-drv,wikidata-synth
+steam yacht,,,,steam-sail-ship,fds-bzm-drs,wikidata-synth
+stone-boat,,,,stone-boat,szl-drv,wikidata-synth
+strategic jet bomber,,,,war-jet-bomb-plane_aircraft,krn-bss-bhl-bws,wikidata-synth
+strike aircraft,,,,strike-plane_aircraft,kzr-bws,wikidata-synth
+sulfur tanker,,,,sulfur-fluid-ship,fdf-ndb-drs,wikidata-synth
+survey aircraft,,,,measure-plane_aircraft,mtv-bws,wikidata-synth
+survey motor boat,,,,measure-motor-boat,mtv-ttm-drv,wikidata-synth
+tactical drone,,,,battle-fly-robot,kck-ckb-bvl,wikidata-synth
+tactical strike aircraft,,,,battle-strike-plane_aircraft,kck-kzr-bws,wikidata-synth
+tactical transport aircraft,,,,battle-transport-plane_aircraft,kck-chx-bws,wikidata-synth
+target rocket,,,,target-rocket,mtm-bww,wikidata-synth
+three surface aircraft,,,,three-surface-plane_aircraft,mdb-zcx-bws,wikidata-synth
+timber railway wagon,,,,timber-rail-wagon,fdz-bsc-thz,wikidata-synth
+timber trailer,,,,timber-tow-wagon,fdz-hsk-thz,wikidata-synth
+time trial bicycle,,,,time-try-pedal-vehicle,mtk-kll-lct-dwx,wikidata-synth
+tool cart,,,,tool-cart,mtd-bnr,wikidata-synth
+tracked armored personnel carrier,,,,track-shield-carry-vehicle,xwf-drl-kzk-dwx,wikidata-synth
+tracked articulated vehicle,,,,track-hinge-vehicle,xwf-tdc-dwx,wikidata-synth
+tracked carrier,,,,track-carry-vehicle,xwf-kzk-dwx,wikidata-synth
+tracked reconnaissance vehicle,,,,track-inspect-vehicle,xwf-lzd-dwx,wikidata-synth
+traffic boat,,,,road-boat,dlc-drv,wikidata-synth
+traffic safety ship,,,,road-protect-ship,dlc-lwl-drs,wikidata-synth
+trail bike,,,,trail-pedal-vehicle,cmx-lct-dwx,wikidata-synth
+train station cart,,,,train-station-cart,bhz-bth-bnr,wikidata-synth
+trainer airplane,,,,school-plane_aircraft,msx-bws,wikidata-synth
+trainer biplane,,,,school-twin-plane_aircraft,msx-dcb-bws,wikidata-synth
+trainer floatplane,,,,school-float-plane_aircraft,msx-cfb-bws,wikidata-synth
+trainer monoplane,,,,school-one-plane_aircraft,msx-mdn-bws,wikidata-synth
+training blimp,,,,school-soft-balloon,msx-ndw-brx,wikidata-synth
+training glider,,,,school-glide-plane_aircraft,msx-twl-bws,wikidata-synth
+transfer locomotive,,,,transfer-rail-engine,hbh-bsc-bsd,wikidata-synth
+transit wheelchair,,,,transit-wheel-chair,tht-bmm-bzr,wikidata-synth
+transport biplane,,,,transport-twin-plane_aircraft,chx-dcb-bws,wikidata-synth
+transport flying boat,,,,transport-fly-boat,chx-ckb-drv,wikidata-synth
+transport helicopter,,,,transport-spin-plane_aircraft,chx-zbh-bws,wikidata-synth
+transport monoplane,,,,transport-one-plane_aircraft,chx-mdn-bws,wikidata-synth
+transport tractor,,,,transport-pull-vehicle,chx-kzl-dwx,wikidata-synth
+transport vessel,,,,transport-ship,chx-drs,wikidata-synth
+trunk deck ship,,,,trunk-deck-ship,xcd-tnt-drs,wikidata-synth
+tuna fishing vessel,,,,tuna-fish-ship,fzt-fbt-drs,wikidata-synth
+two-wheel tractor,,,,two-wheel-pull-vehicle,mdd-bmm-kzl-dwx,wikidata-synth
+unique ship,,,,unique-ship,dch-drs,wikidata-synth
+utility biplane,,,,work-twin-plane_aircraft,kfc-dcb-bws,wikidata-synth
+utility blimp,,,,work-soft-balloon,kfc-ndw-brx,wikidata-synth
+utility floatplane,,,,work-float-plane_aircraft,kfc-cfb-bws,wikidata-synth
+utility flying boat,,,,work-fly-boat,kfc-ckb-drv,wikidata-synth
+war transport ship,,,,war-transport-ship,krn-chx-drs,wikidata-synth
+water boat,,,,water-boat,szc-drv,wikidata-synth
+wave profile ship,,,,wave-profile-ship,zmc-kns-drs,wikidata-synth
+weather reconnaissance aircraft,,,,weather-inspect-plane_aircraft,wtt-lzd-bws,wikidata-synth
+wheeled armored personnel carrier,,,,wheel-shield-carry-vehicle,bmm-drl-kzk-dwx,wikidata-synth
+wheeled infantry fighting vehicle,,,,wheel-soldier-fight-vehicle,bmm-fck-kvk-dwx,wikidata-synth
+whisper bus,,,,whisper-passenger-vehicle,kfv-vnm-dwx,wikidata-synth
+wing foil board,,,,wing-foil-board_plank,fbk-tdn-bzz,wikidata-synth

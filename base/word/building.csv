@@ -1,0 +1,998 @@
+name,chinese,russian,arabic,expression,code,source
+house,房屋,дом,بيت,house,dwv,curated
+hut,小屋,хижина,كوخ,hut,tdl,curated
+tent,帐篷,палатка,خيمة,tent,bfd,curated
+barn,谷仓,амбар,حظيرة,barn,btr,curated
+shed,棚屋,сарай,سقيفة,shed,bsr,curated
+tower,塔,башня,برج,tower,thb,curated
+castle,城堡,замок,قلعة,castle,tmh,curated
+palace,宫殿,дворец,قصر,palace,bhm,curated
+temple,神庙,храм,معبد,temple,bhf,curated
+shrine,神龛,святилище,ضريح,shrine,blb,curated
+bridge,桥,мост,جسر,bridge,brr,curated
+wall,墙,стена,جدار,wall,drf,curated
+gate,大门,ворота,بوابة,gate,bfr,curated
+arch,拱门,арка,قوس,arch,nvk,curated
+dome,穹顶,купол,قبة,dome,whc,curated
+roof,屋顶,крыша,سقف,roof,bhd,curated
+floor,地板,пол,أرضية,floor,bmz,curated
+ceiling,天花板,потолок,سقف داخلي,ceiling,tms,curated
+room,房间,комната,غرفة,room,dwh,curated
+hall,大厅,зал,قاعة,hall,bsk,curated
+porch,门廊,крыльцо,شرفة مدخل,porch,bwz,curated
+loft,阁楼,чердачное помещение,علية,loft,bcc,curated
+school,学校,школа,مدرسة,school,msx,curated
+shop,商店,магазин,دكان,shop,bmr,curated
+market,市场,рынок,سوق,market,hdn,curated
+bank,银行,банк,مصرف,bank,xlt,curated
+prison,监狱,тюрьма,سجن,prison,bvz,curated
+jail,看守所,арестный дом,حبس,jail,bck,curated
+factory,工厂,завод,مصنع,factory,bdk,curated
+farm,农场,ферма,مزرعة,farm,drz,curated
+port,港口,порт,ميناء,port,xmb,curated
+dock,码头,док,رصيف سفن,dock,bfw,curated
+harbor,海港,гавань,مرفأ,harbor,xnb,curated
+station,车站,станция,محطة,station,bth,curated
+theater,剧院,театр,مسرح,theater,thn,curated
+arena,竞技场,арена,حلبة,arena,vhz,curated
+hospital,医院,больница,مستشفى,hospital,tdw,curated
+library,图书馆,библиотека,مكتبة,library,tbs,curated
+museum,博物馆,музей,متحف,museum,ttn,curated
+office,办公室,офис,مكتب عمل,office,msf,curated
+fort,堡垒,форт,حصن,fort,tdt,curated
+tomb,坟墓,гробница,قبر,tomb,bzh,curated
+vault,拱顶库房,свод,قبو,vault,brd,curated
+monument,纪念碑,памятник,نصب تذكاري,monument,tbr,curated
+shelter,避难所,укрытие,مأوى,shelter,bml,curated
+dam,大坝,плотина,سد,dam,bfz,curated
+canal,运河,канал,قناة مائية,canal,bnw,curated
+forge,铁匠铺,кузница,محددة,forge,tdd,curated
+stable,马厩,конюшня,إسطبل,stable_barn,blv,curated
+store,百货店,лавка,متجر,store_shop,bts,curated
+stage,舞台,сцена,خشبة مسرح,stage_theater,btk,curated
+plaza,广场,площадь,ساحة,square_plaza,zlw,curated
+yard,院子,двор,فناء,yard,ltl,curated
+garden,花园,сад,حديقة,garden,xmd,curated
+igloo,冰屋,иглу,كوخ جليدي,snow-block-dome-hut,wbw-dwl-whc-tdl,curated
+yurt,蒙古包,юрта,يورت,round-wool-frame-tent,ndf-brt-drb-bfd,curated
+tipi,圆锥帐篷,типи,خيمة مخروطية,cone-pole-skin-tent,tmr-bmw-mhr-bfd,curated
+wigwam,圆顶小屋,вигвам,كوخ لحاء مقبب,dome-bark-frame-hut,whc-xvk-drb-tdl,curated
+longhouse,长屋,длинный дом,بيت طويل,long-timber-clan-house,nnv-fdz-zzx-dwv,curated
+cabin,木屋,изба,كوخ خشبي,log-wood-forest-house,swr-sxx-zfc-dwv,curated
+chalet,木屋别墅,шале,شاليه,steep-roof-mountain-house,dxb-bhd-xln-dwv,curated
+villa,乡村别墅,вилла,فيلا,garden-country-large-house,xmd-zsv-nhx-dwv,curated
+mansion,豪宅,особняк,قصر سكني,great-many-room-house,nnc-xbs-dwh-dwv,curated
+manor,庄园宅邸,усадьба,عزبة,noble-great-land-house,nfh-nnc-cmw-dwv,curated
+cottage,农舍,коттедж,كوخ ريفي,small-village-garden-house,nnz-zcd-xmd-dwv,curated
+bungalow,平房,бунгало,بيت بطابق واحد,one-story_floor-porch-house,mdn-blc-bwz-dwv,curated
+apartment,公寓套间,квартира,شقة,single-rent-dwell-room,dzf-cdk-hcf-dwh,curated
+apartment building,公寓楼,многоквартирный дом,عمارة سكنية,many-unit-dwell-house,xbs-mkk-hcf-dwv,curated
+tenement,廉租公寓楼,доходный дом,مبنى سكني مكتظ,dense-city-rent-house,dnl-zwb-cdk-dwv,curated
+dormitory,宿舍楼,общежитие,سكن طلابي,student-sleep-hall-house,fcz-vbn-bsk-dwv,curated
+skyscraper,摩天大楼,небоскрёб,ناطحة سحاب,giant-tall-city-tower,nzc-nwh-zwb-thb,curated
+stilt house,吊脚楼,дом на сваях,بيت على ركائز,post-raise-water-house,zls-vct-szc-dwv,curated
+treehouse,树屋,домик на дереве,بيت شجرة,tree-branch-wood-hut,xsz-zsr-sxx-tdl,curated
+church,教堂,церковь,كنيسة,worship-house,hmn-dwv,curated
+cathedral,大教堂,собор,كاتدرائية,chief-great-worship-house,nhf-nnc-hmn-dwv,curated
+chapel,小礼拜堂,часовня,كنيسة صغيرة,small-pray-worship-room,nnz-knk-hmn-dwh,curated
+monastery,修道院,монастырь,دير,priest-dwell-sacred-house,fln-hcf-nch-dwv,curated
+abbey,大修道院,аббатство,دير كبير,large-priest-complex-house,nhx-fln-nst-dwv,curated
+mosque,清真寺,мечеть,مسجد,dome-pray-worship-hall,whc-knk-hmn-bsk,curated
+minaret,宣礼塔,минарет,مئذنة,tall-call-pray-tower,nwh-tsc-knk-thb,curated
+synagogue,犹太会堂,синагога,كنيس,law-scroll-worship-house,msl-wfn-hmn-dwv,curated
+pagoda,宝塔,пагода,معبد باغودا,temple-tower,bhf-thb,curated
+stupa,佛塔,ступа,ستوبا,dome-sacred-bone-mound,whc-nch-sdv-bbd,curated
+pyramid,金字塔,пирамида,هرم,square-base-stone-cone,nwn-nmr-szl-tmr,curated
+ziggurat,金字形神塔,зиккурат,زقورة,step-layer-temple-tower,kvf-tbk-bhf-thb,curated
+obelisk,方尖碑,обелиск,مسلة,tall-four-side-pillar,nwh-mdt-zcf-sml,curated
+mausoleum,陵墓,мавзолей,ضريح ملكي,great-stone-tomb-house,nnc-szl-bzh-dwv,curated
+crypt,地下墓室,крипта,سرداب موتى,deep-floor-stone-vault,ndh-bmz-szl-brd,curated
+catacomb,地下墓穴,катакомбы,سراديب موتى,deep-earth-tomb-tunnel,ndh-xcc-bzh-ths,curated
+lighthouse,灯塔,маяк,منارة,coast-light-signal-tower,xlc-nmm-twn-thb,curated
+bell tower,钟楼,колокольня,برج جرس,tall-bell-hang-tower,nwh-bhw-hrw-thb,curated
+clock tower,钟塔,часовая башня,برج ساعة,tall-face-clock-tower,nwh-sdf-bkv-thb,curated
+watchtower,瞭望塔,сторожевая башня,برج مراقبة,high-guard-look-tower,nnx-fxf-vvz-thb,curated
+water tower,水塔,водонапорная башня,برج مياه,high-water-store-tower,nnx-szc-drn-thb,curated
+mill,磨坊,мельница,طاحونة,grain-grind-work-house,xcw-vms-kfc-dwv,curated
+windmill,风车磨坊,ветряная мельница,طاحونة هوائية,wind-sail-grind-tower,wdr-bzm-vms-thb,curated
+watermill,水磨坊,водяная мельница,طاحونة مائية,river-wheel-grind-house,xlb-bmm-vms-dwv,curated
+sawmill,锯木厂,лесопилка,منشرة أخشاب,log-cut-plank-factory,swr-kvd-fnc-bdk,curated
+greenhouse,温室,теплица,بيت زجاجي,glass-roof-plant-house,sxv-bhd-dwf-dwv,curated
+conservatory,植物温室厅,оранжерея,دفيئة نباتات,glass-rare-garden-hall,sxv-dvb-xmd-bsk,curated
+observatory,天文台,обсерватория,مرصد فلكي,dome-star-watch-tower,whc-xcr-dlw-thb,curated
+planetarium,天文馆,планетарий,قبة سماوية,star-sky-dome-theater,xcr-xrt-whc-thn,curated
+aquarium,水族馆,океанариум,حوض أحياء مائية,glass-basin-fish-hall,sxv-brc-fbt-bsk,curated
+hangar,机库,ангар,حظيرة طائرات,wide-plane_aircraft-shelter-hall,nbh-bws-bml-bsk,curated
+garage,车库,гараж,مرآب,car-park-shelter-room,dll-xnw-bml-dwh,curated
+boathouse,船屋,эллинг,مأوى قوارب,water-edge-boat-shed,szc-mkd-drv-bsr,curated
+warehouse,仓库,склад,مستودع,large-goods-store-hall,nhx-lrd-drn-bsk,curated
+depot,转运站仓库,депо,مستودع نقل,goods-train-store-station,lrd-bhz-drn-bth,curated
+granary,粮仓,зернохранилище,مخزن حبوب,dry-grain-store-barn,nzt-xcw-drn-btr,curated
+foundry,铸造厂,литейный цех,مسبك,melt-metal-cast-factory,lxn-sxm-zhr-bdk,curated
+kiln,窑炉,печь для обжига,قمين,high-heat-brick-oven,nnx-wdl-bzc-bwt,curated
+bakery,面包房,пекарня,مخبز,oven-shop,bwt-bmr,curated
+brewery,啤酒厂,пивоварня,مصنع جعة,grain-beer-brew-factory,xcw-czl-kcs-bdk,curated
+winery,酒庄,винодельня,معصرة نبيذ,grape-wine-press-house,czd-czz-vbx-dwv,curated
+tannery,制革厂,кожевенный завод,مدبغة,hide_skin-cure-leather-factory,srz-bsn-srx-bdk,curated
+dairy,乳品厂,молочная ферма,معمل ألبان,milk-cheese-farm-house,cvh-cxb-drz-dwv,curated
+slaughterhouse,屠宰场,бойня,مسلخ,animal-meat-butcher-hall,fdl-mhl-frn-bsk,curated
+smokehouse,熏肉房,коптильня,بيت تدخين,smoke-cure-meat-shed,wtr-bsn-mhl-bsr,curated
+icehouse,冰窖,ледник,بيت ثلج,deep-cold-ice-room,ndh-nkt-slk-dwh,curated
+bathhouse,公共浴场,баня,حمام عام,public-warm-bath-house,nfv-ntw-kct-dwv,curated
+sauna,桑拿房,сауна,ساونا,wood-dry-steam-room,sxx-nzt-fds-dwh,curated
+hotel,酒店,гостиница,فندق,guest-house,fcf-dwv,curated
+inn,客栈,постоялый двор,خان,road-house,dlc-dwv,curated
+hostel,青年旅社,хостел,نزل شباب,low-cost-travel-house,nhc-cnn-kvx-dwv,curated
+tavern,酒馆,таверна,حانة,drink-meal-public-house,cfc-cfw-nfv-dwv,curated
+cafe,咖啡馆,кафе,مقهى,small-coffee-sit-shop,nnz-cvl-lks-bmr,curated
+restaurant,餐厅,ресторан,مطعم,cook-meal-serve-house,fxd-cfw-kld-dwv,curated
+clinic,诊所,клиника,عيادة,small-local-heal-house,nnz-nxk-wxh-dwv,curated
+pharmacy,药房,аптека,صيدلية,medicine-mix-sell-shop,hxn-cfl-kzf-bmr,curated
+studio,工作室,студия,استوديو,art-work-create-room,msv-kfc-lft-dwh,curated
+laboratory,实验室,лаборатория,مختبر,science-test-study-room,hfh-hvm-msn-dwh,curated
+workshop,作坊,мастерская,ورشة عمل,hand-tool-craft-room,sdw-mtd-kzh-dwh,curated
+university,大学,университет,جامعة,high-learn-school,nnx-hvk-msx,curated
+stadium,体育场,стадион,ملعب,step-row-sport-arena,kvf-zft-hmv-vhz,curated
+cinema,电影院,кинотеатр,سينما,picture-screen-show-theater,dwk-bht-kvn-thn,curated
+opera house,歌剧院,оперный театр,دار أوبرا,sing-drama-great-theater,lfh-trr-nnc-thn,curated
+concert hall,音乐厅,концертный зал,قاعة حفلات,music-play-great-hall,tzb-krt-nnc-bsk,curated
+amphitheater,圆形剧场,амфитеатр,مدرج مفتوح,open-ring-step-theater,nms-vzf-kvf-thn,curated
+gymnasium,体育馆,спортивный зал,صالة رياضية,inside-body-sport-hall,zcl-sdh-hmv-bsk,curated
+courthouse,法院大楼,здание суда,دار محكمة,court-house,zvh-dwv,curated
+town hall,市政厅,ратуша,مبنى البلدية,city-council-office-hall,zwb-zxn-msf-bsk,curated
+capitol,议会大厦,капитолий,مبنى البرلمان,law-council-dome-hall,msl-zxn-whc-bsk,curated
+embassy,大使馆,посольство,سفارة,foreign-nation-office-house,dtm-zfb-msf-dwv,curated
+post office,邮局,почтовое отделение,مكتب بريد,mail-sort-send-office,knm-hcc-ckn-msf,curated
+police station,警察局,полицейский участок,مركز شرطة,law-guard-force-station,msl-fxf-mhh-bth,curated
+fire station,消防站,пожарная часть,محطة إطفاء,fire-fight-engine-station,zmf-kvk-bsd-bth,curated
+train station,火车站,железнодорожный вокзал,محطة قطار,rail-train-stop-station,bsc-bhz-zmv-bth,curated
+airport,机场,аэропорт,مطار,plane_aircraft-land-fly-port,bws-cmw-ckb-xmb,curated
+bunker,地堡,бункер,مخبأ محصن,thick-concrete-earth-fort,nwf-dms-xcc-tdt,curated
+fortress,要塞,крепость,حصن منيع,large-wall-war-castle,nhx-drf-krn-tmh,curated
+citadel,内城城堡,цитадель,قلعة عالية,high-city-center-fort,nnx-zwb-zwm-tdt,curated
+barracks,兵营,казарма,ثكنة عسكرية,soldier-house,fck-dwv,curated
+armory,军械库,оружейная палата,ترسانة سلاح,weapon-shield-store-hall,dlm-drl-drn-bsk,curated
+gatehouse,门楼,надвратная башня,برج بوابة,fort-enter-guard-tower,tdt-ckh-fxf-thb,curated
+aqueduct,渡槽,акведук,قناة مائية محمولة,arch-bridge-water-canal,nvk-brr-szc-bnw,curated
+viaduct,高架桥,виадук,جسر مرتفع,long-arch-valley-bridge,nnv-nvk-xlz-brr,curated
+drawbridge,吊桥,разводной мост,جسر متحرك,lift-chain-ditch-bridge,kxt-zhz-bfx-brr,curated
+suspension bridge,悬索桥,висячий мост,جسر معلق,cable-hang-long-bridge,kbb-hrw-nnv-brr,curated
+pier,栈桥码头,пирс,رصيف بحري,post-wood-sea-dock,zls-sxx-xcl-bfw,curated
+wharf,货运码头,причал,مرسى شحن,ship-load-shore-dock,drs-dld-xrb-bfw,curated
+gazebo,凉亭,беседка,جوسق حديقة,open-roof-garden-shelter,nms-bhd-xmd-bml,curated
+pavilion,亭阁,павильон,جناح مفتوح,open-hall,nms-bsk,curated
+pergola,藤架长廊,пергола,عريشة,beam-vine-shade-arch,bmn-xcb-vdl-nvk,curated
+kiosk,售货亭,киоск,كشك,small-street-sell-stall,nnz-bzt-kzf-tkr,curated
+veranda,游廊,веранда,شرفة مسقوفة,roof-side-house-porch,bhd-zcf-dwv-bwz,curated
+balcony,阳台,балкон,شرفة علوية,upper-wall-rail-platform,zrn-drf-bsc-bbx,curated
+terrace,露台,терраса,شرفة أرضية,flat-stone-open-deck,nbd-szl-nms-tnt,curated
+courtyard,庭院,внутренний двор,فناء داخلي,wall-garden,drf-xmd,curated
+cloister,回廊,клуатр,رواق دير,roof-walk-court-passage,bhd-kvz-zvh-hkw,curated
+atrium,中庭,атриум,بهو مركزي,sky-light-center-hall,xrt-nmm-zwm-bsk,curated
+lobby,大堂,вестибюль,ردهة استقبال,front-enter-wait-hall,zrt-ckh-wmx-bsk,curated
+corridor,走廊,коридор,ممر,long-narrow-room-passage,nnv-nxx-dwh-hkw,curated
+cellar,地窖,погреб,قبو تخزين,deep-house-store-room,ndh-dwv-drn-dwh,curated
+basement,地下室,подвал,طابق سفلي,low-ground-house-floor,nhc-xcs-dwv-bmz,curated
+attic,顶层阁楼,чердак,غرفة السطح,top-roof-loft-room,zcz-bhd-bcc-dwh,curated
+kitchen,厨房,кухня,مطبخ,food-cook-prepare-room,lcz-fxd-wws-dwh,curated
+pantry,食品储藏室,кладовая,مخزن مؤن,cool-food-store-room,nsk-lcz-drn-dwh,curated
+bedroom,卧室,спальня,غرفة نوم,bed-room,dlh-dwh,curated
+bathroom,浴室,ванная комната,حمام,bath-room,kct-dwh,curated
+classroom,教室,классная комната,فصل دراسي,student-teach-study-room,fcz-tfk-msn-dwh,curated
+kennel,狗舍,конура,بيت كلب,small-dog-shelter-hut,nnz-fbb-bml-tdl,curated
+coop,鸡舍,курятник,قن دجاج,wire-chicken-shelter-cage,bhx-fbv-bml-tmt,curated
+dry dock,旱塢,сухой док,حوض جاف,dry-dock,nzt-bfw,wikidata-synth
+log cabin,原木屋,сруб,كوخ خشبي,log-wood-hut,swr-sxx-tdl,wikidata-synth
+snack bar,小吃店,снек-бар,مطعم تصابير,snack-drink-room,cvk-cfc-dwh,wikidata-synth
+tea house,茶馆,чайная,بيت الشاي,tea-house,czf-dwv,wikidata-synth
+wind farm,风力发电厂,ветряная электростанция,مزرعة الرياح,wind-farm,wdr-drz,wikidata-synth
+wine room,酒窖,винный погреб,قبو النبيذ,wine-room,czz-dwh,wikidata-synth
+art museum,美术馆,художественный музей,متحف فني,art-museum,msv-ttn,wikidata-synth
+ski resort,滑雪场,горнолыжный курорт,منتجع تزلج,snow-rest-house,wbw-lnf-dwv,wikidata-synth
+cotton mill,棉纺厂,Хлопкопрядильная фабрика,مصنع القطن,cotton-grind-house,fmx-vms-dwv,wikidata-synth
+fire temple,祆寺,Храм огня,معبد نار,fire-temple,zmf-bhf,wikidata-synth
+mobile home,流動房屋,Переносные дома,منزل متنقل,move-house,kfx-dwv,wikidata-synth
+repair shop,维修店,ремонтная мастерская,ورشة إصلاح,repair-shop,hhd-bmr,wikidata-synth
+root cellar,菜窖,погреб,مخزن أرضي,root-deep-room,xsc-ndh-dwh,wikidata-synth
+custom house,海關樓,здание таможни,مصلحة الجمارك,custom-house,dnk-dwv,wikidata-synth
+day hospital,日间医院,дневной стационар,مستشفى النهار,day-hospital,crr-tdw,wikidata-synth
+eye hospital,眼科医院,офтальмологическая больница,مستشفى عيون,eye-hospital,sbr-tdw,wikidata-synth
+funeral home,殡仪馆,похоронное бюро,دار جنائز,death-house,zmx-dwv,wikidata-synth
+royal palace,王室居所,королевский дворец,قصر ملكي,noble-palace,nfh-bhm,wikidata-synth
+bank building,银行建筑物,здание банка,بناية مصرف,bank-house,xlt-dwv,wikidata-synth
+control tower,塔台,командно-диспетчерский пункт,برج مراقبة,control-tower,vzm-thb,wikidata-synth
+cooling tower,冷却塔,градирня,برج تبريد,cool-tower,nsk-thb,wikidata-synth
+earth shelter,覆土建筑,подземная архитектура,ملجأ أرضي,earth-shelter,xcc-bml,wikidata-synth
+general store,常規市集,универсальный магазин,متجر عام,general-store_shop,nzz-bts,wikidata-synth
+power station,发电厂,электростанция,محطة طاقة,power-station,vvx-bth,wikidata-synth
+clothing store,服裝店,магазин одежды,محل الملابس,garment-store_shop,bfl-bts,wikidata-synth
+field hospital,戰地醫院,Полевой подвижный госпиталь,مستشفى ميداني,field-hospital,zcr-tdw,wikidata-synth
+green building,绿色建筑,Зелёное строительство,البناء الأخضر,green-house,nzl-dwv,wikidata-synth
+historic house,历史房屋,исторический дом,منزل تاريخي,old-house,dst-dwv,wikidata-synth
+medical center,聯合診所,медицинский центр,مركز طبي,medicine-center-hall,hxn-zwm-bsk,wikidata-synth
+mushroom house,菇房,шампиньонницы,بيوت الفطر,mushroom-house,xfc-dwv,wikidata-synth
+public housing,公共房屋,социальное жильё,إسكان اجتماعي,public-dwell-house,nfv-hcf-dwv,wikidata-synth
+fortified tower,敌台,оборонительная башня,برج محصن,fort-tower,tdt-thb,wikidata-synth
+human milk bank,人乳捐獻,Банк грудного молока,بنك حليب الأمهات,human-milk-bank,lxv-cvh-xlt,wikidata-synth
+museum building,博物馆建筑,здание музея,مبنى متحف,museum-house,ttn-dwv,wikidata-synth
+office building,办公大楼,офисное здание,مبنى مكاتب,office-house,msf-dwv,wikidata-synth
+private mansion,法式府邸,городской особняк,قصر خاص,private-great-house,dfx-nnc-dwv,wikidata-synth
+public building,公共建筑,общественное здание,مبنى حكومي,public-house,nfv-dwv,wikidata-synth
+public hospital,公营医院,общественная больница,مستشفى عام,public-hospital,nfv-tdw,wikidata-synth
+register office,民事登记处,регистрационное бюро (орган ЗАГС),مكتب الأحوال المدنية,register-office,knl-msf,wikidata-synth
+school building,学校建筑,здание учебного заведения,مبنى مدرسة,school-house,msx-dwv,wikidata-synth
+finishing school,禮儀學校,Пансион для девушек,مدرسة إنهاء,finish-school,mbv-msx,wikidata-synth
+library building,圖書館建築,здание библиотеки,مبنى مكتبة,library-house,tbs-dwv,wikidata-synth
+low-energy house,低耗能建築,Низкоэнергетический дом,منزل منخفض الطاقة,low-energy-house,nhc-wbd-dwv,wikidata-synth
+medical facility,医疗设施,лечебно-профилактическое учреждение,مرفق طبي,medicine-work-hall,hxn-kfc-bsk,wikidata-synth
+station building,站房,железнодорожный вокзал,مبنى المحطة,station-house,bth-dwv,wikidata-synth
+transfer station,垃圾站,пересадочная станция,محطة نقل (إدارة المخلفات),transfer-station,hbh-bth,wikidata-synth
+hospital building,医院建筑,здание больницы,مبنى مستشفى,hospital-house,tdw-dwv,wikidata-synth
+military building,军事建筑,военное сооружение,بناء عسكري,army-house,zsf-dwv,wikidata-synth
+military hospital,军医院,военный госпиталь,مستشفى عسكري,army-hospital,zsf-tdw,wikidata-synth
+solar power plant,太陽能發電站,солнечная электростанция,محطة طاقة شمسية,sun-power-industry-factory,xwx-vvx-zvc-bdk,wikidata-synth
+medical laboratory,医学检验室,медицинская лаборатория,علم المختبرات السريرية,medicine-science-room,hxn-hfh-dwh,wikidata-synth
+motive power depot,机务段,железнодорожное депо,مستودع القاطرات,motive-power-store-station,nxz-vvx-drn-bth,wikidata-synth
+multi-purpose hall,多功能大厅,многоцелевой зал,قاعة متعددة الاستعمالات,many-purpose-hall,xbs-hzv-bsk,wikidata-synth
+official residence,官邸,официальная резиденция,مقر رسمي,official-dwell-house,nff-hcf-dwv,wikidata-synth
+religious building,宗教建筑物,религиозное здание,بناء ديني,sacred-house,nch-dwv,wikidata-synth
+commercial building,商业建筑物,коммерческое здание,مبنى تجاري,trade-house,msc-dwv,wikidata-synth
+industrial building,工业建筑,промышленное здание,منشأة صناعية,industry-house,zvc-dwv,wikidata-synth
+parliament building,议会建筑物,здание парламента,مبنى البرلمان,parliament-house,zxv-dwv,wikidata-synth
+residential building,居住建筑物,жилое здание,مبنى سكني,dwell-house,hcf-dwv,wikidata-synth
+historic house museum,历史房屋博物馆,исторический дом-музей,متحف منزل تاريخي,old-house-museum,dst-dwv-ttn,wikidata-synth
+thermal power station,热力发电厂,тепловая электростанция,محطة حرارية,heat-power-station,wdl-vvx-bth,wikidata-synth
+agricultural structure,农业结构,структура сельского хозяйства,بنية زراعية,farm-structure,drz-dlt,wikidata-synth
+grain storage building,糧食儲存建築,зернохранилище,مبنى تخزين حبوب,grain-store-house,xcw-drn-dwv,wikidata-synth
+community health center,社區衛生中心,амбулатория,مركز صحي,community-health-center-hall,zxm-vdf-zwm-bsk,wikidata-synth
+fossil-fuel power station,火力发电厂,электростанция на ископаемом топливе,محطة طاقة وقود أحفوري,fossil-fuel-power-station,lxz-sxc-vvx-bth,wikidata-synth
+large panel system building,板式建筑,панельное домостроение,مبنى نظام الألواح الكبيرة,large-panel-system-house,nhx-bbs-msh-dwv,wikidata-synth
+thermal solar power station,聚光太阳能热发电,Солнечная тепловая электростанция,محطة طاقة شمسية مركزة,heat-sun-power-station,wdl-xwx-vvx-bth,wikidata-synth
+dive bar,地方酒吧,Шалман,,dive-drink-room,bfc-cfc-dwh,wikidata-synth
+gun shop,枪店,оружейный магазин,,gun-shop,bmb-bmr,wikidata-synth
+beer hall,啤酒屋,пивной ресторан,,beer-hall,czl-bsk,wikidata-synth
+log house,原木屋,бревенчатый дом,,log-house,swr-dwv,wikidata-synth
+pit-house,豎穴式住居,ямный дом,,pit-house,xld-dwv,wikidata-synth
+drug house,毒賣人生,нарко-притон,,drug-house,drd-dwv,wikidata-synth
+gate tower,門臺,башня с воротами,,gate-tower,bfr-thb,wikidata-synth
+goods shed,货棚,Пакгауз,,goods-shed,lrd-bsr,wikidata-synth
+paper mill,造纸厂,бумажная фабрика,,paper-grind-house,szr-vms-dwv,wikidata-synth
+pest house,瘟疫医院,хоспис,,pest-house,vkc-dwv,wikidata-synth
+city palace,城市宮殿,городской дворец,,city-palace,zwb-bhm,wikidata-synth
+hall church,厅堂式教堂,Зальный храм,,hall-worship-house,bsk-hmn-dwv,wikidata-synth
+market hall,市集會堂,крытый рынок,,market-hall,hdn-bsk,wikidata-synth
+riding hall,室内骑马场,конноспортивный манеж,,ride-hall,kxk-bsk,wikidata-synth
+tower house,臺屋,Рыцарская башня,,tower-house,thb-dwv,wikidata-synth
+jewelry shop,珠宝店,ювелирный магазин,,jewel-shop,tbn-bmr,wikidata-synth
+liquor store,酒铺,Алкогольный магазин,,liquor-store_shop,cxr-bts,wikidata-synth
+oxygen plant,製氧機,Кислородная установка,,oxygen-industry-factory,scr-zvc-bdk,wikidata-synth
+stone bridge,石桥,каменный мост,,stone-bridge,szl-brr,wikidata-synth
+summer house,避暑别墅,садовый домик,,summer-house,wnr-dwv,wikidata-synth
+council house,政府救济房,муниципальное жильё,,council-house,zxn-dwv,wikidata-synth
+dental clinic,齿科诊所,стоматологическая клиника,,tooth-heal-house,shv-wxh-dwv,wikidata-synth
+domed stadium,巨蛋,Крытые стадионы,,dome-sport-arena,whc-hmv-vhz,wikidata-synth
+railway hotel,铁路旅馆,железнодорожная гостиница,,rail-guest-house,bsc-fcf-dwv,wikidata-synth
+stage station,驿站,Почтовая станция,,stage_theater-station,btk-bth,wikidata-synth
+loft apartment,loft公寓,лофт,,loft-rent-room,bcc-cdk-dwh,wikidata-synth
+hospital school,医院学校,госпитальная школа,,hospital-school,tdw-msx,wikidata-synth
+private housing,私人住宅,частное жильё,,private-dwell-house,dfx-hcf-dwv,wikidata-synth
+textile factory,纺织厂,текстильная фабрика,,cloth-factory,dwb-bdk,wikidata-synth
+baseball stadium,棒球場,бейсбольный стадион,,ball-sport-arena,dlk-hmv-vhz,wikidata-synth
+fortified church,要塞式教堂,Укреплённая церковь,,fort-worship-house,tdt-hmn-dwv,wikidata-synth
+garden tea house,茶寮,чайный домик,,garden-tea-house,xmd-czf-dwv,wikidata-synth
+railway workshop,铁路车间,вагоноремонтное предприятие,,rail-craft-room,bsc-kzh-dwh,wikidata-synth
+stone arch bridge,石拱桥,каменный арочный мост,,stone-arch-bridge,szl-nvk-brr,wikidata-synth
+branch post office,邮政分局,филиал почтового отделения,,branch-post-office,zsr-zls-msf,wikidata-synth
+communal apartment,公共住房,коммунальная квартира,,group-rent-room,lcf-cdk-dwh,wikidata-synth
+imperial cathedral,國王教堂,имперские соборы,,empire-chief-temple,xnn-nhf-bhf,wikidata-synth
+border train station,边境车站,приграничная железнодорожная станция,,border-train-station,xmx-bhz-bth,wikidata-synth
+post office building,邮局建筑,почтамт,,post-office-house,zls-msf-dwv,wikidata-synth
+convenient care clinic,簡易診所,удобная клиника ухода,,convenient-care-heal-house,dmx-kvb-wxh-dwv,wikidata-synth
+academic medical centre,醫療科學學術中心,академический медицинский центр,,study-medicine-center-hall,msn-hxn-zwm-bsk,wikidata-synth
+blood collection center,採血中心,центр сдачи крови,,blood-collection-center-hall,sbz-msk-zwm-bsk,wikidata-synth
+multi-story urban building,多楼层市区建筑物,многоэтажное городское здание,,many-story_floor-city-house,xbs-blc-zwb-dwv,wikidata-synth
+group home,集体住宅,,منزل جماعي,group-house,lcf-dwv,wikidata-synth
+half tower,虛敵臺,,نصف برج,half-tower,lbs-thb,wikidata-synth
+free clinic,免費診所,,عيادة مجانية,free-heal-house,mzk-wxh-dwv,wikidata-synth
+great house,大宅,,منزل كبير,great-house,nnc-dwv,wikidata-synth
+machine shop,機械工場,,ورشة الآلات,machine-shop,dlb-bmr,wikidata-synth
+tobacco barn,菸樓,,حظيرة التبغ,tobacco-barn,thd-btr,wikidata-synth
+village hall,公會堂,,قاعة القرية,village-hall,zcd-bsk,wikidata-synth
+green library,Green library,,مكتبة خضراء,green-library,nzl-tbs,wikidata-synth
+packing house,水果包裝廠,,مركز تعبئة وتغليف,pack-house,lbb-dwv,wikidata-synth
+trauma centre,創傷中心,,مركز الصدمات,trauma-center-hall,vvd-zwm-bsk,wikidata-synth
+vacation home,度假屋,,كوخ,vacation-house,wnh-dwv,wikidata-synth
+nurses station,護理站,,غرفة التمريض,nurse-station,vmw-bth,wikidata-synth
+visitor center,遊客中心,,مركز استعلام,guest-center-hall,fcf-zwm-bsk,wikidata-synth
+private hospital,私立医院,,مستشفى خاص,private-hospital,dfx-tdw,wikidata-synth
+emergency shelter,应急避难场所,,ملجأ الطوارئ,urgent-shelter,dcs-bml,wikidata-synth
+community hospital,社区医院,,مستشفى مجتمعي,community-hospital,zxm-tdw,wikidata-synth
+underground power station,地下水電站,,محطة الطاقة تحت الأرض,earth-power-station,xcc-vvx-bth,wikidata-synth
+wine bar,葡萄酒酒吧,,,wine-drink-room,czz-cfc-dwh,wikidata-synth
+food hall,美食城,,,food-hall,lcz-bsk,wikidata-synth
+mask shop,掩模工廠,,,mask-shop,bvh-bmr,wikidata-synth
+piano bar,钢琴吧,,,piano-drink-room,bbz-cfc-dwh,wikidata-synth
+rice barn,稻米倉庫,,,rice-barn,cck-btr,wikidata-synth
+drum tower,鼓楼,,,drum-tower,bxv-thb,wikidata-synth
+hall house,廳式房屋,,,hall-house,bsk-dwv,wikidata-synth
+head house,站房建筑,,,head-house,sdz-dwv,wikidata-synth
+ice palace,冰宫,,,ice-palace,slk-bhm,wikidata-synth
+model home,示范单位,,,model-house,mfz-dwv,wikidata-synth
+palm house,棕櫚屋,,,palm_tree-house,xfr-dwv,wikidata-synth
+party shop,派對商店,,,party-shop,zsc-bmr,wikidata-synth
+peel tower,佩爾塔,,,peel-tower,lkt-thb,wikidata-synth
+sun temple,太陽廟,,,sun-temple,xwx-bhf,wikidata-synth
+train shed,月台棚頂,,,train-shed,bhz-bsr,wikidata-synth
+back palace,后宫,,,back-palace,zct-bhm,wikidata-synth
+beach house,海濱別墅,,,beach-house,xrs-dwv,wikidata-synth
+beach kiosk,海之家,,,beach-street-shop,xrs-bzt-bmr,wikidata-synth
+burn center,烧伤中心,,,burn-center-hall,vdc-zwm-bsk,wikidata-synth
+cave temple,石窟,,,cave-temple,xlx-bhf,wikidata-synth
+lady chapel,聖母小聖堂,,,woman-pray-room,fzr-knk-dwh,wikidata-synth
+padded cell,軟墊病室,,,cushion-cell,bdt-dwr,wikidata-synth
+pilot plant,試產工廠,,,fly-industry-factory,ckb-zvc-bdk,wikidata-synth
+royal villa,皇家别墅,,,noble-garden-house,nfh-xmd-dwv,wikidata-synth
+active house,丹麦Active House,,,active-house,vbv-dwv,wikidata-synth
+bridge tower,桥塔,,,bridge-tower,brr-thb,wikidata-synth
+corner tower,角楼,,,corner-tower,zwd-thb,wikidata-synth
+ear building,耳房,,,ear-house,sbb-dwv,wikidata-synth
+engine house,引擎室,,,engine-house,bsd-dwv,wikidata-synth
+funeral hall,齋場,,,death-hall,zmx-bsk,wikidata-synth
+power center,大型購物中心,,,power-center-hall,vvx-zwm-bsk,wikidata-synth
+royal temple,皇家佛寺,,,noble-temple,nfh-bhf,wikidata-synth
+stone pagoda,石塔,,,stone-temple-tower,szl-bhf-thb,wikidata-synth
+supply depot,軍火庫,,,supply-store-station,lbm-drn-bth,wikidata-synth
+beverage shop,饮品店,,,drink-shop,cfc-bmr,wikidata-synth
+domain office,藩厅,,,domain-office,msb-msf,wikidata-synth
+island resort,度假島,,,island-rest-house,xlm-lnf-dwv,wikidata-synth
+female factory,女囚工厂,,,female-factory,mhx-bdk,wikidata-synth
+outdoor cinema,戶外電影院,,,outside-picture-theater,zlh-dwk-thn,wikidata-synth
+salt warehouse,盐仓,,,salt-store-hall,sxf-drn-bsk,wikidata-synth
+wedding chapel,結婚禮堂,,,marry-pray-room,wvn-knk-dwh,wikidata-synth
+city god temple,城隍庙,,,city-god-temple,zwb-fxh-bhf,wikidata-synth
+comfort station,日本軍慰安所,,,comfort-station,vtk-bth,wikidata-synth
+police hospital,警察醫院,,,police-hospital,zxz-tdw,wikidata-synth
+weaving factory,织造厂,,,weave-factory,mmx-bdk,wikidata-synth
+double monastery,男女修道院,,,two-priest-house,mdd-fln-dwv,wikidata-synth
+fashion building,時裝大樓,,,fashion-house,vcb-dwv,wikidata-synth
+furniture museum,家具博物館,,,furniture-museum,bxw-ttn,wikidata-synth
+luxury apartment,豪華公寓,,,luxury-rent-room,vrn-cdk-dwh,wikidata-synth
+satellite studio,衛星演播室,,,satellite-art-room,xws-msv-dwh,wikidata-synth
+exchange building,展览中心,,,exchange-house,wbx-dwv,wikidata-synth
+floating building,漂浮酒店,,,float-house,cfb-dwv,wikidata-synth
+portable building,方舱,,,carry-house,kzk-dwv,wikidata-synth
+primary residence,自用住宅,,,main-dwell-house,nfb-hcf-dwv,wikidata-synth
+public wash house,公共洗衣房,,,public-wash-house,nfv-hmm-dwv,wikidata-synth
+state guest house,迎賓館,,,state_polity-guest-house,zss-fcf-dwv,wikidata-synth
+temporary housing,臨時房屋,,,brief-dwell-house,nbr-hcf-dwv,wikidata-synth
+wooden bell tower,鐘塔,,,wood-bell-tower,sxx-bhw-thb,wikidata-synth
+coastal lighthouse,沿海灯塔,,,coast-light-tower,xlc-nmm-thb,wikidata-synth
+commercial complex,複合商業設施,,,trade-group-hall,msc-lcf-bsk,wikidata-synth
+fire control tower,射擊指揮塔,,,fire-control-tower,zmf-vzm-thb,wikidata-synth
+imperial mausoleum,天皇陵墓,,,empire-stone-tomb,xnn-szl-bzh,wikidata-synth
+municipal hospital,市立醫院,,,city-hospital,zwb-tdw,wikidata-synth
+simple post office,简易邮局,,,simple-post-office,ncx-zls-msf,wikidata-synth
+voluntary hospital,志願性醫院,,,voluntary-hospital,dcr-tdw,wikidata-synth
+bell and drum tower,钟鼓楼,,,bell-drum-tower,bhw-bxv-thb,wikidata-synth
+picture book museum,繪本博物館,,,picture-book-museum,dwk-tsb-ttn,wikidata-synth
+railway post office,邮政车,,,rail-post-office,bsc-zls-msf,wikidata-synth
+red brick warehouse,红砖仓库,,,red-brick-store-hall,ndx-bzc-drn-bsk,wikidata-synth
+residential college,住宿式学院,,,dwell-learn-school,hcf-hvk-msx,wikidata-synth
+rural health clinic,農村衛生診所,,,village-health-heal-house,zcd-vdf-wxh-dwv,wikidata-synth
+public health center,衛生所,,,public-health-center-hall,nfv-vdf-zwm-bsk,wikidata-synth
+road maintenance depot,高速公路养路段,,,road-repair-store-station,dlc-hhd-drn-bth,wikidata-synth
+dry steam power station,乾蒸汽發電站,,,dry-steam-power-station,nzt-fds-vvx-bth,wikidata-synth
+train maintenance depot,机辆段,,,train-repair-store-station,bhz-hhd-drn-bth,wikidata-synth
+regional hospital center,区域中心医院,,,region-hospital-center-hall,zrh-tdw-zwm-bsk,wikidata-synth
+religious tower building,宗教塔式建筑,,,sacred-tower-house,nch-thb-dwv,wikidata-synth
+mobile army surgical hospital,美國移動陸軍外科醫院,,,move-army-surgery-hospital,kfx-zsf-hzz-tdw,wikidata-synth
+multiple-units maintenance depot,动车段,,,multiple-unit-store-station,dhz-mkk-drn-bth,wikidata-synth
+milk bar,,Milk Bar,حانة حليب,milk-drink-room,cvh-cfc-dwh,wikidata-synth
+beach hut,,Пляжная кабинка,كوخ الشاطئ,beach-hut,xrs-tdl,wikidata-synth
+ice hotel,,Ледяной отель,فندق الجليد,ice-guest-house,slk-fcf-dwv,wikidata-synth
+flour mill,,мукомольная фабрика,مطحنة دقيق,flour-grind-house,cxz-vms-dwv,wikidata-synth
+animal cafe,,Зоокафе,مقهى الحيوانات,animal-coffee-shop,fdl-cvl-bmr,wikidata-synth
+birth house,,родной дом,دار الميلاد,birth-house,wmm-dwv,wikidata-synth
+city museum,,городской музей,متحف المدينة,city-museum,zwb-ttn,wikidata-synth
+moon bridge,,лунный мост,جسر القمر,moon-bridge,xrn-brr,wikidata-synth
+prison cell,,Изолятор временного содержания,زنزانة,prison-cell,bvz-dwr,wikidata-synth
+tissue bank,,банк тканей,بنك العظام,tissue-bank,sbs-xlt,wikidata-synth
+palace hotel,,гранд-отель,فندق فخم,palace-guest-house,bhm-fcf-dwv,wikidata-synth
+monastic cell,,келья,صومعة,priest-cell,fln-dwr,wikidata-synth
+cave monastery,,пещерный монастырь,دير كهفي,cave-priest-house,xlx-fln-dwv,wikidata-synth
+concrete plant,,Бетонный завод,محطة خرسانة,concrete-industry-factory,dms-zvc-bdk,wikidata-synth
+physical plant,,промышленное предприятие,محطة فيزيائية,body-industry-factory,sdh-zvc-bdk,wikidata-synth
+stone building,,каменное здание,مبنى حجري,stone-house,szl-dwv,wikidata-synth
+retail building,,здание для розничной торговли,مبنى بيع بالتجزئة,shop-house,bmr-dwv,wikidata-synth
+student housing,,Жилье для учащихся,اسكان الطلاب,student-dwell-house,fcz-hcf-dwv,wikidata-synth
+archive building,,здание архива,مبنى أرشيف,archive-house,brz-dwv,wikidata-synth
+library facility,,материально-техническая база библиотек,مرافق المكتبات,library-work-hall,tbs-kfc-bsk,wikidata-synth
+studio apartment,,квартира-студия,شقة مفتوحة,art-rent-room,msv-cdk-dwh,wikidata-synth
+summer residence,,летняя резиденция,إقامة صيفية,summer-dwell-house,wnr-hcf-dwv,wikidata-synth
+energy-plus-house,,активный дом,منزل ذو طاقة زائدة,energy-plus-house,wbd-dfb-dwv,wikidata-synth
+ancient lighthouse,,древний маяк,منارة قديمة,old-light-tower,dst-nmm-thb,wikidata-synth
+research structure,,здание исследовательского назначения,مبنى بحثي,research-structure,hht-dlt,wikidata-synth
+residential facility,,жилой объект,مستوطنة بشرية,dwell-work-hall,hcf-kfc-bsk,wikidata-synth
+media studio facility,,медиа-студия,مرفق استوديو إعلامي,media-art-work-hall,lrb-msv-kfc-bsk,wikidata-synth
+district heating station,,централизованное теплоснабжение,محطة تدفئة عن بعد,district-heat-station,xnm-wdl-bth,wikidata-synth
+bear bar,,медвежий бар,,bear-drink-room,fbd-cfc-dwh,wikidata-synth
+silk mill,,шелкопрядильная фабрика,,silk-grind-house,blt-vms-dwv,wikidata-synth
+hose tower,,Башня для сушки пожарных рукавов,,hose-tower,bdz-thb,wikidata-synth
+robot shop,,магазин роботов,,robot-shop,bvl-bmr,wikidata-synth
+brick house,,Кирпичный жилой дом,,brick-house,bzc-dwv,wikidata-synth
+canal house,,Дом на канале,,canal-house,bnw-dwv,wikidata-synth
+fur factory,,меховая фабрика,,fur-factory,srf-bdk,wikidata-synth
+garden shed,,садовый сарай,,garden-shed,xmd-bsr,wikidata-synth
+gas station,,Бензоколонка,,gas-station,vds-bth,wikidata-synth
+slope house,,Подземная архитектура,,slope-house,xlf-dwv,wikidata-synth
+sugar house,,Кленоварня,,sugar-house,cvm-dwv,wikidata-synth
+toy factory,,фабрика игрушек,,toy-factory,bzs-bdk,wikidata-synth
+wagon depot,,вагонное депо,,wagon-store-station,thz-drn-bth,wikidata-synth
+church tower,,церковная башня,,worship-tower,hmn-thb,wikidata-synth
+corner house,,угловой дом,,corner-house,zwd-dwv,wikidata-synth
+horse stable,,конюшня,,horse-stable_barn,fkz-blv,wikidata-synth
+mud building,,глинобитные строения,,mud-house,srw-dwv,wikidata-synth
+post station,,почтовая станция,,post-station,zls-bth,wikidata-synth
+radio studio,,радиостудия,,radio-art-room,lck-msv-dwh,wikidata-synth
+riding arena,,конноспортивный манеж,,ride-arena,kxk-vhz,wikidata-synth
+round church,,круглая церковь,,round-worship-house,ndf-hmn-dwv,wikidata-synth
+round gazebo,,беседка-ротонда,,round-garden-shelter,ndf-xmd-bml,wikidata-synth
+shoe factory,,обувная фабрика,,shoe-factory,bld-bdk,wikidata-synth
+stone church,,каменная церковь,,stone-worship-house,szl-hmn-dwv,wikidata-synth
+wooden house,,деревянный жилой дом,,wood-house,sxx-dwv,wikidata-synth
+youth church,,молодёжная церковь,,young-worship-house,mhv-hmn-dwv,wikidata-synth
+zinc factory,,цинковый завод,,zinc-factory,swx-bdk,wikidata-synth
+church chapel,,капелла храма,,worship-pray-room,hmn-knk-dwh,wikidata-synth
+column shrine,,Колонна поминовения,,column-shrine,zzr-blb,wikidata-synth
+computer shop,,компьютерный магазин,,computer-shop,bhr-bmr,wikidata-synth
+dry stone hut,,Хижина сухой кладки,,dry-stone-hut,nzt-szl-tdl,wikidata-synth
+floating dock,,плавучий док,,float-dock,cfb-bfw,wikidata-synth
+gate building,,здание с воротами,,gate-house,bfr-dwv,wikidata-synth
+lantern tower,,Тибуриум,,lantern-tower,bcf-thb,wikidata-synth
+match factory,,спичечная фабрика,,match-factory,dlf-bdk,wikidata-synth
+mobile cinema,,кинопередвижка,,move-picture-theater,kfx-dwk-thn,wikidata-synth
+poor hospital,,больница для бедных,,poor-hospital,mzm-tdw,wikidata-synth
+river station,,речной вокзал,,river-station,xlb-bth,wikidata-synth
+society house,,Дом собраний,,society-house,msd-dwv,wikidata-synth
+spring chapel,,надкладезная часовня,,spring_coil-pray-room,btt-knk-dwh,wikidata-synth
+wooden church,,деревянная церковь,,wood-worship-house,sxx-hmn-dwv,wikidata-synth
+yeast factory,,дрожжевой комбинат,,yeast-factory,fdw-bdk,wikidata-synth
+address office,,адрес-контора,,address-office,kds-msf,wikidata-synth
+dead-end tower,,анкерная опора,,death-end-tower,zmx-zcv-thb,wikidata-synth
+forest station,,лесная станция,,forest-station,zfc-bth,wikidata-synth
+imperial abbey,,имперское аббатство,,empire-sacred-house,xnn-nch-dwv,wikidata-synth
+panel building,,панельное строительство,,panel-house,bbs-dwv,wikidata-synth
+private clinic,,частная клиника,,private-heal-house,dfx-wxh-dwv,wikidata-synth
+skiing stadium,,лыжный стадион,,snow-sport-arena,wbw-hmv-vhz,wikidata-synth
+starch factory,,производство крахмала,,starch-factory,fdh-bdk,wikidata-synth
+defensive tower,,оборонительная башня,,defend-tower,ktk-thb,wikidata-synth
+dental hospital,,стоматологическая больница,,tooth-hospital,shv-tdw,wikidata-synth
+fortified house,,укреплённый дом,,fort-house,tdt-dwv,wikidata-synth
+hotel apartment,,Апартамент-отель,,guest-rent-room,fcf-cdk-dwh,wikidata-synth
+leisure complex,,развлекательный комплекс,,leisure-group-hall,wdf-lcf-bsk,wikidata-synth
+portable church,,передвижная церковь,,carry-worship-house,kzk-hmn-dwv,wikidata-synth
+railway cottage,,жилой дом железнодорожников,,rail-small-house,bsc-nnz-dwv,wikidata-synth
+sports building,,спортивное здание,,sport-house,hmv-dwv,wikidata-synth
+articular church,,Артикулярные церкви,,joint-worship-house,nfd-hmn-dwv,wikidata-synth
+central hospital,,центральная больница,,center-hospital,zwm-tdw,wikidata-synth
+fortified palace,,укрепленный дворец,,fort-palace,tdt-bhm,wikidata-synth
+ice hockey arena,,хоккейная арена,,ice-arena,slk-vhz,wikidata-synth
+mini power plant,,малая электростанция,,tiny-power-industry-factory,nwv-vvx-zvc-bdk,wikidata-synth
+railway building,,железнодорожное сооружение,,rail-house,bsc-dwv,wikidata-synth
+sculpture museum,,музей скульптуры,,sculpture-museum,tkk-ttn,wikidata-synth
+academic building,,академическое здание,,study-house,msn-dwv,wikidata-synth
+athletics stadium,,легкоатлетический стадион,,sport-arena,hmv-vhz,wikidata-synth
+deck-access house,,дом галерейного типа,,deck-access-house,tnt-vch-dwv,wikidata-synth
+furniture factory,,мебельная фабрика,,furniture-factory,bxw-bdk,wikidata-synth
+low-rise building,,Малоэтажное жилье,,low-rise-house,nhc-zmr-dwv,wikidata-synth
+residential tower,,жилой небоскрёб,,dwell-tower,hcf-thb,wikidata-synth
+window blind shop,,магазин штор,,window-blind-shop,brb-nvv-bmr,wikidata-synth
+machine tool plant,,станкостроительный завод,,machine-tool-industry-factory,dlb-mtd-zvc-bdk,wikidata-synth
+municipal building,,муниципальное здание,,city-house,zwb-dwv,wikidata-synth
+transition station,,переход воздушной ЛЭП в кабельную линию,,transition-station,hsh-bth,wikidata-synth
+wave power station,,Волновая электростанция,,wave-power-station,zmc-vvx-bth,wikidata-synth
+shoe polish factory,,гуталиновая фабрика,,shoe-polish-factory,bld-vrs-bdk,wikidata-synth
+working-class house,,дом представителей рабочего класса,,work-class-house,kfc-zhh-dwv,wikidata-synth
+mobile power station,,передвижная электростанция,,move-power-station,kfx-vvx-bth,wikidata-synth
+agricultural building,,сельскохозяйственное здание,,farm-house,drz-dwv,wikidata-synth
+grain drying building,,здание для сушки зерна,,grain-dry-house,xcw-nzt-dwv,wikidata-synth
+city clinical hospital,,городская клиническая больница,,city-heal-hospital,zwb-wxh-tdw,wikidata-synth
+wooden station building,,деревянное здание станции,,wood-station-house,sxx-bth-dwv,wikidata-synth
+musical theater building,,здание музыкального театра,,music-theater-house,tzb-thn-dwv,wikidata-synth
+central district hospital,,центральная районная больница,,center-district-hospital,zwm-xnm-tdw,wikidata-synth
+energy efficient building,,Энергоэффективное здание,,energy-efficient-house,wbd-ddw-dwv,wikidata-synth
+floating nuclear power plant,,плавучая АЭС,,float-atom-industry-factory,cfb-scd-zvc-bdk,wikidata-synth
+residential and commercial building,,коммерческо-жилое здание,,dwell-trade-house,hcf-msc-dwv,wikidata-synth
+wet bar,,,بار مائي,wet-drink-room,nhh-cfc-dwh,wikidata-synth
+fly tower,,,بيت الخشبة,fly-tower,ckb-thb,wikidata-synth
+line house,,,لاين هاوس,line-house,zht-dwv,wikidata-synth
+shoe store,,,دكان لبيع الأحذية,shoe-store_shop,bld-bts,wikidata-synth
+well house,,,بيت البئر,well-house,nnr-dwv,wikidata-synth
+guard tower,,,برج الحراسة,guard-tower,fxf-thb,wikidata-synth
+hammer mill,,,طاحونة مطرقية,hammer-grind-house,bvn-vms-dwv,wikidata-synth
+spite house,,,بيت النكاية,spite-house,crc-dwv,wikidata-synth
+potato house,,,بيت البطاطس,potato-house,cct-dwv,wikidata-synth
+spring house,,,بيت النبع,spring_coil-house,btt-dwv,wikidata-synth
+castle chapel,,,مصلى القصر,castle-pray-room,tmh-knk-dwh,wikidata-synth
+coffee palace,,,قصر القهوة,coffee-palace,cvl-bhm,wikidata-synth
+content house,,,منزل صناع المحتوى,content-house,mtf-dwv,wikidata-synth
+lock hospital,,,مستشفى الأمراض التناسلية,lock-hospital,bsf-tdw,wikidata-synth
+standing cell,,,الزنزانة القائمة,stand-cell,dwc-dwr,wikidata-synth
+wooden mosque,,,مسجد خشبي,wood-dome-temple,sxx-whc-bhf,wikidata-synth
+cool warehouse,,,مستودع بارد,cool-store-hall,nsk-drn-bsk,wikidata-synth
+round building,,,مبنى مستدير,round-house,ndf-dwv,wikidata-synth
+national school,,,مدرسة وطنية,nation-school,zfb-msx,wikidata-synth
+tobacco factory,,,مصنع تبغ,tobacco-factory,thd-bdk,wikidata-synth
+country house hotel,,,فندق في منزل ريفي,country-guest-house,zsv-fcf-dwv,wikidata-synth
+educational workshop,,,ورشة تعليمية,teach-craft-room,tfk-kzh-dwh,wikidata-synth
+maintenance facility,,,منشأة صيانة,repair-work-hall,hhd-kfc-bsk,wikidata-synth
+oil mill,榨油厂,маслодавильня,معصرة,oil-grind-house,sxk-vms-dwv,wikidata-synth
+ball mill,球磨机,Барабанно-шаровая мельница,طاحونة كرات,ball-grind-house,dlk-vms-dwv,wikidata-synth
+siege tower,攻城塔,Осадная башня,دبابة,siege-tower,hhv-thb,wikidata-synth
+ice bar,,,,ice-drink-room,slk-cfc-dwh,wikidata-synth
+bed shop,,,,bed-shop,dlh-bmr,wikidata-synth
+dry cell,,,,dry-cell,nzt-dwr,wikidata-synth
+hay barn,,,,hay-barn,cxx-btr,wikidata-synth
+home bar,,,,home-drink-room,mhc-cfc-dwh,wikidata-synth
+hop barn,,,,hop-barn,hnx-btr,wikidata-synth
+tool hut,,,,tool-hut,mtd-tdl,wikidata-synth
+wig shop,,,,wig-shop,thc-bmr,wikidata-synth
+ash house,,,,ash-house,slz-dwv,wikidata-synth
+bank barn,,,,bank-barn,xlt-btr,wikidata-synth
+beer shop,,,,beer-shop,czl-bmr,wikidata-synth
+bike shed,,,,wheel-shed,bmm-bsr,wikidata-synth
+bone bank,,,,bone-bank,sdv-xlt,wikidata-synth
+box house,,,,box-house,dwt-dwv,wikidata-synth
+bulb shed,,,,bulb-shed,xzw-bsr,wikidata-synth
+cat house,,,,cat-house,fkv-dwv,wikidata-synth
+dog hotel,,,,dog-guest-house,fbb-fcf-dwv,wikidata-synth
+dye-house,,,,dye-house,srt-dwv,wikidata-synth
+fig house,,,,fig-house,xfh-dwv,wikidata-synth
+fuel shop,,,,fuel-shop,sxc-bmr,wikidata-synth
+kit house,,,,kit-house,bcs-dwv,wikidata-synth
+lamp room,,,,lamp-room,tbt-dwh,wikidata-synth
+lime mill,,,,lime-grind-house,fnf-vms-dwv,wikidata-synth
+meat hall,,,,meat-hall,mhl-bsk,wikidata-synth
+milk room,,,,milk-room,cvh-dwh,wikidata-synth
+mini-mill,,,,tiny-grind-house,nwv-vms-dwv,wikidata-synth
+oval barn,,,,oval-barn,dsv-btr,wikidata-synth
+poor farm,,,,poor-farm,mzm-drz,wikidata-synth
+ski store,,,,snow-store_shop,wbw-bts,wikidata-synth
+soap shop,,,,soap-shop,tkc-bmr,wikidata-synth
+tin house,,,,tin-house,fmb-dwv,wikidata-synth
+tire shop,,,,tire-shop,bhv-bmr,wikidata-synth
+wine shop,,,,wine-shop,czz-bmr,wikidata-synth
+wool mill,,,,wool-grind-house,brt-vms-dwv,wikidata-synth
+animal hut,,,,animal-hut,fdl-tdl,wikidata-synth
+bike tower,,,,wheel-tower,bmm-thb,wikidata-synth
+block mill,,,,block-grind-house,dwl-vms-dwv,wikidata-synth
+brain bank,,,,brain-bank,skb-xlt,wikidata-synth
+camp store,,,,camp-store_shop,zrz-bts,wikidata-synth
+care hotel,,,,care-guest-house,kvb-fcf-dwv,wikidata-synth
+chess cafe,,,,chess-coffee-shop,bdm-cvl-bmr,wikidata-synth
+church inn,,,,worship-road-house,hmn-dlc-dwv,wikidata-synth
+city tower,,,,city-tower,zwb-thb,wikidata-synth
+cook house,,,,cook-house,fxd-dwv,wikidata-synth
+day chapel,,,,day-pray-room,crr-knk-dwh,wikidata-synth
+drill hall,,,,drill-hall,tnz-bsk,wikidata-synth
+field barn,,,,field-barn,zcr-btr,wikidata-synth
+flood barn,,,,flood-barn,wtb-btr,wikidata-synth
+goat tower,,,,goat-tower,ffw-thb,wikidata-synth
+grain mill,,,,grain-grind-house,xcw-vms-dwv,wikidata-synth
+grow house,,,,grow-house,wxs-dwv,wikidata-synth
+lamp store,,,,lamp-store_shop,tbt-bts,wikidata-synth
+law office,,,,law-office,msl-msf,wikidata-synth
+linen mill,,,,linen-grind-house,tbf-vms-dwv,wikidata-synth
+main house,,,,main-house,nfb-dwv,wikidata-synth
+milk house,,,,milk-house,cvh-dwv,wikidata-synth
+old temple,,,,old-temple,dst-bhf,wikidata-synth
+organ bank,,,,organ-bank,sdr-xlt,wikidata-synth
+pair-house,,,,pair-house,zsx-dwv,wikidata-synth
+port tower,,,,port-tower,xmb-thb,wikidata-synth
+print shop,,,,print-shop,tfv-bmr,wikidata-synth
+roof tower,,,,roof-tower,bhd-thb,wikidata-synth
+round barn,,,,round-barn,ndf-btr,wikidata-synth
+scene shop,,,,scene-shop,zlx-bmr,wikidata-synth
+sport shop,,,,sport-shop,hmv-bmr,wikidata-synth
+sports bar,,,,sport-drink-room,hmv-cfc-dwh,wikidata-synth
+tile store,,,,tile-store_shop,bll-bts,wikidata-synth
+tiny house,,,,tiny-house,nwv-dwv,wikidata-synth
+valve hall,,,,valve-hall,szs-bsk,wikidata-synth
+west tower,,,,west-tower,zrr-thb,wikidata-synth
+alley house,,,,alley-house,brk-dwv,wikidata-synth
+barley barn,,,,barley-barn,czc-btr,wikidata-synth
+beer cellar,,,,beer-deep-room,czl-ndh-dwh,wikidata-synth
+camera shop,,,,camera-shop,bmh-bmr,wikidata-synth
+candle shop,,,,candle-shop,bzw-bmr,wikidata-synth
+car factory,,,,car-factory,dll-bdk,wikidata-synth
+care center,,,,care-center-hall,kvb-zwm-bsk,wikidata-synth
+carpet shop,,,,carpet-shop,bnl-bmr,wikidata-synth
+castle farm,,,,castle-farm,tmh-drz,wikidata-synth
+cave chapel,,,,cave-pray-room,xlx-knk-dwh,wikidata-synth
+cave church,,,,cave-worship-house,xlx-hmn-dwv,wikidata-synth
+choir tower,,,,sing-tower,lfh-thb,wikidata-synth
+church hall,,,,worship-hall,hmn-bsk,wikidata-synth
+dome church,,,,dome-worship-house,whc-hmn-dwv,wikidata-synth
+drill tower,,,,drill-tower,tnz-thb,wikidata-synth
+drying barn,,,,dry-barn,nzt-btr,wikidata-synth
+drying shed,,,,dry-shed,nzt-bsr,wikidata-synth
+earth house,,,,earth-house,xcc-dwv,wikidata-synth
+echo temple,,,,echo-temple,vwt-bhf,wikidata-synth
+engine shed,,,,engine-shed,bsd-bsr,wikidata-synth
+farm chapel,,,,farm-pray-room,drz-knk-dwh,wikidata-synth
+fishing hut,,,,fish-hut,fbt-tdl,wikidata-synth
+gate chapel,,,,gate-pray-room,bfr-knk-dwh,wikidata-synth
+hat factory,,,,hat-factory,bvd-bdk,wikidata-synth
+ice factory,,,,ice-factory,slk-bdk,wikidata-synth
+lake resort,,,,lake-rest-house,xlr-lnf-dwv,wikidata-synth
+leather bar,,,,leather-drink-room,srx-cfc-dwh,wikidata-synth
+long church,,,,long-worship-house,nnv-hmn-dwv,wikidata-synth
+lung clinic,,,,lung-heal-house,ssk-wxh-dwv,wikidata-synth
+mock castle,,,,mock-castle,dhf-tmh,wikidata-synth
+news cinema,,,,new-picture-theater,nnf-dwk-thn,wikidata-synth
+pain clinic,,,,pain-heal-house,vdk-wxh-dwv,wikidata-synth
+paint store,,,,paint-store_shop,bkr-bts,wikidata-synth
+pilot house,,,,fly-house,ckb-dwv,wikidata-synth
+plank house,,,,plank-house,fnc-dwv,wikidata-synth
+porch tower,,,,porch-tower,bwz-thb,wikidata-synth
+press house,,,,press-house,vbx-dwv,wikidata-synth
+public hall,,,,public-hall,nfv-bsk,wikidata-synth
+road church,,,,road-worship-house,dlc-hmn-dwv,wikidata-synth
+second home,,,,second-house,wmv-dwv,wikidata-synth
+sewing shop,,,,sew-shop,lkf-bmr,wikidata-synth
+shade house,,,,shade-house,vdl-dwv,wikidata-synth
+side chapel,,,,side-pray-room,zcf-knk-dwh,wikidata-synth
+skull tower,,,,skull-tower,ssv-thb,wikidata-synth
+small house,,,,small-house,nnz-dwv,wikidata-synth
+sports hall,,,,sport-hall,hmv-bsk,wikidata-synth
+spray house,,,,spray-house,sxw-dwv,wikidata-synth
+stone cabin,,,,stone-wood-hut,szl-sxx-tdl,wikidata-synth
+temple-tomb,,,,temple-tomb,bhf-bzh,wikidata-synth
+ticket shop,,,,ticket-shop,kfk-bmr,wikidata-synth
+trade store,,,,trade-store_shop,msc-bts,wikidata-synth
+train hotel,,,,train-guest-house,bhz-fcf-dwv,wikidata-synth
+tree chapel,,,,tree-pray-room,xsz-knk-dwh,wikidata-synth
+tree shrine,,,,tree-shrine,xsz-blb,wikidata-synth
+ward office,,,,ward-office,vdm-msf,wikidata-synth
+watch house,,,,watch_clock-house,btw-dwv,wikidata-synth
+wine tavern,,,,wine-drink-house,czz-cfc-dwv,wikidata-synth
+yard cellar,,,,yard-deep-room,ltl-ndh-dwh,wikidata-synth
+bubble house,,,,bubble-house,xcx-dwv,wikidata-synth
+chain church,,,,chain-worship-house,zhz-hmn-dwv,wikidata-synth
+church cabin,,,,worship-wood-hut,hmn-sxx-tdl,wikidata-synth
+civic center,,,,city-center-hall,zwb-zwm-bsk,wikidata-synth
+court chapel,,,,court-pray-room,zvh-knk-dwh,wikidata-synth
+curtain shop,,,,curtain-shop,tnb-bmr,wikidata-synth
+diving tower,,,,dive-tower,bfc-thb,wikidata-synth
+double house,,,,two-house,mdd-dwv,wikidata-synth
+double villa,,,,two-garden-house,mdd-xmd-dwv,wikidata-synth
+drying house,,,,dry-house,nzt-dwv,wikidata-synth
+drying plant,,,,dry-industry-factory,nzt-zvc-bdk,wikidata-synth
+eating house,,,,eat-house,llk-dwv,wikidata-synth
+engine plant,,,,engine-industry-factory,bsd-zvc-bdk,wikidata-synth
+factor house,,,,factor-house,zdh-dwv,wikidata-synth
+factory hall,,,,factory-hall,bdk-bsk,wikidata-synth
+field church,,,,field-worship-house,zcr-hmn-dwv,wikidata-synth
+food factory,,,,food-factory,lcz-bdk,wikidata-synth
+hunting shop,,,,hunt-shop,zhx-bmr,wikidata-synth
+kitchen shop,,,,cook-shop,fxd-bmr,wikidata-synth
+leather shop,,,,leather-shop,srx-bmr,wikidata-synth
+music center,,,,music-center-hall,tzb-zwm-bsk,wikidata-synth
+nail factory,,,,nail_pin-factory,bbb-bdk,wikidata-synth
+office tower,,,,office-tower,msf-thb,wikidata-synth
+powder tower,,,,powder-tower,sls-thb,wikidata-synth
+prison tower,,,,prison-tower,bvz-thb,wikidata-synth
+rest cottage,,,,rest-small-house,lnf-nnz-dwv,wikidata-synth
+royal chapel,,,,noble-pray-room,nfh-knk-dwh,wikidata-synth
+signal tower,,,,signal-tower,twn-thb,wikidata-synth
+silk factory,,,,silk-factory,blt-bdk,wikidata-synth
+soap factory,,,,soap-factory,tkc-bdk,wikidata-synth
+sports cabin,,,,sport-wood-hut,hmv-sxx-tdl,wikidata-synth
+state mosque,,,,state_polity-dome-temple,zss-whc-bhf,wikidata-synth
+street house,,,,street-house,bzt-dwv,wikidata-synth
+studio house,,,,art-house,msv-dwv,wikidata-synth
+tile factory,,,,tile-factory,bll-bdk,wikidata-synth
+village shop,,,,village-shop,zcd-bmr,wikidata-synth
+weaving shed,,,,weave-shed,mmx-bsr,wikidata-synth
+wooden tower,,,,wood-tower,sxx-thb,wikidata-synth
+youth clinic,,,,young-heal-house,mhv-wxh-dwv,wikidata-synth
+agrarian shop,,,,farm-shop,drz-bmr,wikidata-synth
+arena theatre,,,,arena-theater,vhz-thn,wikidata-synth
+arts facility,,,,art-work-hall,msv-kfc-bsk,wikidata-synth
+bath building,,,,bath-house,kct-dwv,wikidata-synth
+battery tower,,,,battery-tower,zzs-thb,wikidata-synth
+battle chapel,,,,battle-pray-room,kck-knk-dwh,wikidata-synth
+beauty clinic,,,,beauty-heal-house,vzv-wxh-dwv,wikidata-synth
+border church,,,,border-worship-house,xmx-hmn-dwv,wikidata-synth
+bridge chapel,,,,bridge-pray-room,brr-knk-dwh,wikidata-synth
+castle church,,,,castle-worship-house,tmh-hmn-dwv,wikidata-synth
+charcoal shed,,,,charcoal-shed,sch-bsr,wikidata-synth
+church stable,,,,worship-stable_barn,hmn-blv,wikidata-synth
+coastal tower,,,,coast-tower,xlc-thb,wikidata-synth
+cosmetic shop,,,,beauty-shop,vzv-bmr,wikidata-synth
+country store,,,,country-store_shop,zsv-bts,wikidata-synth
+crown granary,,,,crown-grain-barn,bdb-xcw-btr,wikidata-synth
+double chapel,,,,two-pray-room,mdd-knk-dwh,wikidata-synth
+double church,,,,two-worship-house,mdd-hmn-dwv,wikidata-synth
+family chapel,,,,family-pray-room,zsz-knk-dwh,wikidata-synth
+festival hall,,,,festival-hall,wnv-bsk,wikidata-synth
+function hall,,,,function-hall,lnk-bsk,wikidata-synth
+garden office,,,,garden-office,xmd-msf,wikidata-synth
+garden temple,,,,garden-temple,xmd-bhf,wikidata-synth
+harbor office,,,,harbor-office,xnb-msf,wikidata-synth
+health resort,,,,health-rest-house,vdf-lnf-dwv,wikidata-synth
+high hospital,,,,high-hospital,nnx-tdw,wikidata-synth
+historic shop,,,,old-shop,dst-bmr,wikidata-synth
+hotel complex,,,,guest-group-hall,fcf-lcf-bsk,wikidata-synth
+hunting villa,,,,hunt-garden-house,zhx-xmd-dwv,wikidata-synth
+language cafe,,,,language-coffee-shop,mst-cvl-bmr,wikidata-synth
+launch center,,,,launch-center-hall,bcz-zwm-bsk,wikidata-synth
+packing plant,,,,pack-industry-factory,lbb-zvc-bdk,wikidata-synth
+paint factory,,,,paint-factory,bkr-bdk,wikidata-synth
+police office,,,,police-office,zxz-msf,wikidata-synth
+prison chapel,,,,prison-pray-room,bvz-knk-dwh,wikidata-synth
+pump building,,,,pump-house,ttv-dwv,wikidata-synth
+rifle factory,,,,rifle-factory,bvw-bdk,wikidata-synth
+school chapel,,,,school-pray-room,msx-knk-dwh,wikidata-synth
+session house,,,,session-house,tlb-dwv,wikidata-synth
+small theater,,,,small-theater,nnz-thn,wikidata-synth
+spinning mill,,,,spin-grind-house,zbh-vms-dwv,wikidata-synth
+state housing,,,,state_polity-dwell-house,zss-hcf-dwv,wikidata-synth
+treasure hall,,,,treasure-hall,cbf-bsk,wikidata-synth
+votive church,,,,pray-worship-house,knk-hmn-dwv,wikidata-synth
+wagon factory,,,,wagon-factory,thz-bdk,wikidata-synth
+weapons depot,,,,weapon-store-station,dlm-drn-bth,wikidata-synth
+willow church,,,,willow-worship-house,xvt-hmn-dwv,wikidata-synth
+winter palace,,,,winter-palace,wnm-bhm,wikidata-synth
+youth housing,,,,young-dwell-house,mhv-hcf-dwv,wikidata-synth
+acute hospital,,,,acute-hospital,nlt-tdw,wikidata-synth
+auto body shop,,,,car-body-shop,dll-sdh-bmr,wikidata-synth
+blood hospital,,,,blood-hospital,sbz-tdw,wikidata-synth
+butter factory,,,,butter-factory,cxm-bdk,wikidata-synth
+calendar house,,,,calendar-house,wdd-dwv,wikidata-synth
+car parts shop,,,,car-part-shop,dll-mkm-bmr,wikidata-synth
+chocolate shop,,,,chocolate-shop,cxt-bmr,wikidata-synth
+cinema complex,,,,picture-group-hall,dwk-lcf-bsk,wikidata-synth
+cinema-theatre,,,,picture-theater,dwk-thn,wikidata-synth
+colony housing,,,,colony-dwell-house,zzl-hcf-dwv,wikidata-synth
+country castle,,,,country-castle,zsv-tmh,wikidata-synth
+fortified farm,,,,fort-farm,tdt-drz,wikidata-synth
+hammer mansion,,,,hammer-great-house,bvn-nnc-dwv,wikidata-synth
+hanging temple,,,,hang-temple,hrw-bhf,wikidata-synth
+liquor factory,,,,liquor-factory,cxr-bdk,wikidata-synth
+memorial tower,,,,memory-tower,hcz-thb,wikidata-synth
+metal building,,,,metal-house,sxm-dwv,wikidata-synth
+metal workshop,,,,metal-craft-room,sxm-kzh-dwh,wikidata-synth
+mushroom kiosk,,,,mushroom-street-shop,xfc-bzt-bmr,wikidata-synth
+palace theatre,,,,palace-theater,bhm-thn,wikidata-synth
+pit greenhouse,,,,pit-glass-house,xld-sxv-dwv,wikidata-synth
+political cafe,,,,state_polity-coffee-shop,zss-cvl-bmr,wikidata-synth
+print workshop,,,,print-craft-room,tfv-kzh-dwh,wikidata-synth
+private chapel,,,,private-pray-room,dfx-knk-dwh,wikidata-synth
+railway shrine,,,,rail-shrine,bsc-blb,wikidata-synth
+research tower,,,,research-tower,hht-thb,wikidata-synth
+rubber factory,,,,rubber-factory,swk-bdk,wikidata-synth
+skeletal tower,,,,skeleton-tower,ltw-thb,wikidata-synth
+smart building,,,,smart-house,nbt-dwv,wikidata-synth
+state hospital,,,,state_polity-hospital,zss-tdw,wikidata-synth
+steel building,,,,iron-house,slh-dwv,wikidata-synth
+temple complex,,,,temple-group-hall,bhf-lcf-bsk,wikidata-synth
+village church,,,,village-worship-house,zcd-hmn-dwv,wikidata-synth
+wedding palace,,,,marry-palace,wvn-bhm,wikidata-synth
+wine cathedral,,,,wine-chief-temple,czz-nhf-bhf,wikidata-synth
+ancient stadium,,,,old-sport-arena,dst-hmv-vhz,wikidata-synth
+aviation shrine,,,,fly-shrine,ckb-blb,wikidata-synth
+battery factory,,,,battery-factory,zzs-bdk,wikidata-synth
+bell tower gate,,,,bell-tower-gate,bhw-thb-bfr,wikidata-synth
+canal warehouse,,,,canal-store-hall,bnw-drn-bsk,wikidata-synth
+ceramic factory,,,,ceramic-factory,lxc-bdk,wikidata-synth
+ceramics studio,,,,ceramic-art-room,lxc-msv-dwh,wikidata-synth
+city wall tower,,,,city-wall-tower,zwb-drf-thb,wikidata-synth
+cluster housing,,,,cluster-dwell-house,zzc-hcf-dwv,wikidata-synth
+company housing,,,,company-dwell-house,zfv-hcf-dwv,wikidata-synth
+dental facility,,,,tooth-work-hall,shv-kfc-bsk,wikidata-synth
+factory complex,,,,factory-group-hall,bdk-lcf-bsk,wikidata-synth
+fire hose house,,,,fire-hose-house,zmf-bdz-dwv,wikidata-synth
+folk art museum,,,,folk-art-museum,zvv-msv-ttn,wikidata-synth
+garden building,,,,garden-house,xmd-dwv,wikidata-synth
+garment factory,,,,garment-factory,bfl-bdk,wikidata-synth
+grain warehouse,,,,grain-store-hall,xcw-drn-bsk,wikidata-synth
+guards building,,,,guard-house,fxf-dwv,wikidata-synth
+hospital chapel,,,,hospital-pray-room,tdw-knk-dwh,wikidata-synth
+hospital church,,,,hospital-worship-house,tdw-hmn-dwv,wikidata-synth
+house monastery,,,,priest-house,fln-dwv,wikidata-synth
+industrial mill,,,,industry-grind-house,zvc-vms-dwv,wikidata-synth
+land lighthouse,,,,land-light-tower,cmw-nmm-thb,wikidata-synth
+lead lighthouse,,,,lead_metal-light-tower,scx-nmm-thb,wikidata-synth
+leather factory,,,,leather-factory,srx-bdk,wikidata-synth
+long house farm,,,,long-house-farm,nnv-dwv-drz,wikidata-synth
+marine hospital,,,,sea-hospital,xcl-tdw,wikidata-synth
+military bakery,,,,army-oven-shop,zsf-bwt-bmr,wikidata-synth
+monastic bakery,,,,priest-oven-shop,fln-bwt-bmr,wikidata-synth
+motorcycle shop,,,,motor-shop,ttm-bmr,wikidata-synth
+mountain church,,,,mountain-worship-house,xln-hmn-dwv,wikidata-synth
+national shrine,,,,nation-shrine,zfb-blb,wikidata-synth
+one-night house,,,,one-night-house,mdn-wmh-dwv,wikidata-synth
+pile lighthouse,,,,pile-light-tower,zhl-nmm-thb,wikidata-synth
+prison building,,,,prison-house,bvz-dwv,wikidata-synth
+prison hospital,,,,prison-hospital,bvz-tdw,wikidata-synth
+rock-cut church,,,,rock-cut-worship-house,xcz-kvd-hmn-dwv,wikidata-synth
+rural residence,,,,village-dwell-house,zcd-hcf-dwv,wikidata-synth
+toilet building,,,,toilet-house,bfb-dwv,wikidata-synth
+two-room school,,,,two-room-school,mdd-dwh-msx,wikidata-synth
+unique building,,,,unique-house,dch-dwv,wikidata-synth
+wood chip plant,,,,wood-chip-industry-factory,sxx-xwl-zvc-bdk,wikidata-synth
+workers cottage,,,,work-small-house,kfc-nnz-dwv,wikidata-synth
+baptismal chapel,,,,ritual-pray-room,lch-knk-dwh,wikidata-synth
+blind back house,,,,blind-back-house,nvv-zct-dwv,wikidata-synth
+cold water house,,,,cold-water-house,nkt-szc-dwv,wikidata-synth
+college building,,,,college-house,zzw-dwv,wikidata-synth
+communal granary,,,,group-grain-barn,lcf-xcw-btr,wikidata-synth
+communal housing,,,,group-dwell-house,lcf-hcf-dwv,wikidata-synth
+community museum,,,,community-museum,zxm-ttn,wikidata-synth
+cone drying barn,,,,cone-dry-barn,tmr-nzt-btr,wikidata-synth
+current hospital,,,,current-hospital,wnn-tdw,wikidata-synth
+educational farm,,,,teach-farm,tfk-drz,wikidata-synth
+festival theatre,,,,festival-theater,wnv-thn,wikidata-synth
+frozen food shop,,,,freeze-food-shop,lzw-lcz-bmr,wikidata-synth
+general hospital,,,,general-hospital,nzz-tdw,wikidata-synth
+head post office,,,,head-post-office,sdz-zls-msf,wikidata-synth
+hotel restaurant,,,,guest-eat-house,fcf-llk-dwv,wikidata-synth
+military housing,,,,army-dwell-house,zsf-hcf-dwv,wikidata-synth
+municipal market,,,,city-market,zwb-hdn,wikidata-synth
+one-room cottage,,,,one-room-small-house,mdn-dwh-nnz-dwv,wikidata-synth
+powder warehouse,,,,powder-store-hall,sls-drn-bsk,wikidata-synth
+road workers hut,,,,road-work-hut,dlc-kfc-tdl,wikidata-synth
+small bell tower,,,,small-bell-tower,nnz-bhw-thb,wikidata-synth
+small greenhouse,,,,small-glass-house,nnz-sxv-dwv,wikidata-synth
+smart greenhouse,,,,smart-glass-house,nbt-sxv-dwv,wikidata-synth
+solar space farm,,,,sun-space-farm,xwx-lcv-drz,wikidata-synth
+split-level home,,,,split-level-house,kxz-nmz-dwv,wikidata-synth
+storage building,,,,store-house,drn-dwv,wikidata-synth
+temporary church,,,,brief-worship-house,nbr-hmn-dwv,wikidata-synth
+textile workshop,,,,cloth-craft-room,dwb-kzh-dwh,wikidata-synth
+town gate church,,,,town-gate-worship-house,zrv-bfr-hmn-dwv,wikidata-synth
+underwater hotel,,,,water-guest-house,szc-fcf-dwv,wikidata-synth
+video game store,,,,video-game-store_shop,kfs-msr-bts,wikidata-synth
+cardboard factory,,,,paper-factory,szr-bdk,wikidata-synth
+central warehouse,,,,center-store-hall,zwm-drn-bsk,wikidata-synth
+community housing,,,,community-dwell-house,zxm-hcf-dwv,wikidata-synth
+customs warehouse,,,,custom-store-hall,dnk-drn-bsk,wikidata-synth
+fan-shaped church,,,,fan-worship-house,bsb-hmn-dwv,wikidata-synth
+information kiosk,,,,information-street-shop,tcz-bzt-bmr,wikidata-synth
+regional hospital,,,,region-hospital,zrh-tdw,wikidata-synth
+tobacco warehouse,,,,tobacco-store-hall,thd-drn-bsk,wikidata-synth
+wooden lighthouse,,,,wood-light-tower,sxx-nmm-thb,wikidata-synth
+active wine cellar,,,,active-wine-deep-room,vbv-czz-ndh-dwh,wikidata-synth
+baby clothing shop,,,,baby-garment-shop,fxs-bfl-bmr,wikidata-synth
+card stock factory,,,,card-stock-factory,bzl-nwb-bdk,wikidata-synth
+choir tower church,,,,sing-tower-worship-house,lfh-thb-hmn-dwv,wikidata-synth
+emergency hospital,,,,urgent-hospital,dcs-tdw,wikidata-synth
+flat-floor theater,,,,flat-floor-theater,nbd-bmz-thn,wikidata-synth
+floating wind farm,,,,float-wind-farm,cfb-wdr-drz,wikidata-synth
+ground stable barn,,,,ground-stable_barn-barn,xcs-blv-btr,wikidata-synth
+imperial residence,,,,empire-dwell-house,xnn-hcf-dwv,wikidata-synth
+linen weaving mill,,,,linen-weave-grind-house,tbf-mmx-vms-dwv,wikidata-synth
+military mausoleum,,,,army-stone-tomb,zsf-szl-bzh,wikidata-synth
+monastic gatehouse,,,,priest-gate-tower,fln-bfr-thb,wikidata-synth
+plastic greenhouse,,,,plastic-glass-house,slr-sxv-dwv,wikidata-synth
+private art museum,,,,private-art-museum,dfx-msv-ttn,wikidata-synth
+public observatory,,,,public-star-tower,nfv-xcr-thb,wikidata-synth
+pump organ factory,,,,pump-organ-factory,ttv-sdr-bdk,wikidata-synth
+religious hospital,,,,sacred-hospital,nch-tdw,wikidata-synth
+round-tower church,,,,round-tower-worship-house,ndf-thb-hmn-dwv,wikidata-synth
+satellite hospital,,,,satellite-hospital,xws-tdw,wikidata-synth
+solar drying plant,,,,sun-dry-industry-factory,xwx-nzt-zvc-bdk,wikidata-synth
+student run clinic,,,,student-run-heal-house,fcz-kzb-wxh-dwv,wikidata-synth
+vacation apartment,,,,vacation-rent-room,wnh-cdk-dwh,wikidata-synth
+approach lighthouse,,,,approach-light-tower,hml-nmm-thb,wikidata-synth
+block-pillar church,,,,block-pillar-worship-house,dwl-sml-hmn-dwv,wikidata-synth
+captive power plant,,,,captive-power-industry-factory,fxx-vvx-zvc-bdk,wikidata-synth
+central-plan church,,,,center-plan-worship-house,zwm-hfs-hmn-dwv,wikidata-synth
+child health clinic,,,,child-health-heal-house,fzc-vdf-wxh-dwv,wikidata-synth
+earthenware factory,,,,clay-factory,srd-bdk,wikidata-synth
+free-standing tower,,,,free-stand-tower,mzk-dwc-thb,wikidata-synth
+house-shaped shrine,,,,house-shrine,dwv-blb,wikidata-synth
+low-carbon building,,,,low-carbon-house,nhc-sxs-dwv,wikidata-synth
+railway water tower,,,,rail-water-tower,bsc-szc-thb,wikidata-synth
+safety net hospital,,,,safe-net-hospital,nml-bkl-tdw,wikidata-synth
+small animal clinic,,,,small-animal-heal-house,nnz-fdl-wxh-dwv,wikidata-synth
+soft story building,,,,soft-story_floor-house,ndw-blc-dwv,wikidata-synth
+tropical greenhouse,,,,warm-glass-house,ntw-sxv-dwv,wikidata-synth
+vacation home hotel,,,,vacation-home-guest-house,wnh-mhc-fcf-dwv,wikidata-synth
+zero carbon housing,,,,zero-carbon-dwell-house,mdm-sxs-hcf-dwv,wikidata-synth
+apparent death house,,,,apparent-death-house,nll-zmx-dwv,wikidata-synth
+art library building,,,,art-library-house,msv-tbs-dwv,wikidata-synth
+arts and crafts shop,,,,art-craft-shop,msv-kzh-bmr,wikidata-synth
+cancer care facility,,,,cancer-care-work-hall,vsn-kvb-kfc-bsk,wikidata-synth
+city hall and prison,,,,city-hall-prison,zwb-bsk-bvz,wikidata-synth
+high-volume hospital,,,,high-volume-hospital,nnx-lbr-tdw,wikidata-synth
+home industry school,,,,home-industry-school,mhc-zvc-msx,wikidata-synth
+hop storage building,,,,hop-store-house,hnx-drn-dwv,wikidata-synth
+hybrid power station,,,,mix-power-station,cfl-vvx-bth,wikidata-synth
+industrial gatehouse,,,,industry-gate-tower,zvc-bfr-thb,wikidata-synth
+industrial warehouse,,,,industry-store-hall,zvc-drn-bsk,wikidata-synth
+medium-rise building,,,,medium-rise-house,nft-zmr-dwv,wikidata-synth
+plus energy building,,,,plus-energy-house,dfb-wbd-dwv,wikidata-synth
+rotating solar house,,,,rotate-sun-house,csx-xwx-dwv,wikidata-synth
+tall wooden building,,,,tall-wood-house,nwh-sxx-dwv,wikidata-synth
+three-room apartment,,,,three-rent-room,mdb-cdk-dwh,wikidata-synth
+country house theatre,,,,country-house-theater,zsv-dwv-thn,wikidata-synth
+double envelope house,,,,two-envelope-house,mdd-tnx-dwv,wikidata-synth
+fortified clock tower,,,,fort-clock-tower,tdt-bkv-thb,wikidata-synth
+garden furniture shop,,,,garden-furniture-shop,xmd-bxw-bmr,wikidata-synth
+mineral water factory,,,,mineral-water-factory,lxx-szc-bdk,wikidata-synth
+monastic library room,,,,priest-library-room,fln-tbs-dwh,wikidata-synth
+multi-level apartment,,,,many-level-rent-room,xbs-nmz-cdk-dwh,wikidata-synth
+national policy hotel,,,,nation-policy-guest-house,zfb-smr-fcf-dwv,wikidata-synth
+potato starch factory,,,,potato-starch-factory,cct-fdh-bdk,wikidata-synth
+primary health centre,,,,main-health-center-hall,nfb-vdf-zwm-bsk,wikidata-synth
+round school building,,,,round-school-house,ndf-msx-dwv,wikidata-synth
+screw-pile lighthouse,,,,screw-pile-light-tower,fwm-zhl-nmm-thb,wikidata-synth
+state office building,,,,state_polity-office-house,zss-msf-dwv,wikidata-synth
+storage power station,,,,store-power-station,drn-vvx-bth,wikidata-synth
+wire drawing workshop,,,,wire-draw-craft-room,bhx-xcf-kzh-dwh,wikidata-synth
+color weaving workshop,,,,color-weave-craft-room,nmt-mmx-kzh-dwh,wikidata-synth
+fire and rescue center,,,,fire-save-center-hall,zmf-krl-zwm-bsk,wikidata-synth
+gender identity clinic,,,,gender-identity-heal-house,tcv-vwh-wxh-dwv,wikidata-synth
+modern church building,,,,new-worship-house,nnf-hmn-dwv,wikidata-synth
+power station building,,,,power-station-house,vvx-bth-dwv,wikidata-synth
+combat support hospital,,,,fight-support-hospital,kvk-kvh-tdw,wikidata-synth
+electrical supply store,,,,electric-supply-store_shop,lxl-lbm-bts,wikidata-synth
+mechanical drying plant,,,,machine-dry-industry-factory,dlb-nzt-zvc-bdk,wikidata-synth
+medical office building,,,,medicine-office-house,hxn-msf-dwv,wikidata-synth
+industrial power station,,,,industry-power-station,zvc-vvx-bth,wikidata-synth
+military museum building,,,,army-museum-house,zsf-ttn-dwv,wikidata-synth
+academic library building,,,,study-library-house,msn-tbs-dwv,wikidata-synth
+cross-country ski stadium,,,,cross-country-sport-arena,nss-zsv-hmv-vhz,wikidata-synth
+flash steam power station,,,,flash-steam-power-station,wbr-fds-vvx-bth,wikidata-synth
+military general hospital,,,,army-general-hospital,zsf-nzz-tdw,wikidata-synth
+maritime military hospital,,,,sea-army-hospital,xcl-zsf-tdw,wikidata-synth
+railway passenger terminal,,,,rail-passenger-travel-station,bsc-vnm-kvx-bth,wikidata-synth
+religious community center,,,,sacred-community-center-hall,nch-zxm-zwm-bsk,wikidata-synth
+marine current power station,,,,sea-current-power-station,xcl-wnn-vvx-bth,wikidata-synth
+long-term acute care facility,,,,long-term-work-hall,nnv-tfx-kfc-bsk,wikidata-synth
+military maintenance facility,,,,army-repair-work-hall,zsf-hhd-kfc-bsk,wikidata-synth
+rice mill,碾米,рисовая мельница,,rice-grind-house,cck-vms-dwv,wikidata-synth
+goat house,山羊圈,козлятники,,goat-house,ffw-dwv,wikidata-synth
+powder mill,火药厂,пороховая мельница,,powder-grind-house,sls-vms-dwv,wikidata-synth
+rock shelter,岩棚,,مأوى صخري,rock-shelter,xcz-bml,wikidata-synth
+olive oil mill,橄榄油磨坊,,معصرة زيت الزيتون,olive-oil-grind-house,xfl-sxk-vms-dwv,wikidata-synth
+bark mill,碎皮工场,,,bark-grind-house,xvk-vms-dwv,wikidata-synth
+iron mill,24炼铁厂,,,iron-grind-house,slh-vms-dwv,wikidata-synth
+chalk mill,垩粉加工厂,,,chalk-grind-house,fms-vms-dwv,wikidata-synth
+paint mill,油漆研磨厂,,,paint-grind-house,bkr-vms-dwv,wikidata-synth
+stamp mill,杵,,,stamp-grind-house,wfb-vms-dwv,wikidata-synth
+tower mill,塔式風車,,,tower-grind-house,thb-vms-dwv,wikidata-synth
+butter-mill,黄油磨,,,butter-grind-house,cxm-vms-dwv,wikidata-synth
+cement mill,水泥磨,,,cement-grind-house,fmh-vms-dwv,wikidata-synth
+grinding mill,磨粉机,,,grind-house,vms-dwv,wikidata-synth
+white lead mill,白铅研磨机,,,white-lead_metal-grind-house,nvb-scx-vms-dwv,wikidata-synth
+copper water mill,水力铜磨坊,,,copper-water-grind-house,fmv-szc-vms-dwv,wikidata-synth
+flax mill,,льнокомбинат,,flax-grind-house,fnm-vms-dwv,wikidata-synth
+hand mill,,Ручная мельница,,hand-grind-house,sdw-vms-dwv,wikidata-synth
+horse mill,,конная мельница,,horse-grind-house,fkz-vms-dwv,wikidata-synth
+steam mill,,паровая мельница,,steam-grind-house,fds-vms-dwv,wikidata-synth
+conical mill,,конусная дробилка,,cone-grind-house,tmr-vms-dwv,wikidata-synth
+river ferry pier,,паромный причал,,river-ferry-sea-dock,xlb-tnw-xcl-bfw,wikidata-synth
+hydraulic flour mill,,,مطحنة دقيق هيدروليكية,water-flour-grind-house,szc-cxz-vms-dwv,wikidata-synth
+pin mill,,,,pin-grind-house,bsx-vms-dwv,wikidata-synth
+coal mill,,,,coal-grind-house,sww-vms-dwv,wikidata-synth
+post mill,,,,post-grind-house,zls-vms-dwv,wikidata-synth
+salt mill,,,,salt-grind-house,sxf-vms-dwv,wikidata-synth
+tide mill,,,,tide-grind-house,zkl-vms-dwv,wikidata-synth
+wood mill,,,,wood-grind-house,sxx-vms-dwv,wikidata-synth
+paste mill,,,,paste-grind-house,fnx-vms-dwv,wikidata-synth
+stone mill,,,,stone-grind-house,szl-vms-dwv,wikidata-synth
+cattle barn,,,,cow-barn,ffh-btr,wikidata-synth
+double mill,,,,two-grind-house,mdd-vms-dwv,wikidata-synth
+radar tower,,,,radar-tower,ttx-thb,wikidata-synth
+rock temple,,,,rock-temple,xcz-bhf,wikidata-synth
+dog park bar,,,,dog-park-drink-room,fbb-xnw-cfc-dwh,wikidata-synth
+gold ore mill,,,,gold-ore-grind-house,slt-srl-vms-dwv,wikidata-synth
+palm oil mill,,,,palm_tree-oil-grind-house,xfr-sxk-vms-dwv,wikidata-synth
+city wall mill,,,,city-wall-grind-house,zwb-drf-vms-dwv,wikidata-synth
+wind-water mill,,,,wind-water-grind-house,wdr-szc-vms-dwv,wikidata-synth
+round stone mill,,,,round-stone-grind-house,ndf-szl-vms-dwv,wikidata-synth
+private island resort,,,,private-island-rest-house,dfx-xlm-lnf-dwv,wikidata-synth
+sand and gravel plant,,,,sand-gravel-industry-factory,fdm-scv-zvc-bdk,wikidata-synth

@@ -1,0 +1,452 @@
+name,chinese,russian,arabic,expression,code,source
+circle,圆,круг,دائرة,circle,whn,base-atom
+square,正方形,квадрат,مربع,square,nwn,base-atom
+line,直线,линия,خط,line,zht,base-atom
+point,点,точка,نقطة,point,hfd,base-atom
+curve,曲线,кривая,منحنى,curve,whd,base-atom
+angle,角,угол,زاوية,angle,wkx,base-atom
+arc,弧,дуга,قوس,arc,wbl,base-atom
+ring,环,кольцо,حلقة,ring,vzf,base-atom
+disk,圆盘,диск,قرص,disk,whs,base-atom
+ball,球体,шар,كرة,ball,dlk,base-atom
+sphere,球面,сфера,كرة هندسية,sphere,vtz,base-atom
+cube,立方体,куб,مكعب,cube,whx,base-atom
+cone,圆锥,конус,مخروط,cone,tmr,base-atom
+prism,棱柱,призма,منشور,prism,wsl,base-atom
+column,圆柱,колонна,عمود,column,zzr,base-atom
+arch,拱形,арка,قنطرة,arch,nvk,base-atom
+dome,穹顶,купол,قبة,dome,whc,base-atom
+spiral,螺线,спираль,حلزون,spiral,nwm,base-atom
+wave,波浪线,волна,موجة,wave,zmc,base-atom
+star,星形,звезда,نجمة,star,xcr,base-atom
+cross,十字形,крест,صليب,cross,nss,base-atom
+wedge,楔形,клин,إسفين,wedge,wfs,base-atom
+hook,钩形,крюк,خطاف,hook,bvb,base-atom
+loop,环形扣,петля,عروة,loop,bvk,base-atom
+knot,纽结,узел,عقدة,knot,zsk,base-atom
+grid,网格,сетка,شبكة مربعات,grid,hrc,base-atom
+mesh,网面,ячеистая сеть,شبكة,mesh,ltm,base-atom
+net,展开图网,развёртка,شبكة هندسية,net,bkl,base-atom
+band,带形,полоса,شريط,band,zhv,base-atom
+stripe,条纹,полоска,خط ملون,stripe,bzk,base-atom
+spot,斑点,пятно,بقعة,spot,zcs,base-atom
+edge,棱边,ребро,حافة,edge,mkd,base-atom
+corner,角隅,угол,ركن,corner,zwd,base-atom
+face,面,грань,وجه,face,sdf,base-atom
+surface,曲面,поверхность,سطح,surface,zcx,base-atom
+plane,平面,плоскость,مستوى,plane,whv,base-atom
+triangle,三角形,треугольник,مثلث,triangle,wsn,base-atom
+rectangle,矩形,прямоугольник,مستطيل,rectangle,wsr,base-atom
+kite,筝形,дельтоид,طائرة ورقية,kite,bdw,base-atom
+crescent,新月形,полумесяц,هلال,crescent,dml,base-atom
+oval,卵形,овал,بيضاوي,oval,dsv,base-atom
+ellipse,椭圆,эллипс,قطع ناقص,ellipse,wss,base-atom
+lens,透镜形,линза,عدسة,lens,tbh,base-atom
+sector,扇形,сектор,قطاع دائري,sector,wfd,base-atom
+segment,弓形线段,сегмент,قطعة,segment,tks,base-atom
+cylinder,圆柱体,цилиндр,أسطوانة,cylinder,wsh,base-atom
+funnel,漏斗形,воронка,قمع,funnel,wsv,base-atom
+pyramid,棱锥,пирамида,هرم,pyramid,whb,base-atom
+maze,迷宫,лабиринт,متاهة,maze,tbz,base-atom
+rhombus,菱形,ромб,معين,slant-equal-square,snv-nkk-nwn,curated
+parallelogram,平行四边形,параллелограмм,متوازي أضلاع,slant-pair-rectangle,snv-zsx-wsr,curated
+trapezoid,梯形,трапеция,شبه منحرف,one-pair-flat-shape,mdn-zsx-nbd-vvv,curated
+pentagon,五边形,пятиугольник,خماسي,five-side-shape,mdk-zcf-vvv,curated
+hexagon,六边形,шестиугольник,سداسي,six-side-shape,mdh-zcf-vvv,curated
+heptagon,七边形,семиугольник,سباعي,seven-side-shape,mds-zcf-vvv,curated
+octagon,八边形,восьмиугольник,ثماني,eight-side-shape,mdf-zcf-vvv,curated
+nonagon,九边形,девятиугольник,تساعي,nine-side-shape,mdv-zcf-vvv,curated
+decagon,十边形,десятиугольник,عشاري,ten-side-shape,mdz-zcf-vvv,curated
+polygon,多边形,многоугольник,مضلع,many-side-shape,xbs-zcf-vvv,curated
+semicircle,半圆,полукруг,نصف دائرة,half-circle,lbs-whn,curated
+annulus,圆环,кольцо плоское,حلقة دائرية,flat-ring-disk,nbd-vzf-whs,curated
+parabola,抛物线,парабола,قطع مكافئ,open-cup-curve,nms-bkz-whd,curated
+hyperbola,双曲线,гипербола,قطع زائد,twin-open-curve,dcb-nms-whd,curated
+helix,螺旋线,винтовая линия,لولب ثلاثي,rise-coil-spiral,zmr-bxd-nwm,curated
+catenary,悬链线,цепная линия,منحنى السلسلة,hang-chain-curve,hrw-zhz-whd,curated
+cycloid,摆线,циклоида,دويري,roll-wheel-curve,zdd-bmm-whd,curated
+cardioid,心形线,кардиоида,منحنى قلبي,heart-loop-curve,mkb-bvk-whd,curated
+lemniscate,双纽线,лемниската,منحنى ليمينسكيت,eight-loop-curve,mdf-bvk-whd,curated
+sinusoid,正弦曲线,синусоида,منحنى جيبي,smooth-cycle-wave,nhb-mbx-zmc,curated
+spline,样条曲线,сплайн,منحنى سلاين,smooth-bend-curve,nhb-whm-whd,curated
+fractal,分形,фрактал,كسرية هندسية,self-repeat-shape,mms-mbc-vvv,curated
+torus,环面,тор,طارة,hollow-ring-solid,nfn-vzf-nbx,curated
+tetrahedron,四面体,тетраэдр,رباعي الوجوه,four-face-solid,mdt-sdf-nbx,curated
+octahedron,八面体,октаэдр,ثماني الوجوه,eight-face-solid,mdf-sdf-nbx,curated
+dodecahedron,十二面体,додекаэдр,اثنا عشري الوجوه,twelve-face-solid,mdc-sdf-nbx,curated
+icosahedron,二十面体,икосаэдр,عشروني الوجوه,many-triangle-solid,xbs-wsn-nbx,curated
+polyhedron,多面体,многогранник,متعدد الوجوه,many-face-solid,xbs-sdf-nbx,curated
+cuboid,长方体,прямоугольный параллелепипед,متوازي مستطيلات,box-rectangle-solid,dwt-wsr-nbx,curated
+ellipsoid,椭球体,эллипсоид,مجسم إهليلجي,stretch-egg-sphere,klv-fkl-vtz,curated
+hemisphere,半球体,полусфера,نصف كرة,half-sphere,lbs-vtz,curated
+frustum,截头锥体,усечённый конус,جذع مخروط,cut-top-cone,kvd-zcz-tmr,curated
+mobius strip,莫比乌斯带,лента Мёбиуса,شريط موبيوس,one-side-twist-strip,mdn-zcf-znn-xwn,curated
+klein bottle,克莱因瓶,бутылка Клейна,زجاجة كلاين,one-side-loop-surface,mdn-zcf-bvk-zcx,curated
+tesseract,超立方体,тессеракт,تيسيراكت,four-axis-cube,mdt-hwm-whx,curated
+hypercube,多维立方体,гиперкуб,مكعب فائق,high-axis-cube,nnx-hwm-whx,curated
+simplex,单纯形,симплекс,مبسط هندسي,base-point-solid,nmr-hfd-nbx,curated
+lattice,晶格点阵,решётка,شبكة بلورية,regular-point-grid,nfz-hfd-hrc,curated
+tessellation,密铺镶嵌,замощение,تبليط هندسي,tight-fit-tile-grid,nnb-nmc-bll-hrc,curated
+chevron,人字纹,шеврон,نقش شيفرون,angle-stripe-pattern,wkx-bzk-hzs,curated
+zigzag,锯齿线,зигзаг,خط متعرج,sharp-turn-line,nfc-wkc-zht,curated
+checkered,棋盘格,клетчатый узор,مربعات شطرنج,chess-square-pattern,bdm-nwn-hzs,curated
+plaid,格纹,шотландка,نقش مربعات,cross-stripe-pattern,nss-bzk-hzs,curated
+polka dot,波点,горошек,نقاط بولكا,round-dot-pattern,ndf-whf-hzs,curated
+honeycomb,蜂巢格,соты,خلية نحل,six-cell-grid,mdh-dwr-hrc,curated
+labyrinth,单径迷宫,лабиринт однопутный,متاهة أحادية,single-path-maze,dzf-mtr-tbz,curated
+vortex,涡旋形,вихревая форма,دوامة شكلية,spin-funnel-swirl,zbh-wsv-wft,curated
+diamond shape,菱形块,ромб-фигура,شكل معين,point-four-side-shape,hfd-mdt-zcf-vvv,curated
+heart shape,心形,сердцевидная форма,شكل قلب,twin-curve-heart-shape,dcb-whd-mkb-vvv,curated
+teardrop,泪滴形,каплевидная форма,شكل دمعة,point-round-drop,hfd-ndf-wkw,curated
+trefoil,三叶形,трилистник,ثلاثي الوريقات,three-leaf-shape,mdb-xsf-vvv,curated
+quatrefoil,四叶形,четырёхлистник,رباعي الوريقات,four-leaf-shape,mdt-xsf-vvv,curated
+pentagram,五角星,пентаграмма,نجمة خماسية,five-point-star,mdk-hfd-xcr,curated
+hexagram,六角星,гексаграмма,نجمة سداسية,six-point-star,mdh-hfd-xcr,curated
+quadrilateral,四边形,четырёхугольник,رباعي أضلاع,four-side-shape,mdt-zcf-vvv,curated
+hendecagon,十一边形,одиннадцатиугольник,أحادي عشري,eleven-side-shape,mdx-zcf-vvv,curated
+dodecagon,十二边形,двенадцатиугольник,اثنا عشري أضلاع,twelve-side-shape,mdc-zcf-vvv,curated
+hexahedron,六面体,гексаэдр,سداسي الوجوه,six-face-solid,mdh-sdf-nbx,curated
+octagram,八角星,октаграмма,نجمة ثمانية,eight-point-star,mdf-hfd-xcr,curated
+equilateral triangle,等边三角形,равносторонний треугольник,مثلث متساوي الأضلاع,equal-side-triangle,nkk-zcf-wsn,curated
+isosceles triangle,等腰三角形,равнобедренный треугольник,مثلث متساوي الساقين,pair-equal-triangle,zsx-nkk-wsn,curated
+scalene triangle,不等边三角形,разносторонний треугольник,مثلث مختلف الأضلاع,rough-side-triangle,nct-zcf-wsn,curated
+right triangle,直角三角形,прямоугольный треугольник,مثلث قائم الزاوية,square-angle-triangle,nwn-wkx-wsn,curated
+acute triangle,锐角三角形,остроугольный треугольник,مثلث حاد الزوايا,sharp-angle-triangle,nfc-wkx-wsn,curated
+obtuse triangle,钝角三角形,тупоугольный треугольник,مثلث منفرج الزاوية,wide-angle-triangle,nbh-wkx-wsn,curated
+right angle,直角,прямой угол,زاوية قائمة,square-corner-angle,nwn-zwd-wkx,curated
+acute angle,锐角,острый угол,زاوية حادة,sharp-small-angle,nfc-nnz-wkx,curated
+obtuse angle,钝角,тупой угол,زاوية منفرجة,wide-open-angle,nbh-nms-wkx,curated
+straight angle,平角,развёрнутый угол,زاوية مستقيمة,half-turn-angle,lbs-wkc-wkx,curated
+antiprism,反棱柱,антипризма,منشور مضاد,twist-base-prism,znn-nmr-wsl,curated
+bipyramid,双锥体,бипирамида,هرم مزدوج,twin-base-apex-solid,dcb-nmr-zwk-nbx,curated
+trapezohedron,偏方面体,трапецоэдр,متعدد أوجه طائري,kite-face-solid,bdw-sdf-nbx,curated
+cupola,台塔,купол-многогранник,قبة هندسية,dome-roof-solid,whc-bhd-nbx,curated
+rhombohedron,菱面体,ромбоэдр,معيني الوجوه,slant-equal-cube,snv-nkk-whx,curated
+parallelepiped,平行六面体,параллелепипед,متوازي سطوح,slant-box-solid,snv-dwt-nbx,curated
+triangular prism,三棱柱,треугольная призма,منشور ثلاثي,triangle-prism,wsn-wsl,curated
+pentagonal prism,五棱柱,пятиугольная призма,منشور خماسي,five-side-prism,mdk-zcf-wsl,curated
+hexagonal prism,六棱柱,шестиугольная призма,منشور سداسي,six-side-prism,mdh-zcf-wsl,curated
+square pyramid,正四棱锥,четырёхугольная пирамида,هرم رباعي,square-apex-solid,nwn-zwk-nbx,curated
+triangular pyramid,三棱锥,треугольная пирамида,هرم ثلاثي,triangle-apex-solid,wsn-zwk-nbx,curated
+pentagonal pyramid,五棱锥,пятиугольная пирамида,هرم خماسي,five-apex-solid,mdk-zwk-nbx,curated
+hexagonal pyramid,六棱锥,шестиугольная пирамида,هرم سداسي,six-apex-solid,mdh-zwk-nbx,curated
+truncated cube,截角立方体,усечённый куб,مكعب مقطوع,cut-corner-cube,kvd-zwd-whx,curated
+truncated octahedron,截角八面体,усечённый октаэдр,ثماني وجوه مقطوع,cut-eight-face-solid,kvd-mdf-sdf-nbx,curated
+truncated tetrahedron,截角四面体,усечённый тетраэдр,رباعي وجوه مقطوع,cut-four-face-solid,kvd-mdt-sdf-nbx,curated
+truncated icosahedron,截角二十面体,усечённый икосаэдр,عشروني وجوه مقطوع,cut-triangle-ball-solid,kvd-wsn-dlk-nbx,curated
+truncated dodecahedron,截角十二面体,усечённый додекаэдр,اثنا عشري مقطوع,cut-twelve-face-solid,kvd-mdc-sdf-nbx,curated
+cuboctahedron,截半立方体,кубооктаэдр,مكعب ثماني,cube-eight-mix-solid,whx-mdf-cfl-nbx,curated
+paraboloid,抛物面,параболоид,سطح مكافئ,spin-cup-surface,zbh-bkz-zcx,curated
+hyperboloid,双曲面,гиперболоид,سطح زائد,saddle-waist-surface,bvr-szf-zcx,curated
+catenoid,悬链曲面,катеноид,سطح سلسلي,waist-ring-surface,szf-vzf-zcx,curated
+helicoid,螺旋面,геликоид,سطح لولبي,spiral-slope-surface,nwm-xlf-zcx,curated
+epicycloid,外摆线,эпициклоида,دويري خارجي,outer-roll-circle-curve,zlk-zdd-whn-whd,curated
+hypocycloid,内摆线,гипоциклоида,دويري داخلي,inner-roll-circle-curve,zlm-zdd-whn-whd,curated
+astroid,星形线,астроида,منحنى نجمي,four-peak-star-curve,mdt-lbt-xcr-whd,curated
+geodesic,测地线,геодезическая,خط جيوديسي,short-surface-curve,nfw-zcx-whd,curated
+trefoil knot,三叶结,трилистник-узел,عقدة ثلاثية,three-cross-knot,mdb-nss-zsk,curated
+torus knot,环面结,торический узел,عقدة طارية,ring-wrap-knot,vzf-bnt-zsk,curated
+hexagonal tiling,六边形密铺,шестиугольное замощение,تبليط سداسي,six-side-tile-grid,mdh-zcf-bll-hrc,curated
+square tiling,正方形密铺,квадратное замощение,تبليط مربع,square-tile-grid,nwn-bll-hrc,curated
+triangular tiling,三角形密铺,треугольное замощение,تبليط مثلث,triangle-tile-grid,wsn-bll-hrc,curated
+spindle,纺锤形,веретено,مغزلي,narrow-twin-tip-solid,nxx-dcb-zrf-nbx,curated
+lozenge,长菱形,вытянутый ромб,معين ممدود,narrow-slant-square,nxx-snv-nwn,curated
+herringbone,人字斜纹,ёлочка,نقش متعرج منسوج,weave-angle-pattern,mmx-wkx-hzs,curated
+conic section,圆锥曲线,коническое сечение,قطع مخروطي,slice-cone-curve,cdd-tmr-whd,curated
+abstract polytope,抽象多胞形,абстрактный многогранник,متعدد أكناف مجرد,pure-high-face-solid,ntf-nnx-sdf-nbx,wikidata-shape
+algebraic curve,代數曲線,алгебраическая кривая,منحنى جبري,rule-curve,mfb-whd,wikidata-shape
+aperiodic tiling,非周期性密鋪,Апериодичная мозаика,تبليط لادوري,free-tile-grid,mzk-bll-hrc,wikidata-shape
+augmented dodecahedron,側錐正十二面體,Наращённый додекаэдр,اثنا عشري وجوه مُعزَّز,add-twelve-face-solid,wxf-mdc-sdf-nbx,wikidata-shape
+augmented hexagonal prism,側錐六角柱,Наращённая шестиугольная призма,موشور مُسدَّس مُعزَّز,add-six-prism,wxf-mdh-wsl,wikidata-shape
+augmented pentagonal prism,侧锥五角柱,Наращённая пятиугольная призма,موشور مُخمَّس مُعزَّز,add-five-prism,wxf-mdk-wsl,wikidata-shape
+augmented triangular prism,侧锥三角柱,увеличенная треугольная призма,موشور مُثلَّث مُعزَّز,add-triangle-prism,wxf-wsn-wsl,wikidata-shape
+augmented tridiminished icosahedron,側錐正二十面體欠三側錐,Наращённый трижды отсечённый икосаэдр,عشروني وجوه ثلاثي بخس مُعزَّز,add-three-triangle-solid,wxf-mdb-wsn-nbx,wikidata-shape
+augmented truncated cube,側台塔截角立方體,Наращённый усечённый куб,مُكعَّب مبتور مُعزَّز,add-cut-cube,wxf-kvd-whx,wikidata-shape
+augmented truncated dodecahedron,側帳塔截角十二面體,Наращённый усечённый додекаэдр,اثنا عشري وجوه مبتور مُعزَّز,add-cut-twelve-solid,wxf-kvd-mdc-nbx,wikidata-shape
+augmented truncated tetrahedron,側台塔截角四面體,Наращённый усечённый тетраэдр,رباعي وجوه مبتور مُعزَّز,add-cut-four-solid,wxf-kvd-mdt-nbx,wikidata-shape
+biaugmented pentagonal prism,间二侧锥五角柱,Дважды наращённая пятиугольная призма,موشور مُخمَّس ثنائي التعزيز,pair-five-prism,zsx-mdk-wsl,wikidata-shape
+biaugmented triangular prism,二侧锥三角柱,Дважды наращённая треугольная призма,موشور مُثلَّث ثنائي التعزيز,pair-triangle-prism,zsx-wsn-wsl,wikidata-shape
+biaugmented truncated cube,對二側帳塔截角立方體,Дважды наращённый усечённый куб,مُكعَّب مبتور ثنائي التعزيز,pair-cut-cube,zsx-kvd-whx,wikidata-shape
+bicentric polygon,雙心多邊形,бицентрический многоугольник,مضلع ثنائي المركز,twin-many-side-shape,dcb-xbs-zcf-vvv,wikidata-shape
+bicentric quadrilateral,雙心四邊形,вписанно-описанный четырёхугольник,رباعي أضلاع ثنائي المركز,twin-four-side-shape,dcb-mdt-zcf-vvv,wikidata-shape
+bisect-diagonal quadrilateral,平分对角线四边形,"четырехугольник с диагональю, делимой пополам другой диагональю",رباعي أضلاع متناصف القطرين,half-slant-four-shape,lbs-snv-mdt-vvv,wikidata-shape
+circular arc,圆弧,дуга окружности,قوس دائرية,circle-arc,whn-wbl,wikidata-shape
+circumscribed circle,外接圆,описанная окружность,دائرة محيطة,outer-circle,zlk-whn,wikidata-shape
+circumscribed sphere,外接球,Описанная сфера,كرة محيطة,outer-sphere,zlk-vtz,wikidata-shape
+closed curve,闭合曲线,замкнутая кривая,منحنٍ مغلق,shut-curve,klh-whd,wikidata-shape
+concave polygon,凹多边形,вогнутый многоугольник,مضلع مقعر,dip-many-side-shape,whk-xbs-zcf-vvv,wikidata-shape
+convex polygon,凸多边形,выпуклый многоугольник,مُضلَّع مُحدَّب,bulge-many-side-shape,whh-xbs-zcf-vvv,wikidata-shape
+convex polyhedron,凸多面体,выпуклый многогранник,متعدد وجوه محدب,bulge-many-face-solid,whh-xbs-sdf-nbx,wikidata-shape
+convex polytope,凸多胞形,выпуклый политоп,متعدد أكناف محدب,bulge-high-face-solid,whh-nnx-sdf-nbx,wikidata-shape
+cross-polytope,正轴体,гипероктаэдр,متعدد أكناف تصالبي,cross-high-face-solid,nss-nnx-sdf-nbx,wikidata-shape
+cubic plane curve,三次平面曲線,кубика,منحنى مستو مكعب,cube-plane-curve,whx-whv-whd,wikidata-shape
+cubic pyramid,立方體錐體,кубическая пирамида,هرم مُكعَّب,cube-apex-solid,whx-zwk-nbx,wikidata-shape
+cyclic polygon,圓內接多邊形,вписанный многоугольник,مضلع دائري,circle-many-side-shape,whn-xbs-zcf-vvv,wikidata-shape
+cyclic quadrilateral,圆内接四边形,вписанный четырёхугольник,رباعي أضلاع دائري,circle-four-side-shape,whn-mdt-zcf-vvv,wikidata-shape
+decagonal prism,十角柱,десятиугольная призма,موشور مُعشَّر,ten-prism,mdz-wsl,wikidata-shape
+dual polyhedron,对偶多面体,двойственный многогранник,متعدد وجوه ثنوي,pair-many-face-solid,zsx-xbs-sdf-nbx,wikidata-shape
+dual polytope,对偶多面体,двойственный политоп,متعدد أكناف ثِنْوِيّ,pair-high-face-solid,zsx-nnx-sdf-nbx,wikidata-shape
+elliptic curve,椭圆曲线,эллиптическая кривая,منحنى إهليلجي,ellipse-curve,wss-whd,wikidata-shape
+elongated bipyramid,雙角錐柱,удлинённая бипирамида,ثنائي هرم مُطال,long-twin-apex-solid,nnv-dcb-zwk-nbx,wikidata-shape
+elongated pentagonal bipyramid,双五角锥柱,удлинённая пятиугольная бипирамида,ثنائي هرم مُخمَّس مُطال,long-five-twin-solid,nnv-mdk-dcb-nbx,wikidata-shape
+elongated pentagonal cupola,正五角台塔柱,Удлинённый пятискатный купол,قبة مُخمَّسة مُطالة,long-five-dome-solid,nnv-mdk-whc-nbx,wikidata-shape
+elongated pentagonal pyramid,正五角锥柱,Удлинённая пятиугольная пирамида,هرم مُخمَّس مُطال,long-five-apex-solid,nnv-mdk-zwk-nbx,wikidata-shape
+elongated square bipyramid,双四角锥柱,удлинённая четырёхугольная бипирамида,ثنائي هرم مُربَّع مُطال,long-square-twin-solid,nnv-nwn-dcb-nbx,wikidata-shape
+elongated square cupola,正四角台塔柱,Удлинённый четырёхскатный купол,قبة مُربَّعة مُطالة,long-square-dome-solid,nnv-nwn-whc-nbx,wikidata-shape
+elongated square pyramid,正四角锥柱,Удлинённая четырёхугольная пирамида,هرم مُربَّع مُطال,long-square-apex-solid,nnv-nwn-zwk-nbx,wikidata-shape
+elongated triangular bipyramid,双三角锥柱,удлинённая треугольная бипирамида,ثنائي هرم مُثلَّث مُطال,long-triangle-twin-solid,nnv-wsn-dcb-nbx,wikidata-shape
+elongated triangular cupola,正三角台塔柱,Удлинённый трёхскатный купол,قبة مثلثة مُطالة,long-triangle-dome-solid,nnv-wsn-whc-nbx,wikidata-shape
+elongated triangular pyramid,正三角錐柱,удлинённая треугольная пирамида,هرم مُثلَّث مُطال,long-triangle-apex-solid,nnv-wsn-zwk-nbx,wikidata-shape
+equilateral pentagon,等邊五邊形,равносторонний пятиугольник,مخمس متساوي الأضلاع,equal-five-side-shape,nkk-mdk-zcf-vvv,wikidata-shape
+equilateral polygon,等边多边形,равносторонний многоугольник,متساوي الأضلاع,equal-many-side-shape,nkk-xbs-zcf-vvv,wikidata-shape
+golden rectangle,黄金矩形,Золотой прямоугольник,مستطيل ذهبي,gold-rectangle,slt-wsr,wikidata-shape
+golden rhombus,黄金菱形,золотой ромб,معين ذهبي,gold-slant-square,slt-snv-nwn,wikidata-shape
+golden triangle,黄金三角形,золотой треугольник,مثلث ذهبي,gold-triangle,slt-wsn,wikidata-shape
+great circle,大圆,большой круг,دائرة عظمى,great-circle,nnc-whn,wikidata-shape
+great dodecahedron,大十二面體,большой додекаэдр,اثنا عشري وجوه عظيم,great-twelve-face-solid,nnc-mdc-sdf-nbx,wikidata-shape
+great icosahedron,大二十面體,большой икосаэдр,عشروني وجوه عظيم,great-triangle-solid,nnc-wsn-nbx,wikidata-shape
+great stellated dodecahedron,大星形十二面體,большой звёздчатый додекаэдр,اثنا عشري وجوه مُستنجَم عظيم,great-star-twelve-solid,nnc-xcr-mdc-nbx,wikidata-shape
+gyroelongated pentagonal cupola,正五角台塔反角柱,Скрученно удлинённый пятискатный купол,قبة مُخمَّسة مُطالة بالبرم,twist-five-dome-solid,znn-mdk-whc-nbx,wikidata-shape
+gyroelongated pentagonal pyramid,正五角锥反角柱,Скрученно удлинённая пятиугольная пирамида,هرم مخمس مطال بالبرم,twist-five-apex-solid,znn-mdk-zwk-nbx,wikidata-shape
+gyroelongated square bipyramid,双四角锥反角柱,Скрученно удлинённая четырёхугольная бипирамида,ثنائي هرم مُربَّع مُطال بالبرم,twist-square-twin-solid,znn-nwn-dcb-nbx,wikidata-shape
+gyroelongated square cupola,正四角帐塔反角柱,Скрученно удлинённый четырёхскатный купол,قبة مُربَّعة مُطالة بالبرم,twist-square-dome-solid,znn-nwn-whc-nbx,wikidata-shape
+gyroelongated square pyramid,正四角锥反角柱,Скрученно удлинённая четырёхугольная пирамида,هرم مربع مطال بالبرم,twist-square-apex-solid,znn-nwn-zwk-nbx,wikidata-shape
+gyroelongated triangular cupola,正三角帐塔反角柱,Скрученно удлинённый трёхскатный купол,قبة مُثلَّثة مُطالة بالبرم,twist-triangle-dome-solid,znn-wsn-whc-nbx,wikidata-shape
+half-plane,半平面,Полуплоскость,نصف مستوٍ,half-plane,lbs-whv,wikidata-shape
+heptagonal prism,七角柱,семиугольная призма,موشور مُسبَّع,seven-prism,mds-wsl,wikidata-shape
+heptagonal pyramid,七角錐,семиугольная пирамида,هرم مُسبَّع,seven-apex-solid,mds-zwk-nbx,wikidata-shape
+hexagonal bipyramid,雙六角錐,гексогональная бипирамида,ثنائي الهرم المُسدَّس,six-twin-apex-solid,mdh-dcb-zwk-nbx,wikidata-shape
+hyperbolic triangle,雙曲三角形,гиперболический треугольник,مثلث زائدي,saddle-triangle,bvr-wsn,wikidata-shape
+inscribed circle,内切圆,вписанная окружность,دوائر خارجية وداخلية لمثلث,inner-circle,zlm-whn,wikidata-shape
+inscribed sphere,内切球,вписанная сфера,كرة داخلية,inner-sphere,zlm-vtz,wikidata-shape
+isosceles right triangle,等腰直角三角形,равнобедренный прямоугольный треугольник,مثلث قائم الزاوية متساوي الساقين,pair-right-triangle,zsx-mfm-wsn,wikidata-shape
+isosceles trapezoid,等腰梯形,равнобедренная трапеция,شبه منحرف متساوي الساقين,pair-flat-four-shape,zsx-nbd-mdt-vvv,wikidata-shape
+line segment,线段,отрезок,قطعة مستقيمة,line-segment,zht-tks,wikidata-shape
+medial triangle,中点三角形,серединный треугольник,مثلث متوسط,middle-triangle,zrw-wsn,wikidata-shape
+nine-point circle,九点圆,окружность девяти точек,دائرة النقاط التسعة,nine-point-circle,mdv-hfd-whn,wikidata-shape
+octagonal prism,八角柱,восьмиугольная призма,موشور مُثمَّن,eight-prism,mdf-wsl,wikidata-shape
+octahedral pyramid,八面體錐,Октаэдрическая пирамида,هرم ثماني الوجوه,eight-apex-solid,mdf-zwk-nbx,wikidata-shape
+parallel line,平行线,параллельная линия,خط موازٍ,pair-line,zsx-zht,wikidata-shape
+pedal curve,垂足曲线,Подера,منحنى قدمي,foot-curve,sdc-whd,wikidata-shape
+pedal triangle,垂足三角形,подерный треугольник,مثلث قدمي,foot-triangle,sdc-wsn,wikidata-shape
+pentagonal bipyramid,双五角锥,пентагональная бипирамида,ثنائي هرم مُخمَّس,five-twin-apex-solid,mdk-dcb-zwk-nbx,wikidata-shape
+pentagonal cupola,正五角台塔,пятискатный купол,قبة مُخمَّسة,five-dome-solid,mdk-whc-nbx,wikidata-shape
+pentagonal polytope,正五边形,пентагональный политоп,متعدد أكناف مخمسي,five-high-face-solid,mdk-nnx-sdf-nbx,wikidata-shape
+pentagonal trapezohedron,五方偏方面體,пятиугольный трапецоэдр,حدئي وجوه مخمس,five-kite-face-solid,mdk-bdw-sdf-nbx,wikidata-shape
+plane curve,平面曲线,плоская кривая,منحنى مستو,plane-curve,whv-whd,wikidata-shape
+polar circle,极圈,полярный круг,الدائرة القطبية,pole_axis-circle,xmf-whn,wikidata-shape
+prismatic uniform polyhedron,柱形均勻多面體,Призматический однородный многогранник,متعدد وجوه محتتن موشوري,prism-even_flat-many-solid,wsl-ntm-xbs-nbx,wikidata-shape
+projective polyhedron,射影多面體,проективный полиэдр,متعدد وجوه إسقاطي,ray-many-face-solid,wtn-xbs-sdf-nbx,wikidata-shape
+quartic plane curve,四次平面曲线,плоская кривая четвёртой степени,منحن مستو من الدرجة الرابعة,four-plane-curve,mdt-whv-whd,wikidata-shape
+rectangular cuboid,長方體,прямоугольный параллелепипед,متوازي مستطيلات,rectangle-box-solid,wsr-dwt-nbx,wikidata-shape
+regular decagon,正十邊形,правильный десятиугольник,مُعَشَّر منتظم,regular-ten-side-shape,nfz-mdz-zcf-vvv,wikidata-shape
+regular dodecahedron,正十二面體,правильный додекаэдр,اثنا عشري وجوه منتظم,regular-twelve-face-solid,nfz-mdc-sdf-nbx,wikidata-shape
+regular grid,非结构网格,регулярная сетка,تقفيصة منتظمة,regular-grid,nfz-hrc,wikidata-shape
+regular heptagon,正七邊形,правильный семиугольник,مسبع منتظم,regular-seven-side-shape,nfz-mds-zcf-vvv,wikidata-shape
+regular hexagon,正六边形,правильный шестиугольник,مسدس منتظم,regular-six-side-shape,nfz-mdh-zcf-vvv,wikidata-shape
+regular icosahedron,正二十面体,правильный икосаэдр,عشروني وجوه منتظم,regular-triangle-solid,nfz-wsn-nbx,wikidata-shape
+regular nonagon,正九邊形,правильный девятиугольник,متسع منتظم,regular-nine-side-shape,nfz-mdv-zcf-vvv,wikidata-shape
+regular octagon,正八邊形,правильный восьмиугольник,مثمن منتظم,regular-eight-side-shape,nfz-mdf-zcf-vvv,wikidata-shape
+regular octahedron,正八面體,правильный октаэдр,ثماني وجوه منتظم,regular-eight-face-solid,nfz-mdf-sdf-nbx,wikidata-shape
+regular pentagon,正五边形,правильный пятиугольник,مخمس منتظم,regular-five-side-shape,nfz-mdk-zcf-vvv,wikidata-shape
+regular polygon,正多边形,регулярный многоугольник,مضلع منتظم,regular-many-side-shape,nfz-xbs-zcf-vvv,wikidata-shape
+regular polyhedron,正多面体,регулярный многогранник,متعدد وجوه منتظم,regular-many-face-solid,nfz-xbs-sdf-nbx,wikidata-shape
+regular polytope,正圖形,регулярный многомерный многогранник,متعدد أكناف منتظم,regular-high-face-solid,nfz-nnx-sdf-nbx,wikidata-shape
+regular pyramid,正棱锥,правильная пирамида,هرم منتظم,regular-apex-solid,nfz-zwk-nbx,wikidata-shape
+regular skew polyhedron,扭歪多面體,правильный косой многогранник,متعدد وجوه متجانف منتظَم,regular-slant-many-solid,nfz-snv-xbs-nbx,wikidata-shape
+regular star polygon,星形多边形,правильный звёздчатый многоугольник,مضلع نجمي,regular-star-many-shape,nfz-xcr-xbs-vvv,wikidata-shape
+regular tetrahedron,正四面體,правильный тетраэдр,رباعي وجوه منتظم,regular-four-face-solid,nfz-mdt-sdf-nbx,wikidata-shape
+rhombic dodecahedron,菱形十二面体,ромбододекаэдр,اثنا عشري وجوه معينية,slant-twelve-face-solid,snv-mdc-sdf-nbx,wikidata-shape
+right kite,直角鷂形,прямоугольный дельтоид,حدأة قائمة,right-kite,mfm-bdw,wikidata-shape
+right prism,直角稜柱,прямая призма,موشور قائم,right-prism,mfm-wsl,wikidata-shape
+right trapezoid,直角梯形,прямоугольная трапеция,شبه منحرف قائم,right-flat-four-shape,mfm-nbd-mdt-vvv,wikidata-shape
+semi-axis,長軸,полуось,نصف المحور الأكبر والأصغر,half-axis,lbs-hwm,wikidata-shape
+simple closed curve,若尔当曲线,жорданова кривая,منحن بسيط مغلق,plain-shut-curve,dfn-klh-whd,wikidata-shape
+simple polygon,简单多边形,простой многоугольник,مضلع بسيط,plain-many-side-shape,dfn-xbs-zcf-vvv,wikidata-shape
+simple polytope,简单多胞形,простой политоп,متعدد أكناف بسيط,plain-high-face-solid,dfn-nnx-sdf-nbx,wikidata-shape
+skew polygon,扭歪多邊形,пространственный многоугольник,مضلع متجانف,slant-many-side-shape,snv-xbs-zcf-vvv,wikidata-shape
+small stellated dodecahedron,小星形十二面體,малый звёздчатый додекаэдр,اثنا عشري وجوه مستنجم صغير,small-star-twelve-solid,nnz-xcr-mdc-nbx,wikidata-shape
+snub cube,扭棱立方体,курносый куб,مكعب أفطس,twist-cube,znn-whx,wikidata-shape
+snub dodecahedron,扭棱十二面体,плосконосый додекаэдр,اثنا عشري وجوه أفطس,twist-twelve-face-solid,znn-mdc-sdf-nbx,wikidata-shape
+snub hexagonal tiling,扭稜六邊形鑲嵌,Плосконосая тришестиугольная мозаика,تبليط مسدسي أفطس,twist-six-tile-grid,znn-mdh-bll-hrc,wikidata-shape
+snub polyhedron,扭稜多面體,плосконосый многогранник,متعدد وجوه أفطس,twist-many-face-solid,znn-xbs-sdf-nbx,wikidata-shape
+snub square antiprism,扭棱四角反角柱,курносая квадратная антипризма,موشور تخالفي مربع أفطس,twist-square-prism,znn-nwn-wsl,wikidata-shape
+snub square tiling,扭稜正方形鑲嵌,Плосконосая квадратная мозаика,تبليط مربعي أفطس,twist-square-tile-grid,znn-nwn-bll-hrc,wikidata-shape
+spherical polyhedron,球面多面体,сферический многогранник,متعدد وجوه كروي,sphere-many-face-solid,vtz-xbs-sdf-nbx,wikidata-shape
+spherical triangle,球面三角形,сферический треугольник,مثلث كروي,sphere-triangle,vtz-wsn,wikidata-shape
+square cupola,正四角台塔,четырёхскатный купол,قبة مُربَّعة,square-dome-solid,nwn-whc-nbx,wikidata-shape
+star polyhedron,星形多面体,звёздчатый многогранник,متعدد وجوه نجمي,star-many-face-solid,xcr-xbs-sdf-nbx,wikidata-shape
+star-shaped polygon,星狀多邊形,звёздный многоугольник,مضلع نجمي الشكل,star-many-side-shape,xcr-xbs-zcf-vvv,wikidata-shape
+stellated octahedron,星形八面體,звёздчатый октаэдр,ثماني وجوه مستنجم,star-eight-face-solid,xcr-mdf-sdf-nbx,wikidata-shape
+tangential polygon,圓外切多邊形,описанный многоугольник,مضلع مماسي,touch-many-side-shape,zmz-xbs-zcf-vvv,wikidata-shape
+tangential quadrilateral,圓外切四邊形,описанный четырёхугольник,رباعي أضلاع مماسي,touch-four-side-shape,zmz-mdt-zcf-vvv,wikidata-shape
+tangential trapezoid,圓外切梯形,описанная трапеция,شبه منحرف مماسي,touch-flat-four-shape,zmz-nbd-mdt-vvv,wikidata-shape
+tangential triangle,外切三角形,тангенциальный треугольник,مُثلَّث مماسي,touch-triangle,zmz-wsn,wikidata-shape
+toroidal polyhedron,環形多面體,тороидальный многогранник,متعدد وجوه طاراني,ring-many-face-solid,vzf-xbs-sdf-nbx,wikidata-shape
+transverse plane,橫切面,трансверсальная плоскость,مستوى مستعرض,cross-plane,nss-whv,wikidata-shape
+triangular antiprism,三角反棱柱,треугольная антипризма,موشور تخالفي مثلث,triangle-twist-prism,wsn-znn-wsl,wikidata-shape
+triangular bipyramid,双三角锥,треугольная бипирамида,ثنائي هرم مُثلَّث,triangle-twin-apex-solid,wsn-dcb-zwk-nbx,wikidata-shape
+triangular cupola,正三角台塔,трёхскатный купол,قبة مُثلَّثة,triangle-dome-solid,wsn-whc-nbx,wikidata-shape
+triaugmented dodecahedron,三側錐正十二面體,Трижды наращённый додекаэдр,اثنا عشري وجوه ثلاثي التعزيز,three-twelve-face-solid,mdb-mdc-sdf-nbx,wikidata-shape
+triaugmented hexagonal prism,三側錐六角柱,Трижды наращённая шестиугольная призма,موشور مُسدَّس ثلاثي تعزيز,three-six-prism,mdb-mdh-wsl,wikidata-shape
+triaugmented triangular prism,三側錐三角柱,Трижды наращённая треугольная призма,موشور مُثلَّث ثلاثي التعزيز,three-triangle-prism,mdb-wsn-wsl,wikidata-shape
+triaugmented truncated dodecahedron,三側帳塔截角十二面體,Трижды наращённый усечённый додекаэдр,اثنا عشري وجوه مبتور ثلاثي التعزيز,three-cut-twelve-solid,mdb-kvd-mdc-nbx,wikidata-shape
+tridiminished icosahedron,正二十面體欠三側錐,Трижды отсечённый икосаэдр,عشروني وجوه ثلاثي البخس,three-triangle-solid,mdb-wsn-nbx,wikidata-shape
+trigonal trapezohedron,三方偏方面體,треугольный трапецоэдр,حدئي وجوه مثلث,three-kite-face-solid,mdb-bdw-sdf-nbx,wikidata-shape
+triple helix,三股螺旋,тройная винтовая линия,لولب ثلاثي,three-coil-spiral,mdb-bxd-nwm,wikidata-shape
+truncated cone,圆台,усечённый конус,مخروط ناقص,cut-cone,kvd-tmr,wikidata-shape
+truncated triangular trapezohedron,截对角三方偏方面体,многогранник Дюрера,حدئي وجوه مُثلَّث مبتور,cut-triangle-kite-solid,kvd-wsn-bdw-nbx,wikidata-shape
+uniform polyhedron,均勻多面體,однородный многогранник,متعدد وجوه محتتن,even_flat-many-face-solid,ntm-xbs-sdf-nbx,wikidata-shape
+uniform polytope,均勻多胞形,однородный политоп,متعدد أكناف محتتن,even_flat-high-face-solid,ntm-nnx-sdf-nbx,wikidata-shape
+uniform star polyhedron,星形均匀多面体,однородный звёздчатый многогранник,متعدد وجوه نجمي محتتن,even_flat-star-many-solid,ntm-xcr-xbs-nbx,wikidata-shape
+vertical circle,垂直圓,вертикальный круг,مقراب دائرة الارتفاع,tall-circle,nwh-whn,wikidata-shape
+antiparallel line,反平行,Антипараллельность,,reverse-line,cht-zht,wikidata-shape
+chamfered square tiling,倒角正方形鑲嵌,Квадратная мозаика с фаской,,trim-square-tile-grid,nwz-nwn-bll-hrc,wikidata-shape
+concave polyhedron,凹多面体,вогнутый многогранник,,dip-many-face-solid,whk-xbs-sdf-nbx,wikidata-shape
+convex cone,锥体,выпуклый конус,,bulge-cone,whh-tmr,wikidata-shape
+convex curve,凸曲,Выпуклая кривая,,bulge-curve,whh-whd,wikidata-shape
+decagonal antiprism,十角反角柱,десятиугольная антипризма,,ten-twist-prism,mdz-znn-wsl,wikidata-shape
+decagonal trapezohedron,十方偏方面體,декагональный трапецоэдр,,ten-kite-face-solid,mdz-bdw-sdf-nbx,wikidata-shape
+dodecagonal prism,十二角柱,двенадцатиугольная призма,,twelve-prism,mdc-wsl,wikidata-shape
+dual curve,對偶曲線,Дуальная кривая,,pair-curve,zsx-whd,wikidata-shape
+dual polygon,對偶多邊形,двойственный многоугольник,,pair-many-side-shape,zsx-xbs-zcf-vvv,wikidata-shape
+elongated hexagonal bipyramid,雙六角錐柱,удлинённая шестиугольная бипирамида,,long-six-twin-solid,nnv-mdh-dcb-nbx,wikidata-shape
+golden spiral,黄金螺线,золотая спираль,,gold-spiral,slt-nwm,wikidata-shape
+hemi-dodecahedron,十二面體半形,полудодекаэдр,,half-twelve-face-solid,lbs-mdc-sdf-nbx,wikidata-shape
+hemi-icosahedron,二十面體半形,полуикосаэдр,,half-triangle-solid,lbs-wsn-nbx,wikidata-shape
+heptagonal antiprism,七角反棱柱,семиугольная антипризма,,seven-twist-prism,mds-znn-wsl,wikidata-shape
+heptagonal bipyramid,雙七角錐,семиугольная бипирамида,,seven-twin-apex-solid,mds-dcb-zwk-nbx,wikidata-shape
+hexagonal antiprism,正六角反棱柱,Шестиугольная антипризма,,six-twist-prism,mdh-znn-wsl,wikidata-shape
+hexagonal trapezohedron,六方偏方面體,шестиугольный трапецоэдр,,six-kite-face-solid,mdh-bdw-sdf-nbx,wikidata-shape
+hyperbolic spiral,双曲螺线,Гиперболическая спираль,,saddle-spiral,bvr-nwm,wikidata-shape
+octagonal antiprism,八角反角柱,восьмиугольная антипризма,,eight-twist-prism,mdf-znn-wsl,wikidata-shape
+octagonal bipyramid,雙八角錐,восьмиугольная бипирамида,,eight-twin-apex-solid,mdf-dcb-zwk-nbx,wikidata-shape
+pentagonal antiprism,正五角反棱柱,пятиугольная антипризма,,five-twist-prism,mdk-znn-wsl,wikidata-shape
+pentagonal dodecahedron,五角十二面體,пятиугольный додекаэдр,,five-twelve-face-solid,mdk-mdc-sdf-nbx,wikidata-shape
+regular dodecagon,正十二邊形,правильный двенадцатиугольник,,regular-twelve-side-shape,nfz-mdc-zcf-vvv,wikidata-shape
+square antiprism,正四角反棱柱,Квадратная антипризма,,square-twist-prism,nwn-znn-wsl,wikidata-shape
+tetragonal trapezohedron,四方偏方面體,четырёхугольный трапецоэдр,,four-kite-face-solid,mdt-bdw-sdf-nbx,wikidata-shape
+truncated square tiling,截角正方形鑲嵌,Усечённая квадратная мозаика,,cut-square-tile-grid,kvd-nwn-bll-hrc,wikidata-shape
+apeirogonal antiprism,無限角反稜柱,,موشور تخالفي لانهائي الأضلاع,many-twist-prism,xbs-znn-wsl,wikidata-shape
+apeirogonal prism,無限角柱,,موشور لامنتهي الأضلاع,many-prism,xbs-wsl,wikidata-shape
+biaugmented hexagonal prism,二側錐六角柱,,موشور مُسدَّس ثنائي التعزيز,pair-six-prism,zsx-mdh-wsl,wikidata-shape
+chamfered cube,倒角立方體,,مكعب مشطوب,trim-cube,nwz-whx,wikidata-shape
+diminished trapezohedron,半偏方面體,,حدئي وجوه مبخوس,cut-kite-face-solid,kvd-bdw-sdf-nbx,wikidata-shape
+elongated cupola,帳塔柱,,قبة مُطالة,long-dome-solid,nnv-whc-nbx,wikidata-shape
+elongated pyramid,角錐柱,,هرم مُطال,long-apex-solid,nnv-zwk-nbx,wikidata-shape
+gyroelongated bipyramid,雙錐反柱體,,ثنائي هرم مُطال بالبرم,twist-twin-apex-solid,znn-dcb-zwk-nbx,wikidata-shape
+gyroelongated pyramid,角錐反角柱,,هرم مطال بالبرم,twist-apex-solid,znn-zwk-nbx,wikidata-shape
+hemi-octahedron,八面體半形,,ثماني وجوه نصفي,half-eight-face-solid,lbs-mdf-sdf-nbx,wikidata-shape
+hexagonal truncated trapezohedron,截角六方偏方面体,,حدئي وجوه مُسدَّس مبتور,six-cut-kite-solid,mdh-kvd-bdw-nbx,wikidata-shape
+skew quadrilateral,扭歪四邊形,,رباعي أضلاع متجانف,slant-four-side-shape,snv-mdt-zcf-vvv,wikidata-shape
+square truncated trapezohedron,截對角四方偏方面體,,حدئي وجوه مُربَّع مبتور,square-cut-kite-solid,nwn-kvd-bdw-nbx,wikidata-shape
+triangle mesh,三角网格,,خصاص مثلثي,triangle-mesh,wsn-ltm,wikidata-shape
+truncated great dodecahedron,截角大十二面體,,اثنا عشري وجوه عظيم مبتور,cut-great-twelve-solid,kvd-nnc-mdc-nbx,wikidata-shape
+apeirogonal tiling,二階無限邊形鑲嵌,,,many-tile-grid,xbs-bll-hrc,wikidata-shape
+chamfered dodecahedron,截角菱形三十面體,,,trim-twelve-face-solid,nwz-mdc-sdf-nbx,wikidata-shape
+chamfered tetrahedron,倒角四面體,,,trim-four-face-solid,nwz-mdt-sdf-nbx,wikidata-shape
+circular algebraic curve,圓代數曲線,,,circle-rule-curve,whn-mfb-whd,wikidata-shape
+elongated hexagonal pyramid,六角錐柱,,,long-six-apex-solid,nnv-mdh-zwk-nbx,wikidata-shape
+elongated octahedron,長八面體,,,long-eight-face-solid,nnv-mdf-sdf-nbx,wikidata-shape
+great stellated truncated dodecahedron,大星形截角十二面体,,,great-star-cut-solid,nnc-xcr-kvd-nbx,wikidata-shape
+octagonal trapezohedron,八方偏方面體,,,eight-kite-face-solid,mdf-bdw-sdf-nbx,wikidata-shape
+small stellated truncated dodecahedron,小星形截角十二面體,,,small-star-cut-solid,nnz-xcr-kvd-nbx,wikidata-shape
+stellated truncated hexahedron,星形截角立方体,,,star-cut-six-solid,xcr-kvd-mdh-nbx,wikidata-shape
+truncated great icosahedron,截角大二十面體,,,cut-great-triangle-solid,kvd-nnc-wsn-nbx,wikidata-shape
+central line,,центральная линия,خط مركزي,center-line,zwm-zht,wikidata-shape
+circular triangle,,круговой треугольник,مثلث دائري,circle-triangle,whn-wsn,wikidata-shape
+closed ball,,замкнутый шар,كرة مصمتة مغلقة,shut-ball,klh-dlk,wikidata-shape
+closed cylinder,,замкнутый цилиндр,أسطوانة مغلقة,shut-cylinder,klh-wsh,wikidata-shape
+convex quadrilateral,,выпуклый четырёхугольник,رباعي أضلاع محدب,bulge-four-side-shape,whh-mdt-zcf-vvv,wikidata-shape
+cyclic polytope,,циклический многогранник,متعدد أكناف دائري,circle-high-face-solid,whn-nnx-sdf-nbx,wikidata-shape
+decagonal bipyramid,,десятиугольная бипирамида,ثنائي هرم مُعشَّر,ten-twin-apex-solid,mdz-dcb-zwk-nbx,wikidata-shape
+dodecahedral pentagonal polytope,,додекаэдральный пентагональный политоп,متعدد أكناف مخمسي اثنا عشري الوجوه,twelve-five-high-solid,mdc-mdk-nnx-nbx,wikidata-shape
+horizontal plane,,горизонтальная плоскость,مستوٍ أفقي,flat-plane,nbd-whv,wikidata-shape
+icosahedral pentagonal polytope,,икосаэдральный пентагональный политоп,متعدد أكناف مخمسي عشروني الوجوه,triangle-five-high-solid,wsn-mdk-nnx-nbx,wikidata-shape
+inscribed triangle,,вписанный треугольник,مثلث مرسوم في دائرة,inner-triangle,zlm-wsn,wikidata-shape
+irregular polygon,,неправильный многоугольник,مضلع غير منتظم,rough-many-side-shape,nct-xbs-zcf-vvv,wikidata-shape
+open ball,,открытый шар,كرة مصمتة مفتوحة,open-ball,nms-dlk,wikidata-shape
+open cylinder,,открытый цилиндр,أسطوانة مفتوحة,open-cylinder,nms-wsh,wikidata-shape
+pedal polygon,,подерный многоугольник,مُضلَّع قدمي,foot-many-side-shape,sdc-xbs-zcf-vvv,wikidata-shape
+polyhedral pyramid,,полиэдральная пирамида,هرم ذات قاعدة متعددة الوجوه,solid-apex,nbx-zwk,wikidata-shape
+radial line,,радиальная линия,خط شعاعي,ray-line,wtn-zht,wikidata-shape
+regular convex polygon,,правильный выпуклый многоугольник,مضلع محدب منتظم,regular-bulge-many-shape,nfz-whh-xbs-vvv,wikidata-shape
+regular convex polytope,,правильный политоп,متعدد أكناف منتظم مُحدَّب,regular-bulge-high-solid,nfz-whh-nnx-nbx,wikidata-shape
+regular tessellation,,правильная тесселяция,رصف منتظم,regular-tile-grid,nfz-bll-hrc,wikidata-shape
+small circle,,малый круг,دائرة صغيرة,small-circle,nnz-whn,wikidata-shape
+spherical polygon,,сферический многоугольник,مُضلَّع كروي,sphere-many-side-shape,vtz-xbs-zcf-vvv,wikidata-shape
+star prism,,звёздчатая призма,موشور نجمي,star-prism,xcr-wsl,wikidata-shape
+truncated pyramid,,усечённая пирамида,هرم ناقص,cut-apex-solid,kvd-zwk-nbx,wikidata-shape
+uniform tessellation,,однородное замощение,رصف محتتن,even_flat-tile-grid,ntm-bll-hrc,wikidata-shape
+vertical plane,,вертикальная плоскость,مستوٍ شاقولي,tall-plane,nwh-whv,wikidata-shape
+back-front vertical plane,,"вертикальная плоскость, разделяющая перед и зад",,back-front-tall-plane,zct-zrt-nwh-whv,wikidata-shape
+base line,,основание,,base-line,nmr-zht,wikidata-shape
+bicentric trapezoid,,бицентрическая трапеция,,twin-flat-four-shape,dcb-nbd-mdt-vvv,wikidata-shape
+central triangle,,центральный треугольник,,center-triangle,zwm-wsn,wikidata-shape
+circumscribed triangle,,описанный треугольник,,outer-triangle,zlk-wsn,wikidata-shape
+closed half-line,,замкнутый луч,,shut-half-line,klh-lbs-zht,wikidata-shape
+diagonal stripe,,диагональная полоса,,slant-stripe,snv-bzk,wikidata-shape
+dodecagonal antiprism,,двенадцатиугольная антипризма,,twelve-twist-prism,mdc-znn-wsl,wikidata-shape
+dodecahedral pyramid,,Додекаэдрическая пирамида,,twelve-apex-solid,mdc-zwk-nbx,wikidata-shape
+elliptic plane,,эллиптическая плоскость,,ellipse-plane,wss-whv,wikidata-shape
+equilateral hyperbola,,равнобочная гипербола,,equal-twin-curve,nkk-dcb-whd,wikidata-shape
+grand antiprism,,большая антипризма,,great-twist-prism,nnc-znn-wsl,wikidata-shape
+horizontal axis,,горизонтальная ось,,flat-axis,nbd-hwm,wikidata-shape
+horizontal line,,горизонтальная линия,,flat-line,nbd-zht,wikidata-shape
+horizontal stripe,,горизонтальная полоса,,flat-stripe,nbd-bzk,wikidata-shape
+hyperbolic plane,,гиперболическая плоскость,,saddle-plane,bvr-whv,wikidata-shape
+inverse curve,,инверсная кривая,,reverse-curve,cht-whd,wikidata-shape
+left-right vertical plane,,"вертикальная плоскость, разделяющая лево и право",,left-right-tall-plane,xnf-mfm-nwh-whv,wikidata-shape
+little polygon,,многоугольник единичного диаметра,,small-many-side-shape,nnz-xbs-zcf-vvv,wikidata-shape
+longitudinal axis,,продольная ось,,long-axis,nnv-hwm,wikidata-shape
+mirror symmetric figure,,зеркальносимметричная фигура,,mirror-figure,tbw-tsk,wikidata-shape
+oblique triangle,,непрямоугольный треугольник,,slant-triangle,snv-wsn,wikidata-shape
+polar curve,,полярная кривая,,pole_axis-curve,xmf-whd,wikidata-shape
+rational normal curve,,рациональная нормальная кривая,,ratio-right-curve,ldc-mfm-whd,wikidata-shape
+regular prism,,призма с регулярным основанием,,regular-prism,nfz-wsl,wikidata-shape
+right circular cylinder,,прямой круговой цилиндр,,right-circle-cylinder,mfm-whn-wsh,wikidata-shape
+right tangential trapezoid,,прямоугольная описанная трапеция,,right-touch-flat-shape,mfm-zmz-nbd-vvv,wikidata-shape
+simple polyhedron,,простой многогранник,,plain-many-face-solid,dfn-xbs-sdf-nbx,wikidata-shape
+smooth curve,,гладкая кривая,,smooth-curve,nhb-whd,wikidata-shape
+trapezoidal prism,,трапециевидная призма,,flat-prism,nbd-wsl,wikidata-shape
+truncated square pyramid,,усечённая квадратная пирамида,,cut-square-apex-solid,kvd-nwn-zwk-nbx,wikidata-shape
+vertical line,,вертикальная линия,,tall-line,nwh-zht,wikidata-shape
+vertical stripe,,вертикальная полоса,,tall-stripe,nwh-bzk,wikidata-shape
+concave quadrilateral,,,رباعي أضلاع مقعر,dip-four-side-shape,whk-mdt-zcf-vvv,wikidata-shape
+great ellipse,,,القطع الناقص العظيم,great-ellipse,nnc-wss,wikidata-shape
+gyroelongated cupola,,,قبة مُطالة بالبرم,twist-dome-solid,znn-whc-nbx,wikidata-shape
+gyroelongated pentagonal bipyramid,,,ثنائي هرم مُخمَّس مُطال بالبرم,twist-five-twin-solid,znn-mdk-dcb-nbx,wikidata-shape
+gyroelongated triangular bipyramid,,,ثنائي هرم مُثلَّث مُطال بالبرم,twist-triangle-twin-solid,znn-wsn-dcb-nbx,wikidata-shape
+harmonic quadrilateral,,,رباعي توافقي,even_flat-four-side-shape,ntm-mdt-zcf-vvv,wikidata-shape
+omnitruncated polyhedron,,,متعدد وجوه مبتور شاملًا,full-many-face-solid,mvc-xbs-sdf-nbx,wikidata-shape
+simple quadrilateral,,,رباعي الأضلاع البسيط,plain-four-side-shape,dfn-mdt-zcf-vvv,wikidata-shape
+tangential polyhedron,,,متعدد وجوه مماس,touch-many-face-solid,zmz-xbs-sdf-nbx,wikidata-shape
+truncated pentagonal trapezohedron,,,حدئي وجوه مُخمَّس مبتور,cut-five-kite-solid,kvd-mdk-bdw-nbx,wikidata-shape
+affine-regular polygon,,,,slant-regular-many-shape,snv-nfz-xbs-vvv,wikidata-shape
+closed cone,,,,shut-cone,klh-tmr,wikidata-shape
+convex cyclic quadrilateral,,,,bulge-circle-four-shape,whh-whn-mdt-vvv,wikidata-shape
+cross-link,,,,cross-link,nss-mmc,wikidata-shape
+cube net,,,,cube-net,whx-bkl,wikidata-shape
+cubic cupola,,,,cube-dome-solid,whx-whc-nbx,wikidata-shape
+curve segment,,,,curve-segment,whd-tks,wikidata-shape
+decagonal pyramid,,,,ten-apex-solid,mdz-zwk-nbx,wikidata-shape
+double cone,,,,pair-cone,zsx-tmr,wikidata-shape
+gyroelongated hexagonal bipyramid,,,,twist-six-twin-solid,znn-mdh-dcb-nbx,wikidata-shape
+normal line,,,,right-line,mfm-zht,wikidata-shape
+normal plane,,,,right-plane,mfm-whv,wikidata-shape
+normal polytope,,,,right-high-face-solid,mfm-nnx-sdf-nbx,wikidata-shape
+oblique plane,,,,slant-plane,snv-whv,wikidata-shape
+open cone,,,,open-cone,nms-tmr,wikidata-shape
+plane algebraic curve,,,,plane-rule-curve,whv-mfb-whd,wikidata-shape
+polyhedral cupola,,,,solid-dome,nbx-whc,wikidata-shape
+polyhedral tiling,,,,solid-tile-grid,nbx-bll-hrc,wikidata-shape
+rectangular pyramid,,,,rectangle-apex-solid,wsr-zwk-nbx,wikidata-shape
+regular hexagonal prism,,,,regular-six-prism,nfz-mdh-wsl,wikidata-shape
+right pyramid,,,,right-apex-solid,mfm-zwk-nbx,wikidata-shape
+spherical curve,,,,sphere-curve,vtz-whd,wikidata-shape
+spherical spiral,,,,sphere-spiral,vtz-nwm,wikidata-shape
+square star,,,,square-star,nwn-xcr,wikidata-shape
+star shape,,,,star-shape,xcr-vvv,wikidata-shape
+tangent plane,,,,touch-plane,zmz-whv,wikidata-shape
+vertical loop,,,,tall-loop,nwh-bvk,wikidata-shape
+vertical tangent,,,,tall-tangent,nwh-wfk,wikidata-shape

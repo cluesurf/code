@@ -1,0 +1,732 @@
+name,chinese,russian,arabic,expression,code,source
+garment,服装,одежда,ملبس,garment,bfl,curated
+shirt,衬衫,рубашка,قميص,shirt,btm,curated
+coat,外套,пальто,معطف,coat,dlr,curated
+jacket,夹克,куртка,سترة,jacket,bsh,curated
+hat,帽子,шляпа,قبعة,hat,bvd,curated
+cap,无檐帽,кепка,طاقية,cap,bms,curated
+crown,王冠,корона,تاج,crown,bdb,curated
+shoe,鞋,туфля,حذاء,shoe,bld,curated
+sandal,凉鞋,сандалия,صندل,sandal,bwl,curated
+belt,腰带,ремень,حزام,belt,brw,curated
+dress,连衣裙,платье,فستان,dress,bmv,curated
+skirt,半身裙,юбка,تنورة,skirt,bzn,curated
+pants,长裤,брюки,بنطال,pants,bbf,curated
+robe,长袍,халат,رداء,robe,bbw,curated
+cloak,斗篷,плащ,عباءة,cloak,bkf,curated
+hood,风帽,капюшон,غطاء رأس,hood,vmv,curated
+scarf,围巾,шарф,وشاح,scarf,tkt,curated
+collar,衣领,воротник,ياقة,collar,bxb,curated
+sleeve,袖子,рукав,كم,sleeve,tkz,curated
+pocket,口袋,карман,جيب,pocket,bwf,curated
+button,纽扣,пуговица,زر,button,bff,curated
+suit,西装,костюм,بدلة,suit,bnd,curated
+uniform,制服,униформа,زي رسمي,uniform,vxr,curated
+veil,面纱,вуаль,حجاب شفاف,veil,thf,curated
+mask,面具,маска,قناع,mask,bvh,curated
+buckle,皮带扣,пряжка,إبزيم,buckle,tmn,curated
+clasp,扣环,застёжка,مشبك,clasp,bxm,curated
+glove,手套,перчатка,قفاز,hand-cover,sdw-mkt,curated
+sock,袜子,носок,جورب,soft-foot-sleeve,ndw-sdc-tkz,curated
+apron,围裙,фартук,مريلة,front-work-cloth,zrt-kfc-dwb,curated
+zipper,拉链,молния,سحاب,tooth-slide-clasp,shv-drr-bxm,curated
+trousers,西裤,брюки классические,سروال,formal-long-pants,mfc-nnv-bbf,curated
+jeans,牛仔裤,джинсы,جينز,blue-cotton-work-pants,nvz-fmx-kfc-bbf,curated
+shorts,短裤,шорты,سروال قصير,short-knee-pants,nfw-ssb-bbf,curated
+leggings,打底裤,леггинсы,بنطال ضيق,tight-stretch-leg-pants,nnb-klv-sdx-bbf,curated
+breeches,马裤,бриджи,سروال ركوب,knee-tie-ride-pants,ssb-bnb-kxk-bbf,curated
+overalls,背带工装裤,комбинезон,أفرول,chest-strap-work-pants,shm-bnn-kfc-bbf,curated
+jumpsuit,连体服,комбинезон цельный,بدلة قطعة واحدة,one-piece-body-suit,mdn-dwd-sdh-bnd,curated
+sweater,毛衣,свитер,سترة صوفية,warm-knit-wool-shirt,ntw-tbd-brt-btm,curated
+jersey,针织衫,джерси,قميص محبوك,knit-shirt,tbd-btm,curated
+cardigan,开衫,кардиган,سترة صوفية مفتوحة,front-open-knit-jacket,zrt-nms-tbd-bsh,curated
+sweatshirt,卫衣,свитшот,كنزة رياضية,thick-cotton-sport-shirt,nwf-fmx-hmv-btm,curated
+hoodie,连帽衫,худи,كنزة بغطاء رأس,hood-warm-cotton-shirt,vmv-ntw-fmx-btm,curated
+blouse,女式衬衫,блузка,بلوزة,soft-loose-woman-shirt,ndw-nxh-fzr-btm,curated
+tunic,束腰外衣,туника,سترة طويلة,long-loose-hip-shirt,nnv-nxh-sfr-btm,curated
+vest,背心,жилет,صديرية,arm-bare-chest-jacket,sbn-nsm-shm-bsh,curated
+waistcoat,西装马甲,жилет классический,صدرية رسمية,formal-button-suit-jacket,mfc-bff-bnd-bsh,curated
+blazer,西装外套,блейзер,سترة بليزر,formal-collar-cloth-jacket,mfc-bxb-dwb-bsh,curated
+overcoat,大衣,пальто длинное,معطف ثقيل,heavy-long-winter-coat,nfm-nnv-wnm-dlr,curated
+raincoat,雨衣,дождевик,معطف مطر,rain-coat,wbb-dlr,curated
+trench coat,风衣,тренчкот,معطف ترنش,belt-two-row-coat,brw-mdd-zft-dlr,curated
+parka,派克大衣,парка,معطف باركا,fur-hood-winter-coat,srf-vmv-wnm-dlr,curated
+anorak,防风衣,анорак,سترة واقية من الريح,wind-hood-pull-jacket,wdr-vmv-kzl-bsh,curated
+windbreaker,防风夹克,ветровка,سترة ضد الريح,thin-wind-block-jacket,ntc-wdr-dwl-bsh,curated
+poncho,披风,пончо,بونشو,head-hole-blanket-cloak,sdz-xch-bkb-bkf,curated
+cape,短斗篷,накидка,كاب,shoulder-hang-short-cloak,svr-hrw-nfw-bkf,curated
+shawl,披肩,шаль,شال,wide-shoulder-wrap-scarf,nbh-svr-bnt-tkt,curated
+stole,长披肩,палантин,وشاح كتف,long-formal-shoulder-scarf,nnv-mfc-svr-tkt,curated
+kimono,和服,кимоно,كيمونو,wide-sleeve-wrap-robe,nbh-tkz-bnt-bbw,curated
+yukata,浴衣,юката,يوكاتا,light-cotton-summer-robe,nmm-fmx-wnr-bbw,curated
+sari,纱丽,сари,ساري,long-wrap-silk-dress,nnv-bnt-blt-bmv,curated
+sarong,纱笼,саронг,سارونج,wrap-waist-cloth-skirt,bnt-szf-dwb-bzn,curated
+kaftan,卡夫坦长袍,кафтан,قفطان,loose-long-belt-robe,nxh-nnv-brw-bbw,curated
+toga,托加袍,тога,توجا,wrap-shoulder-wool-robe,bnt-svr-brt-bbw,curated
+kilt,苏格兰裙,килт,كيلت,fold-stripe-wool-skirt,wkr-bzk-brt-bzn,curated
+cheongsam,旗袍,ципао,تشيونغسام,high-collar-tight-dress,nnx-bxb-nnb-bmv,curated
+hanbok,韩服,ханбок,هانبوك,short-jacket-wide-skirt,nfw-bsh-nbh-bzn,curated
+djellaba,杰拉巴袍,джеллаба,جلابية,hood-long-loose-robe,vmv-nnv-nxh-bbw,curated
+abaya,阿巴亚长袍,абая,عباءة سوداء,black-full-cover-cloak,nsn-mvc-mkt-bkf,curated
+hijab,希贾布头巾,хиджаб,حجاب,head-neck-cloth-veil,sdz-svs-dwb-thf,curated
+burqa,罩袍,бурка,برقع,full-body-eye-veil,mvc-sdh-sbr-thf,curated
+gown,礼服长裙,вечернее платье,ثوب سهرة,long-formal-ceremony-dress,nnv-mfc-zdt-bmv,curated
+tuxedo,无尾礼服,смокинг,بدلة سهرة,black-formal-evening-suit,nsn-mfc-wdk-bnd,curated
+corset,紧身胸衣,корсет,مشد خصر,tight-cord-waist-garment,nnb-bsm-szf-bfl,curated
+bodice,紧身马甲,лиф,صدر الفستان,tight-upper-dress-garment,nnb-zrn-bmv-bfl,curated
+petticoat,衬裙,нижняя юбка,تنورة داخلية,inner-skirt-layer-garment,zlm-bzn-tbk-bfl,curated
+undershirt,汗衫,майка,قميص داخلي,inner-skin-cotton-shirt,zlm-mhr-fmx-btm,curated
+underpants,内裤,трусы,سروال داخلي,inner-hip-cotton-garment,zlm-sfr-fmx-bfl,curated
+bra,胸罩,бюстгальтер,حمالة صدر,chest-support-inner-garment,shm-kvh-zlm-bfl,curated
+pajamas,睡衣,пижама,بيجاما,soft-sleep-shirt-pants,ndw-vbn-btm-bbf,curated
+nightgown,睡裙,ночная рубашка,قميص نوم,loose-sleep-long-dress,nxh-vbn-nnv-bmv,curated
+bathrobe,浴袍,банный халат,روب حمام,bath-robe,kct-bbw,curated
+swimsuit,泳衣,купальник,لباس سباحة,tight-water-swim-garment,nnb-szc-hsd-bfl,curated
+bikini,比基尼,бикини,بيكيني,two-piece-swim-garment,mdd-dwd-hsd-bfl,curated
+wetsuit,潜水服,гидрокостюм,بدلة غوص,warm-rubber-dive-suit,ntw-swk-bfc-bnd,curated
+leotard,紧身练功服,трико,بدلة رقص ضيقة,tight-stretch-dance-garment,nnb-klv-tcs-bfl,curated
+tracksuit,运动服,спортивный костюм,بدلة رياضية,loose-run-sport-suit,nxh-kzb-hmv-bnd,curated
+spacesuit,宇航服,скафандр,بدلة فضاء,air-seal-space-suit,szw-bhk-lcv-bnd,curated
+armor,盔甲,доспехи,درع,metal-protect-body-coat,sxm-lwl-sdh-dlr,curated
+chainmail,锁子甲,кольчуга,درع حلقات,metal-ring-mesh-shirt,sxm-vzf-ltm-btm,curated
+cuirass,胸甲,кираса,درع صدر,hard-plate-chest-shield,nnn-drc-shm-drl,curated
+gauntlet,铁手套,латная рукавица,قفاز مدرع,metal-battle-hand-cover,sxm-kck-sdw-mkt,curated
+costume,戏服,костюм театральный,زي تنكري,role-garment,kcm-bfl,curated
+cassock,教士长袍,ряса,ثوب كهنوتي,long-black-priest-robe,nnv-nsn-fln-bbw,curated
+diaper,尿布,подгузник,حفاض,soft-baby-waste-cloth,ndw-fxs-mks-dwb,curated
+bib,围兜,слюнявчик,مريلة أطفال,neck-tie-eat-cloth,svs-bnb-llk-dwb,curated
+helmet,头盔,шлем,خوذة,head-shield,sdz-drl,curated
+tiara,冠冕,тиара,تاج صغير,half-ring-jewel-crown,lbs-vzf-tbn-bdb,curated
+turban,头巾帽,тюрбан,عمامة,long-wrap-cloth-hat,nnv-bnt-dwb-bvd,curated
+fez,土耳其毡帽,феска,طربوش,red-cylinder-wool-hat,ndx-wsh-brt-bvd,curated
+beret,贝雷帽,берет,بيريه,flat-round-wool-cap,nbd-ndf-brt-bms,curated
+fedora,软呢帽,федора,قبعة فيدورا,soft-dent-brim-hat,ndw-wtz-tmm-bvd,curated
+sombrero,墨西哥宽边帽,сомбреро,سومبريرو,wide-sun-shade-hat,nbh-xwx-vdl-bvd,curated
+top hat,高顶礼帽,цилиндр,قبعة عالية,tall-cylinder-formal-hat,nwh-wsh-mfc-bvd,curated
+bonnet,系带软帽,чепец,قبعة برباط,chin-tie-cloth-hat,sfv-bnb-dwb-bvd,curated
+beanie,针织冷帽,шапка-бини,قبعة صوفية,tight-knit-warm-cap,nnb-tbd-ntw-bms,curated
+straw hat,草帽,соломенная шляпа,قبعة قش,weave-straw-sun-hat,mmx-fmd-xwx-bvd,curated
+bandana,印花方巾,бандана,منديل رأس,square-fold-head-scarf,nwn-wkr-sdz-tkt,curated
+headband,发带,повязка на голову,عصابة رأس,stretch-brow-cloth-band,klv-sfh-dwb-zhv,curated
+visor,遮阳帽檐,козырёк,واقية شمس للرأس,front-eye-shade-cap,zrt-sbr-vdl-bms,curated
+earmuffs,耳罩,наушники от холода,أغطية أذن دافئة,warm-fur-ear-cover,ntw-srf-sbb-mkt,curated
+goggles,护目镜,защитные очки,نظارات واقية,tight-eye-shield-glass,nnb-sbr-drl-sxv,curated
+eyeglasses,眼镜,очки,نظارات طبية,twin-lens-frame-glass,dcb-tbh-drb-sxv,curated
+sunglasses,太阳镜,солнцезащитные очки,نظارات شمسية,dark-sun-lens-glass,nvr-xwx-tbh-sxv,curated
+boot,靴子,сапог,حذاء طويل,tall-shoe,nwh-bld,curated
+slipper,拖鞋,тапочка,شبشب,soft-inside-house-shoe,ndw-zcl-dwv-bld,curated
+moccasin,莫卡辛鞋,мокасин,حذاء موكاسين,soft-stitch-leather-shoe,ndw-bnm-srx-bld,curated
+clog,木屐,сабо,قبقاب,solid-wood-base-shoe,nbx-sxx-nmr-bld,curated
+sneaker,运动鞋,кроссовок,حذاء رياضي,rubber-base-sport-shoe,swk-nmr-hmv-bld,curated
+loafer,乐福鞋,лофер,حذاء بدون رباط,slip-smooth-leather-shoe,hmf-nhb-srx-bld,curated
+stocking,长筒袜,чулок,جورب طويل,long-thin-leg-sleeve,nnv-ntc-sdx-tkz,curated
+tights,连裤袜,колготки,جورب كامل,waist-foot-stretch-pants,szf-sdc-klv-bbf,curated
+mitten,连指手套,варежка,قفاز بإبهام,thumb-split-warm-cover,szt-kxz-ntw-mkt,curated
+necktie,领带,галстук,ربطة عنق,long-knot-collar-band,nnv-zsk-bxb-zhv,curated
+bowtie,领结,галстук-бабочка,ربطة عنق فراشة,bow_knot-collar-cloth-band,bnz-bxb-dwb-zhv,curated
+suspenders,背带,подтяжки,حمالات بنطال,shoulder-clip-pants-strap,svr-bxn-bbf-bnn,curated
+sash,腰带饰带,кушак,وشاح خصر,wide-cloth-waist-band,nbh-dwb-szf-zhv,curated
+brooch,胸针,брошь,بروش,pin-jewel,bsx-tbn,curated
+bracelet,手镯,браслет,سوار,wrist-metal-jewel-ring,szx-sxm-tbn-vzf,curated
+necklace,项链,ожерелье,عقد,neck-chain-jewel-cord,svs-zhz-tbn-bsm,curated
+pendant,吊坠,кулон,قلادة,hang-neck-chain-jewel,hrw-svs-zhz-tbn,curated
+locket,纪念盒吊坠,медальон,قلادة حافظة,open-small-neck-case,nms-nnz-svs-zms,curated
+earring,耳环,серьга,قرط,ear-ring,sbb-vzf,curated
+anklet,脚链,браслет на щиколотку,خلخال,ankle-chain-jewel-ring,sfm-zhz-tbn-vzf,curated
+cufflink,袖扣,запонка,زر كم,sleeve-edge-metal-button,tkz-mkd-sxm-bff,curated
+wrist watch,手表,наручные часы,ساعة يد,wrist-strap-watch_clock,szx-bnn-btw,curated
+protective clothing,防护服,защитная одежда,ملابس واقية,protect-garment,lwl-bfl,wikidata-synth
+mob cap,頭巾式女帽,чепец,مبكابة,mob-cap,zvw-bms,wikidata-synth
+tie pin,領帶別針,булавка для галстука,دبوس ربطة عنق,tie-pin,bnb-bsx,wikidata-synth
+arm ring,臂钏,кольцо на руку,دملج,arm-ring,sbn-vzf,wikidata-synth
+fur coat,裘衣,шуба,معطف فروي,fur-coat,srf-dlr,wikidata-synth
+hair tie,头绳,резинка для волос,ربطة شعر,hair-tie-band,sds-bnb-zhv,wikidata-synth
+hard hat,安全帽,строительная каска,خوذة قاسية,hard-hat,nnn-bvd,wikidata-synth
+knit cap,編織帽,вязаная шапка,قبعة محبوكة,knit-cap,tbd-bms,wikidata-synth
+male bra,男士胸罩,мужской бюстгальтер,حمالة صدر ذكورية,male-chest-garment,mhz-shm-bfl,wikidata-synth
+side cap,船形帽,пилотка,سيدارة,side-cap,zcf-bms,wikidata-synth
+ski boot,滑雪靴,горнолыжные ботинки,حذاء تزحلف,snow-tall-shoe,wbw-nwh-bld,wikidata-synth
+swim cap,泳帽,шапочка для плавания,قبعة سباحة,swim-cap,hsd-bms,wikidata-synth
+tea gown,茶裙,Чайное платье,فستان شاي,tea-long-dress,czf-nnv-bmv,wikidata-synth
+black belt,黑帶,Чёрный пояс,حزام أسود,black-belt,nsn-brw,wikidata-synth
+body armor,盔甲,доспехи,درع,body-metal-coat,sdh-sxm-dlr,wikidata-synth
+death mask,死亡面具,посмертная маска,قناع الموت,death-mask,zmx-bvh,wikidata-synth
+dog collar,狗項圈,ошейник для собак,طوق الكلاب,dog-collar,fbb-bxb,wikidata-synth
+go-go boot,戈戈舞靴,Сапоги для танцев,جزمة يأجوجية,go-tall-shoe,ctr-nwh-bld,wikidata-synth
+gold medal,金牌,золотая медаль,ميدالية ذهبية,gold-award-disk,slt-hmd-whs,wikidata-synth
+loose sock,泡泡袜,луз-сокс,جورب فضفاض,loose-foot-sleeve,nxh-sdc-tkz,wikidata-synth
+oven glove,隔熱手套,Варежка-прихватка,قفازات الفرن,oven-hand-cover,bwt-sdw-mkt,wikidata-synth
+shin guard,護脛,футбольные щитки,واقي قصبة الساق,shin-protect-cover,svl-lwl-mkt,wikidata-synth
+smart ring,智能戒指,Умное кольцо,خاتم ذكي,smart-ring,nbt-vzf,wikidata-synth
+sports bra,運動胸罩,Спортивный бюстгальтер,حمالة صدر رياضية,sport-chest-garment,hmv-shm-bfl,wikidata-synth
+white coat,实验服,медицинская одежда,معطف المختبر,white-coat,nvb-dlr,wikidata-synth
+combat boot,军靴,военные ботинки,جزمة القتال,fight-tall-shoe,kvk-nwh-bld,wikidata-synth
+court dress,法袍,Судейская мантия,زي محكمة,court-dress,zvh-bmv,wikidata-synth
+diving mask,潛水面鏡,маска для подводного плавания,قناع الغوص,dive-mask,bfc-bvh,wikidata-synth
+diving suit,潜水装备,водолазный костюм,بذلة غوص,dive-suit,bfc-bnd,wikidata-synth
+face shield,面罩,Лицевой экран,وقاء وجه,face-shield,sdf-drl,wikidata-synth
+formal wear,禮服,формальная одежда,لباس رسمي,formal-garment,mfc-bfl,wikidata-synth
+green beret,绿色贝雷,зелёный берет,بيريه أخضر,green-flat-cap,nzl-nbd-bms,wikidata-synth
+hiking boot,徒步靴,треккинговые ботинки,حذاء التمشي,walk-tall-shoe,kvz-nwh-bld,wikidata-synth
+oxygen mask,氧氣面罩,Кислородное оборудование,قناع أكسجين,oxygen-mask,scr-bvh,wikidata-synth
+pink ribbon,粉红丝带,розовая лента,شريط وردي,pink-flat-band,ncm-nbd-zhv,wikidata-synth
+riding boot,马靴,сапоги для верховой езды,جزمة امتطاء,ride-tall-shoe,kxk-nwh-bld,wikidata-synth
+riot shield,防暴盾,щит для подавления беспорядков,ترس مكافحة الشغب,riot-shield,hhh-drl,wikidata-synth
+student cap,学生帽,студенческая фуражка,قبعة طالبية,student-cap,fcz-bms,wikidata-synth
+wolf collar,狼項圈,Ошейник от волков,طوق الذئب,wolf-collar,fzv-bxb,wikidata-synth
+academic cap,四方帽,квадратная академическая шапочка,القبعة الجامعية المربعة,study-cap,msn-bms,wikidata-synth
+baseball cap,棒球帽,бейсболка,قبعة كرة القاعدة,ball-cap,dlk-bms,wikidata-synth
+boxing glove,拳击手套,боксерские перчатки,قفاز ملاكمة,fight-hand-cover,kvk-sdw-mkt,wikidata-synth
+breast badge,徽章,нагрудный знак,شارة تعريف,breast-badge,sfk-tlr,wikidata-synth
+bronze medal,铜牌,бронзовая медаль,ميدالية برنزية,bronze-award-disk,sct-hmd-whs,wikidata-synth
+cloth diaper,布尿褲,Многоразовый подгузник,حفاضة قماشية,baby-cloth,fxs-dwb,wikidata-synth
+diving watch,ISO 6425,Подводные часы,ساعة الغوص,dive-watch_clock,bfc-btw,wikidata-synth
+evening wear,晚禮服,вечерняя одежда,لباس سهرة,evening-garment,wdk-bfl,wikidata-synth
+fur clothing,皮草,меховая одежда,ثوبٌ مفرَّى,fur-garment,srf-bfl,wikidata-synth
+human shield,人体盾牌,живой щит,درع بشري,human-shield,lxv-drl,wikidata-synth
+pocket watch,怀表,карманные часы,ساعة الجيب,pocket-watch_clock,bwf-btw,wikidata-synth
+rubber glove,乳膠手套,Резиновые перчатки,قفاز مطاطي,rubber-hand-cover,swk-sdw-mkt,wikidata-synth
+sheath dress,紧身连衣裙,платье-футляр,فستان الغمد,sheath-dress,blm-bmv,wikidata-synth
+silver medal,银牌,серебряная медаль,ميدالية فضية,silver-award-disk,fmn-hmd-whs,wikidata-synth
+tin foil hat,锡箔帽,шапочка из фольги,قبعة الألومنيوم,tin-foil-hat,fmb-tdn-bvd,wikidata-synth
+wedding ring,结婚戒指,обручальное кольцо,خاتم الزواج,marry-ring,wvn-vzf,wikidata-synth
+yellow badge,犹太星,Жёлтая звезда,الشارة الصفراء,yellow-badge,nwc-tlr,wikidata-synth
+athletic shoe,运动鞋,спортивная обувь,حذاء رياضي,sport-shoe,hmv-bld,wikidata-synth
+combat helmet,戰術頭盔,шлем,خوذة المعركة,fight-head-shield,kvk-sdz-drl,wikidata-synth
+evening dress,晚礼服,вечернее платье,فستان سهرة,evening-dress,wdk-bmv,wikidata-synth
+evening glove,禮服手套,вечерняя перчатка,قفاز المساء,evening-hand-cover,wdk-sdw-mkt,wikidata-synth
+hospital gown,病號服,халат пациента,رداء المستشفى,hospital-long-dress,tdw-nnv-bmv,wikidata-synth
+medical glove,医用手套,медицинские перчатки,قفاز طبي,medicine-hand-cover,hxn-sdw-mkt,wikidata-synth
+nurse uniform,护士服,униформа медсестры,زي موحد للممرضات,nurse-uniform,vmw-vxr,wikidata-synth
+pressure suit,壓力服,Высотно-компенсирующий костюм,For diving suits that protect against excessively high pressure,press-suit,vbx-bnd,wikidata-synth
+wedding dress,新娘禮服,свадебное платье,فستان الزفاف,marry-dress,wvn-bmv,wikidata-synth
+academic dress,学位服,академическая одежда,لباس التخرج,study-dress,msn-bmv,wikidata-synth
+bicycle helmet,自行车头盔,велошлем,خوذة دراجة,wheel-head-shield,bmm-sdz-drl,wikidata-synth
+climbing shoes,攀岩鞋,скальные туфли,حذاء تسلق,climb-shoe,xwr-bld,wikidata-synth
+cross necklace,十字架项链,нательный крест,قلادة الصليب,cross-neck-chain,nss-svs-zhz,wikidata-synth
+cycling shorts,單車短褲,Велошорты,شورت ركوب الدراجات,wheel-short-pants,bmm-nfw-bbf,wikidata-synth
+knee-high boot,及膝長靴,Сапоги до колен,جزمة الركبة,knee-high-tall-shoe,ssb-nnx-nwh-bld,wikidata-synth
+leather jacket,皮夹克,Косуха,سترة جلدية,leather-jacket,srx-bsh,wikidata-synth
+school uniform,校服,школьная форма,زي مدرسي,school-uniform,msx-vxr,wikidata-synth
+steel-toe boot,安全鞋,обувь с защитным подноском,جزمة فولاذية الأنف,iron-toe-tall-shoe,slh-skr-nwh-bld,wikidata-synth
+cloth face mask,布口罩,Тканевая маска,قناع وجه قماشي,cloth-face-mask,dwb-sdf-bvh,wikidata-synth
+full dress suit,白領結,фрак,ربطة عنق بيضاء,full-dress-suit,mvc-bmv-bnd,wikidata-synth
+thigh-high boot,過膝長靴,Высокие сапоги,جزمة فاخذة,thigh-high-tall-shoe,szb-nnx-nwh-bld,wikidata-synth
+baseball uniform,棒球服,бейсбольная форма,زي كرة القاعدة الموحد,ball-uniform,dlk-vxr,wikidata-synth
+mechanical watch,手动机械表,механические часы,ساعة ميكانيكية,machine-watch_clock,dlb-btw,wikidata-synth
+military uniform,军服,военная форма,الزي العسكري,army-uniform,zsf-vxr,wikidata-synth
+motorcycle helmet,摩托车安全帽,мотошлем,خوذة دراجة نارية,motor-head-shield,ttm-sdz-drl,wikidata-synth
+little black dress,黑色小禮服,маленькое чёрное платье,فستان أسود قصير,small-black-dress,nnz-nsn-bmv,wikidata-synth
+one-piece swimsuit,连体泳衣,слитный купальник,لباس سباحة قطعة واحدة,one-piece-swim-garment,mdn-dwd-hsd-bfl,wikidata-synth
+religious clothing,宗教服装,религиозная одежда,ملابس دينية,sacred-garment,nch-bfl,wikidata-synth
+skin-tight garment,緊身衣,облегающая одежда,لباس صائق,skin-tight-garment,mhr-nnb-bfl,wikidata-synth
+traditional costume,民族服饰,традиционный костюм,زي وطني,custom-role-garment,dnk-kcm-bfl,wikidata-synth
+bar pin,,,,bar-pin,bmk-bsx,wikidata-synth
+fur cap,,,,fur-cap,srf-bms,wikidata-synth
+ski cap,,,,snow-cap,wbw-bms,wikidata-synth
+sun hat,,,,sun-hat,xwx-bvd,wikidata-synth
+wig cap,,,,wig-cap,thc-bms,wikidata-synth
+bump cap,,,,bump-cap,vbb-bms,wikidata-synth
+car coat,,,,car-coat,dll-dlr,wikidata-synth
+cat suit,,,,cat-suit,fkv-bnd,wikidata-synth
+cork hat,,,,cork-hat,slc-bvd,wikidata-synth
+dry suit,,,,dry-suit,nzt-bnd,wikidata-synth
+flat cap,,,,flat-cap,nbd-bms,wikidata-synth
+fly mask,,,,fly-mask,ckb-bvh,wikidata-synth
+halo hat,,,,halo-hat,vll-bvd,wikidata-synth
+hat veil,,,,hat-veil,bvd-thf,wikidata-synth
+head tie,,,,head-tie-band,sdz-bnb-zhv,wikidata-synth
+hip boot,,,,hip-tall-shoe,sfr-nwh-bld,wikidata-synth
+low shoe,,,,low-shoe,nhc-bld,wikidata-synth
+pea coat,,,,pea-coat,ccb-dlr,wikidata-synth
+rag robe,,,,rag-robe,ttw-bbw,wikidata-synth
+rain cap,,,,rain-cap,wbb-bms,wikidata-synth
+red belt,,,,red-belt,ndx-brw,wikidata-synth
+ski suit,,,,snow-suit,wbw-bnd,wikidata-synth
+tap shoe,,,,tap_valve-shoe,btf-bld,wikidata-synth
+toe ring,,,,toe-ring,skr-vzf,wikidata-synth
+toe shoe,,,,toe-shoe,skr-bld,wikidata-synth
+toe sock,,,,toe-foot-sleeve,skr-sdc-tkz,wikidata-synth
+web belt,,,,web-belt,xww-brw,wikidata-synth
+arm armor,,,,arm-metal-coat,sbn-sxm-dlr,wikidata-synth
+award pin,,,,award-pin,hmd-bsx,wikidata-synth
+baby coat,,,,baby-coat,fxs-dlr,wikidata-synth
+baby suit,,,,baby-suit,fxs-bnd,wikidata-synth
+back belt,,,,back-belt,zct-brw,wikidata-synth
+ball gown,,,,ball-long-dress,dlk-nnv-bmv,wikidata-synth
+bear suit,,,,bear-suit,fbd-bnd,wikidata-synth
+black cap,,,,black-cap,nsn-bms,wikidata-synth
+boot sock,,,,shoe-foot-sleeve,bld-sdc-tkz,wikidata-synth
+cap badge,,,,cap-badge,bms-tlr,wikidata-synth
+cope hood,,,,cope-hood,tnm-vmv,wikidata-synth
+crew sock,,,,crew-foot-sleeve,zvs-sdc-tkz,wikidata-synth
+day dress,,,,day-dress,crr-bmv,wikidata-synth
+dress pin,,,,dress-pin,bmv-bsx,wikidata-synth
+ear guard,,,,ear-protect-cover,sbb-lwl-mkt,wikidata-synth
+face mask,,,,face-mask,sdf-bvh,wikidata-synth
+field cap,,,,field-cap,zcr-bms,wikidata-synth
+fruit hat,,,,fruit-hat,xsx-bvd,wikidata-synth
+gold ring,,,,gold-ring,slt-vzf,wikidata-synth
+golf shoe,,,,ball-shoe,dlk-bld,wikidata-synth
+hair ring,,,,hair-ring,sds-vzf,wikidata-synth
+hot pants,,,,heat-pants,wdl-bbf,wikidata-synth
+iron mask,,,,iron-mask,slh-bvh,wikidata-synth
+leg armor,,,,leg-metal-coat,sdx-sxm-dlr,wikidata-synth
+lion mask,,,,lion-mask,fhc-bvh,wikidata-synth
+lock ring,,,,lock-ring,bsf-vzf,wikidata-synth
+mom jeans,,,,mother-cotton-pants,fcl-fmx-bbf,wikidata-synth
+monk shoe,,,,priest-shoe,fln-bld,wikidata-synth
+mood ring,,,,mood-ring,ccz-vzf,wikidata-synth
+neck ring,,,,neck-ring,svs-vzf,wikidata-synth
+nose ring,,,,nose-ring,shk-vzf,wikidata-synth
+open gown,,,,open-long-dress,nms-nnv-bmv,wikidata-synth
+party hat,,,,party-hat,zsc-bvd,wikidata-synth
+rain cape,,,,rain-short-cloak,wbb-nfw-bkf,wikidata-synth
+rain suit,,,,rain-suit,wbb-bnd,wikidata-synth
+red beret,,,,red-flat-cap,ndx-nbd-bms,wikidata-synth
+red scarf,,,,red-scarf,ndx-tkt,wikidata-synth
+skin suit,,,,skin-suit,mhr-bnd,wikidata-synth
+sport cap,,,,sport-cap,hmv-bms,wikidata-synth
+tool belt,,,,tool-belt,mtd-brw,wikidata-synth
+watch cap,,,,watch_clock-cap,btw-bms,wikidata-synth
+witch hat,,,,witch-hat,vdn-bvd,wikidata-synth
+work boot,,,,work-tall-shoe,kfc-nwh-bld,wikidata-synth
+animal hat,,,,animal-hat,fdl-bvd,wikidata-synth
+baby shoes,,,,baby-shoe,fxs-bld,wikidata-synth
+beaver hat,,,,beaver-hat,fbh-bvd,wikidata-synth
+bed jacket,,,,bed-jacket,dlh-bsh,wikidata-synth
+bell skirt,,,,bell-skirt,bhw-bzn,wikidata-synth
+black veil,,,,black-veil,nsn-thf,wikidata-synth
+bow brooch,,,,bow_knot-pin-jewel,bnz-bsx-tbn,wikidata-synth
+bucket hat,,,,bucket-hat,bks-bvd,wikidata-synth
+bullet bra,,,,bullet-chest-garment,tmd-shm-bfl,wikidata-synth
+camp shirt,,,,camp-shirt,zrz-btm,wikidata-synth
+cat collar,,,,cat-collar,fkv-bxb,wikidata-synth
+class ring,,,,class-ring,zhh-vzf,wikidata-synth
+coat armor,,,,metal-coat,sxm-dlr,wikidata-synth
+collar pin,,,,collar-pin,bxb-bsx,wikidata-synth
+cross belt,,,,cross-belt,nss-brw,wikidata-synth
+dance belt,,,,dance-belt,tcs-brw,wikidata-synth
+dance mask,,,,dance-mask,tcs-bvh,wikidata-synth
+dance shoe,,,,dance-shoe,tcs-bld,wikidata-synth
+dog armour,,,,dog-metal-coat,fbb-sxm-dlr,wikidata-synth
+dog diaper,,,,dog-baby-cloth,fbb-fxs-dwb,wikidata-synth
+doll shoes,,,,doll-shoe,tnf-bld,wikidata-synth
+dress boot,,,,dress-tall-shoe,bmv-nwh-bld,wikidata-synth
+dress shoe,,,,dress-shoe,bmv-bld,wikidata-synth
+dress sock,,,,dress-foot-sleeve,bmv-sdc-tkz,wikidata-synth
+field sash,,,,field-cloth-belt,zcr-dwb-brw,wikidata-synth
+fur collar,,,,fur-collar,srf-bxb,wikidata-synth
+golf glove,,,,ball-hand-cover,dlk-sdw-mkt,wikidata-synth
+head dress,,,,head-dress,sdz-bmv,wikidata-synth
+house shoe,,,,house-shoe,dwv-bld,wikidata-synth
+kid gloves,,,,child-hand-cover,fzc-sdw-mkt,wikidata-synth
+long pants,,,,long-pants,nnv-bbf,wikidata-synth
+long skirt,,,,long-skirt,nnv-bzn,wikidata-synth
+mess dress,,,,mess-dress,vbz-bmv,wikidata-synth
+mini dress,,,,tiny-dress,nwv-bmv,wikidata-synth
+money belt,,,,money-belt,cml-brw,wikidata-synth
+nose guard,,,,nose-protect-cover,shk-lwl-mkt,wikidata-synth
+organ shoe,,,,organ-shoe,sdr-bld,wikidata-synth
+paint mask,,,,paint-mask,bkr-bvh,wikidata-synth
+pet collar,,,,pet-collar,fhr-bxb,wikidata-synth
+plunge bra,,,,plunge-chest-garment,chm-shm-bfl,wikidata-synth
+rain pants,,,,rain-pants,wbb-bbf,wikidata-synth
+red jersey,,,,red-knit-shirt,ndx-tbd-btm,wikidata-synth
+riding hat,,,,ride-hat,kxk-bvd,wikidata-synth
+round gown,,,,round-long-dress,ndf-nnv-bmv,wikidata-synth
+sailor cap,,,,sail-cap,bzm-bms,wikidata-synth
+school tie,,,,school-tie-band,msx-bnb-zhv,wikidata-synth
+scrubs cap,,,,scrub-cap,hhf-bms,wikidata-synth
+set-shield,,,,set-shield,kvt-drl,wikidata-synth
+short coat,,,,short-coat,nfw-dlr,wikidata-synth
+shovel hat,,,,shovel-hat,bhh-bvd,wikidata-synth
+ski helmet,,,,snow-head-shield,wbw-sdz-drl,wikidata-synth
+ski jacket,,,,snow-jacket,wbw-bsh,wikidata-synth
+sleep mask,,,,sleep-mask,vbn-bvh,wikidata-synth
+slip dress,,,,slip-dress,hmf-bmv,wikidata-synth
+snow pants,,,,snow-pants,wbw-bbf,wikidata-synth
+sport coat,,,,sport-coat,hmv-dlr,wikidata-synth
+spray suit,,,,spray-suit,sxw-bnd,wikidata-synth
+string tie,,,,string-tie-band,drt-bnb-zhv,wikidata-synth
+swing coat,,,,swing-coat,cfz-dlr,wikidata-synth
+sword belt,,,,sword-belt,bhs-brw,wikidata-synth
+tear dress,,,,tear-dress,skl-bmv,wikidata-synth
+tent dress,,,,tent-dress,bfd-bmv,wikidata-synth
+thumb ring,,,,thumb-ring,szt-vzf,wikidata-synth
+unit badge,,,,unit-badge,mkk-tlr,wikidata-synth
+water shoe,,,,water-shoe,szc-bld,wikidata-synth
+wrap dress,,,,wrap-dress,bnt-bmv,wikidata-synth
+wrap skirt,,,,wrap-skirt,bnt-bzn,wikidata-synth
+award medal,,,,award-disk,hmd-whs,wikidata-synth
+baby bonnet,,,,baby-tie-hat,fxs-bnb-bvd,wikidata-synth
+band collar,,,,band-collar,zhv-bxb,wikidata-synth
+barrel sash,,,,barrel-cloth-belt,bnh-dwb-brw,wikidata-synth
+beach dress,,,,beach-dress,xrs-bmv,wikidata-synth
+bicycle bib,,,,wheel-neck-cloth,bmm-svs-dwb,wikidata-synth
+black beret,,,,black-flat-cap,nsn-nbd-bms,wikidata-synth
+blue bonnet,,,,blue-tie-hat,nvz-bnb-bvd,wikidata-synth
+breast belt,,,,breast-belt,sfk-brw,wikidata-synth
+bridal veil,,,,marry-veil,wvn-thf,wikidata-synth
+buccal mask,,,,cheek-mask,sff-bvh,wikidata-synth
+bush jacket,,,,bush-jacket,xvv-bsh,wikidata-synth
+canvas belt,,,,canvas-belt,tmk-brw,wikidata-synth
+choir dress,,,,sing-dress,lfh-bmv,wikidata-synth
+clock watch,,,,clock-watch_clock,bkv-btw,wikidata-synth
+coin brooch,,,,coin-pin-jewel,cbn-bsx-tbn,wikidata-synth
+cork jacket,,,,cork-jacket,slc-bsh,wikidata-synth
+couple ring,,,,couple-ring,zfz-vzf,wikidata-synth
+covert coat,,,,covert-coat,vxd-dlr,wikidata-synth
+cricket cap,,,,cricket-cap,fbz-bms,wikidata-synth
+deck jacket,,,,deck-jacket,tnt-bsh,wikidata-synth
+denim skirt,,,,cotton-skirt,fmx-bzn,wikidata-synth
+desert boot,,,,desert-tall-shoe,xml-nwh-bld,wikidata-synth
+disk brooch,,,,disk-pin-jewel,whs-bsx-tbn,wikidata-synth
+dress shirt,,,,dress-shirt,bmv-btm,wikidata-synth
+ear pendant,,,,ear-hang-jewel,sbb-hrw-tbn,wikidata-synth
+finger ring,,,,finger-ring,sfw-vzf,wikidata-synth
+flat sandal,,,,flat-sandal,nbd-bwl,wikidata-synth
+flight suit,,,,fly-suit,ckb-bnd,wikidata-synth
+grass skirt,,,,grass-skirt,xfs-bzn,wikidata-synth
+hair ribbon,,,,hair-flat-band,sds-nbd-zhv,wikidata-synth
+hockey sock,,,,ice-foot-sleeve,slk-sdc-tkz,wikidata-synth
+hook shield,,,,hook-shield,bvb-drl,wikidata-synth
+horse armor,,,,horse-metal-coat,fkz-sxm-dlr,wikidata-synth
+house dress,,,,house-dress,dwv-bmv,wikidata-synth
+kidney belt,,,,kidney-belt,svb-brw,wikidata-synth
+kitchen cap,,,,cook-cap,fxd-bms,wikidata-synth
+kite shield,,,,kite-shield,bdw-drl,wikidata-synth
+knee brooch,,,,knee-pin-jewel,ssb-bsx-tbn,wikidata-synth
+knee buckle,,,,knee-buckle,ssb-tmn,wikidata-synth
+lace ribbon,,,,net-flat-band,bkl-nbd-zhv,wikidata-synth
+liberty cap,,,,liberty-cap,vfh-bms,wikidata-synth
+long brooch,,,,long-pin-jewel,nnv-bsx-tbn,wikidata-synth
+long shield,,,,long-shield,nnv-drl,wikidata-synth
+mess jacket,,,,mess-jacket,vbz-bsh,wikidata-synth
+morning cap,,,,morning-cap,wdv-bms,wikidata-synth
+neck ribbon,,,,neck-flat-band,svs-nbd-zhv,wikidata-synth
+nurse watch,,,,nurse-watch_clock,vmw-btw,wikidata-synth
+party dress,,,,party-dress,zsc-bmv,wikidata-synth
+picture hat,,,,picture-hat,dwk-bvd,wikidata-synth
+pink jersey,,,,pink-knit-shirt,ncm-tbd-btm,wikidata-synth
+plain dress,,,,plain-dress,dfn-bmv,wikidata-synth
+plate armor,,,,plate-metal-coat,drc-sxm-dlr,wikidata-synth
+pocket mask,,,,pocket-mask,bwf-bvh,wikidata-synth
+poison ring,,,,poison-ring,sxt-vzf,wikidata-synth
+poke bonnet,,,,poke-tie-hat,xvw-bnb-bvd,wikidata-synth
+purple robe,,,,purple-robe,dvm-bbw,wikidata-synth
+racing suit,,,,race-suit,znm-bnd,wikidata-synth
+riding coat,,,,ride-coat,kxk-dlr,wikidata-synth
+ring armour,,,,ring-metal-coat,vzf-sxm-dlr,wikidata-synth
+ring brooch,,,,ring-pin-jewel,vzf-bsx-tbn,wikidata-synth
+royal crown,,,,noble-crown,nfh-bdb,wikidata-synth
+saddle shoe,,,,saddle-shoe,bvr-bld,wikidata-synth
+sailor suit,,,,sail-suit,bzm-bnd,wikidata-synth
+shift dress,,,,shift-dress,zmw-bmv,wikidata-synth
+shock glove,,,,shock-hand-cover,cln-sdw-mkt,wikidata-synth
+shoe buckle,,,,shoe-buckle,bld-tmn,wikidata-synth
+short skirt,,,,short-skirt,nfw-bzn,wikidata-synth
+silver ring,,,,silver-ring,fmn-vzf,wikidata-synth
+ski goggles,,,,snow-eye-shield,wbw-sbr-drl,wikidata-synth
+skirt pants,,,,skirt-pants,bzn-bbf,wikidata-synth
+smoking cap,,,,smoke-cap,wtr-bms,wikidata-synth
+strap dress,,,,strap-dress,bnn-bmv,wikidata-synth
+straw shoes,,,,straw-shoe,fmd-bld,wikidata-synth
+string-vest,,,,string-chest-jacket,drt-shm-bsh,wikidata-synth
+swim diaper,,,,swim-baby-cloth,hsd-fxs-dwb,wikidata-synth
+table medal,,,,table-award-disk,zsw-hmd-whs,wikidata-synth
+tickle belt,,,,tickle-belt,sdb-brw,wikidata-synth
+white glove,,,,white-hand-cover,nvb-sdw-mkt,wikidata-synth
+winter coat,,,,winter-coat,wnm-dlr,wikidata-synth
+woolen sock,,,,wool-foot-sleeve,brt-sdc-tkz,wikidata-synth
+wrist guard,,,,wrist-protect-cover,szx-lwl-mkt,wikidata-synth
+access badge,,,,access-badge,vch-tlr,wikidata-synth
+active shirt,,,,active-shirt,vbv-btm,wikidata-synth
+alpine beret,,,,mountain-flat-cap,xln-nbd-bms,wikidata-synth
+band uniform,,,,band-uniform,zhv-vxr,wikidata-synth
+bicycle suit,,,,wheel-suit,bmm-bnd,wikidata-synth
+black jersey,,,,black-knit-shirt,nsn-tbd-btm,wikidata-synth
+bridal crown,,,,marry-crown,wvn-bdb,wikidata-synth
+bridal glove,,,,marry-hand-cover,wvn-sdw-mkt,wikidata-synth
+bubble skirt,,,,bubble-skirt,xcx-bzn,wikidata-synth
+circle skirt,,,,circle-skirt,whn-bzn,wikidata-synth
+clip earring,,,,clip-ear-ring,bxn-sbb-vzf,wikidata-synth
+collar shirt,,,,collar-shirt,bxb-btm,wikidata-synth
+cycling shoe,,,,wheel-shoe,bmm-bld,wikidata-synth
+dress shield,,,,dress-shield,bmv-drl,wikidata-synth
+evening coat,,,,evening-coat,wdk-dlr,wikidata-synth
+fabric glove,,,,cloth-hand-cover,dwb-sdw-mkt,wikidata-synth
+fashion boot,,,,fashion-tall-shoe,vcb-nwh-bld,wikidata-synth
+flower crown,,,,flower-crown,xss-bdb,wikidata-synth
+folk costume,,,,folk-role-garment,zvv-kcm-bfl,wikidata-synth
+gel bracelet,,,,gel-wrist-ring,srv-szx-vzf,wikidata-synth
+green jersey,,,,green-knit-shirt,nzl-tbd-btm,wikidata-synth
+hockey glove,,,,ice-hand-cover,slk-sdw-mkt,wikidata-synth
+hockey pants,,,,ice-pants,slk-bbf,wikidata-synth
+jacket dress,,,,jacket-dress,bsh-bmv,wikidata-synth
+leather shoe,,,,leather-shoe,srx-bld,wikidata-synth
+leisure suit,,,,leisure-suit,wdf-bnd,wikidata-synth
+low-cut sock,,,,low-cut-foot-sleeve,nhc-kvd-sdc-tkz,wikidata-synth
+luxury watch,,,,luxury-watch_clock,vrn-btw,wikidata-synth
+military cap,,,,army-cap,zsf-bms,wikidata-synth
+mirror armor,,,,mirror-metal-coat,tbw-sxm-dlr,wikidata-synth
+mountain cap,,,,mountain-cap,xln-bms,wikidata-synth
+mushroom hat,,,,mushroom-hat,xfc-bvd,wikidata-synth
+nasal helmet,,,,nose-head-shield,shk-sdz-drl,wikidata-synth
+official hat,,,,official-hat,nff-bvd,wikidata-synth
+outdoor shoe,,,,outside-shoe,zlh-bld,wikidata-synth
+pet clothing,,,,pet-garment,fhr-bfl,wikidata-synth
+pinch collar,,,,pinch-collar,vkw-bxb,wikidata-synth
+pit trousers,,,,pit-long-pants,xld-nnv-bbf,wikidata-synth
+plate brooch,,,,plate-pin-jewel,drc-bsx-tbn,wikidata-synth
+police badge,,,,police-badge,zxz-tlr,wikidata-synth
+regards ring,,,,regard-ring,hwr-vzf,wikidata-synth
+riding pants,,,,ride-pants,kxk-bbf,wikidata-synth
+riding skirt,,,,ride-skirt,kxk-bzn,wikidata-synth
+ring pendant,,,,ring-hang-jewel,vzf-hrw-tbn,wikidata-synth
+running shoe,,,,run-shoe,kzb-bld,wikidata-synth
+safety glove,,,,safe-hand-cover,nml-sdw-mkt,wikidata-synth
+sailor dress,,,,sail-dress,bzm-bmv,wikidata-synth
+scale armour,,,,scale-metal-coat,lnh-sxm-dlr,wikidata-synth
+school medal,,,,school-award-disk,msx-hmd-whs,wikidata-synth
+shirt collar,,,,shirt-collar,btm-bxb,wikidata-synth
+shirt jacket,,,,shirt-jacket,btm-bsh,wikidata-synth
+short shorts,,,,short-pants,nfw-bbf,wikidata-synth
+ski trousers,,,,snow-long-pants,wbw-nnv-bbf,wikidata-synth
+sports badge,,,,sport-badge,hmv-tlr,wikidata-synth
+sports glove,,,,sport-hand-cover,hmv-sdw-mkt,wikidata-synth
+sports shirt,,,,sport-shirt,hmv-btm,wikidata-synth
+stiff collar,,,,stiff-collar,dxt-bxb,wikidata-synth
+string skirt,,,,string-skirt,drt-bzn,wikidata-synth
+struck medal,,,,strike-award-disk,kzr-hmd-whs,wikidata-synth
+summer dress,,,,summer-dress,wnr-bmv,wikidata-synth
+swim goggles,,,,swim-eye-shield,hsd-sbr-drl,wikidata-synth
+tension ring,,,,tension-ring,vtx-vzf,wikidata-synth
+theater mask,,,,theater-mask,thn-bvh,wikidata-synth
+tiered skirt,,,,layer-skirt,tbk-bzn,wikidata-synth
+trench watch,,,,trench-watch_clock,thk-btw,wikidata-synth
+votive crown,,,,pray-crown,knk-bdb,wikidata-synth
+wedding suit,,,,marry-suit,wvn-bnd,wikidata-synth
+white armour,,,,white-metal-coat,nvb-sxm-dlr,wikidata-synth
+animal brooch,,,,animal-pin-jewel,fdl-bsx-tbn,wikidata-synth
+approach shoe,,,,approach-shoe,hml-bld,wikidata-synth
+bathing dress,,,,bath-dress,kct-bmv,wikidata-synth
+battle jacket,,,,battle-jacket,kck-bsh,wikidata-synth
+bicycle glove,,,,wheel-hand-cover,bmm-sdw-mkt,wikidata-synth
+boxing shorts,,,,fight-short-pants,kvk-nfw-bbf,wikidata-synth
+bridal kimono,,,,marry-wrap-robe,wvn-bnt-bbw,wikidata-synth
+can-can dress,,,,can_container-dress,bnc-bmv,wikidata-synth
+civil uniform,,,,civil-uniform,dmd-vxr,wikidata-synth
+collar button,,,,collar-button,bxb-bff,wikidata-synth
+creature suit,,,,creature-suit,lcc-bnd,wikidata-synth
+cross pendant,,,,cross-hang-jewel,nss-hrw-tbn,wikidata-synth
+dance costume,,,,dance-role-garment,tcs-kcm-bfl,wikidata-synth
+diving helmet,,,,dive-head-shield,bfc-sdz-drl,wikidata-synth
+dress uniform,,,,dress-uniform,bmv-vxr,wikidata-synth
+feather cloak,,,,feather-cloak,fhf-bkf,wikidata-synth
+fleece jacket,,,,wool-jacket,brt-bsh,wikidata-synth
+flight helmet,,,,fly-head-shield,ckb-sdz-drl,wikidata-synth
+flight jacket,,,,fly-jacket,ckb-bsh,wikidata-synth
+hockey helmet,,,,ice-head-shield,slk-sdz-drl,wikidata-synth
+indoor bonnet,,,,inside-tie-hat,zcl-bnb-bvd,wikidata-synth
+leather boots,,,,leather-tall-shoe,srx-nwh-bld,wikidata-synth
+leather pants,,,,leather-pants,srx-bbf,wikidata-synth
+leather skirt,,,,leather-skirt,srx-bzn,wikidata-synth
+letter jacket,,,,letter_mail-jacket,tvr-bsh,wikidata-synth
+lobster glove,,,,lobster-hand-cover,ccn-sdw-mkt,wikidata-synth
+lower garment,,,,lower-garment,zld-bfl,wikidata-synth
+male headgear,,,,male-head-garment,mhz-sdz-bfl,wikidata-synth
+military belt,,,,army-belt,zsf-brw,wikidata-synth
+military boot,,,,army-tall-shoe,zsf-nwh-bld,wikidata-synth
+military shoe,,,,army-shoe,zsf-bld,wikidata-synth
+monkey jacket,,,,monkey-jacket,fvh-bsh,wikidata-synth
+morning dress,,,,morning-dress,wdv-bmv,wikidata-synth
+naval uniform,,,,ship-uniform,drs-vxr,wikidata-synth
+nipple shield,,,,nipple-shield,svf-drl,wikidata-synth
+parade armour,,,,parade-metal-coat,zvr-sxm-dlr,wikidata-synth
+plastic glove,,,,plastic-hand-cover,slr-sdw-mkt,wikidata-synth
+plastic pants,,,,plastic-pants,slr-bbf,wikidata-synth
+platform boot,,,,platform-tall-shoe,bbx-nwh-bld,wikidata-synth
+platform shoe,,,,platform-shoe,bbx-bld,wikidata-synth
+pleated skirt,,,,fold-skirt,wkr-bzn,wikidata-synth
+police helmet,,,,police-head-shield,zxz-sdz-drl,wikidata-synth
+purple jersey,,,,purple-knit-shirt,dvm-tbd-btm,wikidata-synth
+purple ribbon,,,,purple-flat-band,dvm-nbd-zhv,wikidata-synth
+racing helmet,,,,race-head-shield,znm-sdz-drl,wikidata-synth
+radiant crown,,,,radiant-crown,dvn-bdb,wikidata-synth
+riding helmet,,,,ride-head-shield,kxk-sdz-drl,wikidata-synth
+riding jacket,,,,ride-jacket,kxk-bsh,wikidata-synth
+sailor collar,,,,sail-collar,bzm-bxb,wikidata-synth
+shoulder belt,,,,shoulder-belt,svr-brw,wikidata-synth
+silk stocking,,,,silk-leg-sleeve,blt-sdx-tkz,wikidata-synth
+skeleton suit,,,,skeleton-suit,ltw-bnd,wikidata-synth
+skiing gloves,,,,snow-hand-cover,wbw-sdw-mkt,wikidata-synth
+snap-brim hat,,,,snap-brim-hat,hhx-tmm-bvd,wikidata-synth
+spider helmet,,,,spider-head-shield,fhn-sdz-drl,wikidata-synth
+sports helmet,,,,sport-head-shield,hmv-sdz-drl,wikidata-synth
+sports jacket,,,,sport-jacket,hmv-bsh,wikidata-synth
+sports jersey,,,,sport-knit-shirt,hmv-tbd-btm,wikidata-synth
+stretch pants,,,,stretch-pants,klv-bbf,wikidata-synth
+students sash,,,,student-cloth-belt,fcz-dwb-brw,wikidata-synth
+surgical gown,,,,surgery-long-dress,hzz-nnv-bmv,wikidata-synth
+survival suit,,,,survive-suit,lmf-bnd,wikidata-synth
+trumpet skirt,,,,trumpet-skirt,thh-bzn,wikidata-synth
+uniform beret,,,,uniform-flat-cap,vxr-nbd-bms,wikidata-synth
+wheel pendant,,,,wheel-hang-jewel,bmm-hrw-tbn,wikidata-synth
+artistic dress,,,,art-dress,msv-bmv,wikidata-synth
+black clothing,,,,black-garment,nsn-bfl,wikidata-synth
+charm bracelet,,,,charm-wrist-ring,vzl-szx-vzf,wikidata-synth
+charm necklace,,,,charm-neck-chain,vzl-svs-zhz,wikidata-synth
+cleaning glove,,,,clean-hand-cover,nnt-sdw-mkt,wikidata-synth
+climbing glove,,,,climb-hand-cover,xwr-sdw-mkt,wikidata-synth
+combat uniform,,,,fight-uniform,kvk-vxr,wikidata-synth
+cricket helmet,,,,cricket-head-shield,fbz-sdz-drl,wikidata-synth
+cycling jersey,,,,wheel-knit-shirt,bmm-tbd-btm,wikidata-synth
+dog-skin cloak,,,,dog-skin-cloak,fbb-mhr-bkf,wikidata-synth
+dolphin brooch,,,,dolphin-pin-jewel,fbx-bsx-tbn,wikidata-synth
+dolphin shorts,,,,dolphin-short-pants,fbx-nfw-bbf,wikidata-synth
+dress trousers,,,,dress-long-pants,bmv-nnv-bbf,wikidata-synth
+evening jacket,,,,evening-jacket,wdk-bsh,wikidata-synth
+feather bonnet,,,,feather-tie-hat,fhf-bnb-bvd,wikidata-synth
+fencing shield,,,,sword-shield,bhs-drl,wikidata-synth
+football shirt,,,,ball-shirt,dlk-btm,wikidata-synth
+funeral helmet,,,,death-head-shield,zmx-sdz-drl,wikidata-synth
+hockey uniform,,,,ice-uniform,slk-vxr,wikidata-synth
+hunting jacket,,,,hunt-jacket,zhx-bsh,wikidata-synth
+imperial crown,,,,empire-crown,xnn-bdb,wikidata-synth
+long underwear,,,,long-inner-garment,nnv-zlm-bfl,wikidata-synth
+long-nose mask,,,,long-nose-mask,nnv-shk-bvh,wikidata-synth
+low-rise jeans,,,,low-rise-cotton-pants,nhc-zmr-fmx-bbf,wikidata-synth
+magnetic boots,,,,magnet-tall-shoe,bsv-nwh-bld,wikidata-synth
+military beret,,,,army-flat-cap,zsf-nbd-bms,wikidata-synth
+official dress,,,,official-dress,nff-bmv,wikidata-synth
+one-piece suit,,,,one-piece-suit,mdn-dwd-bnd,wikidata-synth
+paper clothing,,,,paper-garment,szr-bfl,wikidata-synth
+party clothing,,,,party-garment,zsc-bfl,wikidata-synth
+pearl necklace,,,,pearl-neck-chain,slm-svs-zhz,wikidata-synth
+period costume,,,,period-role-garment,mss-kcm-bfl,wikidata-synth
+pleated bikini,,,,fold-swim-garment,wkr-hsd-bfl,wikidata-synth
+police uniform,,,,police-uniform,zxz-vxr,wikidata-synth
+posture collar,,,,posture-collar,vrf-bxb,wikidata-synth
+prison uniform,,,,prison-uniform,bvz-vxr,wikidata-synth
+rubber garment,,,,rubber-garment,swk-bfl,wikidata-synth
+running shorts,,,,run-short-pants,kzb-nfw-bbf,wikidata-synth
+smoking jacket,,,,smoke-jacket,wtr-bsh,wikidata-synth
+sports uniform,,,,sport-uniform,hmv-vxr,wikidata-synth
+temple garment,,,,temple-garment,bhf-bfl,wikidata-synth
+trumpet brooch,,,,trumpet-pin-jewel,thh-bsx-tbn,wikidata-synth
+wedding jacket,,,,marry-jacket,wvn-bsh,wikidata-synth
+white clothing,,,,white-garment,nvb-bfl,wikidata-synth
+wide leg jeans,,,,wide-leg-cotton-pants,nbh-sdx-fmx-bbf,wikidata-synth
+wooden bow tie,,,,wood-bow_knot-tie-band,sxx-bnz-bnb-zhv,wikidata-synth
+abdominal guard,,,,belly-protect-cover,skd-lwl-mkt,wikidata-synth
+cat eye glasses,,,,cat-eye-lens,fkv-sbr-tbh,wikidata-synth
+ceremonial mask,,,,ritual-mask,lch-bvh,wikidata-synth
+climbing helmet,,,,climb-head-shield,xwr-sdz-drl,wikidata-synth
+clothing buckle,,,,garment-buckle,bfl-tmn,wikidata-synth
+exercise sandal,,,,exercise-sandal,htz-bwl,wikidata-synth
+female headgear,,,,female-head-garment,mhx-sdz-bfl,wikidata-synth
+flower necklace,,,,flower-neck-chain,xss-svs-zhz,wikidata-synth
+football helmet,,,,ball-head-shield,dlk-sdz-drl,wikidata-synth
+functional mask,,,,function-mask,lnk-bvh,wikidata-synth
+infant clothing,,,,baby-garment,fxs-bfl,wikidata-synth
+low-rise bikini,,,,low-rise-swim-garment,nhc-zmr-hsd-bfl,wikidata-synth
+low-rise shorts,,,,low-rise-short-pants,nhc-zmr-nfw-bbf,wikidata-synth
+motorcycle suit,,,,motor-suit,ttm-bnd,wikidata-synth
+one-piece dress,,,,one-piece-dress,mdn-dwd-bmv,wikidata-synth
+pin-back button,,,,pin-back-button,bsx-zct-bff,wikidata-synth
+protective shoe,,,,protect-shoe,lwl-bld,wikidata-synth
+reading glasses,,,,read-eye-lens,tsr-sbr-tbh,wikidata-synth
+summer clothing,,,,summer-garment,wnr-bfl,wikidata-synth
+surgical attire,,,,surgery-garment,hzz-bfl,wikidata-synth
+winter clothing,,,,winter-garment,wnm-bfl,wikidata-synth
+bicycle clip hat,,,,wheel-clip-hat,bmm-bxn-bvd,wikidata-synth
+boss grip shield,,,,boss-grip-shield,fcx-kxf-drl,wikidata-synth
+bridal headdress,,,,marry-head-garment,wvn-sdz-bfl,wikidata-synth
+cabbage-tree hat,,,,cabbage-tree-hat,cxn-xsz-bvd,wikidata-synth
+ceremonial dress,,,,ritual-dress,lch-bmv,wikidata-synth
+computer glasses,,,,computer-eye-lens,bhr-sbr-tbh,wikidata-synth
+full-face helmet,,,,full-face-head-shield,mvc-sdf-sdz-drl,wikidata-synth
+half zip sweater,,,,half-zip-wool-shirt,lbs-ltb-brt-btm,wikidata-synth
+high-thigh socks,,,,high-thigh-foot-sleeve,nnx-szb-sdc-tkz,wikidata-synth
+hunting clothing,,,,hunt-garment,zhx-bfl,wikidata-synth
+layered clothing,,,,layer-garment,tbk-bfl,wikidata-synth
+leather clothing,,,,leather-garment,srx-bfl,wikidata-synth
+leather footwear,,,,leather-foot-garment,srx-sdc-bfl,wikidata-synth
+motorcycle pants,,,,motor-pants,ttm-bbf,wikidata-synth
+open-face helmet,,,,open-face-head-shield,nms-sdf-sdz-drl,wikidata-synth
+outdoor clothing,,,,outside-garment,zlh-bfl,wikidata-synth
+peach basket hat,,,,peach-basket-hat,xzh-bkn-bvd,wikidata-synth
+plastic clothing,,,,plastic-garment,slr-bfl,wikidata-synth
+pleated trousers,,,,fold-long-pants,wkr-nnv-bbf,wikidata-synth
+protective apron,,,,protect-front-cloth,lwl-zrt-dwb,wikidata-synth
+simple face mask,,,,simple-face-mask,ncx-sdf-bvh,wikidata-synth
+three-piece suit,,,,three-piece-suit,mdb-dwd-bnd,wikidata-synth
+wedding clothing,,,,marry-garment,wvn-bfl,wikidata-synth
+wedding necklace,,,,marry-neck-chain,wvn-svs-zhz,wikidata-synth
+wire-rim glasses,,,,wire-rim-eye-lens,bhx-wsm-sbr-tbh,wikidata-synth
+cap-shaped helmet,,,,cap-head-shield,bms-sdz-drl,wikidata-synth
+captive bead ring,,,,captive-bead-ring,fxx-bzv-vzf,wikidata-synth
+chain mail bikini,,,,chain-mail-swim-garment,zhz-knm-hsd-bfl,wikidata-synth
+eight-ball jacket,,,,eight-ball-jacket,mdf-dlk-bsh,wikidata-synth
+ice hockey jersey,,,,ice-knit-shirt,slk-tbd-btm,wikidata-synth
+low-rise clothing,,,,low-rise-garment,nhc-zmr-bfl,wikidata-synth
+military clothing,,,,army-garment,zsf-bfl,wikidata-synth
+military footwear,,,,army-foot-garment,zsf-sdc-bfl,wikidata-synth
+motorcycle jacket,,,,motor-jacket,ttm-bsh,wikidata-synth
+political uniform,,,,state_polity-uniform,zss-vxr,wikidata-synth
+propaganda kimono,,,,propaganda-wrap-robe,knv-bnt-bbw,wikidata-synth
+protective gloves,,,,protect-hand-cover,lwl-sdw-mkt,wikidata-synth
+quartz wristwatch,,,,quartz-wrist-watch_clock,swb-szx-btw,wikidata-synth
+religious costume,,,,sacred-role-garment,nch-kcm-bfl,wikidata-synth
+small-long brooch,,,,small-long-pin-jewel,nnz-nnv-bsx-tbn,wikidata-synth
+survival bracelet,,,,survive-wrist-ring,lmf-szx-vzf,wikidata-synth
+time trial helmet,,,,time-try-head-shield,mtk-kll-sdz-drl,wikidata-synth
+track suit shorts,,,,track-suit-short-pants,xwf-bnd-nfw-bbf,wikidata-synth
+baptismal clothing,,,,ritual-garment,lch-bfl,wikidata-synth
+bird-shaped brooch,,,,bird-pin-jewel,fdr-bsx-tbn,wikidata-synth
+bridal party dress,,,,marry-party-dress,wvn-zsc-bmv,wikidata-synth
+diplomatic uniform,,,,nation-uniform,zfb-vxr,wikidata-synth
+double sword armor,,,,two-sword-metal-coat,mdd-bhs-sxm-dlr,wikidata-synth
+liturgical costume,,,,ritual-role-garment,lch-kcm-bfl,wikidata-synth
+motorcycle goggles,,,,motor-eye-shield,ttm-sbr-drl,wikidata-synth
+plus-size clothing,,,,plus-size-garment,dfb-vvr-bfl,wikidata-synth
+soft flight helmet,,,,soft-fly-head-shield,ndw-ckb-sdz-drl,wikidata-synth
+theatrical costume,,,,theater-role-garment,thn-kcm-bfl,wikidata-synth
+active undergarment,,,,active-inner-garment,vbv-zlm-bfl,wikidata-synth
+badge civil uniform,,,,badge-civil-uniform,tlr-dmd-vxr,wikidata-synth
+baseball shin guard,,,,ball-shin-protect-cover,dlk-svl-lwl-mkt,wikidata-synth
+ecclesiastical ring,,,,priest-ring,fln-vzf,wikidata-synth
+lower body clothing,,,,lower-body-garment,zld-sdh-bfl,wikidata-synth
+plug-shaped earring,,,,plug-ear-ring,bhn-sbb-vzf,wikidata-synth
+rubber riding boots,,,,rubber-ride-tall-shoe,swk-kxk-nwh-bld,wikidata-synth
+sign language glove,,,,sign-language-hand-cover,tsd-mst-sdw-mkt,wikidata-synth
+baby protective wear,,,,baby-protect-garment,fxs-lwl-bfl,wikidata-synth
+cut-resistant gloves,,,,cut-resistant-hand-cover,kvd-mzt-sdw-mkt,wikidata-synth
+plastic bag swimsuit,,,,plastic-bag-swim-garment,slr-dww-hsd-bfl,wikidata-synth
+pressure suit helmet,,,,press-suit-head-shield,vbx-bnd-sdz-drl,wikidata-synth
+protective face mask,,,,protect-face-mask,lwl-sdf-bvh,wikidata-synth
+standing band collar,,,,stand-band-collar,dwc-zhv-bxb,wikidata-synth
+traditional clothing,,,,custom-garment,dnk-bfl,wikidata-synth
+full-face diving mask,,,,full-face-dive-mask,mvc-sdf-bfc-bvh,wikidata-synth
+motorcycle hand guard,,,,motor-hand-protect-cover,ttm-sdw-lwl-mkt,wikidata-synth
+school sports uniform,,,,school-sport-uniform,msx-hmv-vxr,wikidata-synth
+shock resistant watch,,,,shock-resistant-watch_clock,cln-mzt-btw,wikidata-synth
+wing tip shirt collar,,,,wing-tip-shirt-collar,fbk-zrf-btm-bxb,wikidata-synth
+badge military uniform,,,,badge-army-uniform,tlr-zsf-vxr,wikidata-synth
+black and white armour,,,,black-white-metal-coat,nsn-nvb-sxm-dlr,wikidata-synth
+cross full-face helmet,,,,cross-full-head-shield,nss-mvc-sdz-drl,wikidata-synth
+figure skating costume,,,,figure-ice-role-garment,tsk-slk-kcm-bfl,wikidata-synth
+motorcycle kidney belt,,,,motor-kidney-belt,ttm-svb-brw,wikidata-synth
+atmospheric diving suit,,,,atmosphere-dive-suit,vhx-bfc-bnd,wikidata-synth
+sun protective clothing,,,,sun-protect-garment,xwx-lwl-bfl,wikidata-synth
+new type school swimsuit,,,,new-school-swim-garment,nnf-msx-hsd-bfl,wikidata-synth
+old type school swimsuit,,,,old-school-swim-garment,dst-msx-hsd-bfl,wikidata-synth
+traditional leather pants,,,,custom-leather-pants,dnk-srx-bbf,wikidata-synth
+cross country running shoe,,,,cross-country-run-shoe,nss-zsv-kzb-bld,wikidata-synth
+high-rise two-piece swimsuit,,,,high-rise-swim-garment,nnx-zmr-hsd-bfl,wikidata-synth
+military anti-shock trousers,,,,army-opposite-long-pants,zsf-dsh-nnv-bbf,wikidata-synth
+extreme cold weather clothing,,,,extreme-cold-weather-garment,nsw-nkt-wtt-bfl,wikidata-synth
+religious ceremonial clothing,,,,sacred-ritual-garment,nch-lch-bfl,wikidata-synth
+biodegradable athletic footwear,,,,rot-sport-foot-garment,vhn-hmv-sdc-bfl,wikidata-synth
+rattan shield,,,,reed-shield,xxl-drl,wikidata-synth

@@ -1,0 +1,635 @@
+name,chinese,russian,arabic,expression,code,source
+engine,发动机,двигатель,محرك,engine,bsd,curated
+motor,电动机,,,motor,ttm,curated
+pump,泵,насос,مضخة,pump,ttv,curated
+fan,爱好者,фанат,معجب,fan,bsb,curated
+wheel,轮,,,wheel,bmm,curated
+gear,齿轮,,,gear,bdf,curated
+spring,春季,весенний период,ربيع,spring_coil,btt,curated
+valve,阀,,,valve,szs,curated
+crane,起重机,грузоподъёмный кран,رافعة رهوية,crane_machine,bdd,curated
+press,压机,Пресса,صحافة,press,vbx,curated
+loom,织布机,ткацкий станок,منسج,loom,bcw,curated
+oven,烤箱,,,oven,bwt,curated
+furnace,熔炉,,,furnace,bxc,curated
+grill,烤架,Грилзы,غريلز (جواهر),grill,tdv,curated
+camera,相机,,,camera,bmh,curated
+radio,收音机,,,radio,lck,curated
+screen,屏風,,,screen,bht,curated
+computer,电子计算机,компьютер,حاسوب,computer,bhr,curated
+radar,雷达,радиолокационные станции,رادار,radar,ttx,curated
+robot,机械人,робот,روبوت,robot,bvl,curated
+battery,电池,,,battery,zzs,curated
+wire,電線,проволока,سلك,wire,bhx,curated
+switch,开关,,,switch,thm,curated
+forge,锻炉,,,forge,tdd,curated
+mill,研磨机,мельница,طاحونة,grind-machine,vms-dlb,curated
+stove,炉灶,,,cook-heat-box,fxd-wdl-dwt,curated
+boiler,锅炉,отопительный котёл,مرجل,steam-heat-chamber,fds-wdl-bmf,curated
+heater,加热器,,,warm-air-machine,ntw-szw-dlb,curated
+cooler,冷藏箱,коробка-охладитель,مبرد,cold-air-box,nkt-szw-dwt,curated
+fridge,冰箱,,,cold-food-box,nkt-lcz-dwt,curated
+refrigerator,冰箱,холодильник,ثلاجة,cold-food-machine,nkt-lcz-dlb,curated
+washer,洗衣机,,,spin-wash-machine,zbh-hmm-dlb,curated
+dryer,烘乾機,,مجفف,warm-dry-machine,ntw-nzt-dlb,curated
+mixer,攪拌機,Миксер,خلاط,spin-mix-machine,zbh-cfl-dlb,curated
+blender,搅拌机,блендер,خفاق,blade-crush-machine,xsv-slw-dlb,curated
+toaster,烤面包机,тостер,محمصة خبز,heat-bread-box,wdl-cvd-dwt,curated
+phone,电话,,,far-voice-device,ntn-vzn-dwz,curated
+telephone,电话机,,,wire-voice-device,bhx-vzn-dwz,curated
+printer,打印机,принтер,طابعة,ink-paper-machine,fnh-szr-dlb,curated
+scanner,扫描仪,сканер,,light-copy-machine,nmm-tsl-dlb,curated
+speaker,扬声器,,,electric-sound-cone,lxl-mhw-tmr,curated
+microphone,麦克风,микрофон,ميكروفون,sound-capture-tool,mhw-kxc-mtd,curated
+laser,激光器,лазер,ليزر,focus-light-beam,hfr-nmm-bmn,curated
+drone,无人机,дрон,,fly-self-robot,ckb-mms-bvl,curated
+sensor,传感器,датчик,مستشعر,signal-detect-device,twn-lzm-dwz,curated
+turbine,涡轮发动机,турбина,عنفة,flow-spin-wheel,zmb-zbh-bmm,curated
+generator,发电机,,,spin-electric-machine,zbh-lxl-dlb,curated
+dynamo,直流发电机,Динамо-машина,دنام,magnet-coil-machine,bsv-bxd-dlb,curated
+alternator,交流發電機,генератор переменного тока,منوب,wave-electric-machine,zmc-lxl-dlb,curated
+transformer,变压器,,,coil-power-shift-box,bxd-vvx-zmw-dwt,curated
+capacitor,电容器,,,charge-store-plate,kvl-drn-drc,curated
+transistor,晶体管,,,tiny-electric-switch,nwv-lxl-thm,curated
+compressor,压缩机,компрессор,ضاغط الغاز,squeeze-gas-pump,hmz-vds-ttv,curated
+condenser,聚光镜,конденсор,,cool-steam-coil,nsk-fds-bxd,curated
+carburetor,化油器,карбюратор,مكربن,air-fuel-mix-valve,szw-sxc-cfl-szs,curated
+piston,活塞,пистонный гобой,,slide-push-cylinder,drr-kxm-wsh,curated
+flywheel,飞轮,маховик,حذافة,heavy-spin-wheel,nfm-zbh-bmm,curated
+crankshaft,曲轴,коленчатый вал,عمود مرفق,bend-turn-shaft,whm-wkc-ksv,curated
+camshaft,凸轮轴,,,bump-turn-shaft,vbb-wkc-ksv,curated
+lathe,车床,токарный станок,مخرطة,spin-carve-machine,zbh-lkz-dlb,curated
+milling machine,铣床,фрезерный станок,فارزة,spin-cut-metal-machine,zbh-kvd-sxm-dlb,curated
+sawmill,鋸木廠,лесопилка,منشرة,log-cut-machine,swr-kvd-dlb,curated
+printing press,印刷机,ручной типографский станок,آلة الطباعة,ink-stamp-press,fnh-wfb-vbx,curated
+typewriter,打字机,пишущая машинка,آلة كاتبة,key-letter-machine,drx-tfb-dlb,curated
+sewing machine,缝纫机,,,stitch-cloth-machine,bnm-dwb-dlb,curated
+spinning wheel,纺车,прялка,عجلة المغزل,yarn-twist-wheel,bhc-znn-bmm,curated
+cotton gin,軋棉機,коттон-джин,محلج القطن,seed-clean-cotton-machine,xsh-nnt-fmx-dlb,curated
+combine harvester,联合收割机,зерноуборочный комбайн,حصادة دراسة,grain-harvest-machine,xcw-xxb-dlb,curated
+thresher,脱粒机,,,beat-grain-machine,mmk-xcw-dlb,curated
+tractor,拖拉机,трактор,جرار,farm-pull-machine,drz-kzl-dlb,curated
+bulldozer,推土机,бульдозер,جرافة,blade-push-earth-machine,xsv-kxm-xcc-dlb,curated
+excavator,挖土機,экскаватор,حفارة,arm-dig-earth-machine,sbn-xmh-xcc-dlb,curated
+backhoe,鏟斗機,,,back-bucket-dig-machine,zct-bks-xmh-dlb,curated
+forklift,叉车,Вилочный погрузчик,رافعة شوكة,fork-lift-load-machine,tdb-kxt-dld-dlb,curated
+conveyor,传送带,,,move-belt-track,kfx-brw-xwf,curated
+escalator,自动扶梯,эскалатор,سلم متحرك,move-step-stair,kfx-kvf-tkl,curated
+elevator,电梯,лифт,مصعد,lift-box-shaft,kxt-dwt-ksv,curated
+winch,绞盘,,,reel-pull-machine,ttl-kzl-dlb,curated
+windlass,辘轳,,,drum-rope-lift-machine,bxv-bhb-kxt-dlb,curated
+capstan,絞盤,кабестан,رحوية,tall-rope-drum,nwh-bhb-bxv,curated
+catapult,投石机,катапульта,منجنيق,arm-hurl-machine,sbn-ckc-dlb,curated
+centrifuge,离心机,центрифуга,طاردة,fast-spin-split-machine,nnm-zbh-kxz-dlb,curated
+distiller,蒸馏器,винокур,,boil-pure-liquid-machine,vtt-ntf-nmk-dlb,curated
+kiln,窑,,,clay-bake-furnace,srd-wch-bxc,curated
+smelter,冶炼炉,,,ore-melt-furnace,srl-lxn-bxc,curated
+telescope,望远镜,телескоп,مقراب,far-star-lens-tube,ntn-xcr-tbh-dls,curated
+microscope,显微镜,,,tiny-cell-lens-tube,nwv-dwr-tbh-dls,curated
+spectrometer,光谱仪,спектрометр,مطياف,light-color-measure-device,nmm-nmt-mtv-dwz,curated
+seismograph,地震仪,,,earth-shake-record-device,xcc-sxn-mtc-dwz,curated
+oscilloscope,示波器,осциллограф,راسم إشارة,electric-wave-screen,lxl-zmc-bht,curated
+projector,投影仪,,,beam-image-lamp,bmn-mvn-tbt,curated
+phonograph,留聲機,фонограф,حاك,needle-groove-sound-machine,xxf-wsz-mhw-dlb,curated
+telegraph,电报机,,,wire-code-send-machine,bhx-tsz-ckn-dlb,curated
+metronome,节拍器,метроном,مِسرع,beat-tempo-clock,mmk-wdz-bkv,curated
+vending machine,自动售货机,торговый автомат,آلة البيع الذاتي,coin-goods-box,cbn-lrd-dwt,curated
+slot machine,角子機,слот-машина,آلة شقبية,coin-spin-game-machine,cbn-zbh-msr-dlb,curated
+dishwasher,洗碗机,посудомоечная машина,غسالة صحون,dish-wash-machine,dlv-hmm-dlb,curated
+vacuum cleaner,吸尘器,пылесос,مكنسة كهربائية,suck-dust-machine,hmx-sld-dlb,curated
+lawnmower,割草机,,,grass-cut-machine,xfs-kvd-dlb,curated
+chainsaw,電鋸,цепная пила,منشار جنزيري,chain-motor-saw,zhz-ttm-bsw,curated
+jackhammer,压缩空气凿岩机,отбойный молоток,مطرقة ثاقبة,air-pound-rock-drill,szw-ltz-xcz-tnz,curated
+snowblower,扫雪机,,,throw-snow-machine,kxd-wbw-dlb,curated
+air conditioner,空调机,кондиционер,مكيف الهواء,cool-room-air-machine,nsk-dwh-szw-dlb,curated
+microwave oven,微波炉,микроволновая печь,فرن الأمواج الصغرية,wave-heat-oven,zmc-wdl-bwt,curated
+waterwheel,水车,,,stream-spin-wheel,xwm-zbh-bmm,curated
+windmill,风车,ветряная мельница,طاحونة هوائية,wind-blade-machine,wdr-xsv-dlb,curated
+steam engine,蒸汽机,паровой двигатель,محرك بخاري,steam-power-engine,fds-vvx-bsd,curated
+calculator,电子计算器,электронный калькулятор,آلة حاسبة,number-count-device,vvl-ldl-dwz,curated
+television,电视,,,broadcast-picture-screen,tvs-dwk-bht,curated
+photocopier,复印机,Копировальный аппарат,ناسخة ضوئية,light-page-copy-machine,nmm-tcw-tsl-dlb,curated
+linear motor,线性电动机,Линейный двигатель,محرك خطي,line-motor,zht-ttm,wikidata-synth
+mechanical fan,风扇,вентилятор,مروحة تهوية,gear-fan,bdf-bsb,wikidata-synth
+agricultural robot,农业机器人,сельскохозяйственный робот,الروبوت في مجال الزراعة,farm-robot,drz-bvl,wikidata-synth
+air pump,氣泵,воздушный насос,مضخة هواء,air-pump,szw-ttv,wikidata-synth
+air source heat pump,空氣源熱泵系統,Динамическое отопление,مضخة حرارية هوائية المصدر,air-source-heat-pump,szw-mth-wdl-ttv,wikidata-synth
+air-cooled engine,氣冷引擎,двигатель с воздушным охлаждением,محرك مبرد بالهواء,air-cool-engine,szw-nsk-bsd,wikidata-synth
+airborne wind turbine,高空風力發電機,ветровая турбина воздушного базирования,توربينات الرياح المحمولة جوا,air-wind-spin-wheel,szw-wdr-zbh-bmm,wikidata-synth
+alarm clock,闹钟,будильник,منبه,alarm-clock,clr-bkv,wikidata-synth
+analog computer,模拟计算机,аналоговый компьютер,حاسوب تماثلي,wave-computer,zmc-bhr,wikidata-synth
+angle grinder,角磨机,угловая шлифовальная машина,جلاخة زاوية,angle-grind-machine,wkx-vms-dlb,wikidata-synth
+articulated robot,關節型機器人,шарнирный робот,روبوت مفصلي,hinge-robot,tdc-bvl,wikidata-synth
+astronomical clock,天文鐘,Астрономические часы,ساعة فلكية,star-clock,xcr-bkv,wikidata-synth
+atomic battery,核电池,Радиоизотопные источники энергии,بطارية ذرية,atom-battery,scd-zzs,wikidata-synth
+atomic clock,原子钟,атомные часы,ساعة ذرية,atom-clock,scd-bkv,wikidata-synth
+autonomous robot,自主機器人,автономный робот,روبوتات مستقلة,self-robot,mms-bvl,wikidata-synth
+axial compressor,軸流式壓縮機,лопастной компрессор,ضاغط محوري,shaft-squeeze-pump,ksv-hmz-ttv,wikidata-synth
+axial-flow pump,轴流泵,Осевой насос,مضخة محورية التدفق,shaft-flow-pump,ksv-zmb-ttv,wikidata-synth
+bench grinder,砂輪機,заточный станок,جلاخة نضدية,bench-grind-machine,bkd-vms-dlb,wikidata-synth
+breast pump,吸乳器,молокоотсос,مضخة الثدي,breast-pump,sfk-ttv,wikidata-synth
+ceiling fan,吊扇,Потолочный вентилятор,مروحة سقفية,ceiling-fan,tms-bsb,wikidata-synth
+centrifugal compressor,离心式压缩机,турбокомпрессор,centrifugal compressor,spin-squeeze-pump,zbh-hmz-ttv,wikidata-synth
+centrifugal pump,离心泵,центробежный насос,مضخة طرد مركزي,spin-pump,zbh-ttv,wikidata-synth
+chess clock,棋鐘,шахматные часы,ساعة الشطرنج,chess-clock,bdm-bkv,wikidata-synth
+circular saw,電鋸,круглая пила,منشار دائري,circle-motor-saw,whn-ttm-bsw,wikidata-synth
+coffee grinder,咖啡研磨机,кофемолка,طاحونة القهوة,coffee-grind-machine,cvl-vms-dlb,wikidata-synth
+computer fan,计算机风扇,компьютерный вентилятор,مروحة حاسوب,computer-fan,bhr-bsb,wikidata-synth
+concrete mixer,混凝土搅拌车,Бетоносмеситель,خلاطة الخرسانة,concrete-mix-machine,dms-cfl-dlb,wikidata-synth
+cuckoo clock,布谷鸟钟,часы с кукушкой,ساعة الوقواق,cuckoo-clock,frz-bkv,wikidata-synth
+currency-counting machine,點鈔機,Устройство обработки банкнот,آلة عد النقود,currency-count-machine,cbr-ldl-dlb,wikidata-synth
+decimal computer,十进制计算机,Десятичный компьютер,حاسوب عشري,decimal-computer,dnz-bhr,wikidata-synth
+delta robot,Delta机器人,дельта-робот,دلتا روبوت,delta-robot,zwz-bvl,wikidata-synth
+diaphragm pump,隔膜泵,Мембранный насос,مضخة الحاجز (الغشاء),diaphragm-pump,tns-ttv,wikidata-synth
+diesel engine,柴油引擎,дизельный двигатель,محرك ديزل,oil-engine,sxk-bsd,wikidata-synth
+digital clock,數位時鐘,электронные часы,ساعة رقمية,code-clock,tsz-bkv,wikidata-synth
+digital computer,数字计算机,цифровой компьютер,حاسوب رقمي,code-computer,tsz-bhr,wikidata-synth
+dive computer,潜水电脑,декомпрессионный компьютер,حاسوب الغوص,dive-computer,bfc-bhr,wikidata-synth
+diving watch,ISO 6425,Подводные часы,ساعة الغوص,dive-watch_clock,bfc-btw,wikidata-synth
+dot matrix printer,点阵式打印机,матричный принтер,طابعة نقطية,dot-matrix-print-machine,whf-zxs-tfv-dlb,wikidata-synth
+electric clock,電子時鐘,электрические часы,ساعة كهربائية,electric-clock,lxl-bkv,wikidata-synth
+electric machine,电机,электрическая машина,آلة كهربائية,electric-machine,lxl-dlb,wikidata-synth
+electric motor,电动机,электродвигатель,محرك كهربائي,electric-motor,lxl-ttm,wikidata-synth
+electrical switch,開關,ключ,مقلاد,electric-switch,lxl-thm,wikidata-synth
+filter press,压滤机,Фильтр-пресс,فلتر برس,filter-press,tnl-vbx,wikidata-synth
+fire pump,消防泵,пожарный насос,مضخة إطفاء حريق,fire-pump,zmf-ttv,wikidata-synth
+flat engine,水平對臥引擎,оппозитный двигатель,محرك مسطح,flat-engine,nbd-bsd,wikidata-synth
+flat-six engine,水平對臥六缸引擎,оппозитная «шестёрка»,محرك مسطح سداسي,flat-six-engine,nbd-mdh-bsd,wikidata-synth
+float switch,浮動開關,Поплавковый сигнализатор,العوامة الكهربائية,float-switch,cfb-thm,wikidata-synth
+flying machine,飞行器,летательный аппарат,آلات الطيران المبكرة,fly-machine,ckb-dlb,wikidata-synth
+fog machine,煙霧機,дымогенератор,آلة ضباب,fog-machine,wbc-dlb,wikidata-synth
+four-stroke engine,四冲程循环,Четырёхтактный двигатель,محرك رباعي الأشواط,four-stroke-engine,mdt-hhl-bsd,wikidata-synth
+fuel pump,喷油泵,топливный насос,مضخة وقود,fuel-pump,sxc-ttv,wikidata-synth
+gas centrifuge,气体离心法,газовая центрифуга,طاردة مركزية غازية,gas-spin-machine,vds-zbh-dlb,wikidata-synth
+gas engine,燃氣發動機,Газовый двигатель,محرك غازي,gas-engine,vds-bsd,wikidata-synth
+gas turbine,燃气涡轮发动机,газовая турбина,عنفة غازية,gas-spin-wheel,vds-zbh-bmm,wikidata-synth
+gasoline engine,汽油引擎,бензиновый двигатель внутреннего сгорания,محرك بنزين,fuel-engine,sxc-bsd,wikidata-synth
+gear pump,齿轮泵,Шестерённая гидромашина,مضخة مسننة,gear-pump,bdf-ttv,wikidata-synth
+hair dryer,風筒,фен,مجفف الشعر,hair-dry-machine,sds-nzt-dlb,wikidata-synth
+hand dryer,乾手機,Сушилка для рук,مجفف اليد,hand-dry-machine,sdw-nzt-dlb,wikidata-synth
+heat engine,热机,тепловой двигатель,محرك حراري,heat-engine,wdl-bsd,wikidata-synth
+heat pump,热泵,Тепловой насос,مضخة حرارية,heat-pump,wdl-ttv,wikidata-synth
+home computer,家用电脑,домашний компьютер,حاسوب منزلي,home-computer,mhc-bhr,wikidata-synth
+hydraulic machine,液压机械,гидравлическая машина,آلة هيدروليكية,water-machine,szc-dlb,wikidata-synth
+hydraulic motor,油壓馬達,гидромотор,محرك هيدروليكي,water-motor,szc-ttm,wikidata-synth
+hydraulic press,液壓沖床,гидравлический пресс,مكبس هيدروليكي,water-press,szc-vbx,wikidata-synth
+hydraulic pump,液压泵,гидравлический насос,مضخة هيدروليكية,water-pump,szc-ttv,wikidata-synth
+industrial robot,工业机器人,промышленный робот,روبوت صناعي,factory-robot,bdk-bvl,wikidata-synth
+jet engine,喷气发动机,реактивный двигатель,محرك نفاث,jet-engine,bss-bsd,wikidata-synth
+leaf blower,吹葉機,Воздуходувка,منفاخ الورق,leaf-blow-fan,xsf-krs-bsb,wikidata-synth
+limit switch,極限開關,Концевой выключатель,مفتاح نهاية الشوط,limit-switch,vzh-thm,wikidata-synth
+machine press,压力机,пресс,مكبس,machine-press,dlb-vbx,wikidata-synth
+meat grinder,絞肉機,мясорубка,فرامة لحم,meat-grind-machine,mhl-vms-dlb,wikidata-synth
+mechanical calculator,机械计算器,вычислительная машина,آلة حاسبة ميكانيكية,gear-count-device,bdf-ldl-dwz,wikidata-synth
+mechanical computer,机械计算机,Механическая вычислительная машина,حاسوب ميكانيكي,gear-computer,bdf-bhr,wikidata-synth
+mechanical device,机械,машина,جهاز ميكانيكي,gear-device,bdf-dwz,wikidata-synth
+mechanical watch,手动机械表,механические часы,ساعة ميكانيكية,gear-watch_clock,bdf-btw,wikidata-synth
+mercury switch,水银开关,Ртутный выключатель,مقلاد زئبقي,mercury-switch,scw-thm,wikidata-synth
+military computer,軍事電腦,военный компьютер,حاسوب عسكري,military-computer,lxr-bhr,wikidata-synth
+military robot,軍用機器人,военный робот,روبوتات الخدمة العسكرية,military-robot,lxr-bvl,wikidata-synth
+mobile computer,移动计算机,мобильный компьютер,حاسوب محمول,mobile-computer,dhs-bhr,wikidata-synth
+mobile robot,移动机器人,мобильный робототехнический комплекс,روبوت متنقل,mobile-robot,dhs-bvl,wikidata-synth
+motor-generator,电动发电机,мотор-генератор,محرك مولد,motor-electric-machine,ttm-lxl-dlb,wikidata-synth
+nitrogen generator,氮氣產生器,азотная установка,مولد نيتروجين,nitrogen-electric-machine,fnz-lxl-dlb,wikidata-synth
+optical computer,光學電腦,оптический компьютер,حوسبة بصرية,light-computer,nmm-bhr,wikidata-synth
+penis pump,真空吸引器,Насос для пениса,مضخة العضو الذكري,penis-pump,ssf-ttv,wikidata-synth
+pepper mill,胡椒研磨器,Мельница для перца,طاحونة فلفل,pepper-grind-machine,xxz-vms-dlb,wikidata-synth
+pneumatic motor,气动马达,Пневматический двигатель,محرك هوائي,air-motor,szw-ttm,wikidata-synth
+pocket watch,怀表,карманные часы,ساعة الجيب,pocket-watch_clock,bwf-btw,wikidata-synth
+portable computer,可移动计算机,переносной компьютер,حاسوب منقول,carry-computer,kzk-bhr,wikidata-synth
+potato harvester,薯类收获机,картофелеуборочный комбайн,حصادة البطاطا,potato-harvest-machine,cct-xxb-dlb,wikidata-synth
+pressure switch,压力开关,дифференциальный манометр,عداد الضغط,press-switch,vbx-thm,wikidata-synth
+punch press,沖孔機,Координатно-штамповочный пресс,مكبس تخريم,punch-press,hdf-vbx,wikidata-synth
+quantum computer,量子计算机,квантовый компьютер,حاسوب كمومي,quantum-computer,snb-bhr,wikidata-synth
+quartz clock,石英钟,кварцевые часы,ساعة مرو,quartz-clock,swb-bkv,wikidata-synth
+radial engine,星型发动机,Звездообразный двигатель,محرك شعاعي,spoke-engine,bfm-bsd,wikidata-synth
+radio clock,电波时计,радио-часы,ساعة ذات تحكم موجي,radio-clock,lck-bkv,wikidata-synth
+real-time clock,实时时钟,часы реального времени,ساعة زمن حقيقي,real-time-clock,nnh-mtk-bkv,wikidata-synth
+reaping machine,收割機,жатка,حصادة,harvest-machine,xxb-dlb,wikidata-synth
+reciprocating compressor,往复式压缩机,Поршневой компрессор,ضاغط متردد,back-squeeze-pump,zct-hmz-ttv,wikidata-synth
+reciprocating engine,往复式发动机,поршневой двигатель внутреннего сгорания,محرك متردد,back-engine,zct-bsd,wikidata-synth
+reciprocating saw,往復式鋸,механизированная пила возвратно-поступательного действия,منشار ترددي,back-motor-saw,zct-ttm-bsw,wikidata-synth
+rocket engine,火箭发动机,ракетный двигатель,محرك صاروخي,rocket-engine,bww-bsd,wikidata-synth
+rotary engine,轉子引擎,Ротативный двигатель,محرك دوار,spin-engine,zbh-bsd,wikidata-synth
+screw conveyor,螺旋输送机,шнековый конвейер,ناقل لولبي,screw-move-belt,fwm-kfx-brw,wikidata-synth
+single-board computer,单板机,Одноплатный компьютер,حاسوب أحادي اللوحة,single-board_plank-computer,dzf-bzz-bhr,wikidata-synth
+single-cylinder engine,单缸机,Одноцилиндровый двигатель,محرك ذو أسطوانة واحدة,single-cylinder-engine,dzf-wsh-bsd,wikidata-synth
+smart refrigerator,智能冰箱,Смарт-холодильник,ثلاجة الإنترنت,smart-cold-box,nbt-nkt-dwt,wikidata-synth
+steam turbine,蒸汽涡轮发动机,паровая турбина,عنفة بخارية,steam-spin-wheel,fds-zbh-bmm,wikidata-synth
+straight engine,直列式发动机,рядный двигатель,محرك مستقيم,straight-engine,nbw-bsd,wikidata-synth
+straight-four engine,直列四缸,рядный четырёхцилиндровый двигатель,محرك ذو أربع اسطوانات مرتبة في خط مستقيم,straight-four-engine,nbw-mdt-bsd,wikidata-synth
+tablet computer,平板电脑,планшетный компьютер,حاسوب لوحي,tablet-computer,blw-bhr,wikidata-synth
+threshing machine,脱粒机,молотилка,دراسة (آلة),beat-machine,mmk-dlb,wikidata-synth
+two-stroke engine,两冲程循环,Двухтактный двигатель,محرك شوطين,two-stroke-engine,mdd-hhl-bsd,wikidata-synth
+two-way radio,双向无线电,двусторонняя радиосвязь,راديو مزدوج المسار,two-way-radio,mdd-vvf-lck,wikidata-synth
+vacuum pump,真空泵,вакуумный насос,مضخة فراغية,suck-pump,hmx-ttv,wikidata-synth
+water clock,水钟,водяные часы,ساعة مائية,water-clock,szc-bkv,wikidata-synth
+water cooler,饮水机,кулер,براد ماء,water-cool-machine,szc-nsk-dlb,wikidata-synth
+water turbine,水轮机,гидравлическая турбина,عنفة مائية,water-spin-wheel,szc-zbh-bmm,wikidata-synth
+wide-format printer,宽幅打印机,широкоформатный принтер,الطباعه بأحجام كبيره,wide-format-print-machine,nbh-kks-tfv-dlb,wikidata-synth
+wind turbine,风力发动机,ветрогенератор,عنفة ريحية,wind-spin-wheel,wdr-zbh-bmm,wikidata-synth
+world clock,世界鐘,часы мира,ساعة عالمية,world-clock,zwn-bkv,wikidata-synth
+automatic watch,自動機械錶,автоматические часы,,self-watch_clock,mms-btw,wikidata-synth
+circular knitting machine,圆型纬编机,круговязальная машина,,circle-knit-machine,whn-tbd-dlb,wikidata-synth
+claw crane,抓物机,Кран,,claw-crane_machine,fft-bdd,wikidata-synth
+cross-flow turbine,橫流式水輪機,Турбина поперечного потока,,cross-flow-spin-wheel,nss-zmb-zbh-bmm,wikidata-synth
+diamond battery,鑽石電池,Алмазная батарея,,gem-battery,bxr-zzs,wikidata-synth
+electromagnetic pump,電磁泵,Электромагнитный насос,,magnet-pump,bsv-ttv,wikidata-synth
+flip clock,翻页钟,Часы с перекидным табло,,flip-clock,cfd-bkv,wikidata-synth
+gas pump,加油機,заправочная колонка,,gas-pump,vds-ttv,wikidata-synth
+grain dryer,谷物烘干机,Зерносушилка,,grain-dry-machine,xcw-nzt-dlb,wikidata-synth
+hand well pump,手壓式汲水泵浦,Ручной водяной насос,,hand-well-pump,sdw-nnr-ttv,wikidata-synth
+hot bulb engine,热球式内燃机,нефтяной двигатель,,hot-bulb-engine,ntt-xzw-bsd,wikidata-synth
+impulse generator,冲击电流发生器,ударный генератор,,impulse-electric-machine,lrn-lxl-dlb,wikidata-synth
+kill switch,末日按钮,аварийный выключатель,,kill-switch,kvv-thm,wikidata-synth
+knitting machine,針織機,Вязальная машина,,knit-machine,tbd-dlb,wikidata-synth
+line printer,行式打印机,линейный принтер,,line-print-machine,zht-tfv-dlb,wikidata-synth
+liquid ring pump,液环泵,Водокольцевой насос,,water-ring-pump,szc-vzf-ttv,wikidata-synth
+luxury watch,豪华手表,элитные часы,,luxury-watch_clock,vrn-btw,wikidata-synth
+marine engine,船用发动机,Судовая энергетическая установка,,sea-engine,xcl-bsd,wikidata-synth
+mud pump,泥浆泵,буровой насос,,mud-pump,srw-ttv,wikidata-synth
+paper machine,造紙機,бумагоделательная машина,,paper-machine,szr-dlb,wikidata-synth
+portable engine,牵引发动机,локомобиль,,carry-engine,kzk-bsd,wikidata-synth
+radial turbine,径流式涡轮,радиальная турбина,,spoke-spin-wheel,bfm-zbh-bmm,wikidata-synth
+rescue robot,救援机器人,спасательный робот,,rescue-robot,hhb-bvl,wikidata-synth
+rotary screw compressor,螺桿式壓縮機,Винтовой компрессор,,spin-screw-squeeze-pump,zbh-fwm-hmz-ttv,wikidata-synth
+screw press,螺旋压机,Винтовой пресс,,screw-press,fwm-vbx,wikidata-synth
+screw pump,螺杆泵,Винтовой насос,,screw-pump,fwm-ttv,wikidata-synth
+scroll compressor,渦旋壓縮機,спиральный компрессор,,scroll-squeeze-pump,wfn-hmz-ttv,wikidata-synth
+sugar beet harvester,甜菜收获机,Свёклоуборочный комбайн,,sugar-beet-harvest-machine,cvm-xfb-xxb-dlb,wikidata-synth
+ticket machine,自动售票机,билетный автомат,,ticket-machine,kfk-dlb,wikidata-synth
+time clock,打卡机,часы учёта рабочего времени,,time-clock,mtk-bkv,wikidata-synth
+trip computer,行車電腦,Маршрутный компьютер,,trip-computer,kxx-bhr,wikidata-synth
+variable pitch propeller,可变距螺旋桨,Винт регулируемого шага,,vary-pitch-spin-blade,wlm-vrh-zbh-xsv,wikidata-synth
+wheel hub motor,輪轂電動機,Мотор-колесо,,wheel-hub-motor,bmm-bdx-ttm,wikidata-synth
+automatic loom,动力织机,,منسج ذاتي التشغيل,self-loom,mms-bcw,wikidata-synth
+centrifugal fan,离心风机,,مروحة الطرد المركزي,spin-fan,zbh-bsb,wikidata-synth
+laboratory centrifuge,实验室离心机,,طاردة مخبرية,science-spin-machine,hfh-zbh-dlb,wikidata-synth
+mechanical advantage device,機械利益設備,,آلة الفائدة الميكانيكية,gear-advantage-device,bdf-vwm-dwz,wikidata-synth
+oil pump,抽油机,,مضخة الزيت (محرك),oil-pump,sxk-ttv,wikidata-synth
+permanent magnet motor,永磁电机,,محرك ذو مغناطيس دائم,permanent-magnet-motor,dsr-bsv-ttm,wikidata-synth
+power loom,动力织机,,منسج ذاتي التشغيل,power-loom,vvx-bcw,wikidata-synth
+reciprocating pump,往复泵,,مضخات ترددية,back-pump,zct-ttv,wikidata-synth
+rotary switch,旋轉開關,,مفتاح دوار,spin-switch,zbh-thm,wikidata-synth
+scroll saw,线锯机,,منشار زخرفة رفيع,scroll-motor-saw,wfn-ttm-bsw,wikidata-synth
+spice mill,香料研磨器,,طاحونة توابل,spice-grind-machine,fdt-vms-dlb,wikidata-synth
+time switch,定時開關,,دارة مؤقتة,time-switch,mtk-thm,wikidata-synth
+two-stroke diesel engine,二冲程柴油发动机,,محركات ديزل ثنائية الأشواط,two-stroke-oil-engine,mdd-hhl-sxk-bsd,wikidata-synth
+ultrasonic motor,超音波馬達,,محرك فرط صوتي,high-motor,nnx-ttm,wikidata-synth
+analog switch,類比開關,,,wave-switch,zmc-thm,wikidata-synth
+axial turbine,轴流式涡轮,,,shaft-spin-wheel,ksv-zbh-bmm,wikidata-synth
+beam engine,橋式橫樑發動機,,,beam-engine,bmn-bsd,wikidata-synth
+chain pump,链泵,,,chain-pump,zhz-ttv,wikidata-synth
+character printer,字符打印机,,,character-print-machine,fxk-tfv-dlb,wikidata-synth
+cold gas thruster,冷气推进系统,,,cold-gas-push-engine,nkt-vds-kxm-bsd,wikidata-synth
+diaphragm compressor,膜片式壓縮機,,,diaphragm-squeeze-pump,tns-hmz-ttv,wikidata-synth
+diving air compressor,潛水空壓機,,,dive-air-squeeze-pump,bfc-szw-hmz-ttv,wikidata-synth
+electrical device,电气设备,,,electric-device,lxl-dwz,wikidata-synth
+emergency train stop device,列車緊急停止裝置,,,rescue-train-stop-device,hhb-bhz-zmv-dwz,wikidata-synth
+folding machine,折纸機,,,fold-machine,wkr-dlb,wikidata-synth
+hydrogen compressor,氫氣壓縮機,,,hydrogen-squeeze-pump,fnk-hmz-ttv,wikidata-synth
+marine steam engine,船用蒸汽机,,,sea-steam-engine,xcl-fds-bsd,wikidata-synth
+master clock,参考时钟,,,master-clock,fcc-bkv,wikidata-synth
+mine roller,扫雷滚轮装置,,,mine_bomb-roll-machine,bbm-zdd-dlb,wikidata-synth
+miniature snap-action switch,微型快動開關,,,tiny-snap-action-switch,nwv-hhx-mnf-thm,wikidata-synth
+nurse watch,護士錶,,,nurse-watch_clock,vmw-btw,wikidata-synth
+pneumatic conveyor,气力输送机,,,air-move-belt,szw-kfx-brw,wikidata-synth
+quantum clock,量子鐘,,,quantum-clock,snb-bkv,wikidata-synth
+reciprocating diesel engine,船用柴油机,,,back-oil-engine,zct-sxk-bsd,wikidata-synth
+rotary laser,雷射平整儀,,,spin-beam-device,zbh-bmn-dwz,wikidata-synth
+rotary mower,旋刀式草坪修剪机,,,spin-grass-machine,zbh-xfs-dlb,wikidata-synth
+rotary saw,旋轉往復式鋸,,,spin-motor-saw,zbh-ttm-bsw,wikidata-synth
+screw-cutting lathe,螺丝车床,,,screw-cut-spin-machine,fwm-kvd-zbh-dlb,wikidata-synth
+small engine,小型引擎,,,small-engine,nnz-bsd,wikidata-synth
+station clock,车站大钟,,,station-clock,bth-bkv,wikidata-synth
+underwater thruster,水下推進器,,,deep-push-engine,ndh-kxm-bsd,wikidata-synth
+variable frequency transformer,變頻變壓器,,,vary-frequency-coil-device,wlm-wnz-bxd-dwz,wikidata-synth
+vertical axis wind turbine,垂直轴风力发电机,,,vertical-axis-spin-wheel,dcx-hwm-zbh-bmm,wikidata-synth
+window air conditioner,窗式空调,,,window-air-machine,brb-szw-dlb,wikidata-synth
+analog clock,,аналоговые часы,ساعة تماثلية,wave-clock,zmc-bkv,wikidata-synth
+analog watch,,аналоговые наручные часы,ساعة يد تماثلية,wave-watch_clock,zmc-btw,wikidata-synth
+animal engine,,мускульный привод,محرك حيواني,animal-engine,fdl-bsd,wikidata-synth
+axial engine,,Аксиальный двигатель внутреннего сгорания,محرك محوري,shaft-engine,ksv-bsd,wikidata-synth
+bar mower,,Косилка,محشة,bar-grass-machine,bmk-xfs-dlb,wikidata-synth
+bucket elevator,,Элеватор (механизм),مصعد دلو,bucket-lift-box,bks-kxt-dwt,wikidata-synth
+hot air engine,,двигатель горячего воздуха,محرك هواء ساخن,hot-air-engine,ntt-szw-bsd,wikidata-synth
+incense clock,,огненные часы,ساعة بخورية,incense-clock,swl-bkv,wikidata-synth
+lifting device,,грузоподъёмная машина,جهاز رفع,lift-device,kxt-dwz,wikidata-synth
+light switch,,выключатель,مقلاد الإضاءة,light-switch,nmm-thm,wikidata-synth
+mechanical saw,,механизированная пила,منشار مكني,gear-motor-saw,bdf-ttm-bsw,wikidata-synth
+mowing machine,,Косилка (сельхозмашина),محشة,mow-machine,hdb-dlb,wikidata-synth
+patient lift,,Подъёмник для пациентов,رافعة المريض,patient-lift-machine,nkl-kxt-dlb,wikidata-synth
+pocket computer,,карманный компьютер,كمبيوتر الجيب,pocket-computer,bwf-bhr,wikidata-synth
+pressure washer,,мойка высокого давления,غسالة عالية الضغط,press-wash-machine,vbx-hmm-dlb,wikidata-synth
+robotic lawn mower,,Роботизированная газонокосилка,جزازة العشب الروبوتية,robot-grass-machine,bvl-xfs-dlb,wikidata-synth
+tattoo machine,,Индукционная машинка,آلة الوشم,tattoo-machine,kft-dlb,wikidata-synth
+trench watch,,траншейные часы,ساعة الخندق,trench-watch_clock,thk-btw,wikidata-synth
+acoustic relay,,акустическое реле,,sound-signal-switch,mhw-twn-thm,wikidata-synth
+automatic lathe,,автоматическое токарный станок,,self-spin-machine,mms-zbh-dlb,wikidata-synth
+blade grinder,,лезвие измельчителя,,blade-grind-machine,xsv-vms-dlb,wikidata-synth
+book printing press,,книгопечатный станок,,book-print-press,tsb-tfv-vbx,wikidata-synth
+boring machine,,расточные станки,,drill-machine,tnz-dlb,wikidata-synth
+bottle dynamo,,Динамо-машина в форме бутылки,,bottle-magnet-machine,bkt-bsv-dlb,wikidata-synth
+bridge crane,,Кран-перегружатель,,bridge-crane_machine,brr-bdd,wikidata-synth
+butcher machine,,мясная машина,,butcher-machine,frn-dlb,wikidata-synth
+cable blowing machine,,Задувочные машины,,rope-blow-machine,bhb-krs-dlb,wikidata-synth
+camera crane,,операторский кран,,camera-crane_machine,bmh-bdd,wikidata-synth
+car elevator,,автомобильный лифт,,car-lift-box,dll-kxt-dwt,wikidata-synth
+car refrigerator,,автохолодильник,,car-cold-box,dll-nkt-dwt,wikidata-synth
+car repair lift,,Автомобильный подъёмник,,car-fix-lift-machine,dll-vdz-kxt-dlb,wikidata-synth
+chain conveyor,,цепной конвейер,,chain-move-belt,zhz-kfx-brw,wikidata-synth
+chess computer,,шахматный компьютер,,chess-computer,bdm-bhr,wikidata-synth
+colour printer,,цветной принтер,,color-print-machine,nmt-tfv-dlb,wikidata-synth
+combat robot,,боевой робот,,battle-robot,kck-bvl,wikidata-synth
+concrete pump,,Бетононасос,,concrete-pump,dms-ttv,wikidata-synth
+desk fan,,настольный вентилятор,,desk-fan,tnk-bsb,wikidata-synth
+diagonal flow water turbine,,диагональная турбина,,diagonal-flow-spin-wheel,dnr-zmb-zbh-bmm,wikidata-synth
+digital watch,,цифровые часы,,code-watch_clock,tsz-btw,wikidata-synth
+drum motor,,мотор-барабан,,drum-motor,bxv-ttm,wikidata-synth
+eight-cylinder engine,,восьмицилиндровый двигатель,,eight-cylinder-engine,mdf-wsh-bsd,wikidata-synth
+electric pump,,электронасос,,electric-pump,lxl-ttv,wikidata-synth
+electric rocket engine,,Электростатический ракетный двигатель,,electric-rocket-engine,lxl-bww-bsd,wikidata-synth
+electromagnetic relay,,Электромагнитное реле,,magnet-signal-switch,bsv-twn-thm,wikidata-synth
+electronic computer,,электронно-вычислительная машина,,electric-computer,lxl-bhr,wikidata-synth
+fire piston,,Огненный поршень,,fire-slide-cylinder,zmf-drr-wsh,wikidata-synth
+five-cylinder engine,,Пятицилиндровые двигатели,,five-cylinder-engine,mdk-wsh-bsd,wikidata-synth
+flax harvester,,Льнокомбайн,,flax-harvest-machine,fnm-xxb-dlb,wikidata-synth
+flight computer,,штурманский калькулятор,,fly-computer,ckb-bhr,wikidata-synth
+floral clock,,механические цветочные часы,,flower-clock,xss-bkv,wikidata-synth
+four-cylinder engine,,четырехцилиндровый двигатель,,four-cylinder-engine,mdt-wsh-bsd,wikidata-synth
+fruit dryer,,сушилка фруктов,,fruit-dry-machine,xsx-nzt-dlb,wikidata-synth
+glow plug engine,,Калильный карбюраторный двигатель,,glow-plug-engine,vdw-bhn-bsd,wikidata-synth
+hand pump,,ручной насос,,hand-pump,sdw-ttv,wikidata-synth
+handheld circular saw,,электрическая дисковая пила,,hand-circle-motor-saw,sdw-whn-ttm-bsw,wikidata-synth
+heat press,,Термопресс,,heat-press,wdl-vbx,wikidata-synth
+horse engine,,конный привод,,horse-engine,fkz-bsd,wikidata-synth
+hub dynamo,,Хаб динамо-машина,,hub-magnet-machine,bdx-bsv-dlb,wikidata-synth
+hydraulic elevator,,Гидроэлеватор,,water-lift-box,szc-kxt-dwt,wikidata-synth
+hydraulic engine,,гидравлический двигатель,,water-engine,szc-bsd,wikidata-synth
+industrial computer,,промышленный компьютер,,factory-computer,bdk-bhr,wikidata-synth
+industrial refrigerator,,промышленный холодильник,,factory-cold-box,bdk-nkt-dwt,wikidata-synth
+large clock,,большие часы,,large-clock,nhx-bkv,wikidata-synth
+magnetic drilling machine,,Станок на магнитном основании,,magnet-drill-machine,bsv-tnz-dlb,wikidata-synth
+man engine,,Фаркунст,,man-engine,fzz-bsd,wikidata-synth
+marine pump,,помпа,,sea-pump,xcl-ttv,wikidata-synth
+meat-cutting machine,,Куттер колбасный,,meat-cut-machine,mhl-kvd-dlb,wikidata-synth
+mechanical lathe,,токарный станок по металлу,,gear-spin-machine,bdf-zbh-dlb,wikidata-synth
+metal lathe,,токарный станок по металлу,,metal-spin-machine,sxm-zbh-dlb,wikidata-synth
+mining hoist,,Шахтный подъём,,mine-lift-machine,bcr-kxt-dlb,wikidata-synth
+mining machine,,горные машины,,mine-machine,bcr-dlb,wikidata-synth
+nine-cylinder engine,,девятицилиндровый двигатель,,nine-cylinder-engine,mdv-wsh-bsd,wikidata-synth
+panel saw,,панельная пила,,panel-motor-saw,bbs-ttm-bsw,wikidata-synth
+pneumatic machine,,пневмомашина,,air-machine,szw-dlb,wikidata-synth
+portable printer,,портативный принтер,,carry-print-machine,kzk-tfv-dlb,wikidata-synth
+printing machine,,печатная машина,,print-machine,tfv-dlb,wikidata-synth
+rice harvester,,рисоуборочный комбайн,,rice-harvest-machine,cck-xxb-dlb,wikidata-synth
+screw turbine,,Шнековая гидротурбина,,screw-spin-wheel,fwm-zbh-bmm,wikidata-synth
+ship propeller,,Гребной винт,,ship-spin-blade,drs-zbh-xsv,wikidata-synth
+six-cylinder engine,,шестицилиндровый двигатель,,six-cylinder-engine,mdh-wsh-bsd,wikidata-synth
+six-stroke engine,,Шеститактный двигатель,,six-stroke-engine,mdh-hhl-bsd,wikidata-synth
+sixteen-cylinder engine,,Шестнадцатицилиндровый двигатель,,sixteen-cylinder-engine,lrk-wsh-bsd,wikidata-synth
+skip hoist,,Скип,,skip-lift-machine,hhz-kxt-dlb,wikidata-synth
+smart switch,,Умный выключатель,,smart-switch,nbt-thm,wikidata-synth
+solar dryer,,солнечная сушилка,,sun-dry-machine,xwx-nzt-dlb,wikidata-synth
+space robot,,космический робот,,space-robot,lcv-bvl,wikidata-synth
+spiral pump,,спиральный насос,,spiral-pump,nwm-ttv,wikidata-synth
+spoke dynamo,,Спицевая динамо-машина,,spoke-magnet-machine,bfm-bsv-dlb,wikidata-synth
+street clock,,уличные часы,,street-clock,bzt-bkv,wikidata-synth
+tactile printer,,принтер Брайля,,touch-print-machine,zmz-tfv-dlb,wikidata-synth
+ten-cylinder engine,,Десятицилиндровый двигатель,,ten-cylinder-engine,mdz-wsh-bsd,wikidata-synth
+thermal printer,,термопринтер,,heat-print-machine,wdl-tfv-dlb,wikidata-synth
+three-cylinder engine,,трехцилиндровый двигатель,,three-cylinder-engine,mdb-wsh-bsd,wikidata-synth
+time relay,,Реле времени,,time-signal-switch,mtk-twn-thm,wikidata-synth
+twelve-cylinder engine,,Двенадцатицилиндровые двигатели,,twelve-cylinder-engine,mdc-wsh-bsd,wikidata-synth
+two-cylinder engine,,двухцилиндровый двигатель,,two-cylinder-engine,mdd-wsh-bsd,wikidata-synth
+vacuum spark relay,,вакуумное искровое реле,,suck-spark-signal-switch,hmx-zdc-twn-thm,wikidata-synth
+vacuum switch,,вакуумный переключатель,,suck-switch,hmx-thm,wikidata-synth
+vine cutting machine,,машина для обрезки лозы,,vine-cut-machine,xcb-kvd-dlb,wikidata-synth
+wall clock,,настенные часы,,wall-clock,drf-bkv,wikidata-synth
+water source heat pump,,водяной тепловой насос,,water-source-heat-pump,szc-mth-wdl-ttv,wikidata-synth
+water well pump,,колодезный насос,,water-well-pump,szc-nnr-ttv,wikidata-synth
+well pump,,насос скважинный,,well-pump,nnr-ttv,wikidata-synth
+window cleaning robot,,Робот-мойщик окон,,window-clean-robot,brb-nnt-bvl,wikidata-synth
+wine refrigerator,,винный шкаф,,wine-cold-box,czz-nkt-dwt,wikidata-synth
+chemical computer,,,حاسب كيميائي,poison-computer,sxt-bhr,wikidata-synth
+counting machine,,,آلة عد,count-machine,ldl-dlb,wikidata-synth
+culinary mill,,,مطحنة طبخ,cook-grind-machine,fxd-vms-dlb,wikidata-synth
+desk clock,,,ساعة منضدية,desk-clock,tnk-bkv,wikidata-synth
+electric boiler,,,غلاية كهربائية,electric-steam-chamber,lxl-fds-bmf,wikidata-synth
+fruit press,,,معصرة الفاكهة,fruit-press,xsx-vbx,wikidata-synth
+head saw,,,منشار رأسي,head-motor-saw,sdz-ttm-bsw,wikidata-synth
+one-way quantum computer,,,الحاسوب الكمي أحادي الاتجاه,one-way-quantum-computer,mdn-vvf-snb-bhr,wikidata-synth
+seed-counting machine,,,آلة عد البذور,seed-count-machine,xsh-ldl-dlb,wikidata-synth
+shock resistant watch,,,ساعات مقاومة للصدمات,shock-resistant-watch_clock,cln-mzt-btw,wikidata-synth
+slave clock,,,الساعة التابِعة,slave-clock,flh-bkv,wikidata-synth
+steam crane,,,رافعة رهوية بخارية,steam-crane_machine,fds-bdd,wikidata-synth
+temperature switch,,,مقلاد حراري,heat-switch,wdl-thm,wikidata-synth
+air-jet loom,,,,air-jet-loom,szw-bss-bcw,wikidata-synth
+aluminium engine,,,,metal-engine,sxm-bsd,wikidata-synth
+atomic engine,,,,atom-engine,scd-bsd,wikidata-synth
+aurora machine,,,,aurora-machine,wbt-dlb,wikidata-synth
+axial fan,,,,shaft-fan,ksv-bsb,wikidata-synth
+bait machine,,,,bait-machine,hlz-dlb,wikidata-synth
+ball machine,,,,ball-machine,dlk-dlb,wikidata-synth
+batch mixer,,,,batch-mix-machine,zzh-cfl-dlb,wikidata-synth
+battery lawn mower,,,,battery-grass-machine,zzs-xfs-dlb,wikidata-synth
+bean harvester,,,,bean-harvest-machine,czw-xxb-dlb,wikidata-synth
+black hole computer,,,,black-hole-computer,nsn-xch-bhr,wikidata-synth
+boat engine,,,,boat-engine,drv-bsd,wikidata-synth
+book-conveyor,,,,book-move-belt,tsb-kfx-brw,wikidata-synth
+boring lathe,,,,drill-spin-machine,tnz-zbh-dlb,wikidata-synth
+box fan,,,,box-fan,dwt-bsb,wikidata-synth
+braid weaving loom,,,,braid-weave-loom,sft-mmx-bcw,wikidata-synth
+broad loom,,,,wide-loom,nbh-bcw,wikidata-synth
+bulb turbine,,,,bulb-spin-wheel,xzw-zbh-bmm,wikidata-synth
+button press,,,,button-press,bff-vbx,wikidata-synth
+button-hole sewing machine,,,,button-hole-sew-machine,bff-xch-lkf-dlb,wikidata-synth
+cabinet clock,,,,cabinet-clock,bnx-bkv,wikidata-synth
+carpet loom,,,,carpet-loom,bnl-bcw,wikidata-synth
+case fan,,,,case-fan,zms-bsb,wikidata-synth
+cash deposit machine,,,,cash-deposit-machine,cnk-kcw-dlb,wikidata-synth
+ceiling lift,,,,ceiling-lift-machine,tms-kxt-dlb,wikidata-synth
+cell compressor,,,,cell-squeeze-pump,dwr-hmz-ttv,wikidata-synth
+chain stitch sewing machine,,,,chain-stitch-sew-machine,zhz-bnm-lkf-dlb,wikidata-synth
+chair clock,,,,chair-clock,bzr-bkv,wikidata-synth
+change machine,,,,change-machine,zmd-dlb,wikidata-synth
+chest freezer,,,,chest_box-freeze-box,bdn-lzw-dwt,wikidata-synth
+chocolate refrigerator,,,,sweet-cold-box,nbl-nkt-dwt,wikidata-synth
+circular loom,,,,circle-loom,whn-bcw,wikidata-synth
+clip-on motor,,,,clip-motor,bxn-ttm,wikidata-synth
+clock radio,,,,clock-radio,bkv-lck,wikidata-synth
+clock watch,,,,clock-watch_clock,bkv-btw,wikidata-synth
+cloth printing machine,,,,cloth-print-machine,dwb-tfv-dlb,wikidata-synth
+coal-cutting machine,,,,coal-cut-machine,sww-kvd-dlb,wikidata-synth
+cone crusher,,,,cone-crush-machine,tmr-slw-dlb,wikidata-synth
+cone drawing machine,,,,cone-draw-machine,tmr-xcf-dlb,wikidata-synth
+construction crane,,,,build-crane_machine,vvw-bdd,wikidata-synth
+construction elevator,,,,build-lift-box,vvw-kxt-dwt,wikidata-synth
+continuous spinning machine,,,,continue-spin-machine,wlc-zbh-dlb,wikidata-synth
+cooking robot,,,,cook-robot,fxd-bvl,wikidata-synth
+corn harvester,,,,corn-harvest-machine,xvr-xxb-dlb,wikidata-synth
+cross switch,,,,cross-switch,nss-thm,wikidata-synth
+crude oil engine,,,,crude-oil-engine,dnn-sxk-bsd,wikidata-synth
+cylinder press,,,,cylinder-press,wsh-vbx,wikidata-synth
+cylinder screen printing press,,,,cylinder-screen-print-press,wsh-bht-tfv-vbx,wikidata-synth
+cylindrical grinder,,,,cylinder-grind-machine,wsh-vms-dlb,wikidata-synth
+deep hole drilling machine,,,,deep-hole-drill-machine,ndh-xch-tnz-dlb,wikidata-synth
+direct current generator,,,,direct-current-electric-machine,nzd-wnn-lxl-dlb,wikidata-synth
+direct current switch,,,,direct-current-switch,nzd-wnn-thm,wikidata-synth
+dough mixer,,,,dough-mix-machine,czm-cfl-dlb,wikidata-synth
+drawing machine,,,,draw-machine,xcf-dlb,wikidata-synth
+drop box loom,,,,drop-box-loom,wkw-dwt-bcw,wikidata-synth
+drying machine,,,,dry-machine,nzt-dlb,wikidata-synth
+earth computer,,,,earth-computer,xcc-bhr,wikidata-synth
+elbow engine,,,,elbow-engine,sfc-bsd,wikidata-synth
+electric fan,,,,electric-fan,lxl-bsb,wikidata-synth
+electric lawn mower,,,,electric-grass-machine,lxl-xfs-dlb,wikidata-synth
+electric saw,,,,electric-motor-saw,lxl-ttm-bsw,wikidata-synth
+electric typewriter,,,,electric-type-machine,lxl-hfn-dlb,wikidata-synth
+exhaust turbine,,,,exhaust-spin-wheel,fml-zbh-bmm,wikidata-synth
+experience machine,,,,experience-machine,mmm-dlb,wikidata-synth
+face-to-face velvet weaving machine,,,,face-velvet-weave-machine,sdf-swv-mmx-dlb,wikidata-synth
+field device,,,,field-device,zcr-dwz,wikidata-synth
+field roller,,,,field-roll-machine,zcr-zdd-dlb,wikidata-synth
+fishing net weaving loom,,,,fish-net-weave-loom,fbt-bkl-mmx-bcw,wikidata-synth
+flame projector,,,,flame-beam-lamp,lzc-bmn-tbt,wikidata-synth
+flat bed knitting machine,,,,flat-bed-knit-machine,nbd-dlh-tbd-dlb,wikidata-synth
+flat-bed screen printing press,,,,flat-bed-screen-press,nbd-dlh-bht-vbx,wikidata-synth
+flax kiln,,,,flax-bake-furnace,fnm-wch-bxc,wikidata-synth
+forging machine,,,,forge-machine,tdd-dlb,wikidata-synth
+four-blade propeller,,,,four-spin-blade,mdt-zbh-xsv,wikidata-synth
+four-stroke diesel engine,,,,four-stroke-oil-engine,mdt-hhl-sxk-bsd,wikidata-synth
+four-stroke petrol engine,,,,four-stroke-fuel-engine,mdt-hhl-sxc-bsd,wikidata-synth
+frame loom,,,,frame-loom,drb-bcw,wikidata-synth
+freight elevator,,,,load-lift-box,dld-kxt-dwt,wikidata-synth
+fruit harvester,,,,fruit-harvest-machine,xsx-xxb-dlb,wikidata-synth
+game calculator,,,,game-count-device,msr-ldl-dwz,wikidata-synth
+grape harvester,,,,grape-harvest-machine,czd-xxb-dlb,wikidata-synth
+half-moon switch,,,,half-moon-switch,lbs-xrn-thm,wikidata-synth
+hand press,,,,hand-press,sdw-vbx,wikidata-synth
+handheld power mixer,,,,hand-power-mix-machine,sdw-vvx-cfl-dlb,wikidata-synth
+harbour crane,,,,harbor-crane_machine,xnb-bdd,wikidata-synth
+hay loader,,,,hay-load-machine,cxx-dld-dlb,wikidata-synth
+haze machine,,,,haze-machine,wtl-dlb,wikidata-synth
+high-volume low-speed fan,,,,high-volume-low-fan,nnx-lbr-nhc-bsb,wikidata-synth
+hook switch,,,,hook-switch,bvb-thm,wikidata-synth
+human centrifuge,,,,human-spin-machine,lxv-zbh-dlb,wikidata-synth
+hydrogen-cooled turbo generator,,,,hydrogen-cool-electric-machine,fnk-nsk-lxl-dlb,wikidata-synth
+impact printer,,,,impact-print-machine,zds-tfv-dlb,wikidata-synth
+in-car emergency call device,,,,car-rescue-call-device,dll-hhb-tsc-dwz,wikidata-synth
+index typewriter,,,,index-type-machine,ldz-hfn-dlb,wikidata-synth
+industrial engine,,,,factory-engine,bdk-bsd,wikidata-synth
+jet loom,,,,jet-loom,bss-bcw,wikidata-synth
+label printer,,,,label-print-machine,tfw-tfv-dlb,wikidata-synth
+laboratory blender,,,,science-blend-machine,hfh-znr-dlb,wikidata-synth
+laboratory freezer,,,,science-freeze-box,hfh-lzw-dwt,wikidata-synth
+large-diameter centrifuge,,,,large-diameter-spin-machine,nhx-vlv-zbh-dlb,wikidata-synth
+lens grinding machine,,,,lens-grind-machine,tbh-vms-dlb,wikidata-synth
+letter-quality printer,,,,letter-quality-print-machine,tfb-nmd-tfv-dlb,wikidata-synth
+lift fan,,,,lift-fan,kxt-bsb,wikidata-synth
+linear compressor,,,,line-squeeze-pump,zht-hmz-ttv,wikidata-synth
+linear switch,,,,line-switch,zht-thm,wikidata-synth
+liquid-cooled engine,,,,water-cool-engine,szc-nsk-bsd,wikidata-synth
+load switch,,,,load-switch,dld-thm,wikidata-synth
+lock stitch carpet sewing machine,,,,lock-stitch-carpet-machine,bsf-bnm-bnl-dlb,wikidata-synth
+lock stitch sewing machine,,,,lock-stitch-sew-machine,bsf-bnm-lkf-dlb,wikidata-synth
+low magnetic electric motor,,,,low-magnet-electric-motor,nhc-bsv-lxl-ttm,wikidata-synth
+machine saw,,,,machine-motor-saw,dlb-ttm-bsw,wikidata-synth
+magnet motor,,,,magnet-motor,bsv-ttm,wikidata-synth
+manual metal spinning lathe,,,,hand-metal-spin-machine,sdw-sxm-zbh-dlb,wikidata-synth
+manual screen printing press,,,,hand-screen-print-press,sdw-bht-tfv-vbx,wikidata-synth
+manual typewriter,,,,hand-type-machine,sdw-hfn-dlb,wikidata-synth
+matrix turbine,,,,matrix-spin-wheel,zxs-zbh-bmm,wikidata-synth
+matter wave clock,,,,matter-wave-clock,hfw-zmc-bkv,wikidata-synth
+mechanical clock,,,,gear-clock,bdf-bkv,wikidata-synth
+mercury relay,,,,mercury-signal-switch,scw-twn-thm,wikidata-synth
+meteorological machine,,,,weather-machine,wtt-dlb,wikidata-synth
+micro lathe,,,,tiny-spin-machine,nwv-zbh-dlb,wikidata-synth
+mirror switch,,,,mirror-switch,tbw-thm,wikidata-synth
+mobile industrial robot,,,,mobile-factory-robot,dhs-bdk-bvl,wikidata-synth
+nipple pump,,,,nipple-pump,svf-ttv,wikidata-synth
+nose pump,,,,nose-pump,shk-ttv,wikidata-synth
+nut mill,,,,nut-grind-machine,xvf-vms-dlb,wikidata-synth
+oil-lamp clock,,,,oil-lamp-clock,sxk-tbt-bkv,wikidata-synth
+page printer,,,,page-print-machine,tcw-tfv-dlb,wikidata-synth
+pain pump,,,,pain-pump,vdk-ttv,wikidata-synth
+parallel computer,,,,parallel-computer,dsx-bhr,wikidata-synth
+passenger elevator,,,,passenger-lift-box,vnm-kxt-dwt,wikidata-synth
+pattern loom,,,,pattern-loom,hzs-bcw,wikidata-synth
+pea harvester,,,,pea-harvest-machine,ccb-xxb-dlb,wikidata-synth
+peat cutting machine,,,,peat-cut-machine,swm-kvd-dlb,wikidata-synth
+pedal loom,,,,pedal-loom,lct-bcw,wikidata-synth
+peg loom,,,,peg-loom,ttt-bcw,wikidata-synth
+pen computer,,,,pen-computer,bvv-bhr,wikidata-synth
+pet hair dryer,,,,pet-hair-dry-machine,fhr-sds-nzt-dlb,wikidata-synth
+plot combine harvester,,,,plot-combine-harvest-machine,hcn-bfv-xxb-dlb,wikidata-synth
+pocket grinder,,,,pocket-grind-machine,bwf-vms-dlb,wikidata-synth
+pole lathe,,,,pole-spin-machine,bmw-zbh-dlb,wikidata-synth
+portable circular saw,,,,carry-circle-motor-saw,kzk-whn-ttm-bsw,wikidata-synth
+portable fan,,,,carry-fan,kzk-bsb,wikidata-synth
+portable fuel pump,,,,carry-fuel-pump,kzk-sxc-ttv,wikidata-synth
+portable typewriter,,,,carry-type-machine,kzk-hfn-dlb,wikidata-synth
+potato crushing machine,,,,potato-crush-machine,cct-slw-dlb,wikidata-synth
+power engine,,,,power-engine,vvx-bsd,wikidata-synth
+power machine,,,,power-machine,vvx-dlb,wikidata-synth
+protect switch,,,,protect-switch,lwl-thm,wikidata-synth
+pulp grinder,,,,pulp-grind-machine,cmh-vms-dlb,wikidata-synth
+pump turbine,,,,pump-spin-wheel,ttv-zbh-bmm,wikidata-synth
+pump-generator,,,,pump-electric-machine,ttv-lxl-dlb,wikidata-synth
+push reel lawn mower,,,,push-reel-grass-machine,kxm-ttl-xfs-dlb,wikidata-synth
+record press,,,,record-press,mtc-vbx,wikidata-synth
+reel mower,,,,reel-grass-machine,ttl-xfs-dlb,wikidata-synth
+remote control robot,,,,remote-control-robot,dvv-vzm-bvl,wikidata-synth
+rim dynamo,,,,rim-magnet-machine,wsm-bsv-dlb,wikidata-synth
+road machine,,,,road-machine,dlc-dlb,wikidata-synth
+roll crusher,,,,roll-crush-machine,zdd-slw-dlb,wikidata-synth
+rope pump,,,,rope-pump,bhb-ttv,wikidata-synth
+rose engine lathe,,,,rose-engine-spin-machine,xxr-bsd-zbh-dlb,wikidata-synth
+rotary screen printing press,,,,spin-screen-print-press,zbh-bht-tfv-vbx,wikidata-synth
+rotary transfer machine,,,,spin-transfer-machine,zbh-hbh-dlb,wikidata-synth
+salt grinder,,,,salt-grind-machine,sxf-vms-dlb,wikidata-synth
+screen printing press,,,,screen-print-press,bht-tfv-vbx,wikidata-synth
+seven-cylinder engine,,,,seven-cylinder-engine,mds-wsh-bsd,wikidata-synth
+sex robot,,,,sex-robot,kxh-bvl,wikidata-synth
+shaft conveyor,,,,shaft-move-belt,ksv-kfx-brw,wikidata-synth
+ship engine,,,,ship-engine,drs-bsd,wikidata-synth
+silk throwing machine,,,,silk-throw-machine,blt-kxd-dlb,wikidata-synth
+single-pole switch,,,,single-pole-switch,dzf-bmw-thm,wikidata-synth
+sleeve valve,,,,sleeve-valve,tkz-szs,wikidata-synth
+small wind turbine,,,,small-wind-spin-wheel,nnz-wdr-zbh-bmm,wikidata-synth
+smart relay,,,,smart-signal-switch,nbt-twn-thm,wikidata-synth
+snack machine,,,,snack-machine,cvk-dlb,wikidata-synth
+solar kiln,,,,sun-bake-furnace,xwx-wch-bxc,wikidata-synth
+space computer,,,,space-computer,lcv-bhr,wikidata-synth
+spin dryer,,,,spin-dry-machine,zbh-nzt-dlb,wikidata-synth
+squirrel-cage motor,,,,squirrel-cage-motor,fkn-tmt-ttm,wikidata-synth
+steam clock,,,,steam-clock,fds-bkv,wikidata-synth
+surface piercing propeller,,,,surface-pierce-spin-blade,zcx-lhh-zbh-xsv,wikidata-synth
+table clock,,,,table-clock,zsw-bkv,wikidata-synth
+tactile switch,,,,touch-switch,zmz-thm,wikidata-synth
+thermal copier,,,,heat-copy-machine,wdl-tsl-dlb,wikidata-synth
+throwing machine,,,,throw-machine,kxd-dlb,wikidata-synth
+touch table computer,,,,touch-table-computer,zmz-zsw-bhr,wikidata-synth
+tower fan,,,,tower-fan,thb-bsb,wikidata-synth
+travel clock,,,,travel-clock,kvx-bkv,wikidata-synth
+truck-mounted concrete pump,,,,truck-fix-concrete-pump,btz-vdz-dms-ttv,wikidata-synth
+tube chain conveyor,,,,tube-chain-move-belt,dls-zhz-kfx-brw,wikidata-synth
+twin needle sewing machine,,,,twin-needle-sew-machine,dcb-xxf-lkf-dlb,wikidata-synth
+two-stroke petrol engine,,,,two-stroke-fuel-engine,mdd-hhl-sxc-bsd,wikidata-synth
+vacuum arc thruster,,,,suck-arc-push-engine,hmx-wbl-kxm-bsd,wikidata-synth
+vacuum engine,,,,suck-engine,hmx-bsd,wikidata-synth
+vertical conveyor,,,,vertical-move-belt,dcx-kfx-brw,wikidata-synth
+vertical lathe,,,,vertical-spin-machine,dcx-zbh-dlb,wikidata-synth
+vertical loom,,,,vertical-loom,dcx-bcw,wikidata-synth
+watch timing machine,,,,watch_clock-clock-machine,btw-bkv-dlb,wikidata-synth
+water column machine,,,,water-column-machine,szc-zzr-dlb,wikidata-synth
+water jet loom,,,,water-jet-loom,szc-bss-bcw,wikidata-synth
+water-powered clock,,,,water-power-clock,szc-vvx-bkv,wikidata-synth
+wind engine,,,,wind-engine,wdr-bsd,wikidata-synth
+wire loom,,,,wire-loom,bhx-bcw,wikidata-synth
+wire rope hoist,,,,wire-rope-lift-machine,bhx-bhb-kxt-dlb,wikidata-synth
+wood engine,,,,wood-engine,sxx-bsd,wikidata-synth
+wool press,,,,wool-press,brt-vbx,wikidata-synth
+worm-drive saw,,,,worm-drive-motor-saw,fsz-kzc-ttm-bsw,wikidata-synth
+zero client computer,,,,zero-client-computer,mdm-fwv-bhr,wikidata-synth
+zero-turn mower,,,,zero-turn-grass-machine,mdm-wkc-xfs-dlb,wikidata-synth

@@ -1,0 +1,592 @@
+name,chinese,russian,arabic,expression,code,source
+sport,运动,спорт,رياضة,sport,hmv,curated
+game,游戏,,,game,msr,curated
+race,竞速赛,,,race,znm,curated
+match,比赛,,,match_game,znf,curated
+team,球队,,,team,zhc,curated
+score,得分,,,score,snf,curated
+goal,球门,,,goal,mts,curated
+win,胜利,,,win,znd,curated
+lose,失败,,,lose,cnf,curated
+tie,平局,,,tie_draw,znw,curated
+swim,游泳,,,swim,hsd,curated
+run,跑步,,,run,kzb,curated
+jump,跳跃,,,jump,znb,curated
+throw,投擲,бросок,الرمي,throw,kxd,curated
+catch,接球,,,catch,vzs,curated
+kick,踢,,,kick,hks,curated
+hit,击打,,,hit,kvs,curated
+climb,攀爬,,,climb,xwr,curated
+ride,骑行,,,ride,kxk,curated
+sail,帆船,,,sail,bzm,curated
+row,划船,,,row_oar,chh,curated
+dive,跳水,,,dive,bfc,curated
+hunt,狩猎,,,hunt,zhx,curated
+dance,舞蹈,,,dance,tcs,curated
+chess,国际象棋,шахматы,الشطرنج,chess,bdm,curated
+card,纸牌,,,card,bzl,curated
+ball,球,,,ball,dlk,curated
+bat,球棒,,,bat_club,bns,curated
+club,球杆,,,club,zvt,curated
+net,球网,,,net,bkl,curated
+ring,擂台,,,ring,vzf,curated
+track,跑道,,,track,xwf,curated
+field,赛场,,,field,zcr,curated
+pool,花式撞球,пул,بول,pool,bwv,curated
+arena,竞技场,,,arena,vhz,curated
+racket,球拍,,,racket,ztl,curated
+paddle,桨,,,paddle,bwk,curated
+oar,船桨,,,oar,bwd,curated
+bow,弓,,,bow,bnv,curated
+arrow,箭,,,arrow,tlw,curated
+dart,飞镖,,,dart,bxh,curated
+athlete,运动员,,,athlete,fwk,curated
+champion,冠军,,,champion,fwf,curated
+rival,对手,,,rival,fld,curated
+foul,犯规,,,foul,dtn,curated
+penalty,罚球,,,penalty,hdt,curated
+whistle,哨子,,,whistle,zhd,curated
+lap,圈,,,lap,svt,curated
+vault,撑杆跳,,,vault_leap,chl,curated
+pitch,投球,,,pitch_throw,ckr,curated
+archery,射箭,стрельба из лука,نبالة,bow-arrow-target-sport,bnv-tlw-mtm-hmv,curated
+fencing,围栏,ограждения,تسوير,foil-sword-sport,tdn-bhs-hmv,curated
+wrestling,摔跤,борьба,المصارعة,grip-throw-mat-sport,kxf-kxd-bsz-hmv,curated
+judo,柔道,дзюдо,جودو,gentle-throw-mat-sport,nkf-kxd-bsz-hmv,curated
+karate,空手道,,,empty-hand-strike-sport,nzs-sdw-kzr-hmv,curated
+kung fu,功夫,кунг-фу,الكونغ فو,skill-form-fight-art,hff-thw-kvk-msv,curated
+taekwondo,跆拳道,,,foot-kick-fight-sport,sdc-hks-kvk-hmv,curated
+boxing,拳击,бокс,الملاكمة,fist-punch-ring-sport,ssm-hdf-vzf-hmv,curated
+kickboxing,踢拳,кикбоксинг,الكيك بوكسينغ,kick-punch-ring-sport,hks-hdf-vzf-hmv,curated
+sumo,相撲,сумо,السومو,heavy-push-ring-sport,nfm-kxm-vzf-hmv,curated
+gymnastics,体操,гимнастика,الجمباز,bar-mat-flip-sport,bmk-bsz-cfd-hmv,curated
+acrobatics,杂技,акробатика,بهلوانيات,balance-flip-body-art,mmb-cfd-sdh-msv,curated
+weightlifting,舉重,поднятие тяжестей,رفع الأثقال,heavy-bar-lift-sport,nfm-bmk-kxt-hmv,curated
+powerlifting,健力,пауэрлифтинг,القوة البدنية,peak-iron-lift-sport,lbt-slh-kxt-hmv,curated
+sprint,争先赛,спринт,سباق السرعة (الدراجات),short-fast-run-race,nfw-nnm-kzb-znm,curated
+marathon,马拉松,марафон,ماراثون,long-road-run-race,nnv-dlc-kzb-znm,curated
+hurdles,跨栏,,,bar-jump-run-race,bmk-znb-kzb-znm,curated
+relay,接力赛,,تتابع,pass-stick-team-race,ckm-dws-zhc-znm,curated
+long jump,跳远,прыжок в длину,الوثب الطويل,far-sand-jump-sport,ntn-fdm-znb-hmv,curated
+high jump,跳高,прыжок в высоту,الوثب العالي,high-bar-jump-sport,nnx-bmk-znb-hmv,curated
+pole vault,撑竿跳高,прыжок с шестом,القفز بالزانة,pole-vault_leap-sport,bmw-chl-hmv,curated
+shot put,铅球,толкание ядра,رمي الجلة,iron-ball-push-throw,slh-dlk-kxm-kxd,curated
+discus,铁饼,,,flat-disk-spin-throw,nbd-whs-zbh-kxd,curated
+javelin,标枪,,,long-spear-throw-sport,nnv-bzd-kxd-hmv,curated
+decathlon,十項全能,десятиборье,العشاري,ten-event-track-contest,mdz-mbd-xwf-zdv,curated
+triathlon,三项全能,триатлон,سباق ثلاثي,swim-wheel-run-race,hsd-bmm-kzb-znm,curated
+cycling,循环,круговороты в природе,دورية جيوكيميائية حيوية,two-wheel-pedal-sport,mdd-bmm-lct-hmv,curated
+rowing,赛艇,академическая гребля,التجديف,boat-row_oar-race,drv-chh-znm,curated
+canoeing,皮划艇,гребля на каноэ,ركوب الكنو,open-boat-paddle-sport,nms-drv-bwk-hmv,curated
+kayaking,皮划艇,,,close-boat-paddle-sport,nmx-drv-bwk-hmv,curated
+sailing,帆船運動,парусный спорт,الإبحار الشراعي,wind-sail-boat-sport,wdr-bzm-drv-hmv,curated
+surfing,冲浪,сёрфинг,ركوب الأمواج,ocean-wave-board-sport,xlh-zmc-zhs-hmv,curated
+windsurfing,滑浪风帆,виндсёрфинг,ركوب الألواح الشراعية,sail-wave-board-sport,bzm-zmc-zhs-hmv,curated
+swimming,游泳运动,,,water-stroke-swim-sport,szc-hhl-hsd-hmv,curated
+diving,潜水,подводное плавание,غوص,high-board-dive-sport,nnx-zhs-bfc-hmv,curated
+water polo,水球,водное поло,كرة الماء,pool-swim-ball-sport,bwv-hsd-dlk-hmv,curated
+fishing,钓鱼,,,hook-line-fish-sport,bvb-zht-fbt-hmv,curated
+skate,冰鞋,,,ice-blade-glide-shoe,slk-xsv-twl-bld,curated
+ski,滑雪板,,,snow-glide-board,wbw-twl-zhs,curated
+ice skating,滑冰,катание по льду на коньках,التزلج على الجليد,ice-blade-glide-sport,slk-xsv-twl-hmv,curated
+figure skating,花样滑冰,фигурное катание,التزلج الفني على الجليد,ice-dance-spin-sport,slk-tcs-zbh-hmv,curated
+speed skating,速度滑冰,конькобежный спорт,التزلج السريع,ice-track-speed-race,slk-xwf-wmb-znm,curated
+ice hockey,冰球,хоккей с шайбой,هوكي الجليد,ice-stick-disk-sport,slk-dws-whs-hmv,curated
+curling,冰壶,кёрлинг,كَرْلنغ,ice-slide-stone-sport,slk-drr-szl-hmv,curated
+skiing,滑雪,лыжный спорт,التزحلف,snow-slope-glide-sport,wbw-xlf-twl-hmv,curated
+snowboarding,单板滑雪,сноуборд,ألواح الثلج,snow-wide-board-sport,wbw-nbh-zhs-hmv,curated
+bobsled,有舵雪橇,,,ice-track-team-sled,slk-xwf-zhc-blk,curated
+luge,无舵雪橇,санный спорт,سباق المزلجات,flat-ice-sled-race,nbd-slk-blk-znm,curated
+biathlon,冬季两项,биатлон,البياثلون,snow-glide-shoot_fire-race,wbw-twl-klk-znm,curated
+football,足球类运动,разновидности футбола,كرة قدم جماعية,foot-ball,sdc-dlk,curated
+soccer,足球,,,foot-kick-ball-sport,sdc-hks-dlk-hmv,curated
+rugby,橄榄球类运动,регби,الرغبي,carry-oval-ball-sport,kzk-dsv-dlk-hmv,curated
+basketball,篮球,баскетбол,كرة السلة,basket-ball,bkn-dlk,curated
+volleyball,排球,волейбол,الكرة الطائرة,net-hand-hit-ball,bkl-sdw-kvs-dlk,curated
+handball,手球,гандбол,كرة اليد,hand-ball,sdw-dlk,curated
+baseball,棒球,бейсбол,كرة القاعدة,base-ball,nmr-dlk,curated
+softball,垒球,софтбол,الكرة اللينة,soft-ball,ndw-dlk,curated
+cricket,板球,крикет,الكريكت,flat-bat_club-ball-sport,nbd-bns-dlk-hmv,curated
+tennis,网球,теннис,كرة المضرب,net-racket-ball-sport,bkl-ztl-dlk-hmv,curated
+badminton,羽毛球,бадминтон,الريشة الطائرة,feather-racket-net-sport,fhf-ztl-bkl-hmv,curated
+squash,壁球,сквош,الإسكواش,wall-racket-ball-sport,drf-ztl-dlk-hmv,curated
+table tennis,乒乓球,настольный теннис,كرة الطاولة,table-paddle-ball-sport,zsw-bwk-dlk-hmv,curated
+golf,高尔夫球,гольф,الغولف,club-hole-field-sport,zvt-xch-zcr-hmv,curated
+polo,马球,поло,بولو,horse-stick-ball-sport,fkz-dws-dlk-hmv,curated
+lacrosse,棍网球,лякросс,اللكروس,net-stick-ball-sport,bkl-dws-dlk-hmv,curated
+field hockey,场地曲棍球,хоккей на траве,هوكي الميدان,grass-stick-ball-sport,xfs-dws-dlk-hmv,curated
+bowling,保龄球运动,боулинг,بولِنغ,lane-roll-pin-sport,bkw-zdd-bsx-hmv,curated
+billiards,台球,,,table-stick-ball-game,zsw-dws-dlk-msr,curated
+snooker,斯诺克,снукер,سنوكر,color-table-ball-game,nmt-zsw-dlk-msr,curated
+darts,飞镖,дартс,الجماحية,throw-dart-target-game,kxd-bxh-mtm-msr,curated
+horse racing,赛马,конные скачки,سباق الخيل,horse-track-speed-race,fkz-xwf-wmb-znm,curated
+motor racing,赛车,,,motor-car-track-race,ttm-dll-xwf-znm,curated
+dice,骰子,,,dot-chance-cube,whf-mbw-whx,curated
+go,围棋,,,black-white-stone-game,nsn-nvb-szl-msr,curated
+checkers,西洋跳棋,шашки,الضامة,diagonal-jump-board-game,dnr-znb-zhs-msr,curated
+backgammon,雙陸棋,короткие нарды,لعبة الطاولة,cube-race-board-game,whx-znm-zhs-msr,curated
+mahjong,麻将,маджонг,ما جونغ,four-draw-tile-game,mdt-xcf-bll-msr,curated
+dominoes,多米诺骨牌,,,dot-match-tile-game,whf-dlf-bll-msr,curated
+poker,撲克,покер,البوكر,bluff-bet-card-game,nrz-cdr-bzl-msr,curated
+bridge,桥牌,,,pair-bid-card-game,zsx-kbm-bzl-msr,curated
+hide and seek,捉迷藏,,,hide-search-child-game,krz-kxn-fzc-msr,curated
+tag,抓人游戏,,,chase-touch-run-game,hnd-zmz-kzb-msr,curated
+tug of war,拔河,перетягивание каната,شد الحبل,rope-pull-team-game,bhb-kzl-zhc-msr,curated
+hopscotch,跳房子,,,grid-hop-stone-game,hrc-hnx-szl-msr,curated
+kite flying,放风筝,,تحليق طائرة ورقية,wind-kite-fly-sport,wdr-bdw-ckb-hmv,curated
+acrobatic gymnastics,特技体操,спортивная акробатика,جمباز بهلواني,agile-flip-bar-sport,nkm-cfd-bmk-hmv,wikidata-synth
+adventure racing,探险越野赛,приключенческие гонки,سباق مغامرات,quest-race,snt-znm,wikidata-synth
+aerial skiing,空中技巧,Лыжная акробатика,التزحلف الجوي,air-snow-glide-sport,szw-wbw-twl-hmv,wikidata-synth
+aerial sport,飛行運動,авиационный спорт,رياضة هوائية,air-sport,szw-hmv,wikidata-synth
+aerobic gymnastics,有氧体操,спортивная аэробика,جمباز الهوائيات,breath-flip-bar-sport,kzd-cfd-bmk-hmv,wikidata-synth
+aggressive inline skating,極限直排輪,агрессивное катание на роликовых коньках,التزلج بالأحذية الاندفاعي,aggressive-line-glide-sport,nlf-zht-twl-hmv,wikidata-synth
+air hockey,氣墊球,аэрохоккей,هوكي المنضدة,air-stick-ball-sport,szw-dws-dlk-hmv,wikidata-synth
+air racing,飞行赛事,авиационные гонки,السباق الجوي,air-race,szw-znm,wikidata-synth
+alpine climbing,高山攀登,альпинизм,التسلق الألبي,mountain-climb-sport,xln-xwr-hmv,wikidata-synth
+alpine skiing,高山滑雪,горнолыжный спорт,التزلج الألبي,mountain-snow-glide-sport,xln-wbw-twl-hmv,wikidata-synth
+amateur boxing,业余拳击,любительский бокс,ملاكمة الهواة,free-fist-ring-sport,mzk-ssm-vzf-hmv,wikidata-synth
+amateur sports,业余体育,любительский спорт,رياضة هواة,free-sport,mzk-hmv,wikidata-synth
+amateur wrestling,业余摔跤,борьба,مصارعة الهواة,free-grip-mat-sport,mzk-kxf-bsz-hmv,wikidata-synth
+ancient pentathlon,古代五項全能,античное пятиборье,الخماسي القديم,old-five-event-sport,dst-mdk-mbd-hmv,wikidata-synth
+arena football,室内美式足球,арена-футбол,كرة قدم القاعات المصبعية,arena-foot-ball-sport,vhz-sdc-dlk-hmv,wikidata-synth
+arm wrestling,比腕力,армрестлинг,مصارعة الذراع,arm-grip-mat-sport,sbn-kxf-bsz-hmv,wikidata-synth
+artistic gymnastics,竞技体操,спортивная гимнастика,الجمباز الفني,art-flip-bar-sport,msv-cfd-bmk-hmv,wikidata-synth
+artistic roller skating,花样轮滑,Фигурное катание на роликовых коньках,التزلج الفني بالعجلات,art-roll-glide-sport,msv-zdd-twl-hmv,wikidata-synth
+athletics pentathlon,五项全能,легкоатлетическое пятиборье,الخماسي لألعاب القوى,athlete-five-event-sport,fwk-mdk-mbd-hmv,wikidata-synth
+auto racing,賽車,автомобильные гонки,سباقات السيارات,car-race,dll-znm,wikidata-synth
+axe throwing,飛斧,метание топора,رمي الفأس,axe-throw-sport,btl-kxd-hmv,wikidata-synth
+ball game,球类运动,игра с мячом,رياضة كروية,ball-game,dlk-msr,wikidata-synth
+beach handball,沙滩手球,пляжный гандбол,كرة اليد الشاطئية,beach-hand-ball-sport,xrs-sdw-dlk-hmv,wikidata-synth
+beach rugby,沙灘欖球,пляжный регби,الرغبي الشاطئي,beach-carry-ball-sport,xrs-kzk-dlk-hmv,wikidata-synth
+beach soccer,沙滩足球,пляжный футбол,كرة القدم الشاطئية,beach-kick-ball-sport,xrs-hks-dlk-hmv,wikidata-synth
+beach sports,沙滩体育,пляжный спорт,رياضة شاطئية,beach-sport,xrs-hmv,wikidata-synth
+beach tennis,沙灘網球,пляжный теннис,كرة المضرب الشاطئية,beach-racket-ball-sport,xrs-ztl-dlk-hmv,wikidata-synth
+beach volleyball,沙滩排球,пляжный волейбол,الكرة الطائرة الشاطئية,beach-net-ball-sport,xrs-bkl-dlk-hmv,wikidata-synth
+belt wrestling,腰帶摔跤,борьба на поясах,مصارعة الحزام,belt-grip-mat-sport,brw-kxf-bsz-hmv,wikidata-synth
+big wall climbing,大牆攀登,Big Wall,تسلق الجدار الكبير,big-wall-climb-sport,nds-drf-xwr-hmv,wikidata-synth
+blind soccer,盲人足球,футбол для незрячих,كرة القدم للمكفوفين,blind-kick-ball-sport,nvv-hks-dlk-hmv,wikidata-synth
+blind sports,盲人体育,спорт слепых,رياضة مكفوفين,blind-sport,nvv-hmv,wikidata-synth
+blitz chess,超快棋,блиц,شطرنج سريع,fast-chess,nnm-bdm,wikidata-synth
+blood sport,血腥体育,кровавая забава,رياضة دموية,blood-sport,sbz-hmv,wikidata-synth
+bull riding,骑牛,родео на быке,ركوب الثور,bull-ride-sport,fsr-kxk-hmv,wikidata-synth
+card game,卡片遊戲,карточная игра,لعبة ورق,card-game,bzl-msr,wikidata-synth
+catch wrestling,抓式摔跤,кэтч,مصارعة الإمساك,catch-grip-mat-sport,vzs-kxf-bsz-hmv,wikidata-synth
+cave diving,洞潜,гидроспелеология,الغوص في الكهوف,cave-dive-sport,xlx-bfc-hmv,wikidata-synth
+chess boxing,国际象棋拳击,Шахбокс,ملاكمة الشطرنج,chess-fist-ring-sport,bdm-ssm-vzf-hmv,wikidata-synth
+clay pigeon shooting,飛碟射擊,стрельба по глиняным голубям,رماية الحمامة الصلصالية,clay-pigeon-shoot_fire-sport,srd-ftx-klk-hmv,wikidata-synth
+cliff jumping,高空跳水,клифф-дайвинг,القفز من على الجرف,cliff-jump-sport,xrl-znb-hmv,wikidata-synth
+coastal rowing,沿岸和近海划船,гребля на открытой воде,التجديف الساحلي,coast-row_oar-sport,xlc-chh-hmv,wikidata-synth
+collectible card game,交换卡片游戏,коллекционная карточная игра,لعبة جمع بطاقات,collection-card-game,msk-bzl-msr,wikidata-synth
+college basketball,美國大學籃球,баскетбол в колледжах,كرة السلة الجامعية في الولايات المتحدة,college-basket-ball-sport,zzw-bkn-dlk-hmv,wikidata-synth
+college sports,大学体育运动,студенческий спорт,رياضة طلابية,college-sport,zzw-hmv,wikidata-synth
+combat sport,技击运动,спортивное единоборство,رياضة قتالية,fight-sport,kvk-hmv,wikidata-synth
+commercial diving,商业潜水,коммерческий дайвинг,غوص تجاري,trade-dive-sport,msc-bfc-hmv,wikidata-synth
+competitive sport,竞技体育,спорт высших достижений,رياضة تنافسية,compete-sport,lln-hmv,wikidata-synth
+competitive swimming,竞技游泳,плавание,السباحة,compete-swim-sport,lln-hsd-hmv,wikidata-synth
+computer chess,電腦西洋棋,компьютерные шахматы,شطرنج الحاسوب,compute-chess,hll-bdm,wikidata-synth
+contact sport,联系运动,контактный спорт,رياضة احتكاك مباشر,contact-sport,htd-hmv,wikidata-synth
+correspondence chess,通信西洋棋,заочные шахматы,شطرنج عن بعد,letter_mail-chess,tvr-bdm,wikidata-synth
+cross country running,田径越野跑,легкоатлетический кросс,العدو الريفي,cross-land-run-sport,nss-cmw-kzb-hmv,wikidata-synth
+cue sports,台球,бильярд,رياضة بليارد,cue-sport,trz-hmv,wikidata-synth
+cycle polo,自行車馬球,вело-поло,بولو الدراجات,wheel-ball-goal-sport,bmm-dlk-mts-hmv,wikidata-synth
+cycle sport,自行车运动,велоспорт,رياضة دراجات هوائية,wheel-sport,bmm-hmv,wikidata-synth
+dice chess,掷骰制象棋,Шахматы с кубиками,شطرنج النرد,cube-chess,whx-bdm,wikidata-synth
+disc golf,飞盘高尔夫,диск-гольф,غولف القرص,disk-club-ball-sport,whs-zvt-dlk-hmv,wikidata-synth
+dog fighting,鬥狗,Собачьи бои,مصارعة الكلاب,dog-fight-sport,fbb-kvk-hmv,wikidata-synth
+dog sport,犬類運動,кинологический спорт,رياضة كلاب,dog-sport,fbb-hmv,wikidata-synth
+drag racing,直线竞速赛,дрэг-рейсинг,سباقات الطول,drag-race,wkd-znm,wikidata-synth
+eight-ball,8號球,пул-8,الكرات الثمانية,eight-ball-sport,mdf-dlk-hmv,wikidata-synth
+elephant polo,大象馬球,Поло на слонах,بولو الفيلة,elephant-ball-goal-sport,ffx-dlk-mts-hmv,wikidata-synth
+endurance racing,耐力赛,гонки на выносливость,سباقات التحمل,endure-race,hwk-znm,wikidata-synth
+endurance riding,耐力骑马,конные пробеги,سباق تحمل الخيول,endure-ride-sport,hwk-kxk-hmv,wikidata-synth
+equestrian sport,马术运动,конный спорт,فروسية,horse-sport,fkz-hmv,wikidata-synth
+extreme sport,极限运动,экстрим,رياضة متطرفة,extreme-sport,nsw-hmv,wikidata-synth
+field archery,野外射箭,полевая стрельба из лука,القوس والسهم الميدانية,field-bow-arrow-sport,zcr-bnv-tlw-hmv,wikidata-synth
+field handball,室外手球,гандбол на траве,كرة اليد الميدانية,field-hand-ball-sport,zcr-sdw-dlk-hmv,wikidata-synth
+field lacrosse,草地袋棍球,лакросс на траве,لكروس الميدان,field-net-stick-sport,zcr-bkl-dws-hmv,wikidata-synth
+flag football,腰旗橄榄球,Флаг футбол,كرة القدم العلم,flag-foot-ball-sport,tnr-sdc-dlk-hmv,wikidata-synth
+flying disc sports,飞盘运动,игры с летающим диском,رياضة قرص طائر,fly-disk-sport,ckb-whs-hmv,wikidata-synth
+foot orienteering,徒步定向,пешее ориентирование,السباق الموجه على الأقدام,foot-map-compass-race,sdc-bmc-tmw-znm,wikidata-synth
+formula racing,方程式比賽,гонки формульного типа,سباق فورمولا,formula-race,kkf-znm,wikidata-synth
+free climbing,自由攀登,свободное лазание,التسلق الحر,free-climb-sport,mzk-xwr-hmv,wikidata-synth
+free solo climbing,单人徒手攀岩,соло-восхождение без использования страховки,التسلق الحر المنفرد,free-single-climb-sport,mzk-dzf-xwr-hmv,wikidata-synth
+freestyle roller skating,自由式輪滑,фристайл на роликовых коньках,التزلج الحر بالعجلات,free-roll-glide-sport,mzk-zdd-twl-hmv,wikidata-synth
+freestyle skiing,自由式滑雪,фристайл,تزلج حر,free-snow-glide-sport,mzk-wbw-twl-hmv,wikidata-synth
+freestyle swimming,自由泳,плавание вольным стилем,السباحة الحرة,free-swim-sport,mzk-hsd-hmv,wikidata-synth
+giant slalom,大回转,гигантский слалом,سباق التزلج المتعرج العملاق,giant-gate-curve-race,nzc-bfr-whd-znm,wikidata-synth
+grass skiing,滑草,соревнования на траве по горным лыжам,التزحلف على العشب,grass-snow-glide-sport,xfs-wbw-twl-hmv,wikidata-synth
+half marathon,半程马拉松,полумарафон,نصف ماراثون,half-long-run-race,lbs-nnv-kzb-znm,wikidata-synth
+hammer throw,链球,метание молота,رمي المطرقة,hammer-throw-sport,bvn-kxd-hmv,wikidata-synth
+hare hunting,追猎野兔,Охота на зайца с борзыми «по зрячему»,صيد الأرانب البرية,hare-hunt-sport,fhx-zhx-hmv,wikidata-synth
+high diving,高台跳水,хай-дайвинг,الغطس العالي,high-dive-sport,nnx-bfc-hmv,wikidata-synth
+horse race,速度賽馬,скачки,سباق خيل,horse-race,fkz-znm,wikidata-synth
+human chess,人類棋子,Живые шахматы,الشطرنج البشري,human-chess,lxv-bdm,wikidata-synth
+ice climbing,攀冰,ледолазание,تسلق الجليد,ice-climb-sport,slk-xwr-hmv,wikidata-synth
+ice dance,冰舞,спортивные танцы на льду,الرقص على الجليد,ice-dance,slk-tcs,wikidata-synth
+ice sailing,冰帆,буерный спорт,الإبحار على الجليد,ice-sail-sport,slk-bzm-hmv,wikidata-synth
+individual sport,个人运动,индивидуальный спорт,رياضة فردية,individual-sport,nnw-hmv,wikidata-synth
+indoor cycling,我,Велоспорт в помещении,ركوب الدراجات داخل الصالات,inside-wheel-ride-sport,zcl-bmm-kxk-hmv,wikidata-synth
+indoor high jump,室内跳高,прыжки в высоту в помещении,الوثب العالي داخل الصالات,inside-high-jump-sport,zcl-nnx-znb-hmv,wikidata-synth
+indoor soccer,室內足球,шоубол,كرة القدم المصغرة,inside-kick-ball-sport,zcl-hks-dlk-hmv,wikidata-synth
+indoor sport,室内体育,спорт в помещении,رياضة داخل الصالات,inside-sport,zcl-hmv,wikidata-synth
+inline hockey,内联曲棍球,инлайн-хоккей,الهوكي بالأحذية,line-stick-ball-sport,zht-dws-dlk-hmv,wikidata-synth
+inline skating,直排輪滑,роллерблейдинг,التزلج بالأحذية,line-glide-sport,zht-twl-hmv,wikidata-synth
+inline speed skating,竞速轮滑,спидскейтинг,التزلج السريع بالأحذية,line-speed-glide-sport,zht-wmb-twl-hmv,wikidata-synth
+junior tennis,青少年网球,Юниорский теннисный тур,كرة المضرب للناشئين,young-racket-ball-sport,mhv-ztl-dlk-hmv,wikidata-synth
+kite surfing,风筝冲浪,кайтсёрфинг,ركوب الأمواج بالطائرة الورقية,kite-wave-board-sport,bdw-zmc-zhs-hmv,wikidata-synth
+knife throwing,飞刀投掷,метание ножей,رمي السكين,knife-throw-sport,bmt-kxd-hmv,wikidata-synth
+land sailing,陸上風帆,сухопутный яхтинг,ركوب العربات الشراعية,land-sail-sport,cmw-bzm-hmv,wikidata-synth
+lead climbing,難度攀登,лазание на трудность,التسلق القيادي,lead-climb-sport,vvc-xwr-hmv,wikidata-synth
+long-distance running,长跑,бег на длинные дистанции (5—30 км),ركض المسافات الطويلة,long-distance-run-sport,nnv-vzz-kzb-hmv,wikidata-synth
+middle-distance running,中长跑,бег на средние дистанции,ركض المسافات المتوسطة,middle-distance-run-sport,zrw-vzz-kzb-hmv,wikidata-synth
+military pentathlon,军事五项,военно-спортивное многоборье,الخماسي العسكري,military-five-event-sport,lxr-mdk-mbd-hmv,wikidata-synth
+military sports,军事体育,военный спорт,رياضة عسكرية,military-sport,lxr-hmv,wikidata-synth
+mind sport,智力运动,интеллектуальный вид спорта,رياضة عقل,mind-sport,mmz-hmv,wikidata-synth
+mixed-sex sports,混合性别体育运动,микст,رياضات مختلطة,mix-sex-sport,cfl-kxh-hmv,wikidata-synth
+modern pentathlon,现代五项,современное пятиборье,الخماسي الحديث,new-five-event-sport,nnf-mdk-mbd-hmv,wikidata-synth
+motorcycle racing,摩托車比賽,мотогонки,سباقات الدراجات النارية,motor-race,ttm-znm,wikidata-synth
+motorcycle sport,摩托车运动,мотоциклетный спорт,رياضة دراجات نارية,motor-sport,ttm-hmv,wikidata-synth
+mountain biking,山地骑行,маунтинбайк,ركوب الدراجات الجبلية,mountain-wheel-ride-sport,xln-bmm-kxk-hmv,wikidata-synth
+mountain running,越野賽跑,горный бег,الركض الجبلي,mountain-run-sport,xln-kzb-hmv,wikidata-synth
+mountain sport,山地運動,горный спорт,رياضة جبلية,mountain-sport,xln-hmv,wikidata-synth
+obstacle racing,障礙跑競賽,гонки с препятствиями,سباقات العقبات,block-race,dwl-znm,wikidata-synth
+ocean rowing,跨海划船,Океанская гребля,التجديف في المحيط,ocean-row_oar-sport,xlh-chh-hmv,wikidata-synth
+oil wrestling,油脂摔跤,Масляная борьба,مصارعة الزيت,oil-grip-mat-sport,sxk-kxf-bsz-hmv,wikidata-synth
+oval track racing,環繞賽車道場,гонки по овалам,سباق المضمار البيضاوي,oval-track-race,dsv-xwf-znm,wikidata-synth
+paddle tennis,板網球,паддл-теннис,تنس الريشة,paddle-racket-ball-sport,bwk-ztl-dlk-hmv,wikidata-synth
+pair skating,双人滑,парное фигурное катание,تزلج زوجي,pair-glide-sport,zsx-twl-hmv,wikidata-synth
+pigeon racing,赛鸽,голубиные гонки,سباقات الحمام,pigeon-race,ftx-znm,wikidata-synth
+platform diving,跳台,прыжки в воду с вышки,غطس من المنصة,platform-dive-sport,bbx-bfc-hmv,wikidata-synth
+poker video game,扑克电子游戏,симулятор покера,لعبة فيديو للبوكر,bluff-image-game,nrz-mvn-msr,wikidata-synth
+professional boxing,职业拳击,профессиональный бокс,الملاكمة المحترفة,trade-fist-ring-sport,msc-ssm-vzf-hmv,wikidata-synth
+professional sport,职业体育,профессиональный спорт,رياضة احترافية,trade-sport,msc-hmv,wikidata-synth
+professional wrestling,职业摔角,реслинг,المصارعة المحترفة,trade-grip-mat-sport,msc-kxf-bsz-hmv,wikidata-synth
+racket sport,球拍运动,спорт с ракетками,رياضة مضرب,racket-sport,ztl-hmv,wikidata-synth
+rhythmic gymnastics,艺术体操,ритмическая гимнастика,الجمباز الإيقاعي,rhythm-flip-bar-sport,tcd-cfd-bmk-hmv,wikidata-synth
+road bicycle racing,公路自行车赛,шоссейный велоспорт,سباقات الدراجات على الطريق,road-wheel-race,dlc-bmm-znm,wikidata-synth
+road racing,道路赛,шоссейные гонки,سباقات الطريق,road-race,dlc-znm,wikidata-synth
+road running,公路長跑比賽,бег по шоссе,الجري على الطريق,road-run-sport,dlc-kzb-hmv,wikidata-synth
+rock climbing,攀岩,скалолазание,تسلق الصخور,rock-climb-sport,xcz-xwr-hmv,wikidata-synth
+roller hockey,輪滑曲棍球,хоккей на роликах,هوكي الدحرجة,roll-stick-ball-sport,zdd-dws-dlk-hmv,wikidata-synth
+roller skating,轮滑,катание на роликовых коньках,التزلج بالعجلات,roll-glide-sport,zdd-twl-hmv,wikidata-synth
+running of the bulls,奔牛节,Энсьерро,جري الثيران,bull-run-sport,fsr-kzb-hmv,wikidata-synth
+sabre fencing,军刀,фехтование на саблях,مبارزة سلاح السيف,blade-sword-sport,xsv-bhs-hmv,wikidata-synth
+show jumping,场地障碍赛,конкур,قفز الحواجز,show-jump-sport,kvn-znb-hmv,wikidata-synth
+single skating,单人滑,одиночное катание,التزلج الفردي على الجليد,single-glide-sport,dzf-twl-hmv,wikidata-synth
+ski flying,飞翔滑雪,полёты на лыжах,التزلج الطائر,snow-air-fly-sport,wbw-szw-ckb-hmv,wikidata-synth
+ski jumping,跳台滑雪,прыжки на лыжах с трамплина,القفز التزلجي,snow-jump-sport,wbw-znb-hmv,wikidata-synth
+ski orienteering,滑雪定向,лыжное ориентирование,السباق الموجه للتزلج,snow-map-compass-race,wbw-bmc-tmw-znm,wikidata-synth
+sled dog racing,狗拉雪橇比赛,гонка на собачьих упряжках,سباقات زلاجات الكلاب,sled-dog-race,blk-fbb-znm,wikidata-synth
+snow volleyball,雪地排球,Волейбол на снегу,الكرة الطائرة الثلجية,snow-net-ball-sport,wbw-bkl-dlk-hmv,wikidata-synth
+speed climbing,速度攀岩,лазание на скорость,التسلق السريع,speed-climb-sport,wmb-xwr-hmv,wikidata-synth
+sport climbing,运动攀岩,спортивное скалолазание,التسلق الرياضي,sport-climb,hmv-xwr,wikidata-synth
+sports car racing,超级车赛,гонки на спортивных автомобилях,سباقات السيارات الرياضية,sport-car-race,hmv-dll-znm,wikidata-synth
+step aerobics,踏板舞,степ аэробика,التمارين الهوائية بالخطوات,step-breath-move-sport,kvf-kzd-kfx-hmv,wikidata-synth
+stock car racing,改裝車競速,гонки на серийных автомобилях,سباقات السيارات المدعمة,stock_share-car-race,cnx-dll-znm,wikidata-synth
+street football,街上足球,Уличный футбол,كرة قدم الشارع,street-foot-ball-sport,bzt-sdc-dlk-hmv,wikidata-synth
+street racing,飆車族,уличные гонки,سباقات الشوارع,street-race,bzt-znm,wikidata-synth
+summer sport,夏季运动,летние виды спорта,رياضة صيفية,summer-sport,wnr-hmv,wikidata-synth
+synchronized skating,团体冰舞,Синхронное фигурное катание,التزلج المتزامن,sync-glide-sport,wcv-twl-hmv,wikidata-synth
+synchronized swimming,花样游泳,артистическое плавание,السباحة المتزامنة,sync-swim-sport,wcv-hsd-hmv,wikidata-synth
+team sport,团队运动,командный спорт,رياضة جماعية,team-sport,zhc-hmv,wikidata-synth
+technical diving,技术潜水,Технический дайвинг,الغطس الفني,tech-dive-sport,zxr-bfc-hmv,wikidata-synth
+time trial,計時賽,гонка с раздельным стартом,سباق الزمن,time-skill-test-sport,mtk-hff-hvm-hmv,wikidata-synth
+track cycling,场地自行车赛,трековый велоспорт,ركوب الدراجات على المضمار,track-wheel-ride-sport,xwf-bmm-kxk-hmv,wikidata-synth
+traditional climbing,傳統攀登,традиционное восхождение,التسلق التقليدي,habit-climb-sport,mbs-xwr-hmv,wikidata-synth
+trail orienteering,沿徑定向,Трейл ориентирование,السباق الموجه على المسار,trail-map-compass-race,cmx-bmc-tmw-znm,wikidata-synth
+trail running,山径越野跑,трейлраннинг,ركض المسار,trail-run-sport,cmx-kzb-hmv,wikidata-synth
+tree climbing,攀樹,древолазание,تسلق الأشجار,tree-climb-sport,xsz-xwr-hmv,wikidata-synth
+truck racing,卡車賽車,гонка на грузовиках,سباقات الشاحنات,truck-race,btz-znm,wikidata-synth
+underwater diving,潜水,дайвинг,غوص,deep-dive-sport,ndh-bfc-hmv,wikidata-synth
+underwater hockey,水底曲棍球,подводный хоккей,الهوكي تحت الماء,deep-stick-ball-sport,ndh-dws-dlk-hmv,wikidata-synth
+video poker,视频扑克机,Видеопокер,البوكر الفيديو,image-bluff-card-game,mvn-nrz-bzl-msr,wikidata-synth
+war dance,战舞,танец войны,رقصة حربية,war-dance,krn-tcs,wikidata-synth
+water aerobics,水中有氧運動,аквааэробика,التمارين الهوائية المائية,water-breath-move-sport,szc-kzd-kfx-hmv,wikidata-synth
+water ball,水上步行球,Водяной шар,الكرة المائية,water-ball-sport,szc-dlk-hmv,wikidata-synth
+water skiing,滑水,воднолыжный спорт,التزحلف على الماء,water-snow-glide-sport,szc-wbw-twl-hmv,wikidata-synth
+water sport,水类运动,водный спорт,رياضة مائية,water-sport,szc-hmv,wikidata-synth
+wheelchair basketball,轮椅篮球,баскетбол на колясках,كرة السلة على الكراسي المتحركة,wheel-basket-ball-sport,bmm-bkn-dlk-hmv,wikidata-synth
+wheelchair curling,轮椅冰壶,кёрлинг на колясках,الكيرلنغ على الكراسي المتحركة,wheel-ice-stone-sport,bmm-slk-szl-hmv,wikidata-synth
+wheelchair fencing,轮椅击剑,паралимпийское фехтование,المبارزة على الكراسي المتحركة,wheel-sword-sport,bmm-bhs-hmv,wikidata-synth
+wheelchair racing,轮椅竞速,гонки на инвалидных колясках,سباقات الكراسي المتحركة,wheel-race,bmm-znm,wikidata-synth
+wheelchair tennis,轮椅网球,теннис на инвалидных колясках,كرة مضرب الكراسي المتحركة,wheel-racket-ball-sport,bmm-ztl-dlk-hmv,wikidata-synth
+wing surfing,滑浪風翼,Вингфойлинг,ركوب الأمواج بالأجنحة,wing-wave-board-sport,fbk-zmc-zhs-hmv,wikidata-synth
+winter sport,冬季运动,зимние виды спорта,رياضة شتوية,winter-sport,wnm-hmv,wikidata-synth
+winter swimming,冬泳,зимнее плавание,السباحة الشتوية,winter-swim-sport,wnm-hsd-hmv,wikidata-synth
+wreck diving,残骸潜水,Рэк,الغوص بين الحطام,wreck-dive-sport,vvs-bfc-hmv,wikidata-synth
+youth sports,青少年体育,молодёжный спорт,رياضة شبابية,young-sport,mhv-hmv,wikidata-synth
+altitude training,高原訓練,,التدريب على ارتفاع,high-train_teach-practice,nnx-klw-msm,wikidata-synth
+artistic cycling,花式單車,,ركوب الدراجات الفنية,art-wheel-ride-sport,msv-bmm-kxk-hmv,wikidata-synth
+beach basketball,沙灘籃球,,كرة السلة الشاطئية,beach-basket-ball-sport,xrs-bkn-dlk-hmv,wikidata-synth
+beach golf,海滩高尔夫,,غولف الشاطئي,beach-club-ball-sport,xrs-zvt-dlk-hmv,wikidata-synth
+boat racing,帆船赛,,سباق الزوارق,boat-race,drv-znm,wikidata-synth
+box lacrosse,室內袋棍球,,بوكس لاكروس,box-net-stick-sport,dwt-bkl-dws-hmv,wikidata-synth
+card battle video game,卡牌对战电子游戏,карточный бой,,card-battle-image-game,bzl-kck-mvn-msr,wikidata-synth
+card video game,电子卡牌游戏,карточная компьютерная игра,,card-image-game,bzl-mvn-msr,wikidata-synth
+club throw,擲棒,,رمي الصولجان,club-throw-sport,zvt-kxd-hmv,wikidata-synth
+collectible card video game,电子交换卡片游戏,цифровая коллекционная карточная игра,,collection-card-image-game,msk-bzl-mvn-msr,wikidata-synth
+college baseball,大學棒球,,كرة القاعدة الجامعية,college-base-ball-sport,zzw-nmr-dlk-hmv,wikidata-synth
+college football,大学联赛,,كرة القدم الأمريكية الجامعية,college-foot-ball-sport,zzw-sdc-dlk-hmv,wikidata-synth
+college soccer,大學生足球員,,كرة القدم الجامعية,college-kick-ball-sport,zzw-hks-dlk-hmv,wikidata-synth
+competition climbing,運動攀登,соревнование по спортивному скалолазанию,,compete-climb-sport,lln-xwr-hmv,wikidata-synth
+cylinder chess,圓柱型象棋,цилиндрические шахматы,,cylinder-chess,wsh-bdm,wikidata-synth
+desert racing,沙漠越野,,سباق الصحراء,desert-race,xml-znm,wikidata-synth
+dragon boat sport,賽龍舟,,رياضة قوارب التنين,dragon-boat-sport,frr-drv-hmv,wikidata-synth
+fairy chess,仙灵棋谜,сказочные шахматы,,fairy-chess,vmt-bdm,wikidata-synth
+field trial,实地追猎选拔测试,Филд-триалсы,,field-skill-test-sport,zcr-hff-hvm-hmv,wikidata-synth
+floor hockey,地板球,,هوكي الأرض,floor-stick-ball-sport,bmz-dws-dlk-hmv,wikidata-synth
+folk wrestling,,,المصارعة الشعبية,folk-grip-mat-sport,zvv-kxf-bsz-hmv,wikidata-synth
+ice racing,冰上賽車,,سباقات الجليد,ice-race,slk-znm,wikidata-synth
+long-distance swimming,长距离游泳,,السباحة لمسافات طويلة,long-distance-swim-sport,nnv-vzz-hsd-hmv,wikidata-synth
+mixed climbing,混攀,,التسلق المختلط,mix-climb-sport,cfl-xwr-hmv,wikidata-synth
+mixed curling,混雙,,الكيرلنغ المختلط,mix-ice-stone-sport,cfl-slk-szl-hmv,wikidata-synth
+mountain bike racing,山地自行车赛,,سباق الدراجات الجبلية,mountain-bike-race,xln-bnf-znm,wikidata-synth
+net sport,隔网竞技运动,,رياضة شبكة,net-sport,bkl-hmv,wikidata-synth
+night skiing,夜间滑雪,,التزحلف الليلي,night-snow-glide-sport,wmh-wbw-twl-hmv,wikidata-synth
+nine-ball,9球,,الكرات التسعة,nine-ball-sport,mdv-dlk-hmv,wikidata-synth
+professional baseball,职业棒球,,كرة القاعدة الاحترافية,trade-base-ball-sport,msc-nmr-dlk-hmv,wikidata-synth
+real tennis,室内网球,Реал-теннис,,real-racket-ball-sport,nnh-ztl-dlk-hmv,wikidata-synth
+road cycling,公路自行车,,ركوب الدراجات على الطريق,road-wheel-ride-sport,dlc-bmm-kxk-hmv,wikidata-synth
+roller sport,滑輪運動,роллерный спорт,,roll-sport,zdd-hmv,wikidata-synth
+rope climbing,爬绳,Лазание по канату,,rope-climb-sport,bhb-xwr-hmv,wikidata-synth
+skeet shooting,雙向飛碟,стендовая стрельба,,disk-shoot_fire-sport,whs-klk-hmv,wikidata-synth
+slot car racing,Slot car,трассовый моделизм,,slot-car-race,ksl-dll-znm,wikidata-synth
+soft tennis,软式网球,,كرة المضرب اللينة,soft-racket-ball-sport,ndw-ztl-dlk-hmv,wikidata-synth
+street hockey,街头曲棍球,,هوكي الشارع,street-stick-ball-sport,bzt-dws-dlk-hmv,wikidata-synth
+strip poker,脫衣撲克,покер на раздевание,,strip-bluff-card-game,xwn-nrz-bzl-msr,wikidata-synth
+sword dance,剑舞,,رقصة السيف,sword-dance,bhs-tcs,wikidata-synth
+synchronized diving,双人跳水,,الغطس المتزامن,sync-dive-sport,wcv-bfc-hmv,wikidata-synth
+tag rugby,帶式欖球,Тэг-регби,,tag-carry-ball-sport,twb-kzk-dlk-hmv,wikidata-synth
+ten-ball,10號球,,الكرات العشرة,ten-ball-sport,mdz-dlk-hmv,wikidata-synth
+top rope climbing,頂繩攀登,,تسلق الحبل العلوي,top-rope-climb-sport,zcz-bhb-xwr-hmv,wikidata-synth
+tour skating,滑冰穿越,,التزلج التجولي,tour-glide-sport,hst-twl-hmv,wikidata-synth
+track motorcycle racing,場地滑胎賽,,سباقات الدراجات النارية على المضمار,track-motor-race,xwf-ttm-znm,wikidata-synth
+wheelchair rugby,轮椅榄球,,الرغبي على الكراسي المتحركة,wheel-carry-ball-sport,bmm-kzk-dlk-hmv,wikidata-synth
+academic fencing,,Мензурное фехтование,المبارزة الأكاديمية,academy-sword-sport,zzt-bhs-hmv,wikidata-synth
+aid climbing,人工攀登,,,help-climb-sport,kvm-xwr-hmv,wikidata-synth
+animal racing,,гонки на животных,سباقات الحيوانات,animal-race,fdl-znm,wikidata-synth
+artistic fencing,,арт-фехтование,المبارزة الفنية,art-sword-sport,msv-bhs-hmv,wikidata-synth
+ball hockey,,хоккейбол,هوكي الكرة,ball-stick-sport,dlk-dws-hmv,wikidata-synth
+beach wrestling,,Пляжная борьба,المصارعة الشاطئية,beach-grip-mat-sport,xrs-kxf-bsz-hmv,wikidata-synth
+big wave surfing,,Серфинг на больших волнах,ركوب الأمواج الكبيرة,big-wave-board-sport,nds-zmc-zhs-hmv,wikidata-synth
+board-shoe racing,板鞋竞速,,,board-shoe-race,zhs-bld-znm,wikidata-synth
+bullet climbing,彈丸登山,,,fast-climb-sport,nnm-xwr-hmv,wikidata-synth
+competitive fencing,,спортивное фехтование,المبارزة التنافسية,compete-sword-sport,lln-bhs-hmv,wikidata-synth
+cross country stage race,,кросс-кантри многодневная гонка,سباق المرحلة عبر البلاد,cross-land-stage_theater-race,nss-cmw-btk-znm,wikidata-synth
+dog racing,,собачьи бега,سباق كلاب,dog-race,fbb-znm,wikidata-synth
+draw poker,抽牌扑克,,,draw-bluff-card-game,xcf-nrz-bzl-msr,wikidata-synth
+elephant racing,,гонки слонов,سباقات الفيلة,elephant-race,ffx-znm,wikidata-synth
+endurance sport,,спорт на выносливость,رياضة تحمل,endure-sport,hwk-hmv,wikidata-synth
+extreme skiing,,экстремальный спуск на лыжах,التزحلف الشديد,extreme-snow-glide-sport,nsw-wbw-twl-hmv,wikidata-synth
+flat racing,平地賽馬,,,flat-race,nbd-znm,wikidata-synth
+glacier hiking,冰川徒步,,,glacier-trail-walk-sport,zwr-cmx-kvz-hmv,wikidata-synth
+goat racing,,гонки коз,سباقات الماعز,goat-race,ffw-znm,wikidata-synth
+gravel cycling,,гравийный велоспорт,ركوب الدراجات الحصى,gravel-wheel-ride-sport,scv-bmm-kxk-hmv,wikidata-synth
+hybrid sport,,гибридный спорт,رياضة هجينة,hybrid-sport,dtc-hmv,wikidata-synth
+ice diving,,Подлёдное погружение,الغوص الجليدي,ice-dive-sport,slk-bfc-hmv,wikidata-synth
+ice polo,,ледяное поло,بولو الجليد,ice-ball-goal-sport,slk-dlk-mts-hmv,wikidata-synth
+ice sport,,ледовый спорт,رياضة جليدية,ice-sport,slk-hmv,wikidata-synth
+ice swimming,,плавание в ледяной воде,السباحة الجليدية,ice-swim-sport,slk-hsd-hmv,wikidata-synth
+individual road race,,групповая гонка,سباق الطريق الفردي,individual-road-race,nnw-dlc-znm,wikidata-synth
+indoor hockey,,индор-хоккей,الهوكي داخل الصالات,inside-stick-ball-sport,zcl-dws-dlk-hmv,wikidata-synth
+indoor rowing,,гребля в помещениях,التجديف داخل الصالات,inside-row_oar-sport,zcl-chh-hmv,wikidata-synth
+memory sport,,спорт памяти,رياضة الذاكرة,memory-sport,hcz-hmv,wikidata-synth
+motorcycle road racing,,шоссейные гонки на мотоциклах,سباقات الدراجات النارية على الطرق,motor-road-race,ttm-dlc-znm,wikidata-synth
+mud wrestling,,Борьба в грязи,مصارعة الوحل,mud-grip-mat-sport,srw-kxf-bsz-hmv,wikidata-synth
+naval pentathlon,,морское пятиборье,الخماسي البحري,navy-five-event-sport,zxf-mdk-mbd-hmv,wikidata-synth
+octopus wrestling,,Борьба с осьминогом,مصارعة الأخطبوط,octopus-grip-mat-sport,ccd-kxf-bsz-hmv,wikidata-synth
+outdoor sports,,спорт на открытом воздухе,رياضية في الهواء الطلق,outside-sport,zlh-hmv,wikidata-synth
+pigeon-shooting,,стрельба по голубям,صيد الحمام,pigeon-shoot_fire-sport,ftx-klk-hmv,wikidata-synth
+professional football,足球職業化,,,trade-foot-ball-sport,msc-sdc-dlk-hmv,wikidata-synth
+road skating,,Пятничная Инлайн Ночная,التزلج على الطرق,road-glide-sport,dlc-twl-hmv,wikidata-synth
+school sports,,школьный спорт,رياضة مدرسية,school-sport,msx-hmv,wikidata-synth
+senior sport,,спорт для взрослых,رياضة كبار,elder-sport,vmn-hmv,wikidata-synth
+shoot wrestling,,Шут-рестлинг,مصارعة شوت,shoot-grip-mat-sport,xvd-kxf-bsz-hmv,wikidata-synth
+skate skiing,,коньковый ход,التزحلف على الجليد,glide-snow-sport,twl-wbw-hmv,wikidata-synth
+snail racing,,Гонки улиток,سباقات الحلزون,snail-race,fzn-znm,wikidata-synth
+solo climbing,,соло-восхождение,التسلق المنفرد,single-climb-sport,dzf-xwr-hmv,wikidata-synth
+speed skiing,,соревнования на скорость,التزحلف السريع,speed-snow-glide-sport,wmb-wbw-twl-hmv,wikidata-synth
+summer biathlon,,Летний биатлон,البياثلون الصيفي,summer-two-event-sport,wnr-mdd-mbd-hmv,wikidata-synth
+target archery,,стрельба из лука,القوس والسهم الهدف,target-bow-arrow-sport,mtm-bnv-tlw-hmv,wikidata-synth
+team chess,,командные шахматы,الشطرنج الجماعي,team-chess,zhc-bdm,wikidata-synth
+track sport,,спорт на дорожках,رياضة مضمار,track-sport,xwf-hmv,wikidata-synth
+traditional sport,,Национальные виды спорта,رياضة تقليدية,habit-sport,mbs-hmv,wikidata-synth
+trap shooting,飛碟射擊,,,trap-shoot_fire-sport,bft-klk-hmv,wikidata-synth
+turtle racing,,черепашьи гонки,سباقات السلاحف,turtle-race,fzh-znm,wikidata-synth
+underwater rugby,,подводное регби,الرغبي تحت الماء,deep-carry-ball-sport,ndh-kzk-dlk-hmv,wikidata-synth
+underwater sport,,подводный спорт,رياضة تحت الماء,deep-sport,ndh-hmv,wikidata-synth
+underwater swimming,,подводное плавание,السباحة تحت الماء,deep-swim-sport,ndh-hsd-hmv,wikidata-synth
+vertical jump,,прыжки в высоту,القفز العالي,vertical-jump-sport,dcx-znb-hmv,wikidata-synth
+water basketball,,Баскетбол на воде,كرة السلة المائية,water-basket-ball-sport,szc-bkn-dlk-hmv,wikidata-synth
+water gymnastics,,водная гимнастика,التمارين الهوائية المائية,water-flip-bar-sport,szc-cfd-bmk-hmv,wikidata-synth
+water volleyball,,водный волейбол,الكرة الطائرة المائية,water-net-ball-sport,szc-bkl-dlk-hmv,wikidata-synth
+weight throwing,,метание тяжестей,رمي الأثقال,weight-throw-sport,vcn-kxd-hmv,wikidata-synth
+wheel gymnastics,,гимнастика на колёсах,الجمباز بالعجلات,wheel-flip-bar-sport,bmm-cfd-bmk-hmv,wikidata-synth
+wheelchair hockey,,хоккей на колясках,هوكي الكرسي المتحرك,wheel-stick-ball-sport,bmm-dws-dlk-hmv,wikidata-synth
+winter biking,,Езда по снегу,ركوب الدراجات في الطقس البارد,winter-wheel-ride-sport,wnm-bmm-kxk-hmv,wikidata-synth
+winter pentathlon,,зимнее пятиборье,الخماسي الشتوي,winter-five-event-sport,wnm-mdk-mbd-hmv,wikidata-synth
+winter triathlon,,зимнее троеборье,الثلاثي الشتوي,winter-three-event-sport,wnm-mdb-mbd-hmv,wikidata-synth
+acrobatic diving,,,الغطس البهلواني,agile-dive-sport,nkm-bfc-hmv,wikidata-synth
+adaptive wrestling,,адаптивная борьба,,adapt-grip-mat-sport,wcz-kxf-bsz-hmv,wikidata-synth
+adventure sport,,,رياضة مغامرات,quest-sport,snt-hmv,wikidata-synth
+alpine snowboarding,,,التزلج بلوح الثلج الألبي,mountain-snow-board-sport,xln-wbw-zhs-hmv,wikidata-synth
+animal combat sport,,спортивная борьба с животными,,animal-fight-sport,fdl-kvk-hmv,wikidata-synth
+animal sports,,Животные в спорте,,animal-sport,fdl-hmv,wikidata-synth
+artistic billiards,,,البليارد الفني,art-stick-table-game,msv-dws-zsw-msr,wikidata-synth
+artistic skating,,,التزلج الفني,art-glide-sport,msv-twl-hmv,wikidata-synth
+ball badminton,,,كرة الريشة الطائرة,ball-feather-racket-sport,dlk-fhf-ztl-hmv,wikidata-synth
+ball throwing,,,رمي الكرة,ball-throw-sport,dlk-kxd-hmv,wikidata-synth
+balloon racing,,,سباقات المناطيد,balloon-race,brx-znm,wikidata-synth
+beach cricket,,,الكريكيت الشاطئية,beach-bat_club-ball-sport,xrs-bns-dlk-hmv,wikidata-synth
+beach polo,,,بولو الشاطئي,beach-ball-goal-sport,xrs-dlk-mts-hmv,wikidata-synth
+bear fighting,,,قتال الدببة,bear-fight-sport,fbd-kvk-hmv,wikidata-synth
+big-game fishing,,,صيد الأسماك الكبيرة,big-game-fish-sport,nds-msr-fbt-hmv,wikidata-synth
+bird fighting,,,صراع الطيور,bird-fight-sport,fdr-kvk-hmv,wikidata-synth
+blind cricket,,,الكريكيت للمكفوفين,blind-bat_club-ball-sport,nvv-bns-dlk-hmv,wikidata-synth
+bridge video game,,симулятор бриджа,,bridge-image-game,brr-mvn-msr,wikidata-synth
+car orienteering,,,السباق الموجه للسيارات,car-map-compass-race,dll-bmc-tmw-znm,wikidata-synth
+college lacrosse,,,اللاكروس الجامعية,college-net-stick-sport,zzw-bkl-dws-hmv,wikidata-synth
+college softball,,,الكرة اللينة الجامعية,college-soft-ball-sport,zzw-ndw-dlk-hmv,wikidata-synth
+community sport,,,رياضة مجتمعية,community-sport,zxm-hmv,wikidata-synth
+company sports,,,رياضة الشركة,company-sport,zfv-hmv,wikidata-synth
+competition ice climbing,,,تسلق الجليد التنافسي,compete-ice-climb-sport,lln-slk-xwr-hmv,wikidata-synth
+competition lead climbing,,,التسلق القيادي التنافسي,compete-lead-climb-sport,lln-vvc-xwr-hmv,wikidata-synth
+competition speed climbing,,,التسلق السريع التنافسي,compete-speed-climb-sport,lln-wmb-xwr-hmv,wikidata-synth
+competitive boating,,,ركوب القوارب التنافسية,compete-boat-sport,lln-drv-hmv,wikidata-synth
+crack climbing,,,تسلق الصدوع,crack-climb-sport,zdn-xwr-hmv,wikidata-synth
+deaf basketball,,,كرة السلة للصم,deaf-basket-ball-sport,dnv-bkn-dlk-hmv,wikidata-synth
+deaf sport,,,رياضة صم,deaf-sport,dnv-hmv,wikidata-synth
+dirt track racing,,,سباق المسار الترابي,dirt-track-race,sxb-xwf-znm,wikidata-synth
+dragon boat racing,,,سباق زوارق التنين,dragon-boat-race,frr-drv-znm,wikidata-synth
+drift diving,,Дрейф,,drift-dive-sport,wtc-bfc-hmv,wikidata-synth
+electric car race,,,سباق سيارات كهربائية,electric-car-race,lxl-dll-znm,wikidata-synth
+electric cycling,,,ركوب الدراجات الكهربائية,electric-wheel-ride-sport,lxl-bmm-kxk-hmv,wikidata-synth
+endurance motorcycle racing,,,سباقات التحمل للدراجات النارية,endure-motor-race,hwk-ttm-znm,wikidata-synth
+field shooting,,,الرماية الميدانية,field-shoot_fire-sport,zcr-klk-hmv,wikidata-synth
+field sport,,,رياضة ميدان,field-sport,zcr-hmv,wikidata-synth
+freestyle ice skating,,,التزلج على الجليد الحر,free-ice-glide-sport,mzk-slk-twl-hmv,wikidata-synth
+freestyle snowboarding,,,التزلج بلوح الثلج الحر,free-snow-board-sport,mzk-wbw-zhs-hmv,wikidata-synth
+garden golf,,,غولف الحديقة,garden-club-ball-sport,xmd-zvt-dlk-hmv,wikidata-synth
+ground golf,,,الغولف الأرضي,ground-club-ball-sport,xcs-zvt-dlk-hmv,wikidata-synth
+high school sports,,,رياضة للمدارس الثانوية,high-school-sport,nnx-msx-hmv,wikidata-synth
+history of basketball,,,تاريخ كرة السلة,history-basket-ball-sport,wmc-bkn-dlk-hmv,wikidata-synth
+ice cricket,,,الكريكيت على الجليد,ice-bat_club-ball-sport,slk-bns-dlk-hmv,wikidata-synth
+ice surfing,,,ركوب الأمواج الجليدي,ice-wave-board-sport,slk-zmc-zhs-hmv,wikidata-synth
+indoor climbing,,,التسلق داخل الصالات,inside-climb-sport,zcl-xwr-hmv,wikidata-synth
+indoor football,,футбол в залах,,inside-foot-ball-sport,zcl-sdc-dlk-hmv,wikidata-synth
+indoor game,,,لعبة داخل الصالات,inside-game,zcl-msr,wikidata-synth
+indoor handball,,,كرة اليد داخل الصالات,inside-hand-ball-sport,zcl-sdw-dlk-hmv,wikidata-synth
+indoor long jump,,,الوثب الطويل داخل الصالات,inside-long-jump-sport,zcl-nnv-znb-hmv,wikidata-synth
+indoor surfing,,,ركوب الأمواج داخل الصالات,inside-wave-board-sport,zcl-zmc-zhs-hmv,wikidata-synth
+industrial gymnastics,,производственная гимнастика,,industry-flip-bar-sport,zvc-cfd-bmk-hmv,wikidata-synth
+inline alpine skating,,,التزلج الألبي بالأحذية,line-mountain-glide-sport,zht-xln-twl-hmv,wikidata-synth
+inline figure skating,,,التزلج الفني على الجليد بالأحذية,line-figure-glide-sport,zht-tsk-twl-hmv,wikidata-synth
+insect fighting,,,مكافحة الحشرات,insect-fight-sport,fbn-kvk-hmv,wikidata-synth
+jump racing,,,سباق القفز,jump-race,znb-znm,wikidata-synth
+lightweight rowing,,,التجديف الخفيف,light_weight-row_oar-sport,vxk-chh-hmv,wikidata-synth
+long race,,,السباق الطويل,long-race,nnv-znm,wikidata-synth
+mass sprint,,,سباق السرعة الجماعي,mass-short-fast-race,lbn-nfw-nnm-znm,wikidata-synth
+mini-volleyball,,,الكرة الطائرة المصغرة,small-net-ball-sport,nnz-bkl-dlk-hmv,wikidata-synth
+mixed relay,,,سباق تتابع مختلط في العدو الريفي,mix-team-pass-race,cfl-zhc-ckm-znm,wikidata-synth
+modern jazz dance,,,رقص الجاز الحديث,new-rhythm-dance,nnf-tcd-tcs,wikidata-synth
+mountain hiking,,горный туризм,,mountain-trail-walk-sport,xln-cmx-kvz-hmv,wikidata-synth
+mountain marathon,,,ماراثون جبلي,mountain-long-run-race,xln-nnv-kzb-znm,wikidata-synth
+mouse racing,,мышиные гонки,,mouse-race,fhw-znm,wikidata-synth
+muscle-propelled water sport,,гребной спорт,,muscle-propel-water-sport,sdl-chb-szc-hmv,wikidata-synth
+night orienteering,,,السباق الموجه الليلي,night-map-compass-race,wmh-bmc-tmw-znm,wikidata-synth
+obstacle swimming,,,السباحة عقبات,block-swim-sport,dwl-hsd-hmv,wikidata-synth
+ocean racing,,,سباقات المحيط,ocean-race,xlh-znm,wikidata-synth
+organized horse fighting,,,صراع الخيول المنظم,order-horse-fight-sport,tsn-fkz-kvk-hmv,wikidata-synth
+paddle surfing,,,ركوب الأمواج بالمجداف,paddle-wave-board-sport,bwk-zmc-zhs-hmv,wikidata-synth
+pedal car racing,,Гонки на педальных автомобилях,,pedal-car-race,lct-dll-znm,wikidata-synth
+physical sport,,физический спорт,,body-sport,sdh-hmv,wikidata-synth
+professional basketball,,,كرة السلة الاحترافية,trade-basket-ball-sport,msc-bkn-dlk-hmv,wikidata-synth
+quail fighting,,,صراع السمان,quail-fight-sport,fsn-kvk-hmv,wikidata-synth
+quantum chess,,квантовые шахматы,,quantum-chess,snb-bdm,wikidata-synth
+radio chess match,,шахматный радиоматч,,radio-chess-match_game,lck-bdm-znf,wikidata-synth
+rapid surfing,,,ركوب الأمواج السريع,fast-wave-board-sport,nnm-zmc-zhs-hmv,wikidata-synth
+risk sport,,,رياضة مخاطر,risk-sport,mfk-hmv,wikidata-synth
+river surfing,,,ركوب الأمواج النهرية,river-wave-board-sport,xlb-zmc-zhs-hmv,wikidata-synth
+roof climbing,,,تسلق السقف,roof-climb-sport,bhd-xwr-hmv,wikidata-synth
+rope jumping,,Роуп-джампинг,,rope-jump-sport,bhb-znb-hmv,wikidata-synth
+salmon fishing,,,صيد سمك السلمون,salmon-fish-sport,ftl-fbt-hmv,wikidata-synth
+senior race,,,سباق الكبار,elder-race,vmn-znm,wikidata-synth
+short race,,,السباق القصير,short-race,nfw-znm,wikidata-synth
+short track motor racing,,,سباق السيارات على المضمار القصير,short-track-motor-race,nfw-xwf-ttm-znm,wikidata-synth
+slab climbing,,,تسلق البلاط,slab-climb-sport,tkv-xwr-hmv,wikidata-synth
+solar car racing,,,سباقات السيارات العاملة بالطاقة الشمسية,sun-car-race,xwx-dll-znm,wikidata-synth
+solo diving,,,الغطس المنفرد,single-dive-sport,dzf-bfc-hmv,wikidata-synth
+space diving,,Космический дайвинг,,space-dive-sport,lcv-bfc-hmv,wikidata-synth
+speed-ball,,,كرة السرعة,speed-ball-sport,wmb-dlk-hmv,wikidata-synth
+sport diving,,спортивный дайвинг,,sport-dive,hmv-bfc,wikidata-synth
+sport hunting,,спортивная охота,,sport-hunt,hmv-zhx,wikidata-synth
+standard dance,,стандартный танец,,standard-dance,ntz-tcs,wikidata-synth
+street bowling,,,بولنغ الشوارع,street-lane-roll-sport,bzt-bkw-zdd-hmv,wikidata-synth
+street sports,,,رياضة شوارع,street-sport,bzt-hmv,wikidata-synth
+strip poker video game,,симулятор стрип-покера,,strip-bluff-image-game,xwn-nrz-mvn-msr,wikidata-synth
+table hockey,,настольный хоккей,,table-stick-ball-sport,zsw-dws-dlk-hmv,wikidata-synth
+table sports,,настольный спорт,,table-sport,zsw-hmv,wikidata-synth
+throws pentathlon,,,الخماسي للرمي,throw-five-event-sport,kxd-mdk-mbd-hmv,wikidata-synth
+tour rowing,,,التجديف التجولي,tour-row_oar-sport,hst-chh-hmv,wikidata-synth
+track racing,,кольцевые гонки,,track-race,xwf-znm,wikidata-synth
+underwater orienteering,,подводное ориентирование,,deep-map-compass-race,ndh-bmc-tmw-znm,wikidata-synth
+wheelchair handball,,,كرة اليد على الكراسي المتحركة,wheel-hand-ball-sport,bmm-sdw-dlk-hmv,wikidata-synth
+wheelchair soccer,,,كرة القدم على الكراسي المتحركة,wheel-kick-ball-sport,bmm-hks-dlk-hmv,wikidata-synth
+women in chess,,,المرأة في الشطرنج,woman-chess,fzr-bdm,wikidata-synth
+youth chess,,,شطرنج الشباب,young-chess,mhv-bdm,wikidata-synth
+aid solo climbing,,,,help-single-climb-sport,kvm-dzf-xwr-hmv,wikidata-synth
+aquatic hiking,,,,water-trail-walk-sport,szc-cmx-kvz-hmv,wikidata-synth
+banking game,,,,bank-game,xlt-msr,wikidata-synth
+beach ball,,,,beach-ball-sport,xrs-dlk-hmv,wikidata-synth
+beach hockey,,,,beach-stick-ball-sport,xrs-dws-dlk-hmv,wikidata-synth
+boat diving,,,,boat-dive-sport,drv-bfc-hmv,wikidata-synth
+club match,,,,club-match_game,zvt-znf,wikidata-synth
+death match,,,,death-match_game,zmx-znf,wikidata-synth
+deck tennis,,,,deck-racket-ball-sport,tnt-ztl-dlk-hmv,wikidata-synth
+elephant football,,,,elephant-foot-ball-sport,ffx-sdc-dlk-hmv,wikidata-synth
+elite sports,,,,high-sport,nnx-hmv,wikidata-synth
+exercise gymnastics,,,,exercise-flip-bar-sport,htz-cfd-bmk-hmv,wikidata-synth
+expedition climbing,,,,expedition-climb-sport,znh-xwr-hmv,wikidata-synth
+extreme cycling,,,,extreme-wheel-ride-sport,nsw-bmm-kxk-hmv,wikidata-synth
+face climbing,,,,face-climb-sport,sdf-xwr-hmv,wikidata-synth
+fast hiking,,,,fast-trail-walk-sport,nnm-cmx-kvz-hmv,wikidata-synth
+four skating,,,,four-glide-sport,mdt-twl-hmv,wikidata-synth
+fun sport,,,,fun-sport,kzw-hmv,wikidata-synth
+game of gain-ground,,,,gain-ground-game,ldr-xcs-msr,wikidata-synth
+grass climbing,,,,grass-climb-sport,xfs-xwr-hmv,wikidata-synth
+gravity biking,,,,gravity-wheel-ride-sport,wkt-bmm-kxk-hmv,wikidata-synth
+high altitude climbing,,,,high-climb-sport,nnx-xwr-hmv,wikidata-synth
+hunting rifle shooting,,,,hunt-gun-shoot_fire-sport,zhx-bmb-klk-hmv,wikidata-synth
+indoor trial,,,,inside-skill-test-sport,zcl-hff-hvm-hmv,wikidata-synth
+lead solo climbing,,,,lead-single-climb-sport,vvc-dzf-xwr-hmv,wikidata-synth
+mob football,,,,mob-foot-ball-sport,zvw-sdc-dlk-hmv,wikidata-synth
+model car racing,,,,model-car-race,mfz-dll-znm,wikidata-synth
+night diving,,,,night-dive-sport,wmh-bfc-hmv,wikidata-synth
+outdoor climbing,,,,outside-climb-sport,zlh-xwr-hmv,wikidata-synth
+pigeon sport,,,,pigeon-sport,ftx-hmv,wikidata-synth
+pin billiards,,,,pin-stick-table-game,bsx-dws-zsw-msr,wikidata-synth
+pole weapon fencing,,,,pole-weapon-sword-sport,bmw-dlm-bhs-hmv,wikidata-synth
+proof game,,,,prove-game,wlf-msr,wikidata-synth
+public safety diving,,,,public-safe-dive-sport,nfv-nml-bfc-hmv,wikidata-synth
+race in horse racing,,,,race-horse,znm-fkz,wikidata-synth
+real-time card game,,,,real-time-card-game,nnh-mtk-bzl-msr,wikidata-synth
+rope solo climbing,,,,rope-single-climb-sport,bhb-dzf-xwr-hmv,wikidata-synth
+sabre dance,,,,blade-dance,xsv-tcs,wikidata-synth
+school chess,,,,school-chess,msx-bdm,wikidata-synth
+single pitch climbing,,,,single-pitch-climb-sport,dzf-vrh-xwr-hmv,wikidata-synth
+ski acrobatics,,,,snow-agile-flip-sport,wbw-nkm-cfd-hmv,wikidata-synth
+ski marathon,,,,snow-long-run-race,wbw-nnv-kzb-znm,wikidata-synth
+small-bore shooting,,,,small-bore-shoot_fire-sport,nnz-frm-klk-hmv,wikidata-synth
+sponge diving,,,,sponge-dive-sport,fdk-bfc-hmv,wikidata-synth
+stakes race,,,,stake-race,cdl-znm,wikidata-synth
+stone lifting,,,,stone-weight-lift-sport,szl-vcn-kxt-hmv,wikidata-synth
+street snowboarding,,,,street-snow-board-sport,bzt-wbw-zhs-hmv,wikidata-synth
+sword fencing,,,,sword-sport,bhs-hmv,wikidata-synth
+tap dance,,,,tap-dance,zdb-tcs,wikidata-synth
+ten dance,,,,ten-dance,mdz-tcs,wikidata-synth
+tow-in surfing,,,,tow-wave-board-sport,hsk-zmc-zhs-hmv,wikidata-synth
+tub racing,,,,tub-race,bfh-znm,wikidata-synth
+tube riding,,,,tube-ride-sport,dls-kxk-hmv,wikidata-synth
+vertical dance,,,,vertical-dance,dcx-tcs,wikidata-synth
+weapon dance,,,,weapon-dance,dlm-tcs,wikidata-synth
+wheelchair slalom,,,,wheel-gate-curve-race,bmm-bfr-whd-znm,wikidata-synth

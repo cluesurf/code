@@ -1,0 +1,380 @@
+name,chinese,russian,arabic,expression,code,source
+chair,椅子,стул,كرسي,chair,bzr,curated
+table,桌子,стол,طاولة,table,zsw,curated
+bed,床,кровать,سرير,bed,dlh,curated
+bench,长凳,скамья,مقعد طويل,bench,bkd,curated
+stool,凳子,табурет,كرسي بلا مسند,stool,blx,curated
+desk,书桌,письменный стол,مكتب,desk,tnk,curated
+shelf,架子,полка,رف,shelf,bln,curated
+cabinet,柜子,шкаф,خزانة,cabinet,bnx,curated
+mirror,镜子,зеркало,مرآة,mirror,tbw,curated
+lamp,灯,лампа,مصباح,lamp,tbt,curated
+rug,小地毯,коврик,سجادة صغيرة,rug,tkd,curated
+carpet,地毯,ковёр,سجاد,carpet,bnl,curated
+curtain,窗帘,штора,ستارة,curtain,tnb,curated
+pillow,枕头,подушка,وسادة,pillow,ttk,curated
+blanket,毯子,одеяло,بطانية,blanket,bkb,curated
+cushion,坐垫,подушка диванная,مسند ناعم,cushion,bdt,curated
+mat,垫子,циновка,حصيرة,mat,bsz,curated
+cradle,摇篮,колыбель,مهد,cradle,tnn,curated
+throne,王座,трон,عرش,throne,btv,curated
+quilt,被子,стёганое одеяло,لحاف,quilt,bbc,curated
+screen,屏风,ширма,حاجز,screen,bht,curated
+rack,置物架,стеллаж,حامل رفوف,rack,czh,curated
+stand,支架,подставка,مسند,stand,dwc,curated
+altar,祭坛,алтарь,مذبح,altar,brh,curated
+oven,烤炉,печь,فرن,oven,bwt,curated
+sink,水槽,раковина,حوض غسيل,sink_basin,btd,curated
+toilet,马桶,унитаз,مرحاض,toilet,bfb,curated
+clock,时钟,часы,ساعة حائط,clock,bkv,curated
+candle,蜡烛,свеча,شمعة,candle,bzw,curated
+lantern,灯笼,фонарь,فانوس,lantern,bcf,curated
+couch,长沙发,диван,أريكة,long-chair,nnv-bzr,curated
+sofa,软沙发,софа,كنبة,soft-cushion-long-bench,ndw-bdt-nnv-bkd,curated
+loveseat,双人沙发,двухместный диван,أريكة لشخصين,two-person-soft-bench,mdd-lcs-ndw-bkd,curated
+divan,无靠背沙发,диван без спинки,ديوان,low-pillow-wall-bench,nhc-ttk-drf-bkd,curated
+armchair,扶手椅,кресло,كرسي بذراعين,arm-rest-soft-chair,sbn-lnf-ndw-bzr,curated
+rocking chair,摇椅,кресло-качалка,كرسي هزاز,curve-base-rock_sway-chair,whd-nmr-chk-bzr,curated
+recliner,躺椅,кресло-реклайнер,كرسي استرخاء,tilt-back-rest-chair,zkr-zct-lnf-bzr,curated
+folding chair,折叠椅,складной стул,كرسي قابل للطي,hinge-fold-flat-chair,tdc-wkr-nbd-bzr,curated
+swivel chair,旋转椅,вращающийся стул,كرسي دوار,spin-post-office-chair,zbh-zls-msf-bzr,curated
+high chair,儿童高脚椅,детский стульчик,كرسي أطفال عال,tall-leg-baby-chair,nwh-sdx-fxs-bzr,curated
+wheelchair,轮椅,инвалидная коляска,كرسي متحرك,twin-wheel-sit-chair,dcb-bmm-lks-bzr,curated
+deck chair,甲板躺椅,шезлонг,كرسي شاطئ,canvas-fold-sun-chair,tmk-wkr-xwx-bzr,curated
+barstool,吧台凳,барный стул,كرسي بار عال,tall-foot-rest-stool,nwh-sdc-lnf-blx,curated
+footstool,脚凳,скамеечка для ног,مسند قدمين,low-foot-rest-stool,nhc-sdc-lnf-blx,curated
+ottoman,软脚凳,пуф,مقعد عثماني,soft-cushion-foot-bench,ndw-bdt-sdc-bkd,curated
+pew,教堂长椅,церковная скамья,مقعد كنيسة,long-worship-hall-bench,nnv-hmn-bsk-bkd,curated
+banquette,靠墙长椅,банкетка,أريكة جدارية,wall-build-cushion-bench,drf-vvw-bdt-bkd,curated
+hammock,吊床,гамак,أرجوحة شبكية,hang-rope-net-bed,hrw-bhb-bkl-dlh,curated
+crib,婴儿床,детская кроватка,سرير رضيع,young-bed,mhv-dlh,curated
+bassinet,摇篮床,люлька,سلة مهد,basket-baby-sleep-cradle,bkn-fxs-vbn-tnn,curated
+cot,折叠行军床,раскладушка,سرير مخيم,light_weight-fold-camp-bed,vxk-wkr-zrz-dlh,curated
+bunk bed,上下铺,двухъярусная кровать,سرير بطابقين,two-level-stack-bed,mdd-nmz-zvn-dlh,curated
+canopy bed,四柱帐床,кровать с балдахином,سرير بمظلة,four-post-curtain-bed,mdt-zls-tnb-dlh,curated
+daybed,坐卧两用床,кушетка,سرير نهاري,bench-form-rest-bed,bkd-thw-lnf-dlh,curated
+waterbed,水床,водяная кровать,سرير مائي,water-bag-fill-bed,szc-dww-mmn-dlh,curated
+mattress,床垫,матрас,مرتبة,thick-soft-sleep-cushion,nwf-ndw-vbn-bdt,curated
+air mattress,充气床垫,надувной матрас,مرتبة هوائية,air-fill-sleep-cushion,szw-mmn-vbn-bdt,curated
+futon,日式床垫,футон,فوتون,fold-floor-bed,wkr-bmz-dlh,curated
+headboard,床头板,изголовье кровати,لوح رأس السرير,bed-head-wall-board_plank,dlh-sdz-drf-bzz,curated
+bedsheet,床单,простыня,ملاءة سرير,bed-cloth,dlh-dwb,curated
+duvet,羽绒被,пуховое одеяло,لحاف ريش,feather-fill-soft-blanket,fhf-mmn-ndw-bkb,curated
+bedspread,床罩,покрывало,غطاء سرير,top-cover-bed-cloth,zcz-mkt-dlh-dwb,curated
+pillowcase,枕套,наволочка,كيس وسادة,cloth-cover-pillow-bag,dwb-mkt-ttk-dww,curated
+bolster,长圆枕,валик,وسادة أسطوانية,long-cylinder-bed-pillow,nnv-wsh-dlh-ttk,curated
+drawer,抽屉,выдвижной ящик,درج,slide-pull-cabinet-box,drr-kzl-bnx-dwt,curated
+wardrobe,衣柜,гардероб,خزانة ملابس,tall-garment-hang-cabinet,nwh-bfl-hrw-bnx,curated
+closet,壁橱,стенной шкаф,خزانة حائط,wall-build-garment-room,drf-vvw-bfl-dwh,curated
+dresser,梳妆柜,комод с зеркалом,خزانة بمرآة,wide-mirror-slide-cabinet,nbh-tbw-drr-bnx,curated
+chest of drawers,五斗柜,комод,خزانة أدراج,stack-slide-garment-cabinet,zvn-drr-bfl-bnx,curated
+bookcase,书柜,книжный шкаф,خزانة كتب,book-case,tsb-zms,curated
+bookshelf,书架,книжная полка,رف كتب,book-shelf,tsb-bln,curated
+cupboard,碗柜,буфет,خزانة أطباق,dish-store-door-cabinet,dlv-drn-bxf-bnx,curated
+sideboard,餐边柜,сервант,بوفيه جانبي,low-long-dish-cabinet,nhc-nnv-dlv-bnx,curated
+credenza,矮柜,креденца,خزانة منخفضة,long-low-office-cabinet,nnv-nhc-msf-bnx,curated
+medicine cabinet,药箱柜,аптечный шкафчик,خزانة أدوية,wall-mirror-medicine-cabinet,drf-tbw-hxn-bnx,curated
+filing cabinet,文件柜,картотечный шкаф,خزانة ملفات,metal-paper-record-cabinet,sxm-szr-mtc-bnx,curated
+locker,储物柜,шкафчик с замком,خزانة مقفلة,narrow-metal-lock-cabinet,nxx-sxm-bsf-bnx,curated
+nightstand,床头柜,тумбочка,طاولة سرير جانبية,small-bed-side-table,nnz-dlh-zcf-zsw,curated
+coffee table,茶几,журнальный столик,طاولة قهوة,low-front-bench-table,nhc-zrt-bkd-zsw,curated
+dining table,餐桌,обеденный стол,طاولة طعام,large-meal-eat-table,nhx-cfw-llk-zsw,curated
+side table,边桌,приставной столик,طاولة جانبية,small-chair-side-table,nnz-bzr-zcf-zsw,curated
+console table,玄关桌,консольный столик,طاولة حائط,narrow-wall-hall-table,nxx-drf-bsk-zsw,curated
+folding table,折叠桌,складной стол,طاولة قابلة للطي,hinge-fold-leg-table,tdc-wkr-sdx-zsw,curated
+picnic table,野餐桌,стол для пикника,طاولة نزهة,bench-join-park-table,bkd-wkl-xnw-zsw,curated
+drafting table,绘图桌,чертёжный стол,طاولة رسم,tilt-top-draw-desk,zkr-zcz-xcf-tnk,curated
+vanity,梳妆台,туалетный столик,طاولة زينة,mirror-beauty-sit-table,tbw-vzv-lks-zsw,curated
+washstand,洗脸台,умывальник,منضدة غسيل,water-basin-wash-table,szc-brc-hmm-zsw,curated
+counter,柜台,прилавок,منضدة عرض,long-flat-work-table,nnv-nbd-kfc-zsw,curated
+bar counter,吧台,барная стойка,منضدة مشروبات,tall-drink-serve-table,nwh-cfc-kld-zsw,curated
+podium,讲台,подиум,منصة خطابة,raise-speak-platform-stand,vct-tss-bbx-dwc,curated
+lectern,讲经台,пюпитр,حامل قراءة,slant-book-read-stand,snv-tsb-tsr-dwc,curated
+pulpit,布道坛,кафедра проповедника,منبر,raise-priest-speak-stand,vct-fln-tss-dwc,curated
+easel,画架,мольберт,حامل لوحات,three-leg-paint-stand,mdb-sdx-bkr-dwc,curated
+workbench,工作台,верстак,طاولة عمل,heavy-wood-craft-table,nfm-sxx-kzh-zsw,curated
+ironing board,熨衣板,гладильная доска,لوح كي,narrow-cloth-press-board_plank,nxx-dwb-vbx-bzz,curated
+coat rack,衣帽架,вешалка-стойка,علاقة معاطف,hook-post-coat-stand,bvb-zls-dlr-dwc,curated
+wine rack,酒架,винная полка,رف نبيذ,grid-bottle-hold-rack,hrc-bkt-kfw-czh,curated
+shoe rack,鞋架,полка для обуви,رف أحذية,low-shelf-shoe-rack,nhc-bln-bld-czh,curated
+chandelier,吊灯,люстра,ثريا,hang-branch-ceiling-lamp,hrw-zsr-tms-tbt,curated
+sconce,壁灯,бра,مصباح جداري,wall-mount-shade-lamp,drf-csz-vdl-tbt,curated
+floor lamp,落地灯,торшер,مصباح أرضي,tall-floor-stand-lamp,nwh-bmz-dwc-tbt,curated
+table lamp,台灯,настольная лампа,مصباح طاولة,small-shade-table-lamp,nnz-vdl-zsw-tbt,curated
+desk lamp,书桌灯,лампа для письменного стола,مصباح مكتب,bend-arm-desk-lamp,whm-sbn-tnk-tbt,curated
+candlestick,烛台,подсвечник,شمعدان,tall-candle-cup-stand,nwh-bzw-bkz-dwc,curated
+candelabra,枝形烛台,канделябр,شمعدان متفرع,branch-many-candle-stand,zsr-xbs-bzw-dwc,curated
+folding screen,折叠屏风,складная ширма,حاجز مطوي,hinge-panel-room-screen,tdc-bbs-dwh-bht,curated
+tapestry,挂毯,гобелен,نسيج جداري,weave-picture-wall-cloth,mmx-dwk-drf-dwb,curated
+drape,厚窗帘,портьера,ستارة ثقيلة,heavy-fold-window-curtain,nfm-wkr-brb-tnb,curated
+window blind,百叶窗帘,жалюзи,ستارة شرائح,strip-tilt-window-shade,xwn-zkr-brb-vdl,curated
+shutter,百叶窗板,ставень,مصراع نافذة,hinge-wood-window-cover,tdc-sxx-brb-mkt,curated
+tablecloth,桌布,скатерть,مفرش طاولة,flat-cover-table-cloth,nbd-mkt-zsw-dwb,curated
+doormat,门垫,придверный коврик,دواسة باب,rough-door-wipe-mat,nct-bxf-hsr-bsz,curated
+fireplace,壁炉,камин,مدفأة,brick-wall-fire-oven,bzc-drf-zmf-bwt,curated
+wood stove,柴火炉,дровяная печь,موقد حطب,iron-box-wood-oven,slh-dwt-sxx-bwt,curated
+bathtub,浴缸,ванна,حوض استحمام,deep-body-bath-tub,ndh-sdh-kct-bfh,curated
+grandfather clock,落地摆钟,напольные часы,ساعة أرضية طويلة,tall-wood-case-clock,nwh-sxx-zms-bkv,curated
+camp bed,露营床,раскладушка,سرير المخيم,camp-bed,zrz-dlh,wikidata-synth
+car seat,汽车座椅,автомобильные сиденья,مقعد سيارة,car-chair,dll-bzr,wikidata-synth
+food booth,食檔,закусочный киоск,كشك طعام,food-small-stall,lcz-nnz-tkr,wikidata-synth
+infant bed,婴儿床,детская кроватка,سرير الرضيع,baby-bed,fxs-dlh,wikidata-synth
+lift chair,升降椅,Подъёмное кресло,كرسي رفع,lift-chair,kxt-bzr,wikidata-synth
+music stand,譜架,пюпитр,مقرأ,music-stand,tzb-dwc,wikidata-synth
+pack saddle,驮鞍,Вьюк,حزمة السرج,pack-ride-chair,lbb-kxk-bzr,wikidata-synth
+toilet seat,马桶座,Сиденье унитаза,مقعد المرحاض,toilet-chair,bfb-bzr,wikidata-synth
+hospital bed,病床,больничная кровать,سرير مستشفى,hospital-bed,tdw-dlh,wikidata-synth
+bicycle stand,自行車停車架,велостойка,مصف دراجات,wheel-stand,bmm-dwc,wikidata-synth
+electric chair,电椅,электрический стул,كرسي كهربائي,electric-chair,lxl-bzr,wikidata-synth
+public bookcase,公共書櫃,общественный книжный шкаф,خزانة الكتب العامة,public-book-case,nfv-tsb-zms,wikidata-synth
+street furniture,街道傢具,уличная мебель,تأثيث مدني,street-home-frame,bzt-mhc-drb,wikidata-synth
+child safety seat,兒童安全座椅,детское автокресло,مقاعد السلامة للأطفال,child-safe-chair,fzc-nml-bzr,wikidata-synth
+electric wheelchair,電動輪椅,электрическая инвалидная коляска,كرسي متحرك آلي,electric-wheel-chair,lxl-bmm-bzr,wikidata-synth
+box-bed,箱式床,Коробка-кровать,,box-bed,dwt-dlh,wikidata-synth
+dog bed,狗床,лежанка для собак,,dog-bed,fbb-dlh,wikidata-synth
+train seat,铁路车辆的座位,сиденье железнодорожного вагона,,train-chair,bhz-bzr,wikidata-synth
+round table,圆桌,круглый стол,,round-table,ndf-zsw,wikidata-synth
+lotus throne,莲座,Трон лотоса,,lotus-throne,xfx-btv,wikidata-synth
+office chair,辦公椅,офисное кресло,,office-chair,msf-bzr,wikidata-synth
+saddle chair,马鞍椅,Стул-седло,,saddle-chair,bvr-bzr,wikidata-synth
+clothes closet,衣櫃,гардероб,,garment-wall-cabinet,bfl-drf-bnx,wikidata-synth
+memorial bench,紀念長椅,Мемориальная скамья,,memory-bench,hcz-bkd,wikidata-synth
+kitchen cabinet,厨房厨柜,Мебель для кухни,,cook-cabinet,fxd-bnx,wikidata-synth
+portable toilet,可移动厕所,Туалетная кабинка,,carry-toilet,kzk-bfb,wikidata-synth
+restraint chair,约束椅,Транквилизатор,,restraint-chair,hhk-bzr,wikidata-synth
+office furniture,办公家具,Офисная мебель,,office-home-frame,msf-mhc-drb,wikidata-synth
+folding furniture,折叠家具,складная мебель,,fold-home-frame,wkr-mhc-drb,wikidata-synth
+folding seat,折叠座椅,,مقعد طوي,fold-chair,wkr-bzr,wikidata-synth
+standing desk,站立式辦公桌,,مكتب الوقوف,stand-desk,dwc-tnk,wikidata-synth
+tea table,茶桌,,,tea-table,czf-zsw,wikidata-synth
+high altar,高祭坛,,,high-altar,nnx-brh,wikidata-synth
+storage bed,储物床,,,store-bed,drn-dlh,wikidata-synth
+public bench,公共長椅,,,public-bench,nfv-bkd,wikidata-synth
+cricket stool,爐邊凳,,,cricket-stool,fbz-blx,wikidata-synth
+tip-top table,卢牌桌,,,tip-top-table,zrf-zcz-zsw,wikidata-synth
+public seating,公共座位,,,public-chair,nfv-bzr,wikidata-synth
+test tube rack,試管架,,,test-tube-rack,hvm-dls-czh,wikidata-synth
+bamboo furniture,竹家具,,,bamboo-home-frame,xfm-mhc-drb,wikidata-synth
+bicycle child seat,自行车儿童座椅,,,wheel-child-chair,bmm-fzc-bzr,wikidata-synth
+club chair,,клубное кресло,كرسي نوادي,club_group-chair,zsm-bzr,wikidata-synth
+wing chair,,кресло с подголовником,كرسي مجنح,wing-chair,fbk-bzr,wikidata-synth
+chess table,,Шахматный стол,طاولة شطرنج,chess-table,bdm-zsw,wikidata-synth
+close stool,,Стул-туалет,كرسي مرحاض,close-stool,nmx-blx,wikidata-synth
+computer desk,,компьютерный стол,مكتب الحاسوب,computer-desk,bhr-tnk,wikidata-synth
+school furniture,,Школьная мебель,اثاث مدرسي,school-home-frame,msx-mhc-drb,wikidata-synth
+ancient furniture,,античная мебель,أثاث قديم,old-home-frame,dst-mhc-drb,wikidata-synth
+bedroom furniture,,мебель для спальни,أثاث غرفة نوم,bed-home-frame,dlh-mhc-drb,wikidata-synth
+library furniture,,библиотечная мебель,اثاث المكتبات,library-home-frame,tbs-mhc-drb,wikidata-synth
+storage furniture,,мебель для хранения,أثاث التخزين,store-home-frame,drn-mhc-drb,wikidata-synth
+shop shelf,,полка в магазине,,shop-shelf,bmr-bln,wikidata-synth
+side altar,,боковой алтарь,,side-altar,zcf-brh,wikidata-synth
+folding bed,,складная кровать,,fold-bed,wkr-dlh,wikidata-synth
+piano stool,,табурет для фортепиано,,piano-stool,bbz-blx,wikidata-synth
+rumble seat,,Тёщино место,,rumble-chair,zkd-bzr,wikidata-synth
+basket swing,,корзина-качели,,basket-swing-bench,bkn-cfz-bkd,wikidata-synth
+bicycle seat,,велосипедное сиденье,,wheel-chair,bmm-bzr,wikidata-synth
+escape chair,,аварийный стул,,escape-chair,hnh-bzr,wikidata-synth
+pool air mat,,надувной матрац,,pool-air-mat,bwv-szw-bsz,wikidata-synth
+student desk,,парта,,student-desk,fcz-tnk,wikidata-synth
+glasses frame,,оправа для очков,,glass-frame,sxv-drb,wikidata-synth
+kitchen table,,кухонный стол,,cook-table,fxd-zsw,wikidata-synth
+village swing,,деревенские качели,,village-swing-bench,zcd-cfz-bkd,wikidata-synth
+writing table,,письменный стол,,write-table,lfb-zsw,wikidata-synth
+passenger seat,,пассажирское сиденье,,passenger-chair,vnm-bzr,wikidata-synth
+cardboard stool,,Картонный табурет,,paper-stool,szr-blx,wikidata-synth
+mobile shelving,,Мобильный стеллаж,,move-shelf,kfx-bln,wikidata-synth
+garden furniture,,Садовая мебель,,garden-home-frame,xmd-mhc-drb,wikidata-synth
+manual wheelchair,,ручная коляска,,hand-wheel-chair,sdw-bmm-bzr,wikidata-synth
+medical furniture,,медицинская мебель,,medicine-home-frame,hxn-mhc-drb,wikidata-synth
+sports wheelchair,,спортивная инвалидная коляска,,sport-wheel-chair,hmv-bmm-bzr,wikidata-synth
+cardboard furniture,,Картонная мебель,,paper-home-frame,szr-mhc-drb,wikidata-synth
+bucket seat,,,مقعد دلوي,bucket-chair,bks-bzr,wikidata-synth
+baby furniture,,,أثاث أطفال,baby-home-frame,fxs-mhc-drb,wikidata-synth
+beach furniture,,,أثاث الشاطئ,beach-home-frame,xrs-mhc-drb,wikidata-synth
+drop-leaf table,,,خوان مجنح,drop-leaf-table,wkw-xsf-zsw,wikidata-synth
+standing wheelchair,,,كرسي متحرك واقف,stand-wheel-chair,dwc-bmm-bzr,wikidata-synth
+gas stove,氣體煮食爐具,газовая плита,موقد غاز,gas-fire-oven,vds-zmf-bwt,wikidata-synth
+kitchen stove,煮食爐,кухонная плита,موقد المطبخ,cook-fire-oven,fxd-zmf-bwt,wikidata-synth
+parcel locker,快递柜,почтомат,مطراد,parcel-lock-cabinet,ttb-bsf-bnx,wikidata-synth
+bicycle saddle,自行车坐垫,седло,سرج الدراجة الهوائية,wheel-ride-chair,bmm-kxk-bzr,wikidata-synth
+electric stove,电炉,электрическая плита,موقد كهربائي,electric-fire-oven,lxl-zmf-bwt,wikidata-synth
+box pew,,,,box-worship-bench,dwt-hmn-bkd,wikidata-synth
+cat bed,,,,cat-bed,fkv-dlh,wikidata-synth
+cage bed,,,,cage-bed,tmt-dlh,wikidata-synth
+lap desk,,,,lap-desk,svt-tnk,wikidata-synth
+bow stand,,,,bow_knot-stand,bnz-dwc,wikidata-synth
+cue stand,,,,cue-stand,trz-dwc,wikidata-synth
+end table,,,,end-table,zcv-zsw,wikidata-synth
+ink table,,,,ink-table,fnh-zsw,wikidata-synth
+wall rack,,,,wall-rack,drf-czh,wikidata-synth
+wig stand,,,,wig-stand,thc-dwc,wikidata-synth
+back stool,,,,back-stool,zct-blx,wikidata-synth
+bench seat,,,,bench-chair,bkd-bzr,wikidata-synth
+book chest,,,,book-chest_box,tsb-bdn,wikidata-synth
+book stand,,,,book-stand,tsb-dwc,wikidata-synth
+bowl stand,,,,bowl-stand,bkk-dwc,wikidata-synth
+bridal bed,,,,marry-bed,wvn-dlh,wikidata-synth
+card table,,,,card-table,bzl-zsw,wikidata-synth
+cope chest,,,,cope-chest_box,tnm-bdn,wikidata-synth
+foot shelf,,,,foot-shelf,sdc-bln,wikidata-synth
+home altar,,,,home-altar,mhc-brh,wikidata-synth
+lady chair,,,,woman-chair,fzr-bzr,wikidata-synth
+maps table,,,,map-table,bmc-zsw,wikidata-synth
+park bench,,,,park-bench,xnw-bkd,wikidata-synth
+peat stand,,,,peat-stand,swm-dwc,wikidata-synth
+pool table,,,,pool-table,bwv-zsw,wikidata-synth
+port clock,,,,port-clock,xmb-bkv,wikidata-synth
+side chair,,,,side-chair,zcf-bzr,wikidata-synth
+spoon rack,,,,spoon-rack,bzb-czh,wikidata-synth
+steel rack,,,,iron-rack,slh-czh,wikidata-synth
+study desk,,,,study-desk,msn-tnk,wikidata-synth
+travel cot,,,,travel-camp-bed,kvx-zrz-dlh,wikidata-synth
+wood bench,,,,wood-bench,sxx-bkd,wikidata-synth
+bench swing,,,,swing-bench,cfz-bkd,wikidata-synth
+board stool,,,,board_plank-stool,bzz-blx,wikidata-synth
+choir chair,,,,sing-chair,lfh-bzr,wikidata-synth
+corner sofa,,,,corner-soft-bench,zwd-ndw-bkd,wikidata-synth
+floor chair,,,,floor-chair,bmz-bzr,wikidata-synth
+giant bench,,,,giant-bench,nzc-bkd,wikidata-synth
+house bench,,,,house-bench,dwv-bkd,wikidata-synth
+joint stool,,,,joint-stool,nfd-blx,wikidata-synth
+low cabinet,,,,low-cabinet,nhc-bnx,wikidata-synth
+map cabinet,,,,map-cabinet,bmc-bnx,wikidata-synth
+music stool,,,,music-stool,tzb-blx,wikidata-synth
+outdoor bed,,,,outside-bed,zlh-dlh,wikidata-synth
+plant stand,,,,plant-stand,dwf-dwc,wikidata-synth
+porch swing,,,,porch-swing-bench,bwz-cfz-bkd,wikidata-synth
+state chair,,,,state_polity-chair,zss-bzr,wikidata-synth
+stone bench,,,,stone-bench,szl-bkd,wikidata-synth
+swivel seat,,,,spin-chair,zbh-bzr,wikidata-synth
+table altar,,,,table-altar,zsw-brh,wikidata-synth
+window seat,,,,window-chair,brb-bzr,wikidata-synth
+accent table,,,,accent-table,tlz-zsw,wikidata-synth
+bridge table,,,,bridge-table,brr-zsw,wikidata-synth
+broom closet,,,,broom-wall-cabinet,bkh-drf-bnx,wikidata-synth
+center table,,,,center-table,zwm-zsw,wikidata-synth
+choir screen,,,,sing-screen,lfh-bht,wikidata-synth
+church bench,,,,worship-bench,hmn-bkd,wikidata-synth
+church shelf,,,,worship-shelf,hmn-bln,wikidata-synth
+church stool,,,,worship-stool,hmn-blx,wikidata-synth
+corner chair,,,,corner-chair,zwd-bzr,wikidata-synth
+dining chair,,,,eat-chair,llk-bzr,wikidata-synth
+flower booth,,,,flower-small-stall,xss-nnz-tkr,wikidata-synth
+forest bench,,,,forest-bench,zfc-bkd,wikidata-synth
+garden bench,,,,garden-bench,xmd-bkd,wikidata-synth
+garden chair,,,,garden-chair,xmd-bzr,wikidata-synth
+garden table,,,,garden-table,xmd-zsw,wikidata-synth
+half-dresser,,,,half-slide-cabinet,lbs-drr-bnx,wikidata-synth
+leather sofa,,,,leather-soft-bench,srx-ndw-bkd,wikidata-synth
+memory table,,,,memory-table,hcz-zsw,wikidata-synth
+outdoor sofa,,,,outside-soft-bench,zlh-ndw-bkd,wikidata-synth
+school bench,,,,school-bench,msx-bkd,wikidata-synth
+sewing chair,,,,sew-chair,lkf-bzr,wikidata-synth
+sewing table,,,,sew-table,lkf-zsw,wikidata-synth
+table screen,,,,table-screen,zsw-bht,wikidata-synth
+table toilet,,,,table-toilet,zsw-bfb,wikidata-synth
+tool cabinet,,,,tool-cabinet,mtd-bnx,wikidata-synth
+vacuum table,,,,empty-table,nzs-zsw,wikidata-synth
+votive altar,,,,pray-altar,knk-brh,wikidata-synth
+writing desk,,,,write-desk,lfb-tnk,wikidata-synth
+blanket chest,,,,blanket-chest_box,bkb-bdn,wikidata-synth
+camping chair,,,,camp-chair,zrz-bzr,wikidata-synth
+cat furniture,,,,cat-home-frame,fkv-mhc-drb,wikidata-synth
+circular sofa,,,,circle-soft-bench,whn-ndw-bkd,wikidata-synth
+citizen bench,,,,citizen-bench,frb-bkd,wikidata-synth
+cylinder desk,,,,cylinder-desk,wsh-tnk,wikidata-synth
+eagle lectern,,,,eagle-read-stand,ffz-tsr-dwc,wikidata-synth
+folding stool,,,,fold-stool,wkr-blx,wikidata-synth
+hanging chair,,,,hang-chair,hrw-bzr,wikidata-synth
+jealous chair,,,,jealous-chair,dks-bzr,wikidata-synth
+leather chair,,,,leather-chair,srx-bzr,wikidata-synth
+monitor stand,,,,monitor-stand,vmc-dwc,wikidata-synth
+outdoor bench,,,,outside-bench,zlh-bkd,wikidata-synth
+outdoor chair,,,,outside-chair,zlh-bzr,wikidata-synth
+outdoor table,,,,outside-table,zlh-zsw,wikidata-synth
+partners desk,,,,partner-desk,fxb-tnk,wikidata-synth
+portable desk,,,,carry-desk,kzk-tnk,wikidata-synth
+produce stand,,,,produce-stand,czk-dwc,wikidata-synth
+reading table,,,,read-table,tsr-zsw,wikidata-synth
+running chair,,,,run-chair,kzb-bzr,wikidata-synth
+therapy couch,,,,therapy-long-chair,hsb-nnv-bzr,wikidata-synth
+wire shelving,,,,wire-shelf,bhx-bln,wikidata-synth
+adjustable bed,,,,change-bed,zmd-dlh,wikidata-synth
+bathroom shelf,,,,bath-shelf,kct-bln,wikidata-synth
+bicycle locker,,,,wheel-lock-cabinet,bmm-bsf-bnx,wikidata-synth
+camp furniture,,,,camp-home-frame,zrz-mhc-drb,wikidata-synth
+court cupboard,,,,court-door-cabinet,zvh-bxf-bnx,wikidata-synth
+doll furniture,,,,doll-home-frame,tnf-mhc-drb,wikidata-synth
+park furniture,,,,park-home-frame,xnw-mhc-drb,wikidata-synth
+portable altar,,,,carry-altar,kzk-brh,wikidata-synth
+safety cabinet,,,,safe-cabinet,nml-bnx,wikidata-synth
+shop furniture,,,,shop-home-frame,bmr-mhc-drb,wikidata-synth
+silver cabinet,,,,silver-cabinet,fmn-bnx,wikidata-synth
+slant top desk,,,,slant-top-desk,snv-zcz-tnk,wikidata-synth
+smart mattress,,,,smart-sleep-cushion,nbt-vbn-bdt,wikidata-synth
+surgical table,,,,surgery-table,hzz-zsw,wikidata-synth
+fall front desk,,,,fall-front-desk,ckd-zrt-tnk,wikidata-synth
+giant furniture,,,,giant-home-frame,nzc-mhc-drb,wikidata-synth
+hospital screen,,,,hospital-screen,tdw-bht,wikidata-synth
+ice cream stand,,,,ice-cream-stand,slk-cvx-dwc,wikidata-synth
+medical cabinet,,,,medicine-cabinet,hxn-bnx,wikidata-synth
+animal furniture,,,,animal-home-frame,fdl-mhc-drb,wikidata-synth
+bathroom cabinet,,,,bath-cabinet,kct-bnx,wikidata-synth
+ceremonial chair,,,,ritual-chair,lch-bzr,wikidata-synth
+information desk,,,,information-desk,tcz-tnk,wikidata-synth
+mechanical table,,,,machine-table,dlb-zsw,wikidata-synth
+portable counter,,,,carry-work-table,kzk-kfc-zsw,wikidata-synth
+spoon-back chair,,,,spoon-back-chair,bzb-zct-bzr,wikidata-synth
+tree trunk table,,,,tree-trunk-table,xsz-xcd-zsw,wikidata-synth
+altar candlestick,,,,altar-candle-stand,brh-bzw-dwc,wikidata-synth
+foldable mattress,,,,fold-sleep-cushion,wkr-vbn-bdt,wikidata-synth
+kitchen furniture,,,,cook-home-frame,fxd-mhc-drb,wikidata-synth
+leather furniture,,,,leather-home-frame,srx-mhc-drb,wikidata-synth
+plastic furniture,,,,plastic-home-frame,slr-mhc-drb,wikidata-synth
+racing wheelchair,,,,race-wheel-chair,znm-bmm-bzr,wikidata-synth
+support furniture,,,,support-home-frame,kvh-mhc-drb,wikidata-synth
+type case cabinet,,,,case-cabinet,zms-bnx,wikidata-synth
+worship furniture,,,,worship-home-frame,hmn-mhc-drb,wikidata-synth
+church candlestick,,,,worship-candle-stand,hmn-bzw-dwc,wikidata-synth
+industrial cabinet,,,,industry-cabinet,zvc-bnx,wikidata-synth
+library book shelf,,,,library-book-shelf,tbs-tsb-bln,wikidata-synth
+passive wheelchair,,,,passive-wheel-chair,dsw-bmm-bzr,wikidata-synth
+spindle-back chair,,,,spindle-back-chair,blf-zct-bzr,wikidata-synth
+transit wheelchair,,,,transit-wheel-chair,tht-bmm-bzr,wikidata-synth
+wooden bench swing,,,,wood-swing-bench,sxx-cfz-bkd,wikidata-synth
+adjustable shelving,,,,change-shelf,zmd-bln,wikidata-synth
+circular tree bench,,,,circle-tree-bench,whn-xsz-bkd,wikidata-synth
+reclining furniture,,,,lie_recline-home-frame,ckl-mhc-drb,wikidata-synth
+mechanical furniture,,,,machine-home-frame,dlb-mhc-drb,wikidata-synth
+sewing machine table,,,,sew-machine-table,lkf-dlb-zsw,wikidata-synth
+cylindrical ink table,,,,cylinder-ink-table,wsh-fnh-zsw,wikidata-synth
+table-top music stand,,,,table-top-music-stand,zsw-zcz-tzb-dwc,wikidata-synth
+self-propelled wheelchair,,,,self-propel-wheel-chair,mms-chb-bmm-bzr,wikidata-synth
+automatic self-clean toilet seat,,,,machine-self-clean-chair,dlb-mms-nnt-bzr,wikidata-synth
+hope chest,嫁妝箱,,,hope-chest_box,ccc-bdn,wikidata-synth
+corner cupboard,角柜,,,corner-door-cabinet,zwd-bxf-bnx,wikidata-synth
+motorcycle seat,,мотоциклетное сиденье,مقعد دراجة نارية,motor-chair,ttm-bzr,wikidata-synth
+dish drying cabinet,,Сушильный шкаф,خزانة تنشيف الصحون,dish-dry-cabinet,dlv-nzt-bnx,wikidata-synth
+clay stove,,глиняная плита,,clay-fire-oven,srd-zmf-bwt,wikidata-synth
+smart oven,,умная печь,,smart-oven,nbt-bwt,wikidata-synth
+street clock,,уличные часы,,street-clock,bzt-bkv,wikidata-synth
+bean bag chair,,Кресло-мешок,,bean-bag-chair,czw-dww-bzr,wikidata-synth
+wheel chandelier,,Хорос,,wheel-ceiling-lamp,bmm-tms-tbt,wikidata-synth
+toy chest,,,,toy-chest_box,bzs-bdn,wikidata-synth
+dog toilet,,,,dog-toilet,fbb-bfb,wikidata-synth
+step stool,,,,step-stool,kvf-blx,wikidata-synth
+board chest,,,,board_plank-chest_box,bzz-bdn,wikidata-synth
+cash drawer,,,,cash-slide-box,cnk-drr-dwt,wikidata-synth
+sugar chest,,,,sugar-chest_box,cvm-bdn,wikidata-synth
+saddle bench,,,,saddle-bench,bvr-bkd,wikidata-synth
+cabinet clock,,,,cabinet-clock,bnx-bkv,wikidata-synth
+insect drawer,,,,insect-slide-box,fbn-drr-dwt,wikidata-synth
+storage chest,,,,store-chest_box,drn-bdn,wikidata-synth
+street cabinet,,,,street-cabinet,bzt-bnx,wikidata-synth
+treasure chest,,,,treasure-chest_box,cbf-bdn,wikidata-synth
+vacuum mattress,,,,empty-sleep-cushion,nzs-vbn-bdt,wikidata-synth
+hanging cupboard,,,,hang-door-cabinet,hrw-bxf-bnx,wikidata-synth
+church chandelier,,,,worship-ceiling-lamp,hmn-tms-tbt,wikidata-synth
+reflective screen,,,,mirror-screen,tbw-bht,wikidata-synth
+bicycle repair stand,,,,wheel-repair-stand,bmm-hhd-dwc,wikidata-synth
+cast iron kitchen stove,,,,cast-iron-fire-oven,zhr-slh-zmf-bwt,wikidata-synth

@@ -1,0 +1,227 @@
+name,chinese,russian,arabic,expression,code,source
+rain,雨,дождь,مطر,rain,wbb,base-atom
+snow,雪,снег,ثلج,snow,wbw,base-atom
+ice,冰,лёд,جليد,ice,slk,base-atom
+frost,霜,иней,صقيع,frost,srs,base-atom
+hail,冰雹,град,بَرَد,hail,wkk,base-atom
+fog,雾,туман,ضباب,fog,wbc,base-atom
+mist,薄雾,дымка,ضباب خفيف,mist,wbh,base-atom
+cloud,云,облако,سحابة,cloud,wtd,base-atom
+wind,风,ветер,ريح,wind,wdr,base-atom
+storm,风暴,шторм,عاصفة,storm,wbv,base-atom
+thunder,雷,гром,رعد,thunder,zkc,base-atom
+lightning,闪电,молния,برق,lightning,wks,base-atom
+flood,洪水,наводнение,فيضان,flood,wtb,base-atom
+drought,干旱,засуха,جفاف,drought,vss,base-atom
+dew,露水,роса,ندى,dew,fmc,base-atom
+breeze,微风,бриз,نسيم,breeze,wts,base-atom
+shade,阴凉,тень,ظل,shade,vdl,base-atom
+sun,太阳,солнце,شمس,sun,xwx,base-atom
+climate,气候,климат,مناخ,climate,vkt,base-atom
+season,季节,сезон,موسم,season,wmk,base-atom
+weather,天气,погода,طقس,weather,wtt,base-atom
+atmosphere,大气层,атмосфера,غلاف جوي,atmosphere,vhx,base-atom
+haze,霾,мгла,غبار جوي,haze,wtl,base-atom
+glaze,雨凇,гололёд,جليد شفاف,glaze,czn,base-atom
+tornado,龙卷风,смерч,إعصار قمعي,tornado,wkv,base-atom
+aurora,极光,полярное сияние,شفق قطبي,aurora,wbt,base-atom
+rainbow,彩虹,радуга,قوس قزح,rain-bow,wbb-bnv,curated
+gale,大风,штормовой ветер,ريح عاتية,strong-sea-wind,nmb-xcl-wdr,curated
+gust,阵风,порыв ветра,هبة ريح,sudden-sharp-wind,nvm-nfc-wdr,curated
+drizzle,毛毛雨,морось,رذاذ,fine-light-rain,nks-nmm-wbb,curated
+downpour,倾盆大雨,ливень,وابل مطر,heavy-pour-rain,nfm-csh-wbb,curated
+shower,阵雨,кратковременный дождь,زخة مطر,brief-fall-rain,nbr-ckd-wbb,curated
+cloudburst,骤雨,внезапный ливень,انهمار مفاجئ,sudden-heavy-rain,nvm-nfm-wbb,curated
+sleet,雨夹雪,мокрый снег,مطر متجمد,rain-ice-mix,wbb-slk-cfl,curated
+slush,雪泥,слякоть,ثلج ذائب,wet-melt-snow,nhh-lxn-wbw,curated
+freezing rain,冻雨,ледяной дождь,مطر جليدي,freeze-glaze-rain,lzw-czn-wbb,curated
+blizzard,暴风雪,метель,عاصفة ثلجية,fierce-wind-snow,dbx-wdr-wbw,curated
+snowstorm,雪暴,снежная буря,عاصفة ثلج,heavy-snow-storm,nfm-wbw-wbv,curated
+sandstorm,沙暴,песчаная буря,عاصفة رملية,wind-sand-storm,wdr-fdm-wbv,curated
+dust storm,沙尘暴,пыльная буря,عاصفة ترابية,wind-dust-storm,wdr-sld-wbv,curated
+thunderstorm,雷暴,гроза,عاصفة رعدية,thunder-lightning-storm,zkc-wks-wbv,curated
+supercell,超级单体风暴,суперъячейка,خلية رعدية فائقة,spin-giant-thunder-storm,zbh-nzc-zkc-wbv,curated
+squall,飑,шквал,زوبعة مفاجئة,sudden-fierce-storm,nvm-dbx-wbv,curated
+waterspout,水龙卷,водяной смерч,عمود مائي,sea-spin-funnel-wind,xcl-zbh-wsv-wdr,curated
+whirlwind,旋风,вихрь,دوامة هوائية,spin-air-column,zbh-szw-zzr,curated
+dust devil,尘卷风,пыльный вихрь,عفريت غبار,warm-spin-dust-wind,ntw-zbh-sld-wdr,curated
+cyclone,气旋,циклон,إعصار,giant-spin-storm,nzc-zbh-wbv,curated
+hurricane,飓风,ураган,إعصار استوائي,warm-ocean-spin-storm,ntw-xlh-zbh-wbv,curated
+typhoon,台风,тайфун,تايفون,west-ocean-spin-storm,zrr-xlh-zbh-wbv,curated
+monsoon,季风,муссон,رياح موسمية,season-rain-wind,wmk-wbb-wdr,curated
+trade wind,信风,пассат,رياح تجارية,steady-tropical-wind,nbk-dcd-wdr,curated
+jet stream,急流,струйное течение,تيار نفاث,fast-high-air-stream,nnm-nnx-szw-xwm,curated
+foehn,焚风,фён,رياح فوهن,warm-dry-slope-wind,ntw-nzt-xlf-wdr,curated
+chinook,钦诺克风,чинук,رياح شينوك,warm-snow-melt-wind,ntw-wbw-lxn-wdr,curated
+katabatic wind,下降风,катабатический ветер,ريح هابطة,cold-sink-slope-wind,nkt-tkf-xlf-wdr,curated
+sea breeze,海风,морской бриз,نسيم البحر,cool-sea-land-breeze,nsk-xcl-cmw-wts,curated
+land breeze,陆风,береговой бриз,نسيم البر,night-land-sea-breeze,wmh-cmw-xcl-wts,curated
+heatwave,热浪,волна жары,موجة حر,long-high-heat-wave,nnv-nnx-wdl-zmc,curated
+cold snap,寒潮骤冷,резкое похолодание,موجة برد مفاجئة,sudden-bitter-cold-wave,nvm-nvf-nkt-zmc,curated
+freeze,冰冻,заморозок,تجمّد,hard-cold-ice-weather,nnn-nkt-slk-wtt,curated
+thaw,解冻,оттепель,ذوبان الجليد,warm-ice-melt-weather,ntw-slk-lxn-wtt,curated
+hoarfrost,白霜,изморозь,صقيع أبيض,white-needle-frost,nvb-xxf-srs,curated
+rime,雾凇,налёт инея,صقيع ضبابي,wind-freeze-fog-ice,wdr-lzw-wbc-slk,curated
+icicle,冰柱,сосулька,متدلي جليدي,hang-freeze-ice-spike,hrw-lzw-slk-zks,curated
+avalanche,雪崩,лавина,انهيار ثلجي,fast-mountain-snow-slide,nnm-xln-wbw-drr,curated
+smog,烟雾,смог,ضباب دخاني,smoke-fog-haze,wtr-wbc-wtl,curated
+cumulus,积云,кучевое облако,سحاب ركامي,heap-white-cloud,zfl-nvb-wtd,curated
+stratus,层云,слоистое облако,سحاب طبقي,flat-low-layer-cloud,nbd-nhc-tbk-wtd,curated
+cirrus,卷云,перистое облако,سحاب سمحاقي,high-thin-ice-cloud,nnx-ntc-slk-wtd,curated
+nimbus,雨云,дождевое облако,سحاب ممطر,dark-rain-cloud,nvr-wbb-wtd,curated
+cumulonimbus,积雨云,кучево-дождевое облако,سحاب ركامي مزني,tall-thunder-storm-cloud,nwh-zkc-wbv-wtd,curated
+anvil cloud,砧状云,облако-наковальня,سحابة سندانية,flat-top-storm-cloud,nbd-zcz-wbv-wtd,curated
+halo,晕,гало,هالة ضوئية,ice-sky-light-ring,slk-xrt-nmm-vzf,curated
+sundog,幻日,паргелий,شمس كاذبة,twin-side-sun-glow,dcb-zcf-xwx-vdw,curated
+mirage,海市蜃楼,мираж,سراب,heat-bend-light-image,wdl-whm-nmm-mvn,curated
+zodiacal light,黄道光,зодиакальный свет,ضوء بروجي,faint-dust-sky-glow,dbz-sld-xrt-vdw,curated
+airglow,气辉,свечение атмосферы,توهج جوي,faint-night-sky-glow,dbz-wmh-xrt-vdw,curated
+ball lightning,球状闪电,шаровая молния,برق كروي,float-glow-lightning-ball,cfb-vdw-wks-dlk,curated
+sheet lightning,片状闪电,плоская молния,برق صفائحي,wide-cloud-flash-lightning,nbh-wtd-wbr-wks,curated
+heat lightning,热闪电,зарница,برق صامت,far-silent-storm-flash,ntn-dzk-wbv-wbr,curated
+microburst,微下击暴流,микропорыв,اندفاع هوائي هابط,sharp-sink-wind-burst,nfc-tkf-wdr-kxs,curated
+derecho,德雷科风暴,деречо,عاصفة ديريتشو,long-straight-wind-storm,nnv-nbw-wdr-wbv,curated
+weather front,锋面,атмосферный фронт,جبهة هوائية,air-mass-border-front,szw-lbn-xmx-zrt,curated
+cold front,冷锋,холодный фронт,جبهة باردة,cold-air-push-front,nkt-szw-kxm-zrt,curated
+warm front,暖锋,тёплый фронт,جبهة دافئة,warm-air-rise-front,ntw-szw-zmr-zrt,curated
+inversion,逆温层,температурная инверсия,انقلاب حراري,warm-cap-air-layer,ntw-bms-szw-tbk,curated
+el nino,厄尔尼诺,Эль-Ниньо,النينيو,warm-east-ocean-cycle,ntw-xms-xlh-mbx,curated
+la nina,拉尼娜,Ла-Нинья,لا نينيا,cool-east-ocean-cycle,nsk-xms-xlh-mbx,curated
+humidity,湿度,влажность,رطوبة,air-water-vapor-level,szw-szc-fdx-nmz,curated
+barometric pressure,气压,атмосферное давление,ضغط جوي,air-column-weight-force,szw-zzr-vcn-mhh,curated
+altocumulus,高积云,высококучевое облако,ركام متوسط,middle-heap-cloud,zrw-zfl-wtd,curated
+altostratus,高层云,высокослоистое облако,طبق متوسط,middle-layer-cloud,zrw-tbk-wtd,curated
+cirrocumulus,卷积云,перисто-кучевое облако,سمحاق ركامي,high-ripple-ice-cloud,nnx-zkm-slk-wtd,curated
+cirrostratus,卷层云,перисто-слоистое облако,سمحاق طبقي,high-thin-veil-cloud,nnx-ntc-thf-wtd,curated
+stratocumulus,层积云,слоисто-кучевое облако,ركام طبقي,low-roll-layer-cloud,nhc-zdd-tbk-wtd,curated
+nimbostratus,雨层云,слоисто-дождевое облако,طبقي مزني,thick-steady-rain-cloud,nwf-nbk-wbb-wtd,curated
+lenticular cloud,荚状云,лентикулярное облако,سحابة عدسية,lens-mountain-wave-cloud,tbh-xln-zmc-wtd,curated
+mammatus cloud,乳状云,вымеобразное облако,سحاب ماماتوس,hang-sac-storm-cloud,hrw-wht-wbv-wtd,curated
+noctilucent cloud,夜光云,серебристые облака,سحب مضيئة ليلاً,high-night-shine-cloud,nnx-wmh-vzb-wtd,curated
+shelf cloud,弧状云,шкваловый ворот,سحابة رفية,low-wedge-front-cloud,nhc-wfs-zrt-wtd,curated
+wall cloud,墙云,стеновое облако,سحابة جدارية,low-spin-storm-cloud,nhc-zbh-wbv-wtd,curated
+funnel cloud,漏斗云,воронкообразное облако,سحابة قمعية,hang-spin-cloud-cone,hrw-zbh-wtd-tmr,curated
+virga,幡状云雨,вирга,فيرغا,dry-air-fade-rain,nzt-szw-hns-wbb,curated
+graupel,霰,снежная крупа,برد ناعم,soft-frost-snow-pellet,ndw-srs-wbw-whl,curated
+diamond dust,钻石尘,алмазная пыль,غبار ماسي جليدي,fine-clear-sky-ice,nks-nmh-xrt-slk,curated
+black ice,黑冰,чёрный лёд,جليد أسود,clear-thin-road-ice,nmh-ntc-dlc-slk,curated
+ice storm,冰暴,ледяной шторм,عاصفة جليدية,heavy-freeze-glaze-storm,nfm-lzw-czn-wbv,curated
+hailstorm,冰雹暴,градовая буря,عاصفة برد,heavy-ice-hail-storm,nfm-slk-wkk-wbv,curated
+windstorm,狂风暴,ветровая буря,عاصفة رياح,fierce-dry-wind-storm,dbx-nzt-wdr-wbv,curated
+anticyclone,反气旋,антициклон,مرتفع جوي,high-calm-spin-air,nnx-nbf-zbh-szw,curated
+tropical storm,热带风暴,тропический шторм,عاصفة مدارية,warm-sea-wind-storm,ntw-xcl-wdr-wbv,curated
+polar vortex,极地涡旋,полярный вихрь,دوامة قطبية,cold-pole_axis-spin-wind,nkt-xmf-zbh-wdr,curated
+anabatic wind,上坡风,анабатический ветер,ريح صاعدة,warm-rise-slope-wind,ntw-zmr-xlf-wdr,curated
+mountain breeze,山风,горный ветер,نسيم الجبل,night-cold-mountain-breeze,wmh-nkt-xln-wts,curated
+valley breeze,谷风,долинный ветер,نسيم الوادي,day-warm-valley-breeze,crr-ntw-xlz-wts,curated
+occluded front,锢囚锋,фронт окклюзии,جبهة مقفلة,merge-cold-warm-front,wwh-nkt-ntw-zrt,curated
+stationary front,静止锋,стационарный фронт,جبهة ثابتة,calm-air-border-front,nbf-szw-xmx-zrt,curated
+storm surge,风暴潮,штормовой нагон,عرام العواصف,storm-push-sea-wave,wbv-kxm-xcl-zmc,curated
+flash flood,山洪,внезапный паводок,سيل مفاجئ,sudden-fast-rain-flood,nvm-nnm-wbb-wtb,curated
+cold wave,寒潮,волна холода,موجة صقيع,wide-deep-cold-air,nbh-ndh-nkt-szw,curated
+wind chill,风寒效应,ветро-холодовой индекс,برودة الرياح,wind-cold-feel-air,wdr-nkt-hvb-szw,curated
+dew point,露点,точка росы,نقطة الندى,vapor-dew-cool-mark,fdx-fmc-nsk-mkv,curated
+overcast,阴天,пасмурно,غائم كلياً,full-gray-cloud-sky,mvc-dts-wtd-xrt,curated
+moonbow,月虹,лунная радуга,قوس قمر,night-moon-rain-arc,wmh-xrn-wbb-wbl,curated
+green flash,绿闪,зелёный луч,وميض أخضر,horizon-sun-green-flash,xnh-xwx-nzl-wbr,curated
+crepuscular ray,耶稣光,сумеречные лучи,أشعة شفقية,cloud-gap-sun-ray,wtd-vzc-xwx-wtn,curated
+alpine climate,高山气候,альпийский климат,مناخ ألبي,mountain-climate,xln-vkt,wikidata-weather
+altocumulus lenticularis,荚状云,Лентикулярное облако,سحاب عدسي,middle-lens-cloud,zrw-tbh-wtd,wikidata-weather
+arcus cloud,弧状云,грозовой воротник,غيوم صدفية,arch-cloud,nvk-wtd,wikidata-weather
+atmospheric circulation,大气环流,циркуляция атмосферы,دورة جوية,atmosphere-air-cycle,vhx-szw-mbx,wikidata-weather
+atmospheric electricity,大气电性,атмосферное электричество,كهرباء الغلاف الجوي,atmosphere-sky-electric,vhx-xrt-lxl,wikidata-weather
+blowing snow,雪飑,позёмок,ثلج عاصف,blow-snow,krs-wbw,wikidata-weather
+dry thunderstorm,乾雷暴,сухая гроза,عاصفة رعدية جافة,dry-thunder-storm,nzt-zkc-wbv,wikidata-weather
+east wind,东风,восточный ветер,صَبَا,east-wind,xms-wdr,wikidata-weather
+extratropical cyclone,温带气旋,внетропический циклон,إعصار خارج استوائي,outer-spin-storm,zlk-zbh-wbv,wikidata-weather
+geostrophic wind,地轉風,геострофический ветер,ريح دورانية أرضية,earth-wind,xcc-wdr,wikidata-weather
+heavy rain,大雨,сильный дождь,مطر غزير,heavy-rain,nfm-wbb,wikidata-weather
+ice cap climate,极地冰原气候,климат постоянного мороза,مناخ جليدي,ice-cap-climate,slk-bms-vkt,wikidata-weather
+ice fog,冰雾,ледяной туман,ضباب جليدي,ice-fog,slk-wbc,wikidata-weather
+north wind,北风,северный ветер,شمال,north-wind,xnz-wdr,wikidata-weather
+prevailing winds,盛行风,Преимущественные ветры,ريح سائدة,steady-wind,nbk-wdr,wikidata-weather
+severe weather,强对流天气,непогода,طقس قاس,fierce-weather,dbx-wtt,wikidata-weather
+subarctic climate,亚极地气候,субарктический климат,مناخ شبه قطبي شمالي,cold-climate,nkt-vkt,wikidata-weather
+subtropical cyclone,亚热带气旋,Субтропический циклон,إعصار شبه استوائي,warm-spin-storm,ntw-zbh-wbv,wikidata-weather
+tropical cyclone,热带气旋,тропический циклон,إعصار استوائي,tropical-spin-storm,dcd-zbh-wbv,wikidata-weather
+tundra climate,苔原气候,климат тундры,مناخ توندرة,tundra-climate,zrm-vkt,wikidata-weather
+volcanic lightning,火山闪电,грязная гроза,ظاهرة البرق البركاني,volcano-lightning,xwc-wks,wikidata-weather
+west wind,西风,западный ветер,دَبُور,west-wind,zrr-wdr,wikidata-weather
+winter storm,冬季風暴,снежная буря,عاصفة شتوية,winter-storm,wnm-wbv,wikidata-weather
+anticyclonic storm,反气旋风暴,антициклонический шторм,,calm-storm,nbf-wbv,wikidata-weather
+condensation cloud,冷凝云,облако Вильсона,,dew-cloud,fmc-wtd,wikidata-weather
+stratus nebulosus,薄幕层云,Слоистые туманообразные облака,,layer-veil-cloud,tbk-thf-wtd,wikidata-weather
+thermal wind,热成风,Термический ветер,,heat-wind,wdl-wdr,wikidata-weather
+altocumulus castellanus,堡状高积云,,ركام مبرج,middle-tower-cloud,zrw-thb-wtd,wikidata-weather
+cumulus fractus,碎积云,,سحاب القزع,heap-break-cloud,zfl-zmh-wtd,wikidata-weather
+freezing drizzle,冻毛雨,,رذاذ متجمد,freeze-fine-rain,lzw-nks-wbb,wikidata-weather
+white squall,无形飑,,العاصفة البيضاء,white-fierce-wind,nvb-dbx-wdr,wikidata-weather
+wind gust,陣風,,عصفة (رياح),wind-burst,wdr-kxs,wikidata-weather
+altocumulus floccus,絮状高积云,,,middle-wool-cloud,zrw-brt-wtd,wikidata-weather
+annular tropical cyclone,環狀颱風,,,ring-tropical-spin-storm,vzf-dcd-zbh-wbv,wikidata-weather
+cirrocumulus castellanus,堡状卷积云,,,high-tower-cloud,nnx-thb-wtd,wikidata-weather
+cirrocumulus floccus,絮状卷积云,,,high-wool-cloud,nnx-brt-wtd,wikidata-weather
+cirrocumulus lenticularis,荚状卷积云,,,high-lens-cloud,nnx-tbh-wtd,wikidata-weather
+cirrocumulus stratiformis,成层状卷积云,,,high-layer-cloud,nnx-tbk-wtd,wikidata-weather
+cirrostratus fibratus,毛卷层云,,,high-thread-cloud,nnx-dln-wtd,wikidata-weather
+cirrostratus nebulosus,匀卷层云,,,high-veil-cloud,nnx-thf-wtd,wikidata-weather
+cold-core low,冷心低壓,,,cold-core-low-air,nkt-zvk-nhc-szw,wikidata-weather
+convective cloud,對流雲,,,rise-cloud,zmr-wtd,wikidata-weather
+cumulus humilis cloud,淡积云,,,heap-low-cloud,zfl-nhc-wtd,wikidata-weather
+cumulus mediocris cloud,中积云,,,heap-middle-cloud,zfl-zrw-wtd,wikidata-weather
+stratocumulus castellanus,堡状层积云,,,low-tower-cloud,nhc-thb-wtd,wikidata-weather
+stratocumulus floccus,絮状层积云,,,low-wool-cloud,nhc-brt-wtd,wikidata-weather
+stratocumulus lenticularis,荚状层积云,,,low-lens-cloud,nhc-tbh-wtd,wikidata-weather
+stratocumulus stratiformis,成层状层积云,,,low-layer-cloud,nhc-tbk-wtd,wikidata-weather
+stratocumulus volutus,滚轴状层积云,,,low-roll-cloud,nhc-zdd-wtd,wikidata-weather
+stratus fractus,碎层云,,,layer-break-cloud,tbk-zmh-wtd,wikidata-weather
+westerly wind burst,西風爆發,,,west-wind-burst,zrr-wdr-kxs,wikidata-weather
+air current,,течение воздуха,تيار هوائي,air-current_flow,szw-wtv,wikidata-weather
+south wind,,южный ветер,جنوب,south-wind,xmt-wdr,wikidata-weather
+apparent wind,,Вымпельный ветер,,feel-wind,hvb-wdr,wikidata-weather
+cold weather,,холодная погода,,cold-weather,nkt-wtt,wikidata-weather
+gentle breeze,,слабый бриз,,gentle-breeze,nkf-wts,wikidata-weather
+light breeze,,лёгкий бриз,,light_weight-breeze,vxk-wts,wikidata-weather
+moon halo,,лунное гало,,moon-halo,xrn-vll,wikidata-weather
+strong breeze,,сильный ветер,,strong-breeze,nmb-wts,wikidata-weather
+strong gale,,шторм,,strong-wind,nmb-wdr,wikidata-weather
+violent storm,,жестокий шторм,,violent-storm,vcm-wbv,wikidata-weather
+ash cloud,,,سحابة بركانية,ash-cloud,slz-wtd,wikidata-weather
+wave cloud,,,سحب الموجات,wave-cloud,zmc-wtd,wikidata-weather
+air-mass thunderstorm,,,,air-mass-thunder-storm,szw-lbn-zkc-wbv,wikidata-weather
+altocumulus undulatus cloud,,,,middle-wave-cloud,zrw-zmc-wtd,wikidata-weather
+altocumulus volutus,,,,middle-roll-cloud,zrw-zdd-wtd,wikidata-weather
+anticyclonic tornado,,,,calm-tornado,nbf-wkv,wikidata-weather
+anvil crawler lightning,,,,anvil-crawl-lightning,bnk-htt-wks,wikidata-weather
+blowing dust,,,,blow-wind-dust,krs-wdr-sld,wikidata-weather
+clear weather,,,,clear-weather,nmh-wtt,wikidata-weather
+continental subarctic climate,,,,land-cold-climate,cmw-nkt-vkt,wikidata-weather
+convective storm,,,,rise-storm,zmr-wbv,wikidata-weather
+dry lightning,,,,dry-lightning,nzt-wks,wikidata-weather
+dry spell,,,,dry-weather-spell,nzt-wtt-vbf,wikidata-weather
+extreme rainfall,,,,fierce-rain,dbx-wbb,wikidata-weather
+flash drought,,,,flash-drought,wbr-vss,wikidata-weather
+freezing fog,,,,freeze-fog,lzw-wbc,wikidata-weather
+monsoon depression,,,,season-low-air,wmk-nhc-szw,wikidata-weather
+morning dew,,,,morning-dew,wdv-fmc,wikidata-weather
+mountain storm,,,,mountain-storm,xln-wbv,wikidata-weather
+orographic depression,,,,mountain-low-air,xln-nhc-szw,wikidata-weather
+radiation fog,,,,ray-fog,wtn-wbc,wikidata-weather
+rainy weather,,,,rain-weather,wbb-wtt,wikidata-weather
+snowy weather,,,,snow-weather,wbw-wtt,wikidata-weather
+stormy weather,,,,storm-weather,wbv-wtt,wikidata-weather
+tropical depression,,,,tropical-low-air,dcd-nhc-szw,wikidata-weather
+wet spell,,,,wet-weather-spell,nhh-wtt-vbf,wikidata-weather
+atmospheric lightning,,,,atmosphere-lightning,vhx-wks,envo-weather
+atmospheric storm,,,,atmosphere-storm,vhx-wbv,envo-weather
+atmospheric weather,,,,atmosphere-weather,vhx-wtt,envo-weather
+atmospheric wind,,,,atmosphere-wind,vhx-wdr,envo-weather
+cirrus spissatus cloud,,,,high-thick-cloud,nnx-nwf-wtd,envo-weather
+cirrus uncinus cloud,,,,high-hook-cloud,nnx-bvb-wtd,envo-weather
+downslope katabatic wind,,,,slope-sink-wind,xlf-tkf-wdr,envo-weather
+lightning flash,,,,lightning-sky-flash,wks-xrt-wbr,envo-weather
+oceanic front,,,,ocean-front,xlh-zrt,envo-weather
+polar front,,,,pole_axis-front,xmf-zrt,envo-weather
+upper front,,,,upper-front,zrn-zrt,envo-weather
+warm core cyclone,,,,warm-core-spin-storm,ntw-zvk-zbh-wbv,envo-weather
+wet snow avalanche,,,,wet-snow-slide,nhh-wbw-drr,envo-weather

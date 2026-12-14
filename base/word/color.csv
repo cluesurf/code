@@ -1,0 +1,263 @@
+name,chinese,russian,arabic,expression,code,source
+white,白色,белый,أبيض,white,nvb,base-atom
+black,黑色,чёрный,أسود,black,nsn,base-atom
+red,红色,красный,أحمر,red,ndx,base-atom
+orange,橙色,оранжевый,برتقالي,orange,dss,base-atom
+yellow,黄色,жёлтый,أصفر,yellow,nwc,base-atom
+green,绿色,зелёный,أخضر,green,nzl,base-atom
+blue,蓝色,синий,أزرق,blue,nvz,base-atom
+purple,紫色,фиолетовый,أرجواني,purple,dvm,base-atom
+pink,粉色,розовый,وردي,pink,ncm,base-atom
+brown,棕色,коричневый,بني,brown,nvc,base-atom
+gray,灰色,серый,رمادي,gray,dts,base-atom
+gold,金色,золотой,ذهبي,gold,slt,base-atom
+silver,银色,серебряный,فضي,silver,fmn,base-atom
+bronze,古铜色,бронзовый,برونزي,bronze,sct,base-atom
+copper,铜色,медный,نحاسي,copper,fmv,base-atom
+amber,琥珀色,янтарный,كهرماني,amber,scm,base-atom
+olive,橄榄色,оливковый,زيتوني,olive,xfl,base-atom
+rose,玫瑰色,роза,وردي داكن,rose,xxr,base-atom
+cream,奶油色,кремовый,كريمي,cream,cvx,base-atom
+ivory,象牙白,слоновая кость,عاجي,warm-bone-white,ntw-sdv-nvb,curated
+crimson,深红,малиновый,قرمزي,deep-blood-red,ndh-sbz-ndx,curated
+scarlet,猩红,алый,قرمزي فاقع,bright-flame-red,ndm-lzc-ndx,curated
+vermilion,朱红,киноварь,زنجفري,vivid-orange-red,dcw-dss-ndx,curated
+ruby,宝石红,рубиновый,ياقوتي,rich-gem-red,mvr-bxr-ndx,curated
+carmine,胭脂红,кармин,قرمزي ناصع,pure-vivid-red,ntf-dcw-ndx,curated
+burgundy,勃艮第红,бордовый,خمري,dark-wine-red,nvr-czz-ndx,curated
+maroon,栗红,тёмно-бордовый,كستنائي محمر,dark-brown-red,nvr-nvc-ndx,curated
+garnet,石榴红,гранатовый,عقيقي أحمر,deep-dark-red,ndh-nvr-ndx,curated
+rust,铁锈红,ржавый,صدئي,rust-brown-red,fnr-nvc-ndx,curated
+terracotta,陶土红,терракотовый,فخاري,bake-clay-orange,wch-srd-dss,curated
+coral,珊瑚色,коралловый,مرجاني,coral-orange-pink,fmz-dss-ncm,curated
+salmon,三文鱼粉,лососёвый,سلموني,salmon-pink-orange,ftl-ncm-dss,curated
+peach,桃色,персиковый,خوخي,peach-pale-orange,xzh-dsz-dss,curated
+apricot,杏色,абрикосовый,مشمشي,soft-fruit-orange,ndw-xsx-dss,curated
+tangerine,橘红,мандариновый,يوسفي,vivid-citrus-orange,dcw-cxk-dss,curated
+ochre,赭石色,охра,مغري,earth-yellow-brown,xcc-nwc-nvc,curated
+saffron,藏红花黄,шафрановый,زعفراني,rich-spice-yellow,mvr-fdt-nwc,curated
+mustard,芥末黄,горчичный,خردلي,dark-spice-yellow,nvr-fdt-nwc,curated
+lemon,柠檬黄,лимонный,ليموني,lemon-bright-yellow,cxl-ndm-nwc,curated
+canary,金丝雀黄,канареечный,كناري,pure-bright-yellow,ntf-ndm-nwc,curated
+chartreuse,黄绿色,шартрез,أخضر مصفر,vivid-yellow-green,dcw-nwc-nzl,curated
+lime,青柠绿,лаймовый,ليموني أخضر,lime_fruit-bright-green,xzb-ndm-nzl,curated
+jade,翡翠绿,нефритовый,يشمي,smooth-gem-green,nhb-bxr-nzl,curated
+emerald,祖母绿,изумрудный,زمردي,vivid-gem-green,dcw-bxr-nzl,curated
+mint,薄荷绿,мятный,نعناعي,mint-pale-green,xxh-dsz-nzl,curated
+sage,鼠尾草绿,шалфейный,مريمي,sage_herb-gray-green,xzv-dts-nzl,curated
+moss,苔藓绿,мшистый,طحلبي,moss-earth-green,xxs-xcc-nzl,curated
+forest green,森林绿,лесной зелёный,أخضر غابات,deep-forest-green,ndh-zfc-nzl,curated
+pine green,松绿,сосновый зелёный,أخضر صنوبري,dark-pine-green,nvr-xxc-nzl,curated
+teal,青色,бирюзово-синий,أزرق مخضر داكن,deep-blue-green,ndh-nvz-nzl,curated
+turquoise,绿松石色,бирюзовый,فيروزي,bright-sea-blue-green,ndm-xcl-nvz-nzl,curated
+cyan,青蓝,циан,سماوي مخضر,pure-bright-blue-green,ntf-ndm-nvz-nzl,curated
+aqua,水蓝,аква,مائي,clear-water-blue-green,nmh-szc-nvz-nzl,curated
+cerulean,天蓝色,церулеум,سماوي صافٍ,clear-sky-blue,nmh-xrt-nvz,curated
+azure,蔚蓝,лазурный,لازوردي,bright-sky-blue,ndm-xrt-nvz,curated
+cobalt,钴蓝,кобальтовый,كوبالتي,vivid-deep-blue,dcw-ndh-nvz,curated
+sapphire,蓝宝石色,сапфировый,ياقوتي أزرق,rich-gem-blue,mvr-bxr-nvz,curated
+indigo,靛蓝,индиго,نيلي,deep-purple-blue,ndh-dvm-nvz,curated
+navy,藏青,тёмно-синий,كحلي,dark-navy-blue,nvr-zxf-nvz,curated
+ultramarine,群青,ультрамарин,أزرق بحري فاقع,pure-deep-sea-blue,ntf-ndh-xcl-nvz,curated
+periwinkle,长春花蓝,барвинковый,أزرق بنفسجي فاتح,pale-purple-blue,dsz-dvm-nvz,curated
+lavender,薰衣草紫,лавандовый,خزامي,pale-flower-purple,dsz-xss-dvm,curated
+lilac,丁香紫,сиреневый,ليلكي,soft-pink-purple,ndw-ncm-dvm,curated
+violet,紫罗兰色,фиалковый,بنفسجي,pure-blue-purple,ntf-nvz-dvm,curated
+amethyst,紫水晶色,аметистовый,جمشتي,clear-gem-purple,nmh-bxr-dvm,curated
+plum,李子紫,сливовый,برقوقي,dark-fruit-purple,nvr-xsx-dvm,curated
+magenta,洋红,пурпурный,أرجواني محمر,vivid-red-purple,dcw-ndx-dvm,curated
+fuchsia,品红,фуксия,فوشي,bright-pink-purple,ndm-ncm-dvm,curated
+mauve,淡紫红,лиловый,موف,pale-gray-purple,dsz-dts-dvm,curated
+beige,米色,бежевый,بيج,pale-sand-brown,dsz-fdm-nvc,curated
+tan,棕褐色,рыжевато-коричневый,أسمر فاتح,warm-light-brown,ntw-nmm-nvc,curated
+khaki,卡其色,хаки,كاكي,dry-dust-yellow-brown,nzt-sld-nwc-nvc,curated
+sand,沙色,песочный,رملي,sand-pale-yellow,fdm-dsz-nwc,curated
+buff,浅黄褐,буйволовый,أصفر جلدي,soft-cream-yellow-brown,ndw-cvx-nwc-nvc,curated
+taupe,灰褐色,серо-коричневый,رمادي بني,warm-gray-brown,ntw-dts-nvc,curated
+umber,棕土色,умбра,بني ترابي داكن,deep-earth-brown,ndh-xcc-nvc,curated
+sienna,赭红棕,сиена,بني محمر,warm-red-earth-brown,ntw-ndx-xcc-nvc,curated
+chestnut,栗色,каштановый,كستنائي,rich-nut-red-brown,mvr-xvf-ndx-nvc,curated
+mahogany,红木色,красное дерево,ماهوجني,deep-wood-red-brown,ndh-sxx-ndx-nvc,curated
+chocolate,巧克力色,шоколадный,شوكولاتي,chocolate-dark-brown,cxt-nvr-nvc,curated
+sepia,深褐色,сепия,بني داكن قديم,dark-ink-brown,nvr-fnh-nvc,curated
+charcoal,炭灰,угольно-серый,فحمي,charcoal-dark-gray,sch-nvr-dts,curated
+slate,石板灰,сланцевый,أردوازي,blue-stone-gray,nvz-szl-dts,curated
+ash,灰白,пепельный,رمادي رماد,ash-pale-gray,slz-dsz-dts,curated
+pearl,珍珠白,жемчужный,لؤلؤي,pearl-shine-white,slm-vzb-nvb,curated
+ebony,乌木黑,эбеновый,أبنوسي,deep-wood-black,ndh-sxx-nsn,curated
+jet,墨黑,гагатовый,أسود حالك,jet-shine-black,bss-vzb-nsn,curated
+obsidian,黑曜黑,обсидиановый,سبجي أسود,glass-lava-black,sxv-fns-nsn,curated
+snow white,雪白,белоснежный,أبيض ثلجي,snow-pure-white,wbw-ntf-nvb,curated
+chalk white,粉笔白,меловой белый,أبيض طباشيري,chalk-dull-white,fms-ddz-nvb,curated
+milk white,乳白,молочно-белый,أبيض حليبي,milk-soft-white,cvh-ndw-nvb,curated
+bone white,骨白,костяной белый,أبيض عظمي,bone-pale-white,sdv-dsz-nvb,curated
+blood red,血红,кроваво-красный,أحمر دموي,blood-red,sbz-ndx,curated
+brick red,砖红,кирпично-красный,أحمر طوبي,brick-red,bzc-ndx,curated
+wine red,酒红,винно-красный,أحمر نبيذي,wine-red,czz-ndx,curated
+cherry red,樱桃红,вишнёвый,كرزي,bright-berry-red,ndm-cvv-ndx,curated
+burnt orange,焦橙,жжёный оранжевый,برتقالي محروق,dark-burn-orange,nvr-vdc-dss,curated
+flame orange,火焰橙,огненно-оранжевый,برتقالي لهبي,flame-orange,lzc-dss,curated
+honey yellow,蜂蜜黄,медовый,عسلي,honey-yellow,cxw-nwc,curated
+butter yellow,黄油黄,сливочно-жёлтый,أصفر زبدي,butter-yellow,cxm-nwc,curated
+straw yellow,稻草黄,соломенный,قشي,straw-yellow,fmd-nwc,curated
+wheat,麦色,пшеничный,قمحي,wheat-pale-yellow,xck-dsz-nwc,curated
+flax,亚麻色,льняной,كتاني,flax-pale-yellow,fnm-dsz-nwc,curated
+linen,亚麻白,цвет льна,أبيض كتاني,linen-warm-white,tbf-ntw-nvb,curated
+ecru,本白,экрю,بيج طبيعي,raw-linen-white,dvt-tbf-nvb,curated
+celadon,青瓷绿,селадон,أخضر خزفي,pale-gem-gray-green,dsz-bxr-dts-nzl,curated
+sea green,海绿,цвет морской волны,أخضر بحري,sea-green,xcl-nzl,curated
+grass green,草绿,травяно-зелёный,أخضر عشبي,grass-green,xfs-nzl,curated
+leaf green,叶绿,лиственно-зелёный,أخضر ورقي,leaf-green,xsf-nzl,curated
+apple green,苹果绿,яблочно-зелёный,أخضر تفاحي,apple-green,czx-nzl,curated
+fern green,蕨绿,папоротниково-зелёный,أخضر سرخسي,fern-green,xxd-nzl,curated
+pea green,豌豆绿,горохово-зелёный,أخضر بازلائي,pea-green,ccb-nzl,curated
+sky blue,天空蓝,небесно-голубой,أزرق سماوي,sky-blue,xrt-nvz,curated
+ice blue,冰蓝,ледяной синий,أزرق جليدي,ice-blue,slk-nvz,curated
+ocean blue,海洋蓝,океанический синий,أزرق محيطي,ocean-blue,xlh-nvz,curated
+midnight blue,午夜蓝,полуночно-синий,أزرق منتصف الليل,night-dark-blue,wmh-nvr-nvz,curated
+peacock blue,孔雀蓝,павлиний синий,أزرق طاووسي,peacock-blue,ftv-nvz,curated
+grape purple,葡萄紫,виноградный,عنبي,grape-purple,czd-dvm,curated
+orchid,兰花紫,орхидейный,أوركيدي,bright-petal-purple,ndm-xxx-dvm,curated
+blush pink,腮红粉,румяно-розовый,وردي خجول,blush-pink,sbx-ncm,curated
+shell pink,贝壳粉,ракушечно-розовый,وردي صدفي,shell-pink,drm-ncm,curated
+coffee brown,咖啡棕,кофейный,بني قهوي,coffee-brown,cvl-nvc,curated
+bark brown,树皮棕,цвет коры,بني لحائي,bark-brown,xvk-nvc,curated
+smoke gray,烟灰,дымчато-серый,رمادي دخاني,smoke-gray,wtr-dts,curated
+dove gray,鸽灰,голубино-серый,رمادي حمامي,dove-gray,fff-dts,curated
+lead gray,铅灰,свинцово-серый,رمادي رصاصي,lead_metal-gray,scx-dts,curated
+coal black,煤黑,угольно-чёрный,أسود فحمي,coal-black,sww-nsn,curated
+pitch black,漆黑,смоляно-чёрный,أسود قاري,pitch_tar-black,swd-nsn,curated
+raven black,鸦黑,вороново крыло,أسود غرابي,raven-black,ftw-nsn,curated
+frost white,霜白,морозно-белый,أبيض صقيعي,frost-white,srs-nvb,curated
+baby blue,浅蓝色,голубой,سماوي فاتح,soft-blue,ndw-nvz,wikidata-color
+blue-green,藍綠色,сине-зелёный,أزرق أخضر,blue-green,nvz-nzl,wikidata-color
+dark blue,深蓝色,тёмно-синий,أزرق داكن,dark-blue,nvr-nvz,wikidata-color
+egg white,蛋清,белок яйца,آح البيض,egg-white,fkl-nvb,wikidata-color
+light brown,浅褐色,светло-коричневый,بني فاتح,light-brown,nmm-nvc,wikidata-color
+light green,浅绿色,салатовый,أخضر فاتح,light-green,nmm-nzl,wikidata-color
+navy blue,海軍藍,тёмно-синий,كحلي,navy-blue,zxf-nvz,wikidata-color
+royal blue,皇室藍,королевский синий,أزرق ملكي,rich-blue,mvr-nvz,wikidata-color
+spring green,薄荷綠,ярко-зелёный,أخضر ربيعي,spring-green,wnk-nzl,wikidata-color
+slate gray,石灰色,сланцево-серый,,stone-gray,szl-dts,wikidata-color
+robin egg blue,知更鳥蛋藍,,أزرق بيض السمنة,bird-egg-blue,fdr-fkl-nvz,wikidata-color
+steel blue,钢青色,,أزرق فولاذي,iron-blue,slh-nvz,wikidata-color
+azure cobalt,纹章钻蓝,,,sky-vivid-blue,xrt-dcw-nvz,wikidata-color
+bright orange,亮橘色,,,bright-orange,ndm-dss,wikidata-color
+intense blue,深蓝,,,vivid-blue,dcw-nvz,wikidata-color
+light grass green,草綠,,,light-grass-green,nmm-xfs-nzl,wikidata-color
+olive green,橄欖綠,,,olive-green,xfl-nzl,wikidata-color
+orange-red,橘红色,,,orange-red,dss-ndx,wikidata-color
+orange-yellow,橘黃色,,,orange-yellow,dss-nwc,wikidata-color
+sand beige,沙棕,,,sand-brown,fdm-nvc,wikidata-color
+sea blue,海蓝色,,,sea-blue,xcl-nvz,wikidata-color
+snow blue,雪藍色,,,snow-blue,wbw-nvz,wikidata-color
+ash grey,,пепельно-серый,أرمد,ash-gray,slz-dts,wikidata-color
+dark brown,,тёмно-коричневый,بني غامق,dark-brown,nvr-nvc,wikidata-color
+dark red,,тёмно-красный цвет,أحمر غامق,dark-red,nvr-ndx,wikidata-color
+electric blue,,электрик,أزرق كهربائي,electric-blue,lxl-nvz,wikidata-color
+green-yellow,,зелёно-жёлтый,أخضر وأصفر,green-yellow,nzl-nwc,wikidata-color
+light yellow,,светло-жёлтый,أصفر فاتح,light-yellow,nmm-nwc,wikidata-color
+pale blue,,бледно-синий,أزرق فاتح,pale-blue,dsz-nvz,wikidata-color
+red-violet,,красно-фиолетовый,بنفسجي محمر,red-blue-purple,ndx-nvz-dvm,wikidata-color
+yellow-green,,жёлто-зелёный,أخضر أصفر,yellow-green,nwc-nzl,wikidata-color
+dark grey,,тёмно-серый,,dark-gray,nvr-dts,wikidata-color
+dark yellow,,тёмно-жёлтый,,dark-yellow,nvr-nwc,wikidata-color
+greenish-blue,,зеленовато-синий,,green-blue,nzl-nvz,wikidata-color
+light pink,,светло-розовый,,light-pink,nmm-ncm,wikidata-color
+pinkish-white,,розовато-белый,,pink-white,ncm-nvb,wikidata-color
+blue-gray,,,أزرق رمادي,blue-gray,nvz-dts,wikidata-color
+bright green,,,اخضر فاتح,bright-green,ndm-nzl,wikidata-color
+cobalt violet,,,كوبالت بنفسجي,blue-purple,nvz-dvm,wikidata-color
+deep electric blue,,,أزرق كهربائي عميق,deep-electric-blue,ndh-lxl-nvz,wikidata-color
+greyish magenta,,,أرجواني رمادي,gray-red-purple,dts-ndx-dvm,wikidata-color
+light red,,,أحمر فاتح,light-red,nmm-ndx,wikidata-color
+light turquoise,,,فيروزي فاتح,light-sea-blue,nmm-xcl-nvz,wikidata-color
+old gold,,,ذهبي عتيق,old-gold,dst-slt,wikidata-color
+olive brown,,,زيتوني بني,olive-brown,xfl-nvc,wikidata-color
+pinkish-brown,,,وردي بني,pink-brown,ncm-nvc,wikidata-color
+purple-black,,,أرجواني أسود,purple-black,dvm-nsn,wikidata-color
+purple-brown,,,أرجواني بني,purple-brown,dvm-nvc,wikidata-color
+rose pink,,,زهري وردي (لون),rose-pink,xxr-ncm,wikidata-color
+steel gray,,,السنجابية الفولاذية,iron-gray,slh-dts,wikidata-color
+violet blue,,,بنفسجي أزرق,purple-blue,dvm-nvz,wikidata-color
+vivid sky blue,,,زرقاء زاهية,vivid-sky-blue,dcw-xrt-nvz,wikidata-color
+yellow-brown,,,أصفر وبني,yellow-brown,nwc-nvc,wikidata-color
+yellow-orange,,,أصفر برتقالي,yellow-orange,nwc-dss,wikidata-color
+yellow-white,,,أصفر أبيض,yellow-white,nwc-nvb,wikidata-color
+acid green,,,,acid-green,ndr-nzl,wikidata-color
+alpine white,,,,mountain-white,xln-nvb,wikidata-color
+ancient purple,,,,ancient-purple,nlw-dvm,wikidata-color
+antique pink,,,,old-pink,dst-ncm,wikidata-color
+antique ruby,,,,old-gem-red,dst-bxr-ndx,wikidata-color
+beige green,,,,sand-green,fdm-nzl,wikidata-color
+bistre brown,,,,soot-brown,fdb-nvc,wikidata-color
+blackish-purple,,,,black-purple,nsn-dvm,wikidata-color
+blue-magenta,,,,blue-red-purple,nvz-ndx-dvm,wikidata-color
+bottle green,,,,bottle-green,bkt-nzl,wikidata-color
+bright cream,,,,bright-cream,ndm-cvx,wikidata-color
+bright pastel pink,,,,bright-pale-pink,ndm-dsz-ncm,wikidata-color
+bright yellow,,,,bright-yellow,ndm-nwc,wikidata-color
+brilliant white,,,,bright-white,ndm-nvb,wikidata-color
+candy apple red,,,,sweet-apple-red,nbl-czx-ndx,wikidata-color
+carmine pink,,,,red-pink,ndx-ncm,wikidata-color
+celadon green,,,,gem-green,bxr-nzl,wikidata-color
+charcoal grey,,,,charcoal-gray,sch-dts,wikidata-color
+cloud white,,,,cloud-white,wtd-nvb,wikidata-color
+cool black,,,,cool-black,nsk-nsn,wikidata-color
+copper red,,,,copper-red,fmv-ndx,wikidata-color
+dark charcoal,,,,dark-charcoal-gray,nvr-sch-dts,wikidata-color
+dark indigo,,,,dark-deep-blue,nvr-ndh-nvz,wikidata-color
+dark jungle green,,,,dark-jungle-green,nvr-xns-nzl,wikidata-color
+dark pink,,,,dark-pink,nvr-ncm,wikidata-color
+dark purple,,,,dark-purple,nvr-dvm,wikidata-color
+dark ruby,,,,dark-gem-red,nvr-bxr-ndx,wikidata-color
+dark turquoise,,,,dark-sea-blue,nvr-xcl-nvz,wikidata-color
+deep blue,,,,deep-blue,ndh-nvz,wikidata-color
+deep purple,,,,deep-purple,ndh-dvm,wikidata-color
+deep ruby,,,,deep-gem-red,ndh-bxr-ndx,wikidata-color
+dull blue,,,,dull-blue,ddz-nvz,wikidata-color
+dull red,,,,dull-red,ddz-ndx,wikidata-color
+flax blue,,,,flax-blue,fnm-nvz,wikidata-color
+ginger green,,,,root-green,xsc-nzl,wikidata-color
+golden brown,,,,gold-brown,slt-nvc,wikidata-color
+green-brown,,,,green-brown,nzl-nvc,wikidata-color
+greenish-white,,,,green-white,nzl-nvb,wikidata-color
+grey-green,,,,gray-green,dts-nzl,wikidata-color
+honey brown,,,,honey-brown,cxw-nvc,wikidata-color
+indigo white,,,,blue-white,nvz-nvb,wikidata-color
+jungle green,,,,jungle-green,xns-nzl,wikidata-color
+lavender gray,,,,flower-gray,xss-dts,wikidata-color
+light blue green,,,,light-blue-green,nmm-nvz-nzl,wikidata-color
+light jade,,,,light-stone-green,nmm-szl-nzl,wikidata-color
+light olive beige,,,,light-olive-sand-brown,nmm-xfl-fdm-nvc,wikidata-color
+light orange,,,,light-orange,nmm-dss,wikidata-color
+light purple,,,,light-purple,nmm-dvm,wikidata-color
+magenta rose,,,,red-rose,ndx-xxr,wikidata-color
+medium purple,,,,middle-purple,zrw-dvm,wikidata-color
+medium ruby,,,,middle-gem-red,zrw-bxr-ndx,wikidata-color
+moss green,,,,moss-green,xxs-nzl,wikidata-color
+neon blue,,,,glow-blue,vdw-nvz,wikidata-color
+pale aqua,,,,pale-water-blue,dsz-szc-nvz,wikidata-color
+pale grey,,,,pale-gray,dsz-dts,wikidata-color
+pale pink,,,,pale-pink,dsz-ncm,wikidata-color
+pale yellow,,,,pale-yellow,dsz-nwc,wikidata-color
+pastel brown,,,,pale-brown,dsz-nvc,wikidata-color
+pastel green,,,,pale-green,dsz-nzl,wikidata-color
+pastel red,,,,pale-red,dsz-ndx,wikidata-color
+peach-orange,,,,peach-orange,xzh-dss,wikidata-color
+peach-pink,,,,peach-pink,xzh-ncm,wikidata-color
+peach-yellow,,,,peach-yellow,xzh-nwc,wikidata-color
+pinkish-lavender,,,,pink-pale-purple,ncm-dsz-dvm,wikidata-color
+pinkish-purple,,,,pink-purple,ncm-dvm,wikidata-color
+purplish red,,,,purple-red,dvm-ndx,wikidata-color
+red-orange,,,,red-orange,ndx-dss,wikidata-color
+reddish purple,,,,red-purple,ndx-dvm,wikidata-color
+reddish-brown,,,,red-brown,ndx-nvc,wikidata-color
+rose gold,,,,rose-gold,xxr-slt,wikidata-color
+rose red,,,,rose-red,xxr-ndx,wikidata-color
+rose-purple,,,,rose-purple,xxr-dvm,wikidata-color
+sage green,,,,sage_herb-green,xzv-nzl,wikidata-color
+slate blue,,,,stone-blue,szl-nvz,wikidata-color
+smoky cream,,,,smoke-cream,wtr-cvx,wikidata-color
+walnut brown,,,,nut-brown,xvf-nvc,wikidata-color
+yellowish-red,,,,yellow-red,nwc-ndx,wikidata-color

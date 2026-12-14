@@ -1,0 +1,243 @@
+name,chinese,russian,arabic,expression,code,source
+wood,木材,древесина,خشب,wood,sxx,curated
+glass,玻璃,стекло,زجاج,glass,sxv,curated
+cloth,布,ткань,قماش,cloth,dwb,curated
+silk,丝绸,шёлк,حرير,silk,blt,curated
+wool,羊毛,шерсть,صوف,wool,brt,curated
+cotton,棉,хлопок,قطن,cotton,fmx,curated
+flax,亚麻,лён,كتان,flax,fnm,curated
+linen,亚麻布,льняная ткань,كتان منسوج,linen,tbf,curated
+velvet,天鹅绒,бархат,مخمل,velvet,swv,curated
+canvas,帆布,холст,قماش قنب,canvas,tmk,curated
+leather,皮革,кожа,جلد مدبوغ,leather,srx,curated
+paper,纸,бумага,ورق,paper,szr,curated
+brick,砖,кирпич,طوب,brick,bzc,curated
+rubber,橡胶,резина,مطاط,rubber,swk,curated
+plastic,塑料,пластик,بلاستيك,plastic,slr,curated
+wax,蜡,воск,شمع,wax,fdc,curated
+resin,树脂,смола,راتنج,resin,swt,curated
+oil,油,масло,زيت,oil,sxk,curated
+clay,粘土,глина,طين,clay,srd,curated
+stone,石材,камень,حجر,stone,szl,curated
+metal,金属,металл,معدن,metal,sxm,curated
+bone,骨料,кость,عظم,bone,sdv,curated
+horn,角质,рог,قرن,horn,sbd,curated
+shell,贝壳,раковина,صدف,shell,drm,curated
+ceramic,陶瓷,керамика,خزف,ceramic,lxc,curated
+concrete,混凝土,бетон,خرسانة,concrete,dms,curated
+cement,水泥,цемент,أسمنت,cement,fmh,curated
+mortar,砂浆,строительный раствор,ملاط,mortar,bwm,curated
+foam,泡沫,пена,رغوة,foam,xwv,curated
+sponge,海绵,губка,إسفنج,sponge,fdk,curated
+cork,软木,пробка,فلين,cork,slc,curated
+straw,稻草,солома,قش,straw,fmd,curated
+bamboo,竹材,бамбук,خيزران,bamboo,xfm,curated
+reed,芦苇,тростник,قصب,reed,xxl,curated
+tar,焦油,дёготь,قطران,tar,fdv,curated
+pitch,沥青,смола,زفت,pitch_tar,swd,curated
+glue,胶水,клей,غراء,glue,slb,curated
+paste,浆糊,паста,عجينة لاصقة,paste,fnx,curated
+ink,墨水,чернила,حبر,ink,fnh,curated
+dye,染料,краситель,صبغة,dye,srt,curated
+paint,油漆,краска,طلاء,paint,bkr,curated
+chalk,白垩,мел,طباشير,chalk,fms,curated
+coal,煤,уголь,فحم,coal,sww,curated
+ash,灰烬,зола,رماد,ash,slz,curated
+lime,石灰,известь,جير,lime,fnf,curated
+sand,沙子,песок,رمل,sand,fdm,curated
+mud,泥巴,грязь,وحل,mud,srw,curated
+bronze,青铜,бронза,برونز,bronze,sct,curated
+fur,毛皮,мех,فراء,fur,srf,curated
+hide,兽皮,шкура,جلد خام,hide_skin,srz,curated
+bark,树皮,кора,لحاء,bark,xvk,curated
+amber,琥珀,янтарь,كهرمان,amber,scm,curated
+pearl,珍珠,жемчуг,لؤلؤ,pearl,slm,curated
+gel,凝胶,гель,هلام,gel,srv,curated
+grease,润滑脂,смазка,شحم,grease,fnd,curated
+fiber,纤维,волокно,ليف,fiber,sll,curated
+thread,线,нить,خيط,thread,dln,curated
+yarn,纱线,пряжа,غزل,yarn,bhc,curated
+cord,细绳,шнур,حبل رفيع,cord,bsm,curated
+rope,绳索,верёвка,حبل,rope,bhb,curated
+wire,金属丝,проволока,سلك,wire,bhx,curated
+mesh,网眼材料,сетка,شبكة,mesh,ltm,curated
+foil,金属箔,фольга,رقاقة معدنية,foil,tdn,curated
+tile,瓷砖,плитка,بلاط,tile,bll,curated
+timber,原木料,лесоматериал,أخشاب بناء,timber,fdz,curated
+plank,厚木板,доска,لوح خشبي,plank,fnc,curated
+denim,牛仔布,деним,دنيم,blue-tough-cotton-cloth,nvz-dxr-fmx-dwb,curated
+satin,缎子,атлас,ساتان,smooth-shine-silk-cloth,nhb-vzb-blt-dwb,curated
+tweed,粗花呢,твид,تويد,rough-weave-wool-cloth,nct-mmx-brt-dwb,curated
+lace,蕾丝,кружево,دانتيل,open-net-thread-cloth,nms-bkl-dln-dwb,curated
+suede,麂皮,замша,شامواه,soft-rough-leather,ndw-nct-srx,curated
+felt,毛毡,войлок,لباد,press-wool-cloth,vbx-brt-dwb,curated
+fleece,抓绒,флис,صوف ناعم,warm-soft-wool-cloth,ntw-ndw-brt-dwb,curated
+flannel,法兰绒,фланель,فلانيل,soft-brush-wool-cloth,ndw-zfs-brt-dwb,curated
+corduroy,灯芯绒,вельвет,قماش مضلع,ridge-velvet-cotton-cloth,cms-swv-fmx-dwb,curated
+chiffon,雪纺,шифон,شيفون,thin-clear-silk-cloth,ntc-nmh-blt-dwb,curated
+organza,欧根纱,органза,أورجانزا,stiff-clear-silk-cloth,dxt-nmh-blt-dwb,curated
+taffeta,塔夫绸,тафта,تفتا,crisp-shine-silk-cloth,nvl-vzb-blt-dwb,curated
+brocade,织锦,парча,بروكار,rich-pattern-silk-cloth,mvr-hzs-blt-dwb,curated
+damask,锦缎,дамаст,دمقس,weave-pattern-linen-cloth,mmx-hzs-tbf-dwb,curated
+muslin,细平布,муслин,موسلين,plain-light-cotton-cloth,dfn-nmm-fmx-dwb,curated
+burlap,粗麻布,мешковина,خيش,coarse-bag-fiber-cloth,dmt-dww-sll-dwb,curated
+hemp,大麻纤维,пенька,قنب,strong-stem-fiber,nmb-tck-sll,curated
+jute,黄麻,джут,جوت,coarse-brown-plant-fiber,dmt-nvc-dwf-sll,curated
+sisal,剑麻,сизаль,سيزال,stiff-leaf-rope-fiber,dxt-xsf-bhb-sll,curated
+cashmere,羊绒,кашемир,كشمير,fine-goat-wool-cloth,nks-ffw-brt-dwb,curated
+mohair,马海毛,мохер,موهير,shine-goat-hair-yarn,vzb-ffw-sds-bhc,curated
+tulle,薄纱网,тюль,تول,fine-stiff-net-cloth,nks-dxt-bkl-dwb,curated
+gauze,纱布,марля,شاش,loose-thin-cotton-cloth,nxh-ntc-fmx-dwb,curated
+terry cloth,毛巾布,махровая ткань,قماش مناشف,loop-water-cotton-cloth,bvk-szc-fmx-dwb,curated
+oilcloth,油布,клеёнка,قماش مشمع,oil-coat-water-cloth,sxk-dlr-szc-dwb,curated
+tarpaulin,防水油布,брезент,قماش مشمع ثقيل,heavy-rain-canvas-sheet,nfm-wbb-tmk-xcv,curated
+chamois,羚羊皮,замша для полировки,جلد شامواه,soft-oil-skin-leather,ndw-sxk-mhr-srx,curated
+buckskin,鹿皮,оленья кожа,جلد الغزال,soft-deer-hide_skin,ndw-fhs-srz,curated
+rawhide,生皮,сыромятная кожа,جلد غير مدبوغ,dry-raw-hide_skin,nzt-dvt-srz,curated
+sheepskin,羊皮,овчина,جلد الخروف,wool-coat-sheep-skin,brt-dlr-fsb-mhr,curated
+down,羽绒,пух,زغب,soft-bird-feather,ndw-fdr-fhf,curated
+kapok,木棉,капок,كابوك,light-tree-pod-fiber,nmm-xsz-xzs-sll,curated
+catgut,肠线,кетгут,أوتار معوية,twist-gut-cord,znn-skh-bsm,curated
+sinew,筋腱纤维,сухожилие,وتر ليفي,tough-muscle-cord,dxr-sdl-bsm,curated
+parchment,羊皮纸,пергамент,رق,thin-animal-write-skin,ntc-fdl-lfb-mhr,curated
+vellum,牛皮纸,велень,ورق رقي فاخر,fine-young-write-skin,nks-mhv-lfb-mhr,curated
+papyrus,莎草纸,папирус,بردي,press-reed-write-sheet,vbx-xxl-lfb-xcv,curated
+cardboard,纸板,картон,ورق مقوى,thick-layer-paper,nwf-tbk-szr,curated
+paperboard,硬纸板,тонкий картон,كرتون,stiff-flat-paper-sheet,dxt-nbd-szr-xcv,curated
+tissue paper,薄纸,папиросная бумага,ورق مناديل,fine-thin-soft-paper,nks-ntc-ndw-szr,curated
+sandpaper,砂纸,наждачная бумага,ورق صنفرة,sand-coat-rough-paper,fdm-dlr-nct-szr,curated
+wax paper,蜡纸,вощёная бумага,ورق مشمع,wax-coat-smooth-paper,fdc-dlr-nhb-szr,curated
+tracing paper,硫酸纸,калька,ورق شفاف,clear-thin-draw-paper,nmh-ntc-xcf-szr,curated
+plywood,胶合板,фанера,خشب رقائقي,glue-layer-wood-sheet,slb-tbk-sxx-xcv,curated
+veneer,木皮,шпон,قشرة خشبية,thin-surface-wood-sheet,ntc-zcx-sxx-xcv,curated
+particleboard,刨花板,древесно-стружечная плита,لوح خشب مضغوط,press-wood-chip-board_plank,vbx-sxx-xwl-bzz,curated
+fiberboard,纤维板,древесноволокнистая плита,لوح ليفي,press-wood-fiber-sheet,vbx-sxx-sll-xcv,curated
+lumber,成材木材,пиломатериал,أخشاب منشورة,saw-build-wood-plank,bsw-vvw-sxx-fnc,curated
+balsa,轻木,бальса,خشب البلسا,light_weight-soft-carve-wood,vxk-ndw-lkz-sxx,curated
+ebony,乌木,эбеновое дерево,أبنوس,dense-black-hard-wood,dnl-nsn-nnn-sxx,curated
+mahogany,桃花心木,красное дерево,ماهوجني,red-brown-hard-wood,ndx-nvc-nnn-sxx,curated
+teak,柚木,тик,خشب الساج,oil-rich-water-wood,sxk-mvr-szc-sxx,curated
+rosewood,紫檀木,палисандр,خشب الورد,sweet-dark-red-wood,nbl-nvr-ndx-sxx,curated
+sandalwood,檀香木,сандаловое дерево,خشب الصندل,scent-pale-carve-wood,hzm-dsz-lkz-sxx,curated
+wicker,柳条编织料,плетёнка,خيزران مضفور,weave-thin-branch-material,mmx-ntc-zsr-mvz,curated
+rattan,藤条,ротанг,رتان,bend-palm_tree-vine-stem,whm-xfr-xcb-tck,curated
+raffia,拉菲草,рафия,رافية,strip-palm_tree-leaf-fiber,xwn-xfr-xsf-sll,curated
+tapa,树皮布,тапа,قماش اللحاء,beat-bark-cloth,mmk-xvk-dwb,curated
+plaster,石膏灰泥,штукатурка,جص,soft-lime-wall-paste,ndw-fnf-drf-fnx,curated
+stucco,外墙灰泥,стукко,جص خارجي,rough-outer-wall-paste,nct-zlk-drf-fnx,curated
+grout,填缝剂,затирка,ملاط فواصل,thin-tile-gap-mortar,ntc-bll-vzc-bwm,curated
+putty,腻子,замазка,معجون,soft-mold_cast-seal-paste,ndw-bbn-bhk-fnx,curated
+caulk,填缝膏,герметик,مادة سادة,flex-gap-seal-paste,htl-vzc-bhk-fnx,curated
+porcelain,瓷器,фарфор,خزف صيني,fine-white-bake-ceramic,nks-nvb-wch-lxc,curated
+earthenware,陶器,фаянс,فخار,low-heat-clay-ceramic,nhc-wdl-srd-lxc,curated
+stoneware,炻器,каменная керамика,خزف حجري,dense-hard-clay-ceramic,dnl-nnn-srd-lxc,curated
+terracotta,赤陶,терракота,تراكوتا,red-brown-bake-clay,ndx-nvc-wch-srd,curated
+adobe,土坯,саман,طوب لبن,sun-dry-straw-brick,xwx-nzt-fmd-bzc,curated
+enamel,珐琅,эмаль,مينا,fuse-glass-coat-layer,bxl-sxv-dlr-tbk,curated
+glaze,釉,глазурь,طلاء زجاجي,melt-shine-ceramic-coat,lxn-vzb-lxc-dlr,curated
+clinker,熟料,клинкер,كلنكر,hard-fuse-cement-lump,nnn-bxl-fmh-zfd,curated
+asphalt,沥青混凝土,асфальт,أسفلت,black-tar-stone-mix,nsn-fdv-szl-cfl,curated
+bitumen,天然沥青,битум,قار,thick-black-oil-tar,nwf-nsn-sxk-fdv,curated
+terrazzo,水磨石,терраццо,تيرازو,stone-chip-cement-floor,szl-xwl-fmh-bmz,curated
+mosaic,马赛克,мозаика,فسيفساء,small-tile-pattern-surface,nnz-bll-hzs-zcx,curated
+stained glass,彩色玻璃,витражное стекло,زجاج ملون,color-light-window-glass,nmt-nmm-brb-sxv,curated
+frosted glass,磨砂玻璃,матовое стекло,زجاج مصنفر,rough-opaque-light-glass,nct-dsk-nmm-sxv,curated
+tempered glass,钢化玻璃,закалённое стекло,زجاج مقسى,heat-strong-safe-glass,wdl-nmb-nml-sxv,curated
+crystal glass,水晶玻璃,хрусталь,زجاج كريستال,clear-lead_metal-shine-glass,nmh-scx-vzb-sxv,curated
+fiberglass,玻璃纤维,стекловолокно,ألياف زجاجية,fine-glass-fiber-cloth,nks-sxv-sll-dwb,curated
+nylon,尼龙,нейлон,نايلون,synthetic-fiber,vxl-sll,curated
+polyester,涤纶,полиэстер,بوليستر,synthetic-strong-cloth-fiber,vxl-nmb-dwb-sll,curated
+acrylic,亚克力,акрил,أكريليك,clear-hard-plastic-sheet,nmh-nnn-slr-xcv,curated
+rayon,人造丝,вискозный шёлк,رايون,wood-pulp-silk-fiber,sxx-cmh-blt-sll,curated
+spandex,氨纶,спандекс,إيلاستين,stretch-elastic-cloth-fiber,klv-ddl-dwb-sll,curated
+latex,乳胶,латекс,لاتكس,raw-milk-tree-rubber,dvt-cvh-xsz-swk,curated
+silicone,硅胶,силикон,سيليكون,heat-safe-silicon-rubber,wdl-nml-fdd-swk,curated
+vinyl,乙烯基塑料,винил,فينيل,bend-tough-plastic-sheet,whm-dxr-slr-xcv,curated
+polyethylene,聚乙烯,полиэтилен,بولي إيثيلين,light_weight-wax-plastic-sheet,vxk-fdc-slr-xcv,curated
+polystyrene,聚苯乙烯,полистирол,بوليسترين,light_weight-foam-plastic-block,vxk-xwv-slr-dwl,curated
+polyurethane,聚氨酯,полиуретан,بولي يوريثان,tough-foam-coat-plastic,dxr-xwv-dlr-slr,curated
+epoxy,环氧树脂,эпоксидная смола,إيبوكسي,two-part-hard-resin,mdd-mkm-nnn-swt,curated
+neoprene,氯丁橡胶,неопрен,نيوبرين,water-tight-foam-rubber,szc-nnb-xwv-swk,curated
+cellophane,玻璃纸,целлофан,سيلوفان,clear-thin-plant-sheet,nmh-ntc-dwf-xcv,curated
+aramid,芳纶,арамид,أراميد,heat-tough-synthetic-fiber,wdl-dxr-vxl-sll,curated
+carbon fiber,碳纤维,углеродное волокно,ألياف الكربون,light_weight-strong-carbon-fiber,vxk-nmb-sxs-sll,curated
+linoleum,油毡地板,линолеум,مشمع أرضيات,flax-oil-cork-sheet,fnm-sxk-slc-xcv,curated
+ivory,象牙,слоновая кость,عاج,hard-white-tooth-bone,nnn-nvb-shv-sdv,curated
+mother of pearl,珍珠母,перламутр,عرق اللؤلؤ,shine-color-inner-shell,vzb-nmt-zlm-drm,curated
+tortoiseshell,玳瑁,черепаховый панцирь,درق السلحفاة,spot-brown-turtle-shell,zcs-nvc-fzh-drm,curated
+lacquer,漆,лак,ورنيش صيني,hard-shine-tree-resin,nnn-vzb-xsz-swt,curated
+varnish,清漆,олифа,ورنيش,clear-hard-wood-coat,nmh-nnn-sxx-dlr,curated
+shellac,虫胶,шеллак,شيلاك,insect-resin-wood-coat,fbn-swt-sxx-dlr,curated
+primer,底漆,грунтовка,طلاء تمهيدي,base-coat-surface-paint,nmr-dlr-zcx-bkr,curated
+sealant,密封胶,герметизирующая паста,مادة عازلة,gap-tight-water-paste,vzc-nnb-szc-fnx,curated
+beeswax,蜂蜡,пчелиный воск,شمع العسل,bee-hive-yellow-wax,fhb-zxt-nwc-fdc,curated
+paraffin,石蜡,парафин,بارافين,white-oil-candle-wax,nvb-sxk-bzw-fdc,curated
+tallow,牛脂,сало,شحم حيواني,solid-animal-candle-fat,nbx-fdl-bzw-ndd,curated
+rosin,松香,канифоль,قلفونية,pine-amber-solid-resin,xxc-scm-nbx-swt,curated
+charcoal,木炭,древесный уголь,فحم نباتي,burn-wood-black-carbon,vdc-sxx-nsn-sxs,curated
+coke,焦炭,кокс,فحم الكوك,heat-coal-fuel-carbon,wdl-sww-sxc-sxs,curated
+soot,煤烟,сажа,سخام,fine-black-smoke-powder,nks-nsn-wtr-sls,curated
+ochre,赭石颜料,охра,مغرة,yellow-brown-earth-dye,nwc-nvc-xcc-srt,curated
+indigo,靛蓝,индиго,نيلة,deep-blue-plant-dye,ndh-nvz-dwf-srt,curated
+steel,钢,сталь,فولاذ,hard-iron,nnn-slh,curated
+brass,黄铜,латунь,نحاس أصفر,yellow-copper,nwc-fmv,curated
+aluminum,铝,алюминий,ألمنيوم,light-silver-metal,nmm-fmn-sxm,curated
+cast iron,铸铁,чугун,حديد زهر,mold_cast-hard-iron-metal,bbn-nnn-slh-sxm,curated
+wrought iron,熟铁,кованое железо,حديد مطاوع,forge-tough-iron-metal,tdd-dxr-slh-sxm,curated
+stainless steel,不锈钢,нержавеющая сталь,فولاذ مقاوم للصدأ,rust-free-shine-iron,fnr-mzk-vzb-slh,curated
+pewter,白镴,пьютер,بيوتر,soft-gray-tin-metal,ndw-dts-fmb-sxm,curated
+solder,焊料,припой,سبيكة لحام,low-melt-join-metal,nhc-lxn-wkl-sxm,curated
+sheet metal,金属薄板,листовой металл,صفائح معدنية,thin-flat-metal-sheet,ntc-nbd-sxm-xcv,curated
+tinplate,马口铁,белая жесть,صفيح مقصدر,tin-coat-iron-sheet,fmb-dlr-slh-xcv,curated
+barbed wire,带刺铁丝,колючая проволока,أسلاك شائكة,sharp-thorn-fence-wire,nfc-sdd-bst-bhx,curated
+tool steel,模具钢,инструментальная сталь,صلب العدد,tool-hard-iron,mtd-nnn-slh,wikidata-synth
+plain weave,平織,полотно,نسيج سادة,plain-weave-cloth,dfn-mmx-dwb,wikidata-synth
+soft matter,软物质,мягкое вещество,مادة لينة,soft-substance,ndw-lcx,wikidata-synth
+art material,艺术材料,материал для искусства,مادة فنية,art-substance,msv-lcx,wikidata-synth
+rock asphalt,柏油,асфальт,أسفلت,rock-tar-stone,xcz-fdv-szl,wikidata-synth
+porous medium,多孔介质,пористый материал,وسط مسامي,hollow-substance,nfn-lcx,wikidata-synth
+dental material,齿科材料,Пломбировочные материалы,المواد السنية,tooth-substance,shv-lcx,wikidata-synth
+writing surface,书写材料,материал для письма,سطح كتابة,write-surface,lfb-zcx,wikidata-synth
+natural material,天然材料,природный материал,مادة طبيعية,nature-substance,mkz-lcx,wikidata-synth
+building material,建筑材料,строительный материал,مادة بناء,build-substance,vvw-lcx,wikidata-synth
+granular material,颗粒材料,сыпучее тело,مادة حبيبية,grain-substance,xcw-lcx,wikidata-synth
+metallic material,金属材料,металлические материалы,مادة معدنية,metal-substance,sxm-lcx,wikidata-synth
+biogenic substance,生源物质,биогенное вещество,مادة حيوية المنشأ,life-substance,vdd-lcx,wikidata-synth
+composite material,复合材料,композиционный материал,مادة مركبة,mix-substance,cfl-lcx,wikidata-synth
+structural material,结构材料,Конструкционные материалы,مواد إنشائية,structure-substance,dlt-lcx,wikidata-synth
+phase-change material,相變材料,Солевая грелка,مادة متغيرة الطور,phase-change-substance,wnt-zmd-lcx,wikidata-synth
+single-layer materials,二维材料,Двумерный кристалл,المواد أحادية الطبقة,single-layer-substance,dzf-tbk-lcx,wikidata-synth
+building insulation material,建築保溫材料,строительный изоляционный материал,مواد عزل البناء,build-warm-substance,vvw-ntw-lcx,wikidata-synth
+clothing material,衣服材質,материал одежды,,garment-substance,bfl-lcx,wikidata-synth
+magnetic material,磁性材料,Магнитные материалы,,magnet-substance,bsv-lcx,wikidata-synth
+reference material,标准物质,отсчётный материал,,standard-substance,ntz-lcx,wikidata-synth
+food contact material,食品接触材料,"Материалы, контактирующие с пищей",,food-contact-substance,lcz-htd-lcx,wikidata-synth
+fertile material,增殖性材料,,مادة مخصبة,fertile-substance,nzv-lcx,wikidata-synth
+quantum material,量子材料,,,quantum-substance,snb-lcx,wikidata-synth
+reactive material,反应材料,,,change-substance,zmd-lcx,wikidata-synth
+recyclable material,可回收材料,,,cycle-substance,mbx-lcx,wikidata-synth
+water-reactive substance,遇水易燃,,,water-change-substance,szc-zmd-lcx,wikidata-synth
+new material,,новые материалы,مواد جديدة,new-substance,nnf-lcx,wikidata-synth
+biodegradable material,,биоразлагаемый материал,مادة حلولة حيويًا,rot-substance,vhn-lcx,wikidata-synth
+thermal insulation material,,теплоизолирующий материал,مادة عزل حراري,heat-warm-substance,wdl-ntw-lcx,wikidata-synth
+packing material,,упаковочный материал,,pack-substance,lbb-lcx,wikidata-synth
+printing material,,материал для печати,,print-substance,tfv-lcx,wikidata-synth
+finishing material,,отделочный материал,,finish-substance,mbv-lcx,wikidata-synth
+ultralight material,,сверхлёгкий материал,,light_weight-substance,vxk-lcx,wikidata-synth
+linear elastic material,,линейный-упругий материал,,line-stretch-substance,zht-klv-lcx,wikidata-synth
+process material,,,مادة معالجة,process-substance,mbn-lcx,wikidata-synth
+carbon paper,,,,carbon-paper,sxs-szr,wikidata-synth
+bulk material,,,,mass-substance,lbn-lcx,wikidata-synth
+inert material,,,,calm-substance,nbf-lcx,wikidata-synth
+reused material,,,,use-substance,kfl-lcx,wikidata-synth
+carbon materials,,,,carbon-substance,sxs-lcx,wikidata-synth
+mineral material,,,,mineral-substance,lxx-lcx,wikidata-synth
+ancient materials,,,,old-substance,dst-lcx,wikidata-synth
+archival material,,,,record-substance,mtc-lcx,wikidata-synth
+electric material,,,,electric-substance,lxl-lcx,wikidata-synth
+fine-grain material,,,,fine-grain-substance,nks-xcw-lcx,wikidata-synth
+compound wood boards,,,,compound-wood-board_plank,nbm-sxx-bzz,wikidata-synth
+coarse-grain material,,,,coarse-grain-substance,dmt-xcw-lcx,wikidata-synth
+medium-grain material,,,,medium-grain-substance,nft-xcw-lcx,wikidata-synth
+shape-memory material,,,,shape-memory-substance,vvv-hcz-lcx,wikidata-synth
+mineral origin material,,,,mineral-origin-substance,lxx-zrl-lcx,wikidata-synth
